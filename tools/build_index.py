@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-# demo-lp/<日付>/<slug>/index.html を走査して、一覧ページとzipを作る
+# demo-lp/<日付>/<slug>/index.html を走査して、トップと日付ごとの一覧ページを作る
 import json, io, zipfile, hashlib, base64, html, shutil
 from pathlib import Path
 
 ROOT = Path("/home/claude/dc-demo-lp")
-OUT = Path("/tmp/site_drop"); OUT.mkdir(exist_ok=True)
 
 CSS = """<style>
 :root{--ink:#1F1B18;--paper:#F4F1EC;--red:#C0392B;--line:#D8D0C4}
@@ -43,25 +42,7 @@ files["index.html"] = page("デモLP一覧", "株式会社DC 営業用サンプ�
 files["robots.txt"] = "User-agent: *\nDisallow: /\n"
 files["_headers"] = "/*\n  X-Robots-Tag: noindex\n"
 
-buf = io.BytesIO()
-with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-    for p, c in files.items():
-        z.writestr(p, c)
-    for f in (ROOT / "demo-lp").rglob("index.html"):
-        rel = f.relative_to(ROOT).as_posix()
-        if rel not in files:
-            z.write(f, rel)
-data = buf.getvalue()
-(OUT / "site.zip").write_bytes(data)
-for old in OUT.glob("c*.txt"):
-    old.unlink()
-b64 = base64.b64encode(data).decode()
-CH = 6000
-chunks = [b64[i:i + CH] for i in range(0, len(b64), CH)]
-for i, c in enumerate(chunks):
-    (OUT / f"c{i}.txt").write_text(c)
-segs = []
-print(len(data), "bytes", len(chunks), "chunks", "sha", hashlib.sha256(data).hexdigest()[:16])
-# 見た目確認用に一覧も書き出す
+# 一覧ページを書き出す
 for p, c in files.items():
     q = ROOT / p; q.parent.mkdir(parents=True, exist_ok=True); q.write_text(c, encoding="utf-8")
+print("一覧を更新:", ", ".join(dates))

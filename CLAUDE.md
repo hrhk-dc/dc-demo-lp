@@ -2,19 +2,24 @@
 Netlifyは使わない。使うのは Claude Code / GitHub / Cloudflare Pages / EmDash / 完了報告アプリ。
 
 ## 公開の仕組み
-- main に push すると Cloudflare Pages（プロジェクト dc-demo-sites）が自動公開する
+- main に push すると Cloudflare Pages（プロジェクト dc-demo-sites）が自動公開する（1〜2分）
 - 公開URL: https://dc-demo-sites.pages.dev/demo-lp/<訪問日>/<店名slug>/
+- 一覧: https://dc-demo-sites.pages.dev/ （日付フォルダごと。EmDashの「デモLP」ページからリンク）
 
-## デモを追加する手順（Googleマップのリンクから）
-1. dc-demo-site スキルでデモを作る（デモだけ。1枚提案シートは不要）
-2. demo-lp/<訪問日 YYYY-MM-DD>/<slug>/ に index.html と place.json を置く
-3. python3 tools_build_index.py で一覧ページを作り直す（出力先は /home/claude/dc-demo-lp）
-4. commit して main に push（公開まで1〜2分。URLが開くか確認）
-5. EmDash（my-emdash-site.hrhk.workers.dev/_emdash/admin）の「デモLP <日付>」ページに「店名: URL」を追記して公開
-   （日付ページが無ければ作る。slug は demo-lp-YYYY-MM-DD、親ページ demo-lp にリンクを足す）
-6. 完了報告アプリ（kanryouhoukoku-kanri.pages.dev）の訪問リストで該当案件を編集し、メモ欄に「デモサイト: URL」を入れて更新
-   （報告一覧に同じ案件がある場合も同様）
+## 自動の流れ
+1. 作業員が完了報告アプリの翌日訪問リストにGoogleマップのリンクを保存
+2. アプリが /api/demo-queue に依頼を預ける（案件番号・訪問日・マップURL・店舗名・住所・電話・営業時間など）
+3. `python3 tools/queue.py list` で依頼を受け取る（環境変数 DC_INTEGRATION_TOKEN が必要）
+4. 1件ずつ dc-demo-site スキルの手順1〜6でデモを作る（提案シートは作らない）
+   - 店舗情報は依頼の info を土台にし、足りない分はマップのリンクで補う
+   - 置き場所: demo-lp/<訪問日 YYYY-MM-DD>/<slug>/index.html と place.json
+5. `python3 tools/build_index.py` で一覧ページを作り直す
+6. commit して main に push → 公開URLが開くまで確認（200 と店名を確認）
+7. `python3 tools/queue.py done <案件番号> <公開URL> <マップURL>` で登録
+   → 訪問リスト・完了報告に「デモサイトを開く」が出る（アプリは5分ごとに確認）
+8. 閉業・休業などで作らない時は `python3 tools/queue.py skip <案件番号>`
 
 ## 注意
-- slug はランダム文字列（推測されにくくする）。noindex・robots 設定済み
-- GitHubのAPIはセッションに接続したリポジトリだけ通る。新しいリポジトリは add_repo(access: push) で接続する
+- slug は店名ローマ字＋ランダム4文字（推測されにくくする）。noindex・robots 設定済み
+- GitHubのAPIはセッションに接続したリポジトリだけ通る。add_repo(owner: hrhk-dc, repo: dc-demo-lp, access: push) で接続する
+- 合言葉はリポジトリやコミットに書かない
