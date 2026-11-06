@@ -1,0 +1,53 @@
+{
+  "name": "麺屋時茂 草加本店",
+  "name_kana": "めんやときしげ そうかほんてん",
+  "category": "ラーメン屋",
+  "types": ["ramen_restaurant", "restaurant", "food"],
+  "address": "埼玉県草加市高砂2丁目5-5",
+  "postal_code": "340-0015",
+  "area": "埼玉県草加市高砂",
+  "phone": "080-4117-1151",
+  "phone_digits": "08041171151",
+  "hours": [
+    {"day": "月", "text": "11:00〜15:00／17:30〜22:00"},
+    {"day": "火", "text": "11:00〜15:00／17:30〜22:00"},
+    {"day": "水", "text": "11:00〜15:00／17:30〜22:00"},
+    {"day": "木", "text": "定休日"},
+    {"day": "金", "text": "11:00〜15:00／17:30〜22:00"},
+    {"day": "土", "text": "11:00〜15:00／17:30〜22:00"},
+    {"day": "日", "text": "11:00〜15:00／17:30〜22:00"}
+  ],
+  "closed_days": "木曜日",
+  "rating": 4.3,
+  "review_count": null,
+  "review_points": [
+    "鶏ガラ（鶏白湯）スープのラーメンで知られている",
+    "小さな店内がお客さんで賑わっている",
+    "醤油と塩の2種類のスープから選べ、食べ比べも楽しめる"
+  ],
+  "price_level": null,
+  "menu": [
+    {"name": "鶏白湯らーめん（醤油）", "price": null, "note": "強火で長時間炊き上げた鶏白湯スープ（オーナー投稿より）"},
+    {"name": "鶏白湯らーめん（塩）", "price": null, "note": "手羽先からとった鶏白湯スープに生野菜を盛り付け（オーナー投稿より）"},
+    {"name": "鶏白湯つけ麺", "price": null, "note": "ネット記事に記載あり。現在の提供は要確認"}
+  ],
+  "strengths": [
+    "強火で長時間炊き上げる鶏白湯スープ",
+    "手羽先からとるトロトロのスープ（塩）",
+    "醤油と塩の2種類から選べる"
+  ],
+  "website": null,
+  "sns": {"x": "https://x.com/menya_tokishige"},
+  "google_maps_url": "https://maps.app.goo.gl/eN5Q4pBFEuLrBip58",
+  "lat": null,
+  "lng": null,
+  "business_status": "OPERATIONAL",
+  "sources": [
+    "google_maps_page (2026-11-06, 制限付き表示。クチコミ件数は取得できず)",
+    "完了報告アプリ demo-queue A029 (営業時間)",
+    "Googleビジネスプロフィールのオーナー投稿 (メニュー説明)",
+    "web検索: tabelog / nlab.itmedia.co.jp（つけ麺・担々麺の記載。価格は時期不明のため不使用）"
+  ],
+  "fetched_at": "2026-11-06",
+  "notes": "案件番号 A029、訪問 2026-11-08 08:00（DC管理）。Googleのウェブサイト欄は X(Twitter) アカウントのみ。"
+}
