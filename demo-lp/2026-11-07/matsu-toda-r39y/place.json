@@ -1,0 +1,38 @@
+{
+  "name": "松",
+  "name_kana": null,
+  "category": "居酒屋",
+  "types": ["japanese_izakaya_restaurant", "restaurant"],
+  "address": "埼玉県戸田市上戸田2丁目29-7 松ビル",
+  "postal_code": "335-0022",
+  "area": "戸田市上戸田",
+  "phone": "048-445-0400",
+  "phone_digits": "0484450400",
+  "hours": [
+    {"day": "月", "text": null},
+    {"day": "火", "text": null},
+    {"day": "水", "text": null},
+    {"day": "木", "text": null},
+    {"day": "金", "text": "定休日"},
+    {"day": "土", "text": "17:00〜"},
+    {"day": "日", "text": null}
+  ],
+  "closed_days": "金曜日（Googleマップ表示）",
+  "rating": 4.6,
+  "review_count": null,
+  "review_points": [],
+  "price_level": null,
+  "menu": [],
+  "strengths": [],
+  "website": null,
+  "google_maps_url": "https://maps.app.goo.gl/LM6EywtHizFyQRtB8",
+  "lat": 35.8153706,
+  "lng": 139.6789935,
+  "business_status": "OPERATIONAL",
+  "sources": [
+    "完了報告アプリ 訪問リスト（A028・2026/11/07 13:00 訪問予定・業種「その他」）",
+    "google_maps_browser:https://maps.app.goo.gl/LM6EywtHizFyQRtB8（表示制限モード。店名・カテゴリ・評価・住所・電話・金曜定休・土曜17:00開店のみ取得）"
+  ],
+  "fetched_at": "2026-11-06",
+  "notes": "Googleマップでの表示名は「松」（居酒屋）、建物名が松ビル。依頼の店舗名は「松ビル」。口コミ件数・口コミ本文・金土以外の営業時間・閉店時刻・メニュー・価格は取得できず。Web上に他の掲載（食べログ等）も見つからなかった。ウェブサイトなし（「ウェブサイトを追加してください」表示）。営業中表示から閉業ではない。"
+}
