@@ -10,7 +10,9 @@ Netlifyは使わない。使うのは Claude Code / GitHub / Cloudflare Pages / 
 1. 作業員が完了報告アプリの翌日訪問リストにGoogleマップのリンクを保存
 2. アプリが /api/demo-queue に依頼を預ける（案件番号・訪問日・マップURL・店舗名・住所・電話・営業時間など）
 3. `python3 tools/queue.py list` で依頼を受け取る（環境変数 DC_INTEGRATION_TOKEN が必要）
-4. 1件ずつ dc-demo-site スキルの手順1〜6でデモを作る（提案シートは作らない）
+4. 1件ずつ dc-demo-site スキルの手順でデモを作る（提案シートは作らない。70点の制限なし）
+   - ジャンル別お手本（tools/formats/genres、一覧 https://dc-demo-sites.pages.dev/templates/）を土台にする：
+     `python3 tools/formats/make_shop.py list` → `new <ジャンル> <訪問日> <slug>` → 文章・料金をお店の情報に書き換え → `build tools/formats/shops/<訪問日>_<slug>.py` → `sh tools/formats/qa.sh demo-lp/<訪問日>/<slug>`
    - 店舗情報は依頼の info を土台にし、足りない分はマップのリンクで補う
    - 置き場所: demo-lp/<訪問日 YYYY-MM-DD>/<slug>/index.html と place.json
 5. `python3 tools/build_index.py` で一覧ページを作り直す
