@@ -1,0 +1,80 @@
+{
+ "name": "hair salon Lien",
+ "name_kana": "ヘアサロン リアン",
+ "category": "美容室",
+ "genre": "美容院/美容室",
+ "address": "埼玉県所沢市日吉町0-0-0（テスト用の架空店舗）",
+ "area": "所沢・日吉町",
+ "phone": "04-0000-0000",
+ "phone_digits": "0400000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜18:00"
+  }
+ ],
+ "closed_days": "火曜日",
+ "rating": 4.6,
+ "review_count": 184,
+ "review_points": [
+  "カウンセリングが丁寧で、なりたい髪型を伝えやすいという声",
+  "白髪染めでも明るい色にしてもらえたという声",
+  "子ども連れでも気兼ねなく通えるという声"
+ ],
+ "price_level": "4,000〜10,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%89%80%E6%B2%A2%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "美容室（ヘア）",
+  "group": "美容院",
+  "order": 10,
+  "research": [
+   "VeLO & vetica",
+   "SHIMA",
+   "DaB",
+   "SHACHU",
+   "NERO HAIR",
+   "MILLOR",
+   "IRO",
+   "mirror mirror",
+   "OOO YY",
+   "EIZO",
+   "ARTIS SALON BRIDGE",
+   "LIPPS",
+   "GIFT",
+   "STRAMA",
+   "JUNES",
+   "美容室HPに必要な7項目（比較ビズ）",
+   "美容室サロンの制作実績222件（Web幹事）"
+  ]
+ }
+}
