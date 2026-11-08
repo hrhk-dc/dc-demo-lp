@@ -89,6 +89,6 @@ G = dict(
 """,
  js="""(function(){const r=document.getElementById("tmr"),f=document.getElementById("tmf");function u(){const m=+r.value,p=m/10*880+(f.checked?1980:0),t=m+(f.checked?20:0);
 document.getElementById("tmm").textContent=m;document.getElementById("tmp").textContent=p.toLocaleString()+"円";
-const n=nowJST(),e=new Date(n.getTime()+t*60000);document.getElementById("tmn").textContent=`合計${t}分。いま始めると ${e.getHours()}:${String(e.getMinutes()).padStart(2,"0")} ごろ終わります。`}
+const e=new Date(Date.now()+9*36e5+t*6e4);document.getElementById("tmn").textContent=`合計${t}分。いま始めると ${e.getUTCHours()}:${String(e.getUTCMinutes()).padStart(2,"0")} ごろ終わります。`}
 r.oninput=u;f.onchange=u;u();})();""",
 )

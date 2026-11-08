@@ -1,0 +1,97 @@
+"""その他／汎用のお手本（例：クリーニング店）。架空店舗「あおばクリーニング」
+どの業種にも当てはまらない店は、この型を土台にして「ご用件を選ぶ→料金と仕上がり日」を店の内容に置きかえる。"""
+from engine import *
+
+SLUG, LABEL, GROUP, ORDER = "other-hanyou", "汎用（例：クリーニング）", "その他", 10
+RESEARCH = ["全国クリーニング生活衛生同業組合連合会：クリーニングの上手な利用（仕上がり日・事故賠償基準）", "消費者庁：クリーニングのトラブル（受け取り時の確認）", "ホットペッパー・エキテンなど、業種をまたいだ口コミの傾向（料金が分かる・待たない）",
+            "これまでの全ジャンルの共通点（料金を先に見せる・はじめての流れ・よくある質問）", "Googleビジネスプロフィール：営業時間・定休日の正確さ"]
+
+place = {
+ "name": "あおばクリーニング", "name_kana": "あおばくりーにんぐ", "category": "クリーニング店", "genre": "その他/汎用",
+ "address": "山形県山形市香澄町0-0-0（テスト用の架空店舗）", "area": "山形市",
+ "phone": "023-000-0000", "phone_digits": "0230000000",
+ "hours": [{"day": d, "text": "定休日" if d == "日" else ("9:00〜17:00" if d == "土" else "8:00〜19:00")} for d in "月火水木金土日"],
+ "closed_days": "日曜日", "rating": 4.5, "review_count": 64,
+ "review_points": ["仕上がりの日を紙に書いて渡してくれるという声", "シミのことを正直に説明してくれるという声", "朝8時から開いていて出勤前に寄れるという声"],
+ "price_level": None, "website": None,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%B1%E5%BD%A2%E9%A7%85",
+ "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+}
+
+defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="47"/><feDisplacementMap in="SourceGraphic" scale="1"/></filter>'
+ '<symbol id="shirt" viewBox="0 0 90 100"><path d="M28 6l-24 16 10 18 10-6v62h42V34l10 6 10-18-24-16q-6 8-17 8T28 6z" stroke="#24524A" stroke-width="2"/><path d="M38 8l7 14 7-14" fill="none" stroke="#24524A" stroke-width="2"/>'
+ '<path d="M45 22v70" stroke="#24524A" stroke-dasharray="2 8"/></symbol>'
+ '<symbol id="bubble" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#fff" stroke="#24524A" stroke-width="2"/><path d="M10 16q2-6 8-8" stroke="#9fd0c3" stroke-width="3" fill="none"/></symbol>'
+ '<symbol id="hanger2" viewBox="0 0 80 40"><path d="M40 14q0-8 6-8t6 6-12 8L6 34h68L40 20" fill="none" stroke="#24524A" stroke-width="2.5" stroke-linejoin="round"/></symbol>'
+)
+
+hero = ('<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="ハンガーにかかったシャツと泡のイメージイラスト"><rect width="360" height="260" rx="24" fill="#DDF0EA"/><g filter="url(#rough)">'
+        '<path d="M20 40h320" stroke="#24524A" stroke-width="5"/>' + "".join(f'<use href="#hanger2" x="{x}" y="40" width="70" height="35"/><use href="#shirt" x="{x-5}" y="60" width="80" height="90" fill="{c}"/>' for x, c in [(30, "#fff"), (140, "#BFE3F2"), (250, "#F7E3B5")]) +
+        '<use href="#bubble" x="60" y="170" width="50" height="50"/><use href="#bubble" x="120" y="196" width="30" height="30"/><use href="#bubble" x="230" y="176" width="40" height="40"/><path d="M0 236h360" stroke="#24524A" stroke-width="3"/></g></svg>')
+
+YK = [("shirt", "ワイシャツ", 220, 1), ("pants", "ズボン・スカート", 550, 2), ("suit", "スーツ上下", 1430, 3), ("coat", "コート", 1650, 4), ("down", "ダウンジャケット", 2750, 7), ("futon", "布団（1枚）", 4400, 10)]
+yoken = sec("hayami", "hayami", h2("出したいものを選ぶと、<br>料金と仕上がり日が出ます。", "数は＋と－で変えられます。") +
+  '<div class="hy"><ul class="hyl">' + "".join(f'<li data-p="{p}" data-d="{d}"><span class="hyn">{n}<small>{p:,}円・{d}日</small></span><span class="hyc"><button type="button" aria-label="{n}をへらす">−</button><output>0</output><button type="button" aria-label="{n}をふやす">＋</button></span></li>' for k, n, p, d in YK) + '</ul>'
+  '<div class="hyr" aria-live="polite"><p>料金の目安<b id="hyp">0円</b></p><p>仕上がり<b id="hyd">—</b></p></div></div>'
+  '<p class="note">料金と日数は表示例です（税込）。シミぬきや特別な素材は、お店で見てからお伝えします。定休日をよけて仕上がり日を出しています。</p>')
+
+C = dict(main="#24524A", main2="#2e6359", paper="#F8FBF9", wood="#DDF0EA", acc="#E8833A", ink="#1d332f", gold="#9fd0c3", line="#d6e6e0", on="#F8FBF9", sub="#58686a")
+G = dict(
+ place=place, title_genre="クリーニング・シミぬき・布団", description="山形駅近くの「あおばクリーニング」。朝8時から。料金と仕上がり日を、その場で紙に書いてお渡しします。",
+ fonts_href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=BIZ+UDPGothic:wght@400;700&display=swap",
+ font_head='"M PLUS Rounded 1c",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=800, colors=C, radius="14px", rv_menu=False,
+ tex=dict(paper="none", wood="none", main="none", alt="none"),
+ defs=defs, area_line="山形駅から歩いて5分　朝8時から", name_small="クリーニング", name_big="あおば",
+ catch="料金と仕上がり日を、<br>その場でお伝えします。", hero=hero, btn2=("#hayami", "料金と仕上がり日"), fixed2=("#hayami", "料金"),
+ nav=[("#hayami", "料金", "bag"), ("#menu", "サービス", "menu"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
+ share_title="あおばクリーニング（山形）", schema="DryCleaningOrLaundry",
+ sections=[
+  scene("こんな時に、<br>使ってください。", "", [("出勤前", "朝8時から<br>あいています", "#access", ICONS["cal"]), ("シミ", "とれるか<br>まず相談", "#first", ICONS["talk"]), ("衣がえ", "冬物を<br>まとめて", "#hayami", ICONS["bag"]), ("布団", "大きいものも<br>どうぞ", "#hayami", ICONS["house"])], style="tile"),
+  yoken,
+  price_table("そのほかのサービス", "すべて税込です。", [
+    ("お手入れ", [("シミぬき", "見てから", "330円〜"), ("撥水加工", "＋1日", "550円〜"), ("ボタン付け", "", "無料")]),
+    ("お預かり", [("冬物の保管（10点まで）", "翌秋まで", "4,400円"), ("仕上がり品のお取りおき", "1か月", "無料")])],
+    note="クリーニング事故の補償は、クリーニング事故賠償基準にそってご相談します。"),
+  flow("first", "はじめての方へ", "", None, "",
+       [("持ってくる", "ポケットの中を空にしてお持ちください。"), ("いっしょに確認", "シミや傷みを、その場で一緒に見ます。"), ("引きかえ券", "料金と仕上がり日を書いた券をお渡しします。"), ("受け取り", "受け取ったら、その場で中を確かめてください。")]),
+  work("出す時に、<br>いっしょに見ます。", '<svg viewBox="0 0 340 200" role="img" aria-label="カウンターでシャツを広げて確認するイメージイラスト"><rect width="340" height="200" fill="#DDF0EA"/><g filter="url(#rough)"><rect x="20" y="140" width="300" height="30" fill="#fff" stroke="#24524A" stroke-width="2.5"/><use href="#shirt" x="80" y="40" width="100" height="110" fill="#BFE3F2"/>'
+       '<circle cx="146" cy="100" r="8" fill="#E8833A" opacity=".7"/><circle cx="146" cy="100" r="18" fill="none" stroke="#E8833A" stroke-width="3"/><rect x="220" y="80" width="70" height="56" fill="#fff" stroke="#24524A" stroke-width="2"/><path d="M230 96h50M230 110h50M230 124h30" stroke="#24524A" stroke-width="2"/></g></svg>',
+       [("見る", "シミや傷みは、お預かりの時に一緒に確かめます。"), ("伝える", "とれにくいシミは、先に正直にお伝えします。"), ("書く", "仕上がり日は、紙に書いてお渡しします。")]),
+  greeting("ごあいさつ", ["大事な服を、お預かりしています。", "シミがとれるかどうか、", "わからないことは正直にお伝えします。", "気軽に相談してください。"], "店主", "青葉 和夫", None, vertical=False),
+  space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24524A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><rect x="24" y="100" width="200" height="34" rx="6" fill="#DDF0EA"/><path d="M24 40h290" stroke-width="6"/><rect x="250" y="80" width="64" height="80" rx="6"/><path d="M80 178v-12h60v12" stroke="#E8833A"/></g>'
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="162" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
+        [("駐車場", "店の前に2台。車からすぐ出せます。"), ("工場", "店の奥で、自分たちで洗っています。"), ("受け取り", "仕事帰りの19時まで。")]),
+  review(place, ["仕上がり日を紙で", "シミの説明が正直", "朝8時から"]),
+  reserve("集荷・お届けの予約", "布団など大きいものは、取りにうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣がえのセールをお届けします。"),
+  news([("12月01日", "年末は12月30日まで受け付けます。"), ("11月15日", "冬物の保管を受け付けています。"), ("11月01日", "布団の集荷を始めました。")], "定休日（日曜）"),
+  faq([("シミはとれますか？", "シミの種類と時間によります。お預かりの時に見て、お伝えします。"), ("急ぎでお願いできますか？", None), ("仕上がり品はいつまで預かってもらえますか？", "1か月までお取りおきします。"),
+       ("革やダウンも出せますか？", "出せます。品物を見てから料金をお伝えします。"), ("カードや電子マネーは使えますか？", None), ("駐車場はありますか？", "店の前に2台あります。")]),
+  access(place, "JR山形駅東口から歩いて5分", "%E5%B1%B1%E5%BD%A2%E9%A7%85", title="営業時間・アクセス"),
+ ],
+ css="""
+.fv{background:#F8FBF9;color:#1d332f}
+.fv .area,.fv .catch{color:#1d332f}
+.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#24524A;white-space:nowrap}
+.fv .status{background:#fff;border-color:#d6e6e0}.fv .btn.line{color:#1d332f;border-color:#1d332f}.fv .cap{color:#58686a}
+.tile a{background:#fff;border:2px solid #DDF0EA}
+.hayami{background:#fff}
+.hy{background:#DDF0EA;border-radius:16px;padding:14px;margin-top:18px}
+.hyl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.hyl li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:8px 10px 8px 14px}
+.hyn{font-weight:700;line-height:1.4}.hyn small{display:block;font-weight:400;color:#58686a}
+.hyc{display:flex;align-items:center;gap:6px}
+.hyc button{width:44px;height:44px;border-radius:50%;border:2px solid #24524A;background:#fff;font:700 20px sans-serif;color:#24524A;cursor:pointer}
+.hyc output{min-width:24px;text-align:center;font:800 20px "M PLUS Rounded 1c",sans-serif}
+.hyr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.hyr p{margin:0;background:#24524A;color:#fff;border-radius:12px;padding:10px 12px;font-size:13px}
+.hyr b{display:block;font:800 22px "M PLUS Rounded 1c",sans-serif;color:#fff}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+.menu{background:#DDF0EA}
+.job{border-top-color:#E8833A}.job b{color:#24524A}
+""",
+ js="""(function(){const L=[...document.querySelectorAll(".hyl li")],W="日月火水木金土";function closed(d){return d.getUTCDay()===0}
+function u(){let s=0,m=0;L.forEach(li=>{const n=+li.querySelector("output").value;s+=n*+li.dataset.p;if(n)m=Math.max(m,+li.dataset.d)});
+document.getElementById("hyp").textContent=s.toLocaleString()+"円";if(!m){document.getElementById("hyd").textContent="—";return}
+const d=new Date(Date.now()+9*36e5);let k=0;while(k<m){d.setUTCDate(d.getUTCDate()+1);if(!closed(d))k++}document.getElementById("hyd").textContent=`${d.getUTCMonth()+1}/${d.getUTCDate()}（${W[d.getUTCDay()]}）から`}
+L.forEach((li,i)=>{const o=li.querySelector("output");o.value=i===0?3:0;const[b1,b2]=li.querySelectorAll("button");b1.onclick=()=>{o.value=Math.max(0,+o.value-1);u()};b2.onclick=()=>{o.value=+o.value+1;u()}});u();})();""",
+)
