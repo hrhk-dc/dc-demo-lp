@@ -1,0 +1,72 @@
+{
+ "name": "BARBER 三好",
+ "name_kana": "バーバー みよし",
+ "category": "理容室",
+ "genre": "美容院/理容室",
+ "address": "宮城県仙台市青葉区一番町0-0-0（テスト用の架空店舗）",
+ "area": "仙台・一番町",
+ "phone": "022-000-0000",
+ "phone_digits": "0220000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜20:00"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜20:00"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜20:00"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜20:00"
+  },
+  {
+   "day": "土",
+   "text": "8:00〜18:00"
+  },
+  {
+   "day": "日",
+   "text": "8:00〜18:00"
+  }
+ ],
+ "closed_days": "月曜日",
+ "rating": 4.6,
+ "review_count": 143,
+ "review_points": [
+  "顔そりが丁寧で、仕上がりがさっぱりするという声",
+  "仕事に合う髪型を提案してくれるという声",
+  "朝早くから開いていて通いやすいという声"
+ ],
+ "price_level": "3,000〜6,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%83%E7%80%AC%E9%80%9A%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "理容室・バーバー",
+  "group": "美容院",
+  "order": 20,
+  "research": [
+   "OR BARBER（楽天ビューティ）",
+   "OAZO BARBER（ホットペッパー）",
+   "The BARBER High Grooming（秩父）",
+   "EPAZABU BARBER",
+   "Solis Barber（札幌）",
+   "THE BARBER 渋谷",
+   "Men's salon Mr.BABY",
+   "Barber House Lavie 阿佐ヶ谷",
+   "ラフカッターズ 立川"
+  ]
+ }
+}

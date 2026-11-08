@@ -1,0 +1,74 @@
+{
+ "name": "nail & eye Lumi",
+ "name_kana": "ネイルアンドアイ ルミ",
+ "category": "ネイルサロン",
+ "genre": "美容院/ネイル",
+ "address": "千葉県柏市柏0-0-0（テスト用の架空店舗）",
+ "area": "柏",
+ "phone": "04-0000-1111",
+ "phone_digits": "0400001111",
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜20:00"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜20:00"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜20:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜20:00"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜20:00"
+  },
+  {
+   "day": "日",
+   "text": "10:00〜20:00"
+  }
+ ],
+ "closed_days": "水曜日",
+ "rating": 4.8,
+ "review_count": 96,
+ "review_points": [
+  "ネイルのもちがよく、3週間たっても欠けないという声",
+  "定額デザインから選べて迷わないという声",
+  "まつげパーマとネイルを同じ日にできて助かるという声"
+ ],
+ "price_level": "5,000〜8,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9F%8F%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "ネイル・まつげ",
+  "group": "美容院",
+  "order": 30,
+  "research": [
+   "アンジェリカミッシェル 福岡天神店",
+   "TRU NAIL & EYE 天神店",
+   "Nail salon UNELMA 博多本店",
+   "ditto 仙台クリスロード店",
+   "Et toi mimi",
+   "Nail&Eyelash NAILFY's",
+   "アイラッシュ&ネイル eye eye 戸田店",
+   "Plaisir（岐阜）",
+   "Of HAIR 宮前平店",
+   "miel 博多店",
+   "ホットペッパービューティーのネイル特集（定額・オフ無料・同時施術）"
+  ]
+ }
+}
