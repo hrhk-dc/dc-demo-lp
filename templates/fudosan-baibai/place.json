@@ -1,0 +1,68 @@
+{
+ "name": "たちばな不動産",
+ "name_kana": "たちばなふどうさん",
+ "category": "不動産会社",
+ "genre": "不動産/売買",
+ "address": "群馬県高崎市八島町0-0-0（テスト用の架空店舗）",
+ "area": "高崎・八島町",
+ "phone": "027-000-0000",
+ "phone_digits": "0270000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "水曜日・日曜日（ご予約で対応）",
+ "rating": 4.6,
+ "review_count": 33,
+ "review_points": [
+  "仲介と買取のちがいを分かりやすく説明してくれたという声",
+  "相続した家の片付けから相談できたという声",
+  "売るのを急かされなかったという声"
+ ],
+ "price_level": null,
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%B4%8E%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "売買・買取",
+  "group": "不動産",
+  "order": 20,
+  "research": [
+   "e-estate：家を売るならどこがいい（仲介と買取のちがい・査定額だけで選ばない）",
+   "幻冬舎GOLD：地域密着型の不動産会社の見つけ方",
+   "OCEANS：地元の老舗不動産の見分け方",
+   "国土交通省 宅地建物取引業法（仲介手数料の上限）",
+   "賃貸仲介の調査（fudosan-chintai と共通）"
+  ]
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "name": "まちの不動産 ひなた",
+ "name_kana": "まちのふどうさん ひなた",
+ "category": "不動産仲介",
+ "genre": "不動産/賃貸",
+ "address": "熊本県熊本市中央区新市街0-0-0（テスト用の架空店舗）",
+ "area": "熊本・新市街",
+ "phone": "096-000-0000",
+ "phone_digits": "0960000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "火",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "金",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "土",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "日",
+   "text": "9:30〜18:30"
+  }
+ ],
+ "closed_days": "水曜日",
+ "rating": 4.5,
+ "review_count": 92,
+ "review_points": [
+  "初期費用の内訳をていねいに説明してくれたという声",
+  "周りの環境やスーパーまで教えてくれたという声",
+  "空いていない部屋をすすめられなかったという声"
+ ],
+ "price_level": null,
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%B8%82%E8%A1%97",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "賃貸仲介",
+  "group": "不動産",
+  "order": 10,
+  "research": [
+   "LIFULL HOME'S：おとり物件の実態調査（遭遇率が高い・更新時間の表示）",
+   "LIFULL：意図しないおとり物件（成約済みの掲載が残る）",
+   "OCEANS：不動産屋の選び方（地元の老舗・おとり物件に注意）",
+   "幻冬舎GOLD：地域密着型の不動産会社の強み（その土地ならではの情報）",
+   "e-estate：仲介と買取のちがい（fudosan-baibai と共通）"
+  ]
+ }
+}
