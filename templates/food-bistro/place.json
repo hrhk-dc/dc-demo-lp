@@ -1,0 +1,76 @@
+{
+ "name": "Bistro Mimosa",
+ "name_kana": "ビストロ ミモザ",
+ "category": "ビストロ",
+ "genre": "飲食店/ビストロ",
+ "address": "石川県金沢市片町0-0-0（テスト用の架空店舗）",
+ "area": "金沢・片町",
+ "phone": "076-000-0000",
+ "phone_digits": "0760000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "17:30〜22:00"
+  },
+  {
+   "day": "水",
+   "text": "17:30〜22:00"
+  },
+  {
+   "day": "木",
+   "text": "17:30〜22:00"
+  },
+  {
+   "day": "金",
+   "text": "17:30〜22:00"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜14:30, 17:30〜22:00"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜14:30, 17:30〜22:00"
+  }
+ ],
+ "closed_days": "月曜日",
+ "rating": 4.4,
+ "review_count": 132,
+ "review_points": [
+  "グラスワインの種類が多く、料理に合わせて選んでもらえるという声",
+  "パテやキッシュなど前菜がおいしいという声",
+  "記念日のデザートプレートがうれしかったという声"
+ ],
+ "price_level": "5,000〜8,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "イタリアン・フレンチ・ビストロ",
+  "group": "飲食店",
+  "order": 90,
+  "research": [
+   "Bisteria Satollo（ぐるなび）",
+   "Bistrot a Vin Les Vignes（一休）",
+   "ワインとおしゃれな料理のビストロ（ホットペッパー）",
+   "BISTRONOMIE TKM（一休）",
+   "Bistro Qualite Prix（食べログ）",
+   "Sacree Fleur",
+   "W Yokohama The Wine Hall",
+   "俺のフレンチ 銀座",
+   "ラ メゾン ダミ",
+   "French Wine Bar undemi",
+   "西洋料理 一川",
+   "ビストロ若旦那",
+   "ブラッスリータイユ"
+  ]
+ }
+}

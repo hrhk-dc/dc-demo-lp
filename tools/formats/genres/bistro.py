@@ -1,0 +1,106 @@
+"""飲食店／イタリアン・フレンチ・ビストロのお手本。架空店舗「Bistro Mimosa」"""
+from engine import *
+
+SLUG, LABEL, GROUP, ORDER = "food-bistro", "イタリアン・フレンチ・ビストロ", "飲食店", 90
+RESEARCH = ["Bisteria Satollo（ぐるなび）", "Bistrot a Vin Les Vignes（一休）", "ワインとおしゃれな料理のビストロ（ホットペッパー）", "BISTRONOMIE TKM（一休）", "Bistro Qualite Prix（食べログ）",
+            "Sacree Fleur", "W Yokohama The Wine Hall", "俺のフレンチ 銀座", "ラ メゾン ダミ", "French Wine Bar undemi", "西洋料理 一川", "ビストロ若旦那", "ブラッスリータイユ"]
+
+place = {
+ "name": "Bistro Mimosa", "name_kana": "ビストロ ミモザ", "category": "ビストロ", "genre": "飲食店/ビストロ",
+ "address": "石川県金沢市片町0-0-0（テスト用の架空店舗）", "area": "金沢・片町",
+ "phone": "076-000-0000", "phone_digits": "0760000000",
+ "hours": [{"day": d, "text": "定休日" if d == "月" else ("11:30〜14:30, 17:30〜22:00" if d in "土日" else "17:30〜22:00")} for d in "月火水木金土日"],
+ "closed_days": "月曜日", "rating": 4.4, "review_count": 132,
+ "review_points": ["グラスワインの種類が多く、料理に合わせて選んでもらえるという声", "パテやキッシュなど前菜がおいしいという声", "記念日のデザートプレートがうれしかったという声"],
+ "price_level": "5,000〜8,000円", "website": None,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E6%B2%A2%E9%A7%85",
+ "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+}
+
+defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="2"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter>'
+ '<radialGradient id="gSteak" cx=".4" cy=".35"><stop offset="0" stop-color="#9B4A34"/><stop offset="1" stop-color="#4E1E14"/></radialGradient>'
+ '<symbol id="plate" viewBox="0 0 200 110"><ellipse cx="100" cy="66" rx="94" ry="38" fill="#fff" stroke="#1F3B2D" stroke-width="2"/><ellipse cx="100" cy="64" rx="62" ry="24" fill="none" stroke="#e7e1d4" stroke-width="2"/></symbol>'
+ f'<symbol id="steak" viewBox="0 0 200 110"><use href="#plate"/><path d="{blob(92,60,46,18,10,.1,3)}" fill="url(#gSteak)"/>' + "".join(f'<path d="M{70+i*14} 50l10 18" stroke="#2a0e08" stroke-width="3" opacity=".5"/>' for i in range(4)) + '<path d="M128 58q20-10 30 4" stroke="#6E9A4E" stroke-width="6" stroke-linecap="round" fill="none"/><circle cx="140" cy="70" r="6" fill="#E9B23A"/></symbol>'
+ '<symbol id="pasta" viewBox="0 0 200 110"><use href="#plate"/>' + "".join(f'<path d="M{70+i*6} {50+(i%3)*4}q14 10 28 0t28 0" stroke="#F0D08A" stroke-width="3" fill="none"/>' for i in range(10)) + '<circle cx="90" cy="56" r="6" fill="#C8322B"/><circle cx="114" cy="62" r="6" fill="#C8322B"/><path d="M100 46l6-6 6 6" fill="#6E9A4E"/></symbol>'
+ '<symbol id="pate" viewBox="0 0 200 110"><use href="#plate"/><path d="M60 52h60l10 20H70z" fill="#B97D5A" stroke="#6b3e22" stroke-width="2"/><path d="M60 52l10 20" stroke="#6b3e22" stroke-width="2"/><circle cx="84" cy="62" r="3" fill="#6E9A4E"/><circle cx="100" cy="60" r="3" fill="#6E9A4E"/><path d="M138 50q10 10 0 22M148 50q10 10 0 22" stroke="#C8322B" stroke-width="5" fill="none"/></symbol>'
+ '<symbol id="glass" viewBox="0 0 60 120"><path d="M8 6h44q0 50-22 56Q8 56 8 6z" fill="#fff" fill-opacity=".35" stroke="#1F3B2D" stroke-width="2"/><path d="M30 62v44M14 112h32" stroke="#1F3B2D" stroke-width="3"/></symbol>'
+ '<symbol id="bottle" viewBox="0 0 50 160"><path d="M18 0h14v40q14 10 14 30v86H4V70q0-20 14-30z" fill="#20372A" stroke="#0f1d15" stroke-width="2"/><rect x="8" y="90" width="34" height="40" fill="#F6F1E7"/><path d="M14 104h22M14 114h16" stroke="#7A1F2B" stroke-width="3"/></symbol>'
+)
+
+def glass(x, y, w, col, id_=""):
+    i = f' id="{id_}"' if id_ else ""
+    return f'<g transform="translate({x} {y})"><path{i} d="M{w*.15:.0f} {w*.6:.0f}h{w*.7:.0f}q-2 {w*.4:.0f}-{w*.35:.0f} {w*.42:.0f}q-{w*.33:.0f}-{w*.02:.0f}-{w*.35:.0f}-{w*.42:.0f}z" fill="{col}"/><use href="#glass" width="{w}" height="{w*2}"/></g>'
+
+hero = ('<svg class="hero-ill" viewBox="0 0 360 270" role="img" aria-label="テーブルに置いた肉料理の皿と赤ワインのグラスとボトルのイメージイラスト"><rect x="0" y="0" width="360" height="270" fill="#F6F1E7"/>'
+        + "".join(f'<rect x="{x}" y="0" width="30" height="170" fill="#1F3B2D" opacity=".9"/>' for x in range(0, 360, 60)) +
+        '<g filter="url(#rough)"><rect x="0" y="170" width="360" height="100" fill="#EFE6D4"/><path d="M0 170h360" stroke="#1F3B2D" stroke-width="3"/>'
+        '<use href="#steak" x="40" y="150" width="220" height="121"/>' + glass(250, 100, 60, "#7A1F2B") + '<use href="#bottle" x="300" y="70" width="44" height="140"/>'
+        '</g></svg>')
+
+def dish(label, sym):
+    return f'<svg viewBox="0 0 200 110" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#{sym}"/></g></svg>'
+
+PAIR = [("pate", "前菜の盛り合わせ", "泡（スパークリング）", "#F2E2A8", "すっきりした泡で、まず乾杯。パテの脂を軽くしてくれます。"),
+        ("pasta", "トマトのパスタ", "軽めの赤", "#B84A4A", "トマトの酸味には、渋みのやさしい赤を。"),
+        ("fish", "白身魚のポワレ", "白（辛口）", "#EDE3A0", "バターのソースには、香りのいい辛口の白を。"),
+        ("steak", "牛ほほ肉の赤ワイン煮", "しっかりした赤", "#6B1522", "煮込みのコクに、重めの赤を合わせて。")]
+pair = sec("pair", "pair", h2("今夜の一皿に、<br>合うワインは。", "料理を選ぶと、合わせたいワインのタイプが出ます。") +
+  '<div class="pg"><div class="pbtn">' + "".join(f'<button type="button" aria-pressed="{"true" if i==3 else "false"}" data-w="{w}" data-c="{c}" data-d="{d}">{n}</button>' for i, (k, n, w, c, d) in enumerate(PAIR)) + '</div>'
+  '<div class="pout"><svg viewBox="0 0 120 200" aria-hidden="true">' + glass(10, 10, 100, "#6B1522", "wine") + '</svg><div><b id="pw">しっかりした赤</b><p id="pd">煮込みのコクに、重めの赤を合わせて。</p><p class="pp">グラス 800円〜　ボトル 4,500円〜</p></div></div></div>'
+  '<p class="note">組み合わせは一般的な目安です。その日のワインはスタッフにお尋ねください。</p>')
+
+C = dict(main="#1F3B2D", main2="#2A4B3A", paper="#F6F1E7", wood="#EFE6D4", acc="#7A1F2B", ink="#1B2A22", gold="#E9B23A", line="#ddd3bf", on="#F6F1E7", sub="#5b6359")
+G = dict(
+ place=place, title_genre="ビストロ・ワイン", description="金沢・片町の「Bistro Mimosa」。季節の前菜と煮込み料理、グラスワインを気軽に。土日はランチも。",
+ fonts_href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
+ font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', font_name='"Cormorant Garamond",serif', name_weight=600, colors=C, radius="2px",
+ tex=dict(paper=noise(.5,.45,.35,.05,".8",4), wood=noise(.5,.45,.35,.07,".8",6), main=stripes("#fff", .03, 16), alt=noise(.5,.45,.35,.05,".8",4)),
+ defs=defs, area_line="金沢・片町　ワインと煮込みのビストロ", name_small="Bistro", name_big="Mimosa",
+ catch="グラスワインを一杯と、<br>季節の前菜をひと皿から。", hero=hero, btn2=("#reserve", "席を予約する"),
+ nav=[("#menu", "Menu", "menu"), ("#pair", "ワイン", "talk"), ("#reserve", "ご予約", "cal"), ("#access", "Access", "pin")],
+ share_title="Bistro Mimosa（金沢のビストロ）", schema="Restaurant",
+ sections=[
+  scene("どんな夜に<br>しますか。", "仕事帰りの一杯から、記念日のコースまで。", [("一杯だけ", "カウンターで<br>グラスワイン", "#pair", ICONS["talk"]), ("ふたりで", "アラカルトを<br>シェア", "#menu", ICONS["menu"]), ("記念日に", "コースと<br>デザート", "#menu", ICONS["first"]), ("お昼に", "土日の<br>ランチ", "#menu", ICONS["seat"])], style="tile"),
+  menu_cards("Menu", "前菜からメインまで、取り分けやすい量でお出しします。", [
+    ("パテ・ド・カンパーニュ", "1,100円", "人気", "豚肉とレバーの田舎風パテ。ピクルスを添えて", dish("パテ", "pate")),
+    ("季節のパスタ", "1,600円", None, "いまは金沢の野菜とトマトで", dish("パスタ", "pasta")),
+    ("牛ほほ肉の赤ワイン煮", "2,900円", "看板", "赤ワインでじっくり。じゃがいものピュレと", dish("牛ほほ肉の赤ワイン煮", "steak"))],
+    [("ディナーコース（6品）", "6,600円"), ("土日ランチコース", "2,800円"), ("グラスワイン", "800円〜"), ("記念日のデザートプレート", "＋800円")]),
+  pair,
+  work("季節を、<br>ひと皿に。", f'<svg viewBox="0 0 340 200" role="img" aria-label="厨房のまな板とワインボトルのイメージイラスト"><rect width="340" height="200" fill="#EFE6D4"/><g filter="url(#rough)"><rect x="20" y="110" width="300" height="70" fill="#C9A06A"/><use href="#pate" x="30" y="60" width="180" height="99"/><use href="#bottle" x="240" y="20" width="40" height="128"/><use href="#bottle" x="280" y="30" width="36" height="115"/></g></svg>',
+       [("選ぶ", "野菜は近くの農家さんから、魚は朝の市場から。"), ("煮込む", "煮込み料理は前の日から仕込みます。"), ("合わせる", "ワインは料理に合わせて、グラスで12種類。")], "内容は、お店の実際のやり方に合わせて書き直します。"),
+  greeting("ごあいさつ", ["フランスの街角にあるような、", "気軽に寄れるビストロを目指しています。", "ワインに詳しくなくても大丈夫。", "好みを聞いて、一杯お選びします。"], "シェフ", "Mimosa", None, vertical=False),
+  space("席のご案内", '<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1F3B2D" stroke-width="2"><rect x="8" y="8" width="324" height="180"/><path d="M30 30h150v30" stroke-width="8" stroke="#C9A06A"/><path d="M250 188v-14h50v14" stroke="#7A1F2B"/></g><path d="M40 76h130" stroke="#1F3B2D" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 26"/><path d="M40 76h130" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 26"/>'
+        + "".join(f'<circle cx="{x}" cy="{y}" r="18" fill="#EFE6D4" stroke="#1F3B2D" stroke-width="2"/>' for x, y in [(230,50),(290,50),(230,110),(290,110),(60,140),(130,140)]) +
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1F3B2D"><text x="105" y="104" text-anchor="middle">カウンター 6席</text><text x="260" y="148" text-anchor="middle">テーブル 2名×4</text><text x="95" y="178" text-anchor="middle">テーブル 4名×2</text><text x="275" y="182" text-anchor="middle" fill="#7A1F2B">入口</text></g></svg>',
+        [("カウンター", "6席。おひとりでもどうぞ。"), ("テーブル", "2名様×4卓、4名様×2卓。"), ("貸切", "20名様までご相談ください。")]),
+  review(place, ["ワインを選んでくれる", "前菜がおいしい", "記念日にも"]),
+  reserve("席のご予約", line_text="今週のおすすめワインや、季節のメニューをお知らせ。"),
+  news([("12月01日", "クリスマスのコースのご予約を承ります。"), ("11月20日", "ジビエの煮込みを始めました。"), ("11月01日", "土日のランチを始めました。")], "店休日（毎週月曜）"),
+  faq([("定休日はいつですか？", "毎週月曜日です。"), ("ひとりでも入れますか？", "はい、カウンター席がございます。"), ("ワインに詳しくなくても大丈夫ですか？", "はい、好みを伺ってお選びします。"),
+       ("記念日のデザートプレートは頼めますか？", "前日までにご予約ください。"), ("苦手な食材は変えてもらえますか？", None), ("子ども連れでも大丈夫ですか？", None), ("カードや電子マネーは使えますか？", None)]),
+  access(place, "JR金沢駅からバスで10分・片町バス停から歩いて3分", "%E9%87%91%E6%B2%A2%E9%A7%85", title="Access"),
+ ],
+ css="""
+.fv h1 .nm{font-size:clamp(80px,21vw,170px);font-style:italic;letter-spacing:0;line-height:.9;color:#E9B23A}
+.fv h1 small{font-family:"Cormorant Garamond",serif;letter-spacing:.4em;font-size:22px}
+h2{letter-spacing:.08em}
+.tile a{border-radius:2px}
+.pair{background:var(--paper)}
+.pg{display:grid;gap:16px;margin-top:22px}
+.pbtn{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pbtn button{min-height:56px;border:1px solid #1F3B2D;background:#fff;font:inherit;font-weight:700;cursor:pointer;padding:6px}
+.pbtn button[aria-pressed="true"]{background:#1F3B2D;color:#F6F1E7}
+.pout{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:#fff;border:1px solid #ddd3bf;padding:14px}
+.pout svg{width:100%}
+#wine{transition:fill .5s}
+.pout b{font-family:"Shippori Mincho B1",serif;font-size:22px;color:#7A1F2B}
+.pp{font-size:13px;color:#5b6359;margin-top:6px}
+.note{font-size:13px;color:var(--sub);margin-top:10px}
+.mcard{border-radius:2px}
+.aisatsu{background:#1B2A22!important}
+.rep{background:#7A1F2B!important}
+@media(min-width:760px){.pg{grid-template-columns:1fr 1fr;align-items:center}}
+""",
+ js="""(function(){const bs=[...document.querySelectorAll(".pbtn button")],w=document.getElementById("wine");bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));w.setAttribute("fill",b.dataset.c);document.getElementById("pw").textContent=b.dataset.w;document.getElementById("pd").textContent=b.dataset.d})})();""",
+)
