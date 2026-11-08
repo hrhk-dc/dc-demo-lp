@@ -92,7 +92,7 @@ def scene(title, lead, cards, style="fuda"):
     else:
         items = ""
         for c in cards:
-            ic = f'<svg viewBox="0 0 40 40" aria-hidden="true">{c[3]}</svg>' if len(c) > 3 and c[3] else ""
+            ic = f'<svg viewBox="0 0 26 26" aria-hidden="true">{c[3]}</svg>' if len(c) > 3 and c[3] else ""
             items += f'<a href="{c[2]}">{ic}<b>{c[0]}</b><small>{c[1]}</small></a>'
     return sec("scene", "scene", h2(title, lead) + f'<div class="cards {style}">{items}</div>')
 

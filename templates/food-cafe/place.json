@@ -1,0 +1,77 @@
+{
+ "name": "喫茶と焼き菓子 こもれび",
+ "name_kana": "きっさとやきがし こもれび",
+ "category": "カフェ",
+ "genre": "飲食店/カフェ",
+ "address": "長野県松本市中町0-0-0（テスト用の架空店舗）",
+ "area": "松本・中町",
+ "phone": "0263-00-0000",
+ "phone_digits": "0263000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "木",
+   "text": "定休日"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜18:00"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜18:00"
+  }
+ ],
+ "closed_days": "木曜日",
+ "rating": 4.4,
+ "review_count": 156,
+ "review_points": [
+  "窓際の席が明るく、本を読みながら長居できるという声",
+  "焼き菓子が素朴で、手土産にも買って帰るという声",
+  "朝のトーストセットが手ごろという声"
+ ],
+ "price_level": "1,000〜2,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%9C%AC%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "カフェ・喫茶",
+  "group": "飲食店",
+  "order": 50,
+  "research": [
+   "44APARTMENT",
+   "cafeRob",
+   "CAFE CINNAMON",
+   "カフェ・バッハ",
+   "サラベス",
+   "WASUGAZEN",
+   "伊豆の華",
+   "umie",
+   "森の図書室",
+   "ERIC ROSE",
+   "ハスキージェラート",
+   "ヤマとカワ珈琲店",
+   "cafe neuf（時間帯別メニュー）",
+   "カフェHPの必須6ページ（解説記事）"
+  ]
+ }
+}
