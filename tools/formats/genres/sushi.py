@@ -1,0 +1,136 @@
+"""飲食店／寿司（町寿司）のお手本。架空店舗「寿し処 潮見」"""
+from engine import *
+
+SLUG, LABEL, GROUP, ORDER = "food-sushi", "寿司・割烹", "飲食店", 10
+RESEARCH = ["銀座 久兵衛", "おたる政寿司", "梅丘寿司の美登利", "いづう", "すし善", "すきやばし次郎", "玉寿司", "すし萬",
+            "鮨 颯（制作会社LP）", "鮨 侑じ（一休）", "鮨 たいら（ぐるなび）", "町寿司（ホットペッパー）", "美喜寿司（栃ナビ）", "松乃寿司", "徐福寿司（Chrome）", "南房総 やまと寿司（ギャラリー）"]
+
+place = {
+ "name": "寿し処 潮見", "name_kana": "すしどころ しおみ", "category": "寿司店", "genre": "飲食店/寿司",
+ "address": "千葉県船橋市本町0-0-0（テスト用の架空店舗）", "area": "船橋・本町",
+ "phone": "047-000-0000", "phone_digits": "0470000000",
+ "hours": [{"day": d, "text": "定休日" if d == "火" else ("11:30〜21:00" if d == "日" else "11:30〜14:00, 17:00〜22:00")} for d in "月火水木金土日"],
+ "closed_days": "火曜日", "rating": 4.2, "review_count": 118,
+ "review_points": ["昼のにぎりが手ごろで、近所の常連が多いという声", "大将との会話が楽しく、一人でも入りやすいという声", "出前の桶がきれいで、法事や来客に使ったという声"],
+ "price_level": "1,000〜4,000円", "website": None,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%88%B9%E6%A9%8B%E9%A7%85",
+ "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空店舗。店名・住所・電話・価格・創業年はすべて架空",
+}
+
+def P_(d, f, x=""): return f'<path d="{d}" fill="{f}"{x}/>'
+shari = P_(blob(40, 40, 29, 11, 10, .08, 3), "url(#gShari)") + "".join(f'<ellipse cx="{x}" cy="{y}" rx="2.2" ry="1.1" fill="#d9d1c2" opacity=".7"/>' for x, y in [(22,42),(31,46),(44,47),(55,43),(37,41),(50,38),(27,37)])
+def neta(id, grad, seed, lines="", hl=.3):
+    return f'<symbol id="{id}" viewBox="0 0 80 56"><use href="#shari"/>{P_(blob(40,30,34,11,11,.09,seed,-.05), f"url(#{grad})")}{lines}<ellipse cx="30" cy="25" rx="13" ry="2.4" fill="#fff" opacity="{hl}" transform="rotate(-6 30 25)"/></symbol>'
+defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter>'
+ '<linearGradient id="gShari" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#e5ddcd"/></linearGradient>'
+ '<linearGradient id="gMaguro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2534a"/><stop offset="1" stop-color="#a3222a"/></linearGradient>'
+ '<linearGradient id="gTai" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf3ee"/><stop offset="1" stop-color="#efcfc6"/></linearGradient>'
+ '<linearGradient id="gEbi" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6a37a"/><stop offset="1" stop-color="#e2683f"/></linearGradient>'
+ '<linearGradient id="gKohada" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe7ea"/><stop offset=".5" stop-color="#9fb1b9"/><stop offset="1" stop-color="#e8e4dc"/></linearGradient>'
+ '<linearGradient id="gTama" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8da74"/><stop offset="1" stop-color="#e1a431"/></linearGradient>'
+ '<linearGradient id="gNori" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b241b"/><stop offset=".5" stop-color="#34452f"/><stop offset="1" stop-color="#141a14"/></linearGradient>'
+ '<radialGradient id="gIkura" cx=".35" cy=".35"><stop offset="0" stop-color="#ffc07a"/><stop offset="1" stop-color="#d9481a"/></radialGradient>'
+ '<linearGradient id="gHinoki" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0dfbd"/><stop offset="1" stop-color="#cfb084"/></linearGradient>'
+ '<linearGradient id="gYuno" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#cfc6b6"/><stop offset=".4" stop-color="#f6f1e7"/><stop offset="1" stop-color="#bfb5a3"/></linearGradient>'
+ '<linearGradient id="gSteel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1f3f4"/><stop offset="1" stop-color="#8f9aa1"/></linearGradient>'
+ '<linearGradient id="gUru" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c2412f"/><stop offset="1" stop-color="#7d1f17"/></linearGradient>'
+ '<radialGradient id="gSky" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#f7f1e4"/><stop offset="1" stop-color="#e2d6bd"/></radialGradient>'
+ f'<symbol id="shari" viewBox="0 0 80 56">{shari}</symbol>'
+ + neta("n-maguro", "gMaguro", 11, '<path d="M18 26q10 6 20 0M34 30q10 6 20 0M48 25q8 5 16 0" stroke="#f3a19b" stroke-width="1.6" fill="none" opacity=".55"/>')
+ + neta("n-tai", "gTai", 12, '<path d="M8 27q32-10 64 0" stroke="#d65a55" stroke-width="2.4" fill="none" opacity=".7"/>', .45)
+ + neta("n-ebi", "gEbi", 13, "".join(f'<path d="M{x} 21q3 9 0 18" stroke="#fff3e6" stroke-width="2.6" fill="none" opacity=".75"/>' for x in (20,30,40,50,60)))
+ + neta("n-kohada", "gKohada", 14, "".join(f'<circle cx="{x}" cy="{y}" r="1.4" fill="#2b3a44" opacity=".6"/>' for x, y in [(20,28),(28,25),(36,29),(46,26),(54,29),(62,27)]), .5)
+ + '<symbol id="n-tamago" viewBox="0 0 80 56"><use href="#shari"/><rect x="8" y="17" width="64" height="20" rx="4" fill="url(#gTama)"/><path d="M10 24h60" stroke="#c98a1c" stroke-width="1" opacity=".5"/><rect x="34" y="14" width="12" height="38" rx="2" fill="url(#gNori)"/></symbol>'
+ + '<symbol id="n-ikura" viewBox="0 0 80 56"><path d="M12 22h56v24q-28 8-56 0z" fill="url(#gNori)"/><ellipse cx="40" cy="22" rx="28" ry="6" fill="#2a3a2a"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="5" fill="url(#gIkura)"/>' for x, y in [(20,20),(30,17),(40,20),(50,17),(60,20),(25,24),(45,24),(35,13),(55,24)]) + '<circle cx="28" cy="15" r="1.4" fill="#fff" opacity=".8"/><circle cx="48" cy="15" r="1.4" fill="#fff" opacity=".8"/></symbol>'
+ + '<symbol id="geta" viewBox="0 0 330 70"><rect x="0" y="8" width="330" height="26" rx="4" fill="url(#gHinoki)"/><path d="M6 15h318" stroke="#fff" stroke-opacity=".35"/><path d="M10 26q60-4 120 0t190 0" stroke="#b08a55" stroke-opacity=".5" fill="none"/><rect x="40" y="34" width="18" height="26" fill="#b99363"/><rect x="272" y="34" width="18" height="26" fill="#b99363"/></symbol>'
+ + '<symbol id="yunomi" viewBox="0 0 90 110"><path d="M8 10h74l-6 92q-31 8-62 0z" fill="url(#gYuno)"/><ellipse cx="45" cy="10" rx="37" ry="7" fill="#d8cfc0"/><ellipse cx="45" cy="11" rx="31" ry="4.5" fill="#6d7f4e"/><text x="45" y="40" font-family="Shippori Mincho B1,serif" font-size="15" fill="#1C2833" text-anchor="middle">鮪 鯛</text><text x="45" y="62" font-family="Shippori Mincho B1,serif" font-size="15" fill="#1C2833" text-anchor="middle">鯵 鰤</text></symbol>'
+ + f'<symbol id="gari" viewBox="0 0 60 30">{P_(blob(30,16,24,9,9,.2,5), "#f1b9b0")}{P_(blob(26,13,14,5,8,.2,6), "#f7d2cb")}</symbol>'
+ + '<symbol id="knife" viewBox="0 0 300 40"><path d="M0 22 L210 10 Q222 10 222 18 L222 26 Q222 30 210 30 Z" fill="url(#gSteel)"/><path d="M4 22 L210 14" stroke="#fff" stroke-opacity=".6"/><rect x="222" y="14" width="10" height="16" fill="#3a2a20"/><rect x="232" y="13" width="66" height="18" rx="6" fill="url(#gHinoki)"/></symbol>'
+ + '<symbol id="saku" viewBox="0 0 160 70"><path d="M8 20 L140 8 L152 40 L20 58 Z" fill="url(#gMaguro)"/><path d="M20 58 L152 40 L152 48 L22 64 Z" fill="#8a1c1f"/>' + "".join(f'<path d="M{x} {y}q20 8 40 0" stroke="#f3a19b" stroke-width="2" fill="none" opacity=".5"/>' for x, y in [(30,28),(60,24),(90,22),(45,42),(85,36)]) + '</symbol>'
+ + '<symbol id="oke" viewBox="0 0 300 130"><ellipse cx="150" cy="70" rx="146" ry="56" fill="#1a0b09"/><ellipse cx="150" cy="62" rx="146" ry="56" fill="url(#gUru)"/><ellipse cx="150" cy="64" rx="128" ry="45" fill="#160a08"/><path d="M40 50q110-26 220 0" stroke="#d9b36b" stroke-width="2" fill="none" opacity=".6"/></symbol>'
+ + '<symbol id="kumo" viewBox="0 0 360 230"><path d="M14 126C6 80 40 58 74 66 82 30 124 14 156 34 178 6 230 8 246 40 280 24 330 40 330 80 356 92 358 140 340 164 346 200 312 222 270 214H74C34 220 4 190 14 160Z"/></symbol>'
+)
+
+hero = ('<svg class="hero-ill" viewBox="0 0 360 250" role="img" aria-label="雲形の窓に描いた、檜のつけ台に並ぶにぎり寿司のイメージイラスト">'
+        '<use href="#kumo" x="9" y="9" fill="#B03A2E"/><use href="#kumo" fill="url(#gSky)" stroke="#1C2833" stroke-width="1.5"/><g filter="url(#rough)">'
+        '<rect x="20" y="168" width="316" height="54" fill="url(#gHinoki)"/><use href="#geta" x="28" y="140" width="300" height="64"/>'
+        '<use href="#n-maguro" x="30" y="94" width="78" height="55"/><use href="#n-tai" x="104" y="94" width="78" height="55"/><use href="#n-ikura" x="178" y="92" width="78" height="55"/><use href="#n-ebi" x="252" y="94" width="78" height="55"/>'
+        '<use href="#gari" x="44" y="186" width="52" height="26"/><use href="#yunomi" x="268" y="150" width="50" height="62"/></g>'
+        '<g class="steam" fill="none" stroke="#9a8f7c" stroke-opacity=".6" stroke-width="2"><path d="M284 144q-6-10 0-20t0-20"/><path d="M300 146q-6-10 0-20t0-20"/></g></svg>')
+
+def tier_svg(label, items):
+    xs = [10 + i * 260 / max(1, len(items) - 1) for i in range(len(items))]
+    u = "".join(f'<use href="#{it}" x="{x:.0f}" y="10" width="60" height="42"/>' for x, it in zip(xs, items))
+    return f'<svg viewBox="0 0 340 92" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#geta" x="0" y="40" width="340" height="52"/>{u}</g></svg>'
+
+work_svg = ('<svg viewBox="0 0 340 200" role="img" aria-label="まな板の上のまぐろの柵と柳刃包丁のイメージイラスト"><g filter="url(#rough)">'
+ '<rect x="10" y="40" width="320" height="140" rx="6" fill="url(#gHinoki)"/><path d="M20 60q150-8 300 0M20 130q150 6 300 0" stroke="#b08a55" stroke-opacity=".45" fill="none"/><rect x="10" y="176" width="320" height="10" fill="#b99363"/>'
+ '<use href="#saku" x="40" y="70" width="170" height="74"/><path d="M222 96l18-4 6 30-18 4z" fill="url(#gMaguro)"/><path d="M248 92l18-4 6 30-18 4z" fill="url(#gMaguro)"/><use href="#knife" x="30" y="140" width="290" height="38"/></g></svg>')
+
+oke_svg = ('<svg viewBox="0 0 320 170" role="img" aria-label="出前の寿司桶のイメージイラスト"><g filter="url(#rough)"><use href="#oke" x="10" y="20" width="300" height="140"/>'
+ + "".join(f'<use href="#{n}" x="{x}" y="{y}" width="52" height="36"/>' for n, x, y in [("n-maguro",52,58),("n-maguro",96,54),("n-tai",140,52),("n-ikura",184,54),("n-ebi",226,60),("n-kohada",66,92),("n-tamago",112,96),("n-ebi",158,96),("n-tai",204,92)])
+ + '<use href="#gari" x="138" y="30" width="44" height="22"/></g></svg>')
+
+plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1C2833" stroke-width="2"><rect x="8" y="8" width="324" height="200" rx="2"/>'
+ '<path d="M40 40h150v70" stroke-width="10" stroke="#d9c39a"/><path d="M40 40h150v70"/><rect x="220" y="30" width="96" height="60" fill="#efe6d4"/><rect x="220" y="110" width="96" height="60" fill="#efe6d4"/><path d="M250 208v-16h40v16" stroke="#B03A2E"/></g>'
+ + "".join(f'<circle cx="{x}" cy="{y}" r="7" fill="#fff" stroke="#1C2833" stroke-width="1.5"/>' for x, y in [(55,60),(80,60),(105,60),(130,60),(155,60),(172,72),(172,92),(172,112)])
+ + '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1C2833"><text x="62" y="92">カウンター 8席</text><text x="268" y="64" text-anchor="middle">小上がり</text><text x="268" y="144" text-anchor="middle">小上がり</text><text x="270" y="186" text-anchor="middle" fill="#B03A2E">入口</text><text x="24" y="190">2階：座敷（最大20名）</text></g></svg>')
+
+FISH = [("鮪","まぐろ","冬"),("鯛","たい","春"),("鯵","あじ","夏"),("鰹","かつお","初夏と秋"),("鰆","さわら","春（関東では冬）"),("鰯","いわし","夏〜秋"),("鮃","ひらめ","冬"),("鰤","ぶり","冬"),("鯖","さば","秋〜冬"),("鱚","きす","夏"),("鰈","かれい","冬〜春"),("鱸","すずき","夏"),("鮑","あわび","夏"),("鰻","うなぎ","夏"),("鮭","さけ","秋")]
+signature = sec("yuno", "neta", '<span class="big" aria-hidden="true">魚</span>' + h2("湯呑みの漢字、<br>読めますか。", "寿司屋の湯呑みでおなじみの魚へんの漢字。押すと読み方と旬が出ます。") +
+  '<div class="cup"><div class="kanji" id="kanji">' + "".join(f'<button type="button" data-y="{y}" data-s="{s}" aria-label="{k}（{y}）">{k}</button>' for k, y, s in FISH) +
+  '</div><p class="yomi" id="yomi" aria-live="polite">気になる字を押してください</p></div><p class="note">旬は一般的な目安です。その日のネタは大将にお尋ねください。</p>')
+
+C = dict(main="#1C2833", main2="#25384B", paper="#F3EEE4", wood="#E8D7B6", acc="#B03A2E", ink="#1E1C1A", gold="#C9A65A", line="#cdbf9f", on="#F3EEE4", sub="#6b6356")
+G = dict(
+ place=place, title_genre="寿司・出前", description="船橋・本町の町寿司「寿し処 潮見」。カウンターで握りを、ご家族やご法事には2階座敷を。出前・桶のお持ち帰りも承ります。",
+ fonts_href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
+ font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', colors=C,
+ tex=dict(paper=fibers(.55,.45,.33), wood=grain_wood(), main=seigaiha(), alt=noise(.45,.32,.18,.14,".7",5)),
+ defs=defs, ticker=["12.01　年末のお寿司・桶のご予約を承ります（表示例）", "11.15　寒ぶりなど冬のネタが入り始めました（表示例）"],
+ topper='<div class="noren" aria-hidden="true"><span></span><span></span><span></span><span></span><b>潮見</b></div>',
+ area_line="船橋・本町　江戸前の町寿司", name_small="寿し処", name_big="潮見",
+ catch="カウンターで、一貫ずつ。<br>ご家族の集まりには<br>桶でお届けします。", est="昭和四十八年創業", hero=hero, btn2=("#reserve", "席を予約する"),
+ nav=[("#menu", "お品書き", "menu"), ("#demae", "出前", "oke"), ("#reserve", "ご予約", "cal"), ("#access", "営業時間", "pin")],
+ share_title="寿し処 潮見（船橋・本町の寿司）", schema="Restaurant",
+ sections=[
+  scene("どんな時に、<br>いらっしゃいますか。", "お一人の晩酌から、ご法事のお料理まで。使い方に合わせてご案内します。",
+        [("カウンターで", "一人でも、<br>一貫から", "#menu"), ("ご家族で", "小上がりで<br>ゆっくりと", "#seats"), ("法事・宴会に", "2階座敷<br>最大20名", "#seats"), ("出前・桶で", "ご自宅や<br>集まりの席に", "#demae")]),
+  menu_tiers("にぎりの<br>お品書き", "並・上・特上の三つから。ネタはその日の仕入れで変わります。", [
+   ("並", "並にぎり", "1,650", "円（8貫）", None, "まぐろ赤身・白身・光り物・海老・玉子など", tier_svg("並にぎり", ["n-maguro","n-tai","n-kohada","n-ebi","n-tamago"]), False),
+   ("上", "上にぎり", "2,420", "円（10貫）", "人気", "並の内容に、いくら・季節の貝などが加わります", tier_svg("上にぎり", ["n-maguro","n-tai","n-ikura","n-kohada","n-ebi","n-tamago"]), False),
+   ("特上", "特上にぎり", "3,630", "円（10貫＋巻物）", "看板", "中とろ・うになど、その日いちばんのネタで", tier_svg("特上にぎり", ["n-maguro","n-maguro","n-ikura","n-tai","n-kohada","n-ebi","n-tamago"]), True)],
+   [("昼のにぎり（平日）", "1,100円"), ("海鮮ちらし", "2,200円")]),
+  signature,
+  work("ひと手間の、<br>江戸前の仕事。", work_svg, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
+  greeting("ごあいさつ", ["昭和四十八年に先代が", "のれんを掲げてから、", "この町で寿司を握っております。", "近所の方が昼に一貫、", "ご家族の集まりに桶を一つ。", "そんな毎日の寿司屋で", "ありたいと思っています。", "どうぞ気軽に、", "のれんをくぐってください。"], "二代目店主", "潮見", "潮<br>見", kari="仮の文章です。ご契約時に、大将のお言葉で書き直します。"),
+  space("席のご案内", plan_svg, [("カウンター", "8席。大将の前で、お好みで一貫から。"), ("小上がり", "4名様×2卓。お子様連れのご家族に。"), ("2階座敷", "最大20名様。ご法事・ご宴会はご予算に合わせてご相談ください。")]),
+  review(place, ["昼のにぎりが手ごろ", "一人でも入りやすい", "出前や法事にも"]),
+  flow("demae", "出前・お持ち帰り", "ご自宅での集まりやご法事に、桶でお届けします。", oke_svg,
+       '<div class="sizes"><div><b>2〜3人前</b>小桶</div><div><b>4〜5人前</b>中桶</div><div><b>6人前〜</b>大桶</div></div>',
+       [("お電話でご注文", "人数・にぎりの種類・お届けかお受け取りかをお伝えください。"), ("時間を決めます", "ご希望の時間に合わせて握ります。前日までのご注文だと確実です。"), ("お届け・お受け取り", "桶は後日、引き取りにうかがいます。")]),
+  reserve("席のご予約", line_text="季節のネタや臨時休業をお知らせ。出前のご注文もLINEで。"),
+  news([("12月01日", "年末のお寿司・桶のご予約を承ります。"), ("11月15日", "寒ぶりなど、冬のネタが入り始めました。"), ("11月01日", "年末年始の営業日のご案内。")], "店休日（毎週火曜）"),
+  faq([("定休日はいつですか？", "毎週火曜日です。祝日の営業はお店にご確認ください。"), ("一人でも入れますか？", "はい、カウンター席がございます。"), ("子ども連れでも大丈夫ですか？", "小上がりのお席が使いやすいです。"),
+       ("苦手な食材やアレルギーは伝えられますか？", None), ("出前はどのあたりまで届けてもらえますか？", None), ("法事の料理は何日前までに頼めばいいですか？", None), ("駐車場はありますか？", None), ("カードや電子マネーは使えますか？", None)]),
+  access(place, "JR船橋駅から歩いて5分", "%E8%88%B9%E6%A9%8B%E9%A7%85"),
+ ],
+ css="""
+.noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
+.noren span{flex:1;background:var(--main2);border-radius:0 0 3px 3px;transform-origin:top;animation:sway 3.2s ease-in-out 1}
+.noren span:nth-child(2){animation-delay:.12s}.noren span:nth-child(3){animation-delay:.24s}.noren span:nth-child(4){animation-delay:.36s}
+@keyframes sway{30%{transform:skewX(4deg)}60%{transform:skewX(-2deg)}}
+.noren b{position:absolute;left:50%;top:14px;transform:translateX(-50%);color:#f3eee4;font-family:"Shippori Mincho B1",serif;font-size:24px;font-weight:800;letter-spacing:.6em;padding-left:.6em}
+.yuno{background:var(--paper);overflow:hidden}
+.yuno .big{position:absolute;right:-30px;top:10px;font-family:"Shippori Mincho B1",serif;font-size:260px;line-height:1;opacity:.05;pointer-events:none}
+.cup{position:relative;margin:30px auto 0;max-width:420px;background:linear-gradient(90deg,#d3cab9,#f8f4ec 40%,#c4baa7);border-radius:6px 6px 46% 46% / 6px 6px 14% 14%;padding:34px 22px 44px;box-shadow:0 18px 26px -18px rgba(40,30,10,.5)}
+.cup::before{content:"";position:absolute;left:0;right:0;top:-10px;height:22px;border-radius:50%;background:#ded5c5;box-shadow:inset 0 -6px 0 #6d7f4e}
+.kanji{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.kanji button{font-family:"Shippori Mincho B1",serif;font-size:30px;line-height:1;padding:10px 0;background:none;border:none;color:var(--main);cursor:pointer;border-radius:4px}
+.kanji button[aria-pressed="true"]{background:var(--main);color:#fff}
+.yomi{min-height:3.6em;margin-top:16px;text-align:center;background:#fff;border:1px solid var(--line);padding:10px;font-size:15px}
+.yomi b{font-family:"Shippori Mincho B1",serif;font-size:22px;margin-right:6px}
+.note{font-size:13px;color:var(--sub);margin-top:10px;text-align:center}
+""",
+ js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",
+)

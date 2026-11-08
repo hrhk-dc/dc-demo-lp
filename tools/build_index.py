@@ -38,7 +38,24 @@ for d in dates:
     files[f"demo-lp/{d}/index.html"] = page(f"デモLP {d}", f"{len(shops)}件", f'<a class="back" href="../../">すべての日付に戻る</a><ul>{items}</ul><p class="note">このページは株式会社DCの営業用サンプル一覧です。</p>')
     top += f'<h2><a href="demo-lp/{d}/" style="text-decoration:none;color:inherit">{d}</a></h2><ul>' + "".join(
         f'<li><a href="demo-lp/{d}/{slug}/"><b>{html.escape(n)}</b><span>{html.escape(a)}</span></a></li>' for slug, n, a in shops) + "</ul>"
-files["index.html"] = page("デモLP一覧", "株式会社DC 営業用サンプル（日付のフォルダごと）", top + '<p class="note">各ページは営業用のサンプルです。検索エンジンには載せない設定にしています。</p>')
+# ジャンル別お手本（templates/）
+tp = ROOT / "templates"; groups = {}
+if tp.exists():
+    for s in sorted(tp.iterdir()):
+        pj = s / "place.json"
+        if not pj.exists(): continue
+        info = json.loads(pj.read_text(encoding="utf-8")); t = info.get("template", {})
+        groups.setdefault(t.get("group", "その他"), []).append((t.get("order", 99), s.name, t.get("genre", s.name), info.get("name", ""), len(t.get("research", []))))
+GORDER = ["飲食店", "美容院", "アパレル", "整体・整骨院", "不動産", "建築・土木", "その他"]
+tbody = ""
+for g in sorted(groups, key=lambda x: GORDER.index(x) if x in GORDER else 99):
+    tbody += f"<h2>{html.escape(g)}</h2><ul>" + "".join(
+        f'<li><a href="{html.escape(sl)}/"><b>{html.escape(ge)}</b><span>お手本：{html.escape(nm)}（架空店舗）／参考にしたサイト {n}件</span></a></li>' for _, sl, ge, nm, n in sorted(groups[g])) + "</ul>"
+if groups:
+    files["templates/index.html"] = page("ジャンル別お手本（フォーマットv2）", "業種・ジャンルごとのデモの型。店名・住所・電話・価格はすべて架空です",
+        '<a class="back" href="../">デモLP一覧に戻る</a>' + tbody + '<p class="note">新しいデモは、店のジャンルに合うお手本をもとに作ります。</p>')
+tlink = '<p><a href="templates/" style="display:block;background:#1F1B18;color:#F4F1EC;padding:14px 16px;text-decoration:none;font-weight:700">ジャンル別お手本（フォーマット一覧）を見る</a></p>' if groups else ""
+files["index.html"] = page("デモLP一覧", "株式会社DC 営業用サンプル（日付のフォルダごと）", tlink + top + '<p class="note">各ページは営業用のサンプルです。検索エンジンには載せない設定にしています。</p>')
 files["robots.txt"] = "User-agent: *\nDisallow: /\n"
 files["_headers"] = "/*\n  X-Robots-Tag: noindex\n"
 

@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""デモサイトの必須項目・禁止表現をチェックする。
+
+使い方: python3 check_demo.py out/<slug>
+  out/<slug>/index.html, place.json を読む（提案シートは作らない）。
+  NG が1つでもあれば終了コード1。
+"""
+import json
+import re
+import sys
+from html.parser import HTMLParser
+from pathlib import Path
+
+BANNED = [
+    "必ず", "確実に", "保証します", "売上アップ", "売上が上が", "集客アップ", "お客様が増え",
+    "客数が増え", "効果があります", "治ります", "改善します", "完治",
+    "極上", "至福", "こだわり抜いた",
+]
+AI_FONTS = ["Inter", "Roboto", "Arial", "Space Grotesk", "Poppins", "Montserrat"]
+
+
+class TextOf(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style"):
+            self.skip += 1
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style") and self.skip:
+            self.skip -= 1
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.parts.append(data)
+
+
+def visible_text(html: str) -> str:
+    p = TextOf()
+    p.feed(html)
+    return re.sub(r"\s+", "", "".join(p.parts))
+
+
+def main():
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    d = Path(sys.argv[1])
+    results = []
+
+    def check(ok, label, detail=""):
+        results.append((bool(ok), label, detail))
+
+    idx, pj = d / "index.html", d / "place.json"
+    check(idx.exists(), "index.html がある")
+    check(pj.exists(), "place.json がある")
+    if not idx.exists():
+        report(results)
+    place = json.loads(pj.read_text(encoding="utf-8")) if pj.exists() else {}
+    html = idx.read_text(encoding="utf-8")
+    text = visible_text(html)
+    norm = lambda s: re.sub(r"\s+", "", s or "")
+
+    # 基本
+    check('name="viewport"' in html, "viewport の指定")
+    check(re.search(r'<html[^>]*lang="ja"', html), 'lang="ja"')
+    check("<title>" in html and place.get("name") and place["name"] in html.split("</title>")[0], "title に店名")
+    check(place.get("name") and norm(place["name"]) in text, "本文に店名", place.get("name") or "")
+
+    # 電話
+    digits = place.get("phone_digits")
+    if digits:
+        check(f'href="tel:{digits}"' in html, "電話のタップ発信リンク", f"tel:{digits}")
+        check(place.get("phone") and norm(place["phone"]) in text, "電話番号の表示", place.get("phone") or "")
+    else:
+        check(False, "電話番号（place.json に無い）", "取れない場合は営業報告の『未確認』へ")
+
+    # 地図・営業時間・住所
+    check(re.search(r'href="https://(www\.)?(maps\.google\.|google\.[a-z.]+/maps|maps\.app\.goo\.gl)', html), "Googleマップへのリンク")
+    if place.get("address"):
+        addr_core = norm(place["address"])[:8]
+        check(addr_core in text, "住所の表示", addr_core + "…")
+    if place.get("hours"):
+        first = next((h["text"] for h in place["hours"] if h.get("text") and "定休" not in h["text"]), None)
+        if first:
+            check(norm(first) in text, "営業時間の表示", first)
+    else:
+        check("お店にご確認ください" in text or "営業時間" in text, "営業時間（不明時の案内文）")
+
+    # 社内ルール
+    check("サンプル" in text, "『サンプル』の表記")
+    check("株式会社DC" in text, "『株式会社DC』の表記")
+    imgs = re.findall(r"<img\b[^>]*>", html, re.I)
+    check(not imgs, "<img> を使っていない（写真禁止）", f"{len(imgs)}個" if imgs else "")
+    bg = re.findall(r"url\((?!['\"]?data:)(?!#)[^)]*\.(?:jpe?g|png|webp|gif|avif)", html, re.I)
+    check(not bg, "背景画像に写真を使っていない", ", ".join(bg[:3]))
+    hit = [w for w in BANNED if w in text]
+    check(not hit, "禁止表現なし（index）", "、".join(hit))
+    fonts = [f for f in AI_FONTS if re.search(rf"family={f.replace(' ', '[+ ]')}\b|font-family:[^;]*\b{f}\b", html)]
+    check(not fonts, "AIっぽい定番フォントを使っていない", "、".join(fonts))
+    check("position:fixed" in html.replace(" ", "") and "tel:" in html, "固定の電話ボタン")
+    check("prefers-reduced-motion" in html, "reduced-motion への配慮")
+    check("application/ld+json" in html, "構造化データ(JSON-LD)")
+
+    # 魅せる機能（features.md）
+    illus = re.findall(r'<svg[^>]*role="img"[^>]*aria-label="[^"]*イメージ', html)
+    check(len(illus) >= 3, "イメージイラスト3枚以上", f"{len(illus)}枚")
+    caps = text.count("イメージです")
+    check(not illus or caps >= 1, "『イラストはイメージです』の注記", f"{caps}か所")
+    if place.get("hours"):
+        check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
+    check("output=embed" in html, "地図の埋め込み")
+    check("5万円プランの機能イメージ" in text, "予約イメージ（5万円プランのタグ）")
+    check("3万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
+    check("表示例" in text, "お知らせ欄に『表示例』の明記")
+    check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")
+    check("navigator.share" in html, "友だちに送るボタン")
+    big = [m for m in re.findall(r'<svg[^>]*role="img"[^>]*>[\s\S]*?</svg>', html) if "イメージ" in m and len(m) > 1500]
+    check(not big, "イラストがシンプル（1枚1500文字以内）", f"{len(big)}枚が大きい")
+
+    report(results)
+
+
+def report(results):
+    ng = [r for r in results if not r[0]]
+    for ok, label, detail in results:
+        print(("OK " if ok else "NG ") + label + (f"  ({detail})" if detail else ""))
+    print(f"\n{len(results) - len(ng)}/{len(results)} OK")
+    sys.exit(1 if ng else 0)
+
+
+if __name__ == "__main__":
+    main()
