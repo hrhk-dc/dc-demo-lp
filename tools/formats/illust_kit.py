@@ -98,5 +98,6 @@ def motsu():
 defs.append('<symbol id="motsuni" viewBox="0 0 200 140"><ellipse cx="100" cy="124" rx="74" ry="10" fill="#000" opacity=".18"/><path d="M18 60c0 40 36 64 82 64s82-24 82-64z" fill="url(#gBowl)"/><ellipse cx="100" cy="60" rx="82" ry="28" fill="#2A211D"/><ellipse cx="100" cy="62" rx="70" ry="22" fill="url(#gBroth)"/>'+motsu()+'<path d="M38 70c10 16 30 26 50 30" stroke="#fff" stroke-width="3" opacity=".12" fill="none"/></symbol>')
 # plate with fanned skewers
 defs.append('''<symbol id="plate" viewBox="0 0 200 200"><ellipse cx="104" cy="108" rx="92" ry="88" fill="#000" opacity=".15"/><circle cx="100" cy="100" r="92" fill="url(#gPlate)"/><circle cx="100" cy="100" r="72" fill="none" stroke="#D8CCB8" stroke-width="2"/></symbol>''')
-open("defs.svg","w").write("".join(defs))
-print(len("".join(defs)))
+if __name__ == "__main__":
+    open("defs.svg","w").write("".join(defs))
+    print(len("".join(defs)))
