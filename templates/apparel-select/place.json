@@ -1,0 +1,68 @@
+{
+ "name": "atelier Tsumugi",
+ "name_kana": "あとりえ つむぎ",
+ "category": "婦人服店",
+ "genre": "アパレル/セレクト",
+ "address": "静岡県浜松市中央区鍛冶町0-0-0（テスト用の架空店舗）",
+ "area": "浜松・鍛冶町",
+ "phone": "053-000-0000",
+ "phone_digits": "0530000000",
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜19:00"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜19:00"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜19:00"
+  }
+ ],
+ "closed_days": "水曜日",
+ "rating": 4.6,
+ "review_count": 41,
+ "review_points": [
+  "ゆっくり見られて、声かけがちょうどいいという声",
+  "年齢に合った服を一緒に選んでくれるという声",
+  "すそ上げなどのお直しをしてくれるという声"
+ ],
+ "price_level": "5,000〜30,000円",
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%9C%E6%9D%BE%E9%A7%85",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "test_fixture"
+ ],
+ "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "template": {
+  "genre": "セレクト・婦人服",
+  "group": "アパレル",
+  "order": 10,
+  "research": [
+   "Square：セレクトショップの開業（誰に向けたお店かを明確に）",
+   "GINZA：地方のセレクトショップ特集（店主の個性とSNS発信）",
+   "J-Net21：セレクトショップの業種ガイド",
+   "kigyolog：セレクトショップの集客（店主のこだわりに共感するリピーター）",
+   "cultureclub：入りやすい店づくり（会話が生まれるカウンター）"
+  ]
+ }
+}
