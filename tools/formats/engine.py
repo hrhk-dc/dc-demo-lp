@@ -150,7 +150,7 @@ def review(place, heads):
 
 def flow(id_, title, lead, svg, extra, steps):
     st = "".join(f"<li><div><b>{a}</b><br>{b}</div></li>" for a, b in steps)
-    left = f"<div>{svg}{CAP if svg else ''}{extra}</div>" if (svg or extra) else ""
+    left = f"<div>{svg or ''}{CAP if svg else ''}{extra}</div>" if (svg or extra) else ""
     return sec("demae", id_, h2(title, lead) + f'<div class="grid">{left}<ol class="flow">{st}</ol></div>')
 
 def reserve(title="ご予約", lead="日にち・人数・時間を選ぶだけ。定休日は選べないようになっています。", mode="people", menus=None, line_text="新メニューや臨時休業をお知らせ。"):
