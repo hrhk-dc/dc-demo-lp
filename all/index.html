@@ -1,0 +1,14 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>デモ全件</title><style>
+:root{--ink:#1F1B18;--paper:#F4F1EC;--red:#C0392B;--line:#D8D0C4}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.03em}
+header{background:#1F1B18;color:#F4F1EC;padding:28px 20px 24px}header h1{margin:0;font-size:26px;letter-spacing:.06em}header p{margin:.3em 0 0;font-size:14px;opacity:.85}
+main{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+h2{font-size:20px;border-left:6px solid var(--red);padding-left:.6em;margin:1.6em 0 .6em}
+ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+li{border-bottom:1px solid var(--line)}
+li a{display:block;padding:14px 4px;text-decoration:none;min-height:56px}
+li a b{display:block;font-size:18px}li a span{font-size:14px;color:#5B524A}
+a:focus-visible{outline:3px solid var(--red)}
+.note{font-size:14px;color:#5B524A}
+.back{display:inline-block;margin:0 0 12px;font-size:14px}
+</style></head><body><header><h1>デモ全件</h1><p>全4件（新しい順）</p></header><main><a class="back" href="../">日付ごとの一覧に戻る</a><p><input id="q" type="search" placeholder="店名・業種・地域・日付で絞り込み" style="width:100%;font:inherit;padding:12px;border:2px solid #1F1B18;background:#fff"></p><p class="note" id="cnt">全4件</p><ul id="all"><li data-q="麺屋時茂 草加本店 ラーメン屋 埼玉県草加市高砂 2026-11-08"><a href="../demo-lp/2026-11-08/menya-tokishige-at15/"><b>麺屋時茂 草加本店</b><span>2026-11-08／ラーメン屋／埼玉県草加市高砂</span></a></li><li data-q="松 居酒屋 戸田市上戸田 2026-11-07"><a href="../demo-lp/2026-11-07/matsu-toda-r39y/"><b>松</b><span>2026-11-07／居酒屋／戸田市上戸田</span></a></li><li data-q="百歩ラーメン 戸田店 ラーメン屋 戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり） 2026-11-06"><a href="../demo-lp/2026-11-06/hyakuho-toda-ptno/"><b>百歩ラーメン 戸田店</b><span>2026-11-06／ラーメン屋／戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり）</span></a></li><li data-q="百歩ラーメン 戸田店 ラーメン屋 戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり） 2026-11-05"><a href="../demo-lp/2026-11-05/hyakuho-toda-q7m2/"><b>百歩ラーメン 戸田店</b><span>2026-11-05／ラーメン屋／戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり）</span></a></li></ul><script>var q=document.getElementById("q"),L=document.querySelectorAll("#all li"),c=document.getElementById("cnt");q.addEventListener("input",function(){var v=q.value.trim().toLowerCase(),n=0;L.forEach(function(li){var ok=!v||li.dataset.q.indexOf(v)>-1;li.style.display=ok?"":"none";if(ok)n++});c.textContent=(v?n+"件 / ":"")+"全"+L.length+"件"})</script></main></body></html>

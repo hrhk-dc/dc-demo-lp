@@ -1,0 +1,41 @@
+{
+ "count": 4,
+ "demos": [
+  {
+   "date": "2026-11-08",
+   "slug": "menya-tokishige-at15",
+   "name": "麺屋時茂 草加本店",
+   "category": "ラーメン屋",
+   "area": "埼玉県草加市高砂",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-08/menya-tokishige-at15/",
+   "google_maps_url": "https://maps.app.goo.gl/eN5Q4pBFEuLrBip58"
+  },
+  {
+   "date": "2026-11-07",
+   "slug": "matsu-toda-r39y",
+   "name": "松",
+   "category": "居酒屋",
+   "area": "戸田市上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-07/matsu-toda-r39y/",
+   "google_maps_url": "https://maps.app.goo.gl/LM6EywtHizFyQRtB8"
+  },
+  {
+   "date": "2026-11-06",
+   "slug": "hyakuho-toda-ptno",
+   "name": "百歩ラーメン 戸田店",
+   "category": "ラーメン屋",
+   "area": "戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-06/hyakuho-toda-ptno/",
+   "google_maps_url": "https://maps.app.goo.gl/KmhAKrZzvSnbuT636"
+  },
+  {
+   "date": "2026-11-05",
+   "slug": "hyakuho-toda-q7m2",
+   "name": "百歩ラーメン 戸田店",
+   "category": "ラーメン屋",
+   "area": "戸田市上戸田（戸田駅から徒歩5分ほどとの口コミあり）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-05/hyakuho-toda-q7m2/",
+   "google_maps_url": "https://maps.app.goo.gl/KmhAKrZzvSnbuT636"
+  }
+ ]
+}
