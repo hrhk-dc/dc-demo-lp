@@ -4,7 +4,8 @@ Netlifyは使わない。使うのは Claude Code / GitHub / Cloudflare Pages / 
 ## 公開の仕組み
 - main に push すると Cloudflare Pages（プロジェクト dc-demo-sites）が自動公開する（1〜2分）
 - 公開URL: https://dc-demo-sites.pages.dev/demo-lp/<訪問日>/<店名slug>/
-- 一覧: https://dc-demo-sites.pages.dev/ （日付フォルダごと。EmDashの「デモLP」ページからリンク）
+- 一覧: https://dc-demo-sites.pages.dev/ （日付フォルダごと）／全件検索: https://dc-demo-sites.pages.dev/all/ ／機械用データ: /demos.json（build_index.py が自動生成）
+- EmDash（my-emdash-site.hrhk.workers.dev、管理画面 /_emdash/admin）：メニュー「デモLP」(/pages/demo-lp) に全件検索と日付ページへのリンク。日付ごとに「デモLP YYYY-MM-DD」(slug demo-lp-YYYY-MM-DD) のページがあり、各ページは一覧URLへのリンクを持つ。一覧は push で自動更新されるので、同じ日付に店が増えてもEmDashの編集は不要。新しい日付が初めて出た時だけ、Chromeの管理画面で日付ページを1枚追加し、「デモLP」に1行足す（公開）
 
 ## 自動の流れ
 1. 作業員が完了報告アプリの翌日訪問リストにGoogleマップのリンクを保存
