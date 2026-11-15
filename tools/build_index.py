@@ -39,7 +39,7 @@ for d in dates:
                          "area": info.get("area") or info.get("address") or "", "url": f"https://dc-demo-sites.pages.dev/demo-lp/{d}/{s.name}/",
                          "google_maps_url": info.get("google_maps_url")})
     items = "".join(f'<li><a href="{html.escape(slug)}/"><b>{html.escape(n)}</b><span>{html.escape(a)}</span></a></li>' for slug, n, a in shops)
-    files[f"demo-lp/{d}/index.html"] = page(f"デモLP {d}", f"{len(shops)}件", f'<a class="back" href="../../">すべての日付に戻る</a><ul>{items}</ul><p class="note">このページは株式会社DCの営業用サンプル一覧です。</p>')
+    files[f"demo-lp/{d}/index.html"] = page(f"デモLP {d}", f"{len(shops)}件", f'<a class="back" href="../../">すべての日付に戻る</a><ul>{items}</ul><p class="note">このページはMISERU+（株式会社DC）の営業用サンプル一覧です。</p>')
     top += f'<h2><a href="demo-lp/{d}/" style="text-decoration:none;color:inherit">{d}</a></h2><ul>' + "".join(
         f'<li><a href="demo-lp/{d}/{slug}/"><b>{html.escape(n)}</b><span>{html.escape(a)}</span></a></li>' for slug, n, a in shops) + "</ul>"
 # ジャンル別お手本（templates/）
@@ -59,7 +59,7 @@ if groups:
     files["templates/index.html"] = page("ジャンル別お手本（フォーマットv2）", "業種・ジャンルごとのデモの型。店名・住所・電話・価格はすべて架空です",
         '<a class="back" href="../">デモLP一覧に戻る</a>' + tbody + '<p class="note">新しいデモは、店のジャンルに合うお手本をもとに作ります。</p>')
 tlink = '<p><a href="all/" style="display:block;background:#C0392B;color:#fff;padding:14px 16px;text-decoration:none;font-weight:700;margin-bottom:8px">全件を検索して見る（' + str(len(MANIFEST)) + '件）</a></p><p><a href="templates/" style="display:block;background:#1F1B18;color:#F4F1EC;padding:14px 16px;text-decoration:none;font-weight:700">ジャンル別お手本（フォーマット一覧）を見る</a></p>' if groups else ""
-files["index.html"] = page("デモLP一覧", "株式会社DC 営業用サンプル（日付のフォルダごと）", tlink + top + '<p class="note">各ページは営業用のサンプルです。検索エンジンには載せない設定にしています。</p>')
+files["index.html"] = page("デモLP一覧", "MISERU+（株式会社DC）営業用サンプル（日付のフォルダごと）", tlink + top + '<p class="note">各ページは営業用のサンプルです。検索エンジンには載せない設定にしています。</p>')
 _rows = "".join(f'<li data-q="{html.escape((m["name"]+" "+m["category"]+" "+m["area"]+" "+m["date"]).lower())}"><a href="../demo-lp/{m["date"]}/{html.escape(m["slug"])}/"><b>{html.escape(m["name"])}</b><span>{m["date"]}／{html.escape(m["category"])}／{html.escape(m["area"])}</span></a></li>' for m in sorted(MANIFEST, key=lambda x: (x["date"], x["name"]), reverse=True))
 _search = ('<p><input id="q" type="search" placeholder="店名・業種・地域・日付で絞り込み" style="width:100%;font:inherit;padding:12px;border:2px solid #1F1B18;background:#fff"></p>'
   f'<p class="note" id="cnt">全{len(MANIFEST)}件</p><ul id="all">{_rows}</ul>'
