@@ -275,7 +275,7 @@ def page(G):
 </header>
 <nav class="pnav" aria-label="ページ内リンク"><ul>{nav}</ul></nav>
 {"".join(G["sections"])}
-<footer><b>{P["name"]}</b>{P["address"]}<br><br>このページは株式会社DCが制作したサンプルです。</footer>
+<footer><b>{P["name"]}</b>{P["address"]}<br><br>このページはMISERU+（株式会社DC）が制作したサンプルです。</footer>
 <nav class="fixed" aria-label="すぐに連絡"><a class="tel" href="tel:{P["phone_digits"]}">電話する</a><a href="{fixed2[0]}">{fixed2[1]}</a><a href="{P["google_maps_url"]}" target="_blank" rel="noopener">ルート</a></nav>
 <script>
 const HOURS={hours_js(P)};
