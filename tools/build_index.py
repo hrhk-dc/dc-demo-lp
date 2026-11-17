@@ -50,7 +50,7 @@ if tp.exists():
         if not pj.exists(): continue
         info = json.loads(pj.read_text(encoding="utf-8")); t = info.get("template", {})
         groups.setdefault(t.get("group", "その他"), []).append((t.get("order", 99), s.name, t.get("genre", s.name), info.get("name", ""), len(t.get("research", []))))
-GORDER = ["飲食店", "美容院", "アパレル", "整体・整骨院", "不動産", "建築・土木", "その他"]
+GORDER = ["飲食店", "美容院", "アパレル", "整体・整骨院", "不動産", "建築・土木", "教室・スクール", "その他"]
 tbody = ""
 for g in sorted(groups, key=lambda x: GORDER.index(x) if x in GORDER else 99):
     tbody += f"<h2>{html.escape(g)}</h2><ul>" + "".join(
