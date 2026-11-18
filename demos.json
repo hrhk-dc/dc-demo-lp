@@ -1,6 +1,42 @@
 {
- "count": 4,
+ "count": 9,
  "demos": [
+  {
+   "date": "2026-11-19",
+   "slug": "shokudo-yorimichi-x4k8",
+   "name": "食堂ヨリミチ",
+   "category": "居酒屋（定食・居酒屋）",
+   "area": "さいたま市南区・南浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/shokudo-yorimichi-x4k8/",
+   "google_maps_url": "https://maps.app.goo.gl/HZyYdK7rtMZ5njZp6"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "chou-chou-un-autre-h9d5",
+   "name": "美容室シュシュアノート戸田公園(chou chou un autre)",
+   "category": "美容院",
+   "area": "埼玉県戸田市上戸田（戸田公園駅）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/chou-chou-un-autre-h9d5/",
+   "google_maps_url": "https://maps.app.goo.gl/iLxGxSmN3v3ZKgK47"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "iitokodori-minamiurawa-p3w6",
+   "name": "焼き鳥居酒屋 いいとこ鶏 南浦和店",
+   "category": "居酒屋（焼き鳥）",
+   "area": "さいたま市南区・南浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/iitokodori-minamiurawa-p3w6/",
+   "google_maps_url": "https://maps.app.goo.gl/PZuvuPknRtgT8DpP8"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "oro-toda-b6n3",
+   "name": "oro",
+   "category": "イタリア料理店",
+   "area": "埼玉県戸田市本町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/oro-toda-b6n3/",
+   "google_maps_url": "https://maps.app.goo.gl/w59hcpRt5KMZChnr7"
+  },
   {
    "date": "2026-11-08",
    "slug": "menya-tokishige-at15",
@@ -9,6 +45,15 @@
    "area": "埼玉県草加市高砂",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-08/menya-tokishige-at15/",
    "google_maps_url": "https://maps.app.goo.gl/eN5Q4pBFEuLrBip58"
+  },
+  {
+   "date": "2026-11-08",
+   "slug": "saizeriya-kawaguchi-edo-m7q2",
+   "name": "サイゼリヤ 川口江戸店",
+   "category": "ファミリーレストラン",
+   "area": "埼玉県川口市江戸",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-08/saizeriya-kawaguchi-edo-m7q2/",
+   "google_maps_url": "https://maps.app.goo.gl/yYZ8WxTuD291TC9CA"
   },
   {
    "date": "2026-11-07",

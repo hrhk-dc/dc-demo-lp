@@ -1,0 +1,64 @@
+{
+ "name": "oro",
+ "name_kana": "おろ",
+ "category": "イタリア料理店",
+ "types": [
+  "restaurant",
+  "italian_restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市本町4丁目11-14",
+ "postal_code": "335-0023",
+ "area": "埼玉県戸田市本町",
+ "phone": "048-445-5441",
+ "phone_digits": "0484455441",
+ "hours": [
+  {
+   "day": "月",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "火",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "水",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "木",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "金",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "土",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "日",
+   "text": "17:00〜24:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.6,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": "https://rot-group.com/",
+ "sources": [
+  "google_maps_page (2026-11-18, 制限付き表示。水曜17:00〜24:00)",
+  "rot-group.com（株式会社ロットのサイト。店舗情報は取得できず）",
+  "完了報告アプリ demo-queue A033"
+ ],
+ "notes": "案件番号 A033、訪問 2026-11-19 18:00（DC管理）。運営は株式会社ロット（Googleのウェブサイト欄 rot-group.com）の可能性。営業時間は水曜の表示を全曜日に当てはめた仮置き。メニュー・価格は未取得のため載せない。",
+ "google_maps_url": "https://maps.app.goo.gl/w59hcpRt5KMZChnr7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-18"
+}

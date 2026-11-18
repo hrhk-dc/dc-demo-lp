@@ -1,0 +1,62 @@
+{
+ "name": "サイゼリヤ 川口江戸店",
+ "name_kana": "さいぜりや かわぐちえどてん",
+ "category": "ファミリーレストラン",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県川口市江戸1丁目8-1",
+ "postal_code": "334-0074",
+ "area": "埼玉県川口市江戸",
+ "phone": "048-285-5151",
+ "phone_digits": "0482855151",
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜24:00"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜24:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 3.6,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": "https://shop.saizeriya.co.jp/",
+ "sources": [
+  "google_maps_page (2026-11-18, 制限付き表示。評価・営業時間(水曜)・電話・住所のみ)",
+  "完了報告アプリ demo-queue A030"
+ ],
+ "notes": "案件番号 A030、訪問 2026-11-08 07:00（ぱちぱち）。全国チェーン店。営業時間はGoogle表示の水曜（11:00〜24:00）を全曜日に当てはめた仮置き。要確認。",
+ "google_maps_url": "https://maps.app.goo.gl/yYZ8WxTuD291TC9CA",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-18"
+}

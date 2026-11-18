@@ -1,0 +1,104 @@
+{
+ "name": "美容室シュシュアノート戸田公園(chou chou un autre)",
+ "name_kana": "びようしつ しゅしゅあの〜と とだこうえん",
+ "category": "美容院",
+ "types": [
+  "hair_care",
+  "beauty_salon"
+ ],
+ "address": "埼玉県戸田市上戸田3丁目9-6 プリムローズガーデン2A",
+ "postal_code": "335-0022",
+ "area": "埼玉県戸田市上戸田（戸田公園駅）",
+ "phone": "048-432-0522",
+ "phone_digits": "0484320522",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜18:00（最終受付17:00）"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜18:00（最終受付17:00）"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜18:00（最終受付17:00）"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜18:00（最終受付17:00）"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜17:00（最終受付16:00）"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜17:00（最終受付16:00）"
+  }
+ ],
+ "closed_days": "火曜日・年末年始",
+ "rating": 4.9,
+ "review_count": null,
+ "review_points": [
+  "カウンセリングを丁寧にしてくれるという紹介",
+  "落ち着いた「大人の隠れ家」のような雰囲気",
+  "ヘッドスパやトリートメントに力を入れている"
+ ],
+ "price_level": null,
+ "menu": [
+  {
+   "name": "カット",
+   "price": null,
+   "note": null
+  },
+  {
+   "name": "カラー",
+   "price": null,
+   "note": null
+  },
+  {
+   "name": "パーマ",
+   "price": null,
+   "note": null
+  },
+  {
+   "name": "トリートメント",
+   "price": null,
+   "note": "ヘッドスパ・トリートメントに力を入れている（公式サイトより）"
+  },
+  {
+   "name": "ヘアセット",
+   "price": null,
+   "note": null
+  },
+  {
+   "name": "着付け",
+   "price": null,
+   "note": null
+  }
+ ],
+ "strengths": [
+  "丁寧なカウンセリング",
+  "ヘッドスパ・トリートメント",
+  "ヘアセット・着付けも対応",
+  "戸田公園駅から徒歩5分",
+  "正規取扱のオンラインショップ（シュシュアドバンシクル）"
+ ],
+ "website": "https://chou-salon.com/",
+ "sources": [
+  "google_maps_page (2026-11-18, 制限付き表示)",
+  "chou-salon.com（営業時間・定休日・サービス・店名の由来。公式サイト）",
+  "完了報告アプリ demo-queue A034"
+ ],
+ "notes": "案件番号 A034、訪問 2026-11-19 11:00（DC管理）。既存サイトあり（chou-salon.com）。Googleの水曜表示は9:00〜17:00で公式サイト（平日〜18:00）と差があるため要確認。",
+ "google_maps_url": "https://maps.app.goo.gl/iLxGxSmN3v3ZKgK47",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-18"
+}
