@@ -1,5 +1,5 @@
 {
- "count": 9,
+ "count": 10,
  "demos": [
   {
    "date": "2026-11-19",
@@ -27,6 +27,15 @@
    "area": "さいたま市南区・南浦和",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/iitokodori-minamiurawa-p3w6/",
    "google_maps_url": "https://maps.app.goo.gl/PZuvuPknRtgT8DpP8"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "alfa-planning-a4cd",
+   "name": "有限会社 アルファープランニング",
+   "category": "不動産仲介業",
+   "area": "埼玉県戸田市上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/alfa-planning-a4cd/",
+   "google_maps_url": "https://maps.app.goo.gl/5ChSsK9oppDDSS2FA"
   },
   {
    "date": "2026-11-19",
