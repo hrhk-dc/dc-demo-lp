@@ -8,7 +8,7 @@
 シグネチャー（ジャンル独自）／仕事・こだわり／店主のあいさつ／席・空間／評判／流れ（出前・初めての方へ等）／
 予約（5万円）＋LINE（3万円）／お知らせ＋店休日カレンダー／よくある質問／営業時間・アクセス／固定ボタン／フッター
 """
-import json, math, random, urllib.parse
+import re, json, math, random, urllib.parse
 from html import escape as E
 
 # ---------------------------------------------------------------- 部品
@@ -70,8 +70,10 @@ def hours_js(place):
     for h in place.get("hours", []):
         d = DNUM[h["day"]]; t = h["text"]
         if "定休" in t or "休" == t.strip(): out[d] = []; continue
+        if "〜" not in t.replace("～", "〜"): out[d] = None; continue  # 営業時間が不明の曜日（「要確認」など）は null
         sl = []
         for part in t.split(","):
+            part = re.sub(r"[（(][^）)]*[）)]", "", part)  # 「（最終受付17:00）」などの括弧書きは判定に使わない
             a, b = [x.strip() for x in part.replace("～", "〜").split("〜")]
             sl.append([a, b])
         out[d] = sl
@@ -202,6 +204,7 @@ const toMin=s=>{const[h,m]=s.split(":").map(Number);return h*60+m};
 function nowJST(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Tokyo",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),m:(+g("hour")%24)*60+ +g("minute")}}
 function nextOpen(d,m){for(let i=0;i<8;i++){const dd=(d+i)%7;for(const[s]of HOURS[dd]||[]){if(i>0||toMin(s)>m)return i===0?`本日 ${s}から`:i===1?`明日 ${s}から`:`${WD[dd]}曜 ${s}から`}}return""}
 function renderStatus(){const {d,m}=nowJST(),el=document.getElementById("status"),tx=document.getElementById("status-text");if(!el)return;
+ if(HOURS[d]===null){el.classList.remove("open","closed");tx.innerHTML="<b>営業時間</b>　お店にご確認ください";document.querySelectorAll("tr[data-d]").forEach(r=>r.classList.toggle("today",+r.dataset.d===d));return}
  const slots=HOURS[d]||[];const cur=slots.find(([s,e])=>m>=toMin(s)&&m<toMin(e));el.classList.remove("open","closed");
  if(cur){el.classList.add("open");tx.innerHTML=`<b>営業中</b>　${cur[1]}まで`}
  else if(!slots.length){el.classList.add("closed");tx.innerHTML=`<b>本日定休日</b>　${nextOpen(d,m)}`}
@@ -224,7 +227,7 @@ renderStatus();setInterval(renderStatus,60000);
 (function(){const b=document.getElementById("cal-b");if(!b)return;const p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;
  const y=g("year"),m=g("month"),today=g("day");document.getElementById("cal-t").textContent=m+"月の店休日";
  const first=new Date(y,m-1,1).getDay(),last=new Date(y,m,0).getDate();let h="<tr>";for(let i=0;i<first;i++)h+="<td></td>";
- for(let dd=1;dd<=last;dd++){const w=(first+dd-1)%7;const off=!(HOURS[w]||[]).length;h+=`<td class="${off?"off":""}${dd===today?" td":""}">${dd}</td>`;if(w===6&&dd<last)h+="</tr><tr>"}
+ for(let dd=1;dd<=last;dd++){const w=(first+dd-1)%7;const off=HOURS[w]!==null&&!(HOURS[w]||[]).length;h+=`<td class="${off?"off":""}${dd===today?" td":""}">${dd}</td>`;if(w===6&&dd<last)h+="</tr><tr>"}
  b.innerHTML=h+"</tr>";})();
 """
 

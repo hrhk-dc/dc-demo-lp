@@ -1,0 +1,62 @@
+{
+ "name": "（有）井上企業 不動産部",
+ "name_kana": null,
+ "category": "不動産業",
+ "types": [
+  "real_estate_agency"
+ ],
+ "address": "埼玉県戸田市本町4丁目12-20",
+ "postal_code": "335-0023",
+ "area": "埼玉県戸田市本町",
+ "phone": "048-442-2500",
+ "phone_digits": "0484422500",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": "水曜日",
+ "rating": 4.0,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-11-19, 制限付き表示。水曜定休・営業終了18:00の表示)",
+  "web検索では詳細を確認できず",
+  "完了報告アプリ demo-queue A036"
+ ],
+ "notes": "案件番号 A036、訪問 2026-11-20 02:30（DC管理）。ウェブサイト未登録。営業開始時刻・曜日別の営業時間は未取得（要確認）。木曜は18:00終了の表示あり。",
+ "google_maps_url": "https://maps.app.goo.gl/mCGhwmrRdmASthRWA?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-19"
+}

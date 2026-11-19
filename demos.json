@@ -1,6 +1,24 @@
 {
- "count": 10,
+ "count": 13,
  "demos": [
+  {
+   "date": "2026-11-20",
+   "slug": "inoue-kigyo-fudosan-toda-w5c8",
+   "name": "（有）井上企業 不動産部",
+   "category": "不動産業",
+   "area": "埼玉県戸田市本町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-20/inoue-kigyo-fudosan-toda-w5c8/",
+   "google_maps_url": "https://maps.app.goo.gl/mCGhwmrRdmASthRWA?g_st=ic"
+  },
+  {
+   "date": "2026-11-20",
+   "slug": "taruishi-riyoshitsu-n3j6",
+   "name": "たるいし理容室",
+   "category": "理容店",
+   "area": "埼玉県戸田市喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-20/taruishi-riyoshitsu-n3j6/",
+   "google_maps_url": "https://maps.app.goo.gl/kKDfWwFkG1241uVk6?g_st=ic"
+  },
   {
    "date": "2026-11-19",
    "slug": "shokudo-yorimichi-x4k8",
@@ -36,6 +54,15 @@
    "area": "埼玉県戸田市上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/alfa-planning-a4cd/",
    "google_maps_url": "https://maps.app.goo.gl/5ChSsK9oppDDSS2FA"
+  },
+  {
+   "date": "2026-11-19",
+   "slug": "alfaplanning-toda-r2n7",
+   "name": "有限会社 アルファープランニング",
+   "category": "不動産仲介業",
+   "area": "埼玉県戸田市上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-19/alfaplanning-toda-r2n7/",
+   "google_maps_url": "https://maps.app.goo.gl/5ChSsK9oppDDSS2FA?g_st=ic"
   },
   {
    "date": "2026-11-19",

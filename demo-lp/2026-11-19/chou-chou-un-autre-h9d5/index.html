@@ -256,7 +256,7 @@ h2{letter-spacing:.1em}
 <footer><b>美容室シュシュアノート戸田公園(chou chou un autre)</b>埼玉県戸田市上戸田3丁目9-6 プリムローズガーデン2A<br><br>このページはMISERU+（株式会社DC）が制作したサンプルです。</footer>
 <nav class="fixed" aria-label="すぐに連絡"><a class="tel" href="tel:0484320522">電話する</a><a href="#reserve">予約</a><a href="https://maps.app.goo.gl/iLxGxSmN3v3ZKgK47" target="_blank" rel="noopener">ルート</a></nav>
 <script>
-const HOURS={0:[["9:00", "17:00\uff08\u6700\u7d42\u53d7\u4ed816:00\uff09"]],1:[["9:00", "18:00\uff08\u6700\u7d42\u53d7\u4ed817:00\uff09"]],2:[],3:[["9:00", "18:00\uff08\u6700\u7d42\u53d7\u4ed817:00\uff09"]],4:[["9:00", "18:00\uff08\u6700\u7d42\u53d7\u4ed817:00\uff09"]],5:[["9:00", "18:00\uff08\u6700\u7d42\u53d7\u4ed817:00\uff09"]],6:[["9:00", "17:00\uff08\u6700\u7d42\u53d7\u4ed816:00\uff09"]]};
+const HOURS={0:[["9:00", "17:00"]],1:[["9:00", "18:00"]],2:[],3:[["9:00", "18:00"]],4:[["9:00", "18:00"]],5:[["9:00", "18:00"]],6:[["9:00", "17:00"]]};
 window.RV_UNIT='menu';
 
 const WD=["日","月","火","水","木","金","土"];
@@ -264,6 +264,7 @@ const toMin=s=>{const[h,m]=s.split(":").map(Number);return h*60+m};
 function nowJST(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Tokyo",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return{d:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday")),m:(+g("hour")%24)*60+ +g("minute")}}
 function nextOpen(d,m){for(let i=0;i<8;i++){const dd=(d+i)%7;for(const[s]of HOURS[dd]||[]){if(i>0||toMin(s)>m)return i===0?`本日 ${s}から`:i===1?`明日 ${s}から`:`${WD[dd]}曜 ${s}から`}}return""}
 function renderStatus(){const {d,m}=nowJST(),el=document.getElementById("status"),tx=document.getElementById("status-text");if(!el)return;
+ if(HOURS[d]===null){el.classList.remove("open","closed");tx.innerHTML="<b>営業時間</b>　お店にご確認ください";document.querySelectorAll("tr[data-d]").forEach(r=>r.classList.toggle("today",+r.dataset.d===d));return}
  const slots=HOURS[d]||[];const cur=slots.find(([s,e])=>m>=toMin(s)&&m<toMin(e));el.classList.remove("open","closed");
  if(cur){el.classList.add("open");tx.innerHTML=`<b>営業中</b>　${cur[1]}まで`}
  else if(!slots.length){el.classList.add("closed");tx.innerHTML=`<b>本日定休日</b>　${nextOpen(d,m)}`}
@@ -286,7 +287,7 @@ renderStatus();setInterval(renderStatus,60000);
 (function(){const b=document.getElementById("cal-b");if(!b)return;const p=new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Tokyo",year:"numeric",month:"numeric",day:"numeric"}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;
  const y=g("year"),m=g("month"),today=g("day");document.getElementById("cal-t").textContent=m+"月の店休日";
  const first=new Date(y,m-1,1).getDay(),last=new Date(y,m,0).getDate();let h="<tr>";for(let i=0;i<first;i++)h+="<td></td>";
- for(let dd=1;dd<=last;dd++){const w=(first+dd-1)%7;const off=!(HOURS[w]||[]).length;h+=`<td class="${off?"off":""}${dd===today?" td":""}">${dd}</td>`;if(w===6&&dd<last)h+="</tr><tr>"}
+ for(let dd=1;dd<=last;dd++){const w=(first+dd-1)%7;const off=HOURS[w]!==null&&!(HOURS[w]||[]).length;h+=`<td class="${off?"off":""}${dd===today?" td":""}">${dd}</td>`;if(w===6&&dd<last)h+="</tr><tr>"}
  b.innerHTML=h+"</tr>";})();
 
 document.getElementById("share").onclick=()=>{const u=location.href,t="シュシュアノート戸田公園 chou chou un autre（戸田公園の美容室）";if(navigator.share){navigator.share({title:t,url:u}).catch(()=>{})}else{window.open("https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(u),"_blank","noopener")}};

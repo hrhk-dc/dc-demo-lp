@@ -1,0 +1,63 @@
+{
+ "name": "たるいし理容室",
+ "name_kana": "たるいしりようしつ",
+ "category": "理容店",
+ "types": [
+  "barber_shop",
+  "hair_care"
+ ],
+ "address": "埼玉県戸田市喜沢1丁目33-34",
+ "postal_code": "335-0013",
+ "area": "埼玉県戸田市喜沢",
+ "phone": "048-444-5457",
+ "phone_digits": "0484445457",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": 5.0,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-11-19, 制限付き表示。評価・住所・電話のみ)",
+  "web検索では詳細を確認できず",
+  "完了報告アプリ demo-queue A037"
+ ],
+ "notes": "案件番号 A037、訪問 2026-11-20 02:00（DC管理）。ウェブサイト未登録。営業時間・定休日・メニュー・料金は未取得（要確認）。",
+ "google_maps_url": "https://maps.app.goo.gl/kKDfWwFkG1241uVk6?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-19"
+}

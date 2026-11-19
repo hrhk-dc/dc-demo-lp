@@ -1,0 +1,66 @@
+{
+ "name": "有限会社 アルファープランニング",
+ "name_kana": "ありょうげんがいしゃ あるふぁーぷらんにんぐ",
+ "category": "不動産仲介業",
+ "types": [
+  "real_estate_agency"
+ ],
+ "address": "埼玉県戸田市上戸田5丁目19-4 クロスロード5秀栄 1F",
+ "postal_code": "335-0022",
+ "area": "埼玉県戸田市上戸田",
+ "phone": "048-433-5181",
+ "phone_digits": "0484335181",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "火",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "金",
+   "text": "9:30〜18:30"
+  },
+  {
+   "day": "土",
+   "text": "定休日"
+  },
+  {
+   "day": "日",
+   "text": "9:30〜18:30"
+  }
+ ],
+ "closed_days": "水曜日・土曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [
+  "不動産の売買・賃貸・管理・リフォーム",
+  "東京都・埼玉県を中心に培った経験",
+  "無理のない資金計画のご提案"
+ ],
+ "website": "https://www.alfaplanning.info/",
+ "sources": [
+  "google_maps_page (2026-11-19, 制限付き表示)",
+  "alfaplanning.info（営業時間9:30〜18:30・定休日 水曜・土曜・事業内容・設立 平成10年。公式サイト）",
+  "完了報告アプリ demo-queue A035"
+ ],
+ "notes": "案件番号 A035、訪問 2026-11-19 10:00（DC管理）。既存サイトあり（alfaplanning.info、2024年リニューアル）。Googleの水曜表示は定休日で公式サイトと一致。",
+ "google_maps_url": "https://maps.app.goo.gl/5ChSsK9oppDDSS2FA?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-19"
+}
