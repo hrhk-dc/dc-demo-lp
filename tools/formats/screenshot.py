@@ -38,6 +38,11 @@ def main():
             page = ctx.new_page()
             page.goto(f.as_uri(), wait_until="networkidle")
             page.wait_for_timeout(1500)  # Webフォントと読み込み演出を待つ
+            # loading="lazy" の写真を読み込ませるため、下まで一度スクロールしてから戻る
+            page.evaluate("""async()=>{for(let y=0;y<document.body.scrollHeight;y+=600){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,60))}window.scrollTo(0,0);
+              for(const i of document.images){i.loading="eager";try{await i.decode()}catch(e){}}}""")
+            page.wait_for_load_state("networkidle")
+            page.wait_for_timeout(800)
             page.screenshot(path=str(outdir / name), full_page=True)
             ctx.close()
             print("saved", outdir / name)

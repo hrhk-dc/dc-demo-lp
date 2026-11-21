@@ -89,8 +89,15 @@ sig = sec("buimap", "parts", h2("どこの串か、<br>知っていますか。"
   '</div><p class="bout" id="bout" aria-live="polite">番号を押してください</p><p class="note">部位の説明は一般的な内容です。その日の串はお店でお尋ねください。</p>')
 
 C = dict(main="#2A1D17", main2="#B8301E", paper="#F3EDE2", wood="#D9B98A", acc="#B8301E", ink="#1E1A17", gold="#E8B04A", line="#cbb796", on="#F3EDE2", sub="#6a5a4a")
+# 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-wklODYfFvmg', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': 'こだわり（焼き台）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/grilled-meat-skewers-on-a-serving-platter-z4MYbjYb5p0', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': 'お持ち帰り', 'url': 'img/takeout.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-close-up-of-food-on-a-plate-on-a-table-t8GpZPPJkLk', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+work_ph = photo("img/work.webp", "小さな焼き台の網の上で焼かれる串のイメージ写真")
+takeout_ph = photo("img/takeout.webp", "ねぎをのせた焼き鳥の串のアップのイメージ写真")
+
 G = dict(
- place=place, title_genre="焼き鳥・持ち帰り", description="川越・新富町の炭火やきとり「鳥久」。備長炭で一本ずつ焼く焼き鳥と、仕事帰りの一杯に。お持ち帰りも承ります。",
+ place=place, hero_alt="器に盛った、タレで焼いた焼き鳥の串のイメージ写真", title_genre="焼き鳥・持ち帰り", description="川越・新富町の炭火やきとり「鳥久」。備長炭で一本ずつ焼く焼き鳥と、仕事帰りの一杯に。お持ち帰りも承ります。",
  fonts_href="https://fonts.googleapis.com/css2?family=Yuji+Boku&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
  font_head='"Yuji Boku",serif', font_body='"Zen Kaku Gothic New",sans-serif', font_name='"Yuji Boku",serif', name_weight=400, colors=C,
  tex=dict(paper=fibers(.55,.45,.33), wood=noise(.45,.32,.18,.14,".7",5), main=grain_wood(.08,.04,.02,1.1), alt=asanoha("#B8301E", .08)),
@@ -107,11 +114,11 @@ G = dict(
     ("十", "十本盛り", "2,000", "円", "看板", "二人で分けるのにちょうどいい量", mori("十本盛り", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba","sk-negima","sk-momo","sk-kawa","sk-tsukune","sk-reba"]), True)],
     [("もも・ねぎま（1本）", "200円"), ("つくね（1本）", "220円"), ("かわ・レバー（1本）", "180円"), ("生ビール（中）", "550円")]),
   sig,
-  work("炭と、串と、<br>継ぎ足しのタレ。", work_svg, [("打つ", "朝のうちに一本ずつ串を打ちます。大きさをそろえると焼きむらが出ません。"), ("焼く", "備長炭の遠火で、返しながらじっくり焼きます。"), ("継ぐ", "タレは創業から継ぎ足し。塩とタレ、お好みで。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
+  work("炭と、串と、<br>継ぎ足しのタレ。", work_ph, [("打つ", "朝のうちに一本ずつ串を打ちます。大きさをそろえると焼きむらが出ません。"), ("焼く", "備長炭の遠火で、返しながらじっくり焼きます。"), ("継ぐ", "タレは創業から継ぎ足し。塩とタレ、お好みで。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   greeting("ごあいさつ", ["平成元年に、", "この新富町で焼き台に火を入れました。", "朝に串を打ち、夕方に炭をおこす。", "毎日同じことの繰り返しですが、", "それがいちばんの味だと思っています。", "一本からでも、どうぞ気軽に。"], "店主", "鳥久", "鳥<br>久"),
   space("席のご案内", plan_svg, [("カウンター", "10席。焼き台の目の前です。"), ("テーブル", "4名様×2卓。"), ("小上がり", "最大12名様。飲み会・歓送迎会に。")]),
   review(place, ["タレがちょうどいい", "焼き台が見える", "一人でも寄りやすい"]),
-  flow("takeout", "お持ち帰り", "焼きたてを折箱に詰めてお渡しします。ご家庭の夕飯やおつまみに。", box_svg,
+  flow("takeout", "お持ち帰り", "焼きたてを折箱に詰めてお渡しします。ご家庭の夕飯やおつまみに。", takeout_ph,
        '<div class="sizes"><div><b>五本</b>1人前</div><div><b>十本</b>2〜3人前</div><div><b>二十本</b>パーティーに</div></div>',
        [("お電話でご注文", "本数・種類・タレか塩かをお伝えください。"), ("焼き上がりの時間", "混み合う時間は少しお待たせします。目安をお伝えします。"), ("お店でお受け取り", "冷めてもおいしい焼き加減で詰めます。")]),
   reserve("席のご予約", "日にち・人数・時間を選ぶだけ。当日のご予約は17時まで受け付けるイメージです。", line_text="今日のおすすめ串や臨時休業をお知らせ。持ち帰りの注文もLINEで。"),

@@ -65,8 +65,13 @@ plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見
             '<text x="254" y="70" text-anchor="middle">座敷A（〜12名）</text><text x="254" y="158" text-anchor="middle">座敷B（〜12名）</text><text x="254" y="202" text-anchor="middle">2階・つなげて24名</text><text x="88" y="24" text-anchor="middle">1階</text></g></svg>')
 
 C = dict(main="#23332B", main2="#2E4238", paper="#F3EEE4", wood="#C9A06A", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d3c6a8", on="#F3EEE4", sub="#5e584c")
+# 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': '幹事さんへ（宴会料理）', 'url': 'img/kanji.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+kanji_ph = photo("img/kanji.webp", "白い器に盛った宴会料理（焼き魚と玉子焼き）のイメージ写真")
+
 G = dict(
- place=place, title_genre="居酒屋・宴会", description="浜松・千歳町の大衆酒場「まるよし」。名物のもつ煮込みと一品料理、2階座敷で最大24名様の宴会も。",
+ place=place, hero_alt="酎ハイのジョッキと唐揚げ・焼き鳥の串が並ぶテーブルのイメージ写真", title_genre="居酒屋・宴会", description="浜松・千歳町の大衆酒場「まるよし」。名物のもつ煮込みと一品料理、2階座敷で最大24名様の宴会も。",
  fonts_href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
  font_head='"Yusei Magic",sans-serif', font_body='"Zen Kaku Gothic New",sans-serif', name_weight=400, colors=C,
  tex=dict(paper=fibers(.55,.45,.33), wood=grain_wood(.5,.34,.16,.5), main=noise(1,1,1,.06,".6",11), alt=stripes("#D2462B", .05, 12)),
@@ -81,7 +86,7 @@ G = dict(
   space("席のご案内", plan_svg, [("1階カウンター", "9席。一人飲みにどうぞ。"), ("1階テーブル", "4名様×2卓。"), ("2階座敷", "12名様×2部屋。つなげて最大24名様。貸切は40名様までご相談ください。")]),
   greeting("ごあいさつ", ["駅から少し歩いた路地で、", "毎晩、赤提灯を灯しています。", "煮込みは開店のときから同じ鍋で。", "仕事帰りにふらっと一杯、", "それくらいの気軽さで来てもらえたら", "うれしいです。"], "店主", "まるよし", None, vertical=False),
   review(place, ["名物がはっきり", "一品が手ごろ", "宴会にも使える"]),
-  flow("kanji", "幹事さんへ", "予約から当日までの流れです。分からないことはお電話でどうぞ。", None, "",
+  flow("kanji", "幹事さんへ", "予約から当日までの流れです。分からないことはお電話でどうぞ。", kanji_ph, "",
        [("人数とコースを決める", "上の見積もりで目安を出して、お電話かネットでご予約ください。"), ("前日までに人数の確定", "人数の変更は前日までにご連絡ください。"), ("当日", "お会計はまとめても、個別でも。領収書も出せます。")]),
   reserve("席のご予約", "日にち・人数・時間を選ぶだけ。当日のご予約は18時まで受け付けるイメージです。", line_text="今日のおすすめの黒板や、空席情報をお知らせ。"),
   news([("12月01日", "忘年会・新年会のご予約を承ります。"), ("11月15日", "牡蠣フライ、始めました。"), ("11月01日", "平日16時〜18時はハッピーアワー。")], "店休日（毎週火曜）"),

@@ -53,6 +53,22 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（ハンドドリップ）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/coffee-on-white-ceramic-mug-rwwMB7kTNes",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "カフェ・喫茶",
   "group": "飲食店",

@@ -53,6 +53,22 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "居酒屋・大衆酒場",
   "group": "飲食店",

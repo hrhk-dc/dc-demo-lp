@@ -82,8 +82,15 @@ signature = sec("yuno", "neta", '<span class="big" aria-hidden="true">魚</span>
   '</div><p class="yomi" id="yomi" aria-live="polite">気になる字を押してください</p></div><p class="note">旬は一般的な目安です。その日のネタは大将にお尋ねください。</p>')
 
 C = dict(main="#1C2833", main2="#25384B", paper="#F3EEE4", wood="#E8D7B6", acc="#B03A2E", ink="#1E1C1A", gold="#C9A65A", line="#cdbf9f", on="#F3EEE4", sub="#6b6356")
+# 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': 'こだわり（仕込み）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': '出前・お持ち帰り', 'url': 'img/demae.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+work_ph = photo("img/work.webp", "まな板の上でまぐろの柵を包丁で切り分けるイメージ写真")
+demae_ph = photo("img/demae.webp", "黒い器に盛り合わせたにぎり寿司のイメージ写真")
+
 G = dict(
- place=place, title_genre="寿司・出前", description="船橋・本町の町寿司「寿し処 潮見」。カウンターで握りを、ご家族やご法事には2階座敷を。出前・桶のお持ち帰りも承ります。",
+ place=place, hero_alt="木の器に並ぶ、まぐろのにぎり寿司のイメージ写真", title_genre="寿司・出前", description="船橋・本町の町寿司「寿し処 潮見」。カウンターで握りを、ご家族やご法事には2階座敷を。出前・桶のお持ち帰りも承ります。",
  fonts_href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
  font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', colors=C,
  tex=dict(paper=fibers(.55,.45,.33), wood=grain_wood(), main=seigaiha(), alt=noise(.45,.32,.18,.14,".7",5)),
@@ -102,11 +109,11 @@ G = dict(
    ("特上", "特上にぎり", "3,630", "円（10貫＋巻物）", "看板", "中とろ・うになど、その日いちばんのネタで", tier_svg("特上にぎり", ["n-maguro","n-maguro","n-ikura","n-tai","n-kohada","n-ebi","n-tamago"]), True)],
    [("昼のにぎり（平日）", "1,100円"), ("海鮮ちらし", "2,200円")]),
   signature,
-  work("ひと手間の、<br>江戸前の仕事。", work_svg, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
+  work("ひと手間の、<br>江戸前の仕事。", work_ph, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   greeting("ごあいさつ", ["昭和四十八年に先代が", "のれんを掲げてから、", "この町で寿司を握っております。", "近所の方が昼に一貫、", "ご家族の集まりに桶を一つ。", "そんな毎日の寿司屋で", "ありたいと思っています。", "どうぞ気軽に、", "のれんをくぐってください。"], "二代目店主", "潮見", "潮<br>見", kari="仮の文章です。ご契約時に、大将のお言葉で書き直します。"),
   space("席のご案内", plan_svg, [("カウンター", "8席。大将の前で、お好みで一貫から。"), ("小上がり", "4名様×2卓。お子様連れのご家族に。"), ("2階座敷", "最大20名様。ご法事・ご宴会はご予算に合わせてご相談ください。")]),
   review(place, ["昼のにぎりが手ごろ", "一人でも入りやすい", "出前や法事にも"]),
-  flow("demae", "出前・お持ち帰り", "ご自宅での集まりやご法事に、桶でお届けします。", oke_svg,
+  flow("demae", "出前・お持ち帰り", "ご自宅での集まりやご法事に、桶でお届けします。", demae_ph,
        '<div class="sizes"><div><b>2〜3人前</b>小桶</div><div><b>4〜5人前</b>中桶</div><div><b>6人前〜</b>大桶</div></div>',
        [("お電話でご注文", "人数・にぎりの種類・お届けかお受け取りかをお伝えください。"), ("時間を決めます", "ご希望の時間に合わせて握ります。前日までにご注文いただくと安心です。"), ("お届け・お受け取り", "桶は後日、引き取りにうかがいます。")]),
   reserve("席のご予約", line_text="季節のネタや臨時休業をお知らせ。出前のご注文もLINEで。"),

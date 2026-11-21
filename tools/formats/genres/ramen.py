@@ -76,8 +76,13 @@ konomi = sec("konomi", "konomi", h2("好みの一杯を、<br>えらんでみる
   '</fieldset><p class="kout" id="kout" aria-live="polite"></p></div></div><p class="note">好みの調整ができるかどうかは、お店に確認して記入します（表示はイメージです）。</p>')
 
 C = dict(main="#161413", main2="#2A2420", paper="#F4EEDF", wood="#F2C230", acc="#C8322B", ink="#161413", gold="#F2C230", line="#d6cbb2", on="#F4EEDF", sub="#5f564a")
+# 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': 'こだわり（麺）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+work_ph = photo("img/work.webp", "丼から箸で麺を持ち上げたラーメンのイメージ写真")
+
 G = dict(
- place=place, title_genre="ラーメン・中華そば", description="宇都宮・馬場通りの「中華そば 一灯」。鶏と煮干しのスープに自家製の中細麺。スープがなくなり次第終了です。",
+ place=place, hero_alt="チャーシューと味玉をのせた醤油ラーメンのイメージ写真", title_genre="ラーメン・中華そば", description="宇都宮・馬場通りの「中華そば 一灯」。鶏と煮干しのスープに自家製の中細麺。スープがなくなり次第終了です。",
  fonts_href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
  font_head='"Dela Gothic One",sans-serif', font_body='"Zen Kaku Gothic New",sans-serif', font_name='"Dela Gothic One",sans-serif', name_weight=400, colors=C,
  tex=dict(paper=noise(.4,.33,.2,.10,".9",7), wood=noise(.3,.2,0,.12,".9",9), main=dots("#F2C230", .07, 14, 1.2), alt=grid("#161413", .05, 22)),
@@ -94,7 +99,7 @@ G = dict(
     ("塩そば", "850円", None, "白醤油と塩で、スープの香りをそのまま", bowl("塩そば", ["men", "chashu", "menma", "negi"]))],
     [("味玉", "120円"), ("チャーシュー増し", "300円"), ("大盛り", "150円"), ("ライス", "150円")]),
   konomi,
-  work("鶏と、煮干しと、<br>自家製の麺。", work_svg, [("炊く", "毎朝、鶏ガラと煮干しを寸胴で炊きます。"), ("打つ", "麺は店の奥で打つ中細麺。スープに合わせて加水を変えます。"), ("合わす", "醤油ダレは三種の醤油を合わせています。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
+  work("鶏と、煮干しと、<br>自家製の麺。", work_ph, [("炊く", "毎朝、鶏ガラと煮干しを寸胴で炊きます。"), ("打つ", "麺は店の奥で打つ中細麺。スープに合わせて加水を変えます。"), ("合わす", "醤油ダレは三種の醤油を合わせています。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   flow("first", "初めての方へ", "食券を買ってから、席へどうぞ。混む時間は外でお待ちいただきます。", ken_svg, "",
        [("券売機で食券を", "入口左の券売機で食券をお買い求めください。"), ("お好みを伝える", "麺のかたさ・味の濃さは、食券を渡す時にどうぞ。"), ("お帰りの時は", "器はカウンターの上に置いたままで大丈夫です。")]),
   greeting("ごあいさつ", ["毎朝六時に火を入れて、", "鶏と煮干しを炊いています。", "スープがなくなったら、その日はおしまい。", "そのぶん、", "一杯ずつ同じ味で出せるようにしています。", "近くに来たら、どうぞ一杯。"], "店主", "一灯", None, vertical=False),
@@ -107,6 +112,8 @@ G = dict(
   access(place, "JR宇都宮駅から歩いて12分", "%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A7%85"),
  ],
  css="""
+.fv-photo::after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.6) 45%,rgba(0,0,0,.85) 100%)}
+.fv-photo h1 .nm{-webkit-text-stroke:6px #161413;paint-order:stroke fill;text-shadow:0 6px 24px rgba(0,0,0,.7)}
 .fv{border-bottom:10px solid transparent;border-image:repeating-linear-gradient(90deg,#C8322B 0 12px,#161413 12px 24px) 10}
 .fv h1 .nm{font-size:clamp(90px,28vw,180px);letter-spacing:0;color:#F2C230;line-height:1}
 .fv h1 small{font-size:22px}

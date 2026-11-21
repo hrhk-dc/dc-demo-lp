@@ -53,6 +53,29 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空店舗。店名・住所・電話・価格・創業年はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（仕込み）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "出前・お持ち帰り",
+   "url": "img/demae.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "寿司・割烹",
   "group": "飲食店",

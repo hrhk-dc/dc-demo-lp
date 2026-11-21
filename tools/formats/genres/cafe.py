@@ -65,8 +65,13 @@ plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取�
             '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="182" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
 
 C = dict(main="#2F4A3A", main2="#3C5C49", paper="#F7F3EA", wood="#E9DFC9", acc="#B5761C", ink="#22302A", gold="#D8A23A", line="#d9cfba", on="#F7F3EA", sub="#5f6b62")
+# 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
+          {'use': 'こだわり（ハンドドリップ）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/coffee-on-white-ceramic-mug-rwwMB7kTNes', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+work_ph = photo("img/work.webp", "ドリッパーの中でふくらむコーヒーの粉のイメージ写真")
+
 G = dict(
- place=place, title_genre="カフェ・焼き菓子", description="松本・中町の「喫茶と焼き菓子 こもれび」。窓ぎわの席で自家焙煎のコーヒーと季節のタルトを。朝はトーストのモーニングも。",
+ place=place, hero_alt="窓から光が入る木のテーブルで、マグにコーヒーを注ぐイメージ写真", title_genre="カフェ・焼き菓子", description="松本・中町の「喫茶と焼き菓子 こもれび」。窓ぎわの席で自家焙煎のコーヒーと季節のタルトを。朝はトーストのモーニングも。",
  fonts_href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Kaisei+Decol:wght@700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap",
  font_head='"Klee One",serif', font_body='"Zen Maru Gothic",sans-serif', font_name='"Kaisei Decol",serif', name_weight=700, colors=C, radius="14px",
  tex=dict(paper=noise(.5,.45,.35,.06,".8",4), wood=noise(.5,.4,.25,.08,".7",6), main=dots("#fff", .06, 22, 1.6), alt=dots("#2F4A3A", .06, 20, 1.4)),
@@ -82,7 +87,7 @@ G = dict(
     ("季節のタルト", "600円", "看板", "いまは信州のぶどう。季節で果物が変わります", ill("季節のタルト", "tart")),
     ("厚焼きトースト", "450円", None, "4センチの厚切り。バターをたっぷり", ill("厚焼きトースト", "toast"))],
     [("ケーキセット", "1,000円"), ("カフェオレ", "600円"), ("焼き菓子（1個）", "250円〜")], dark=False),
-  work("豆を焼いて、<br>粉をふるって。", work_svg, [("焙る", "生豆を週に二度、少しずつ焙煎しています。"), ("焼く", "焼き菓子は毎朝、その日の分を焼きます。"), ("淹れる", "一杯ずつ、ペーパーでゆっくりと。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
+  work("豆を焼いて、<br>粉をふるって。", work_ph, [("焙る", "生豆を週に二度、少しずつ焙煎しています。"), ("焼く", "焼き菓子は毎朝、その日の分を焼きます。"), ("淹れる", "一杯ずつ、ペーパーでゆっくりと。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   greeting("ごあいさつ", ["古い呉服屋だった建物を借りて、", "小さな喫茶店をはじめました。", "朝の光がいちばんきれいに入る窓に、", "カウンターを置いています。", "ひとりでも、ゆっくりしていってください。"], "店主", "こもれび", None, vertical=False),
   space("お席のご案内", plan_svg, [("窓ぎわ", "カウンター6席。おひとりで本を読む方に。"), ("テーブル", "2〜4名様×5卓。"), ("その他", "ベビーカーのまま入れます。")]),
   review(place, ["長居しやすい", "焼き菓子が人気", "朝がお得"]),

@@ -53,6 +53,29 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空店舗。店名・住所・電話・価格・創業年はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-wklODYfFvmg",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（焼き台）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/grilled-meat-skewers-on-a-serving-platter-z4MYbjYb5p0",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "お持ち帰り",
+   "url": "img/takeout.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-close-up-of-food-on-a-plate-on-a-table-t8GpZPPJkLk",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "焼き鳥・やきとん",
   "group": "飲食店",
