@@ -92,9 +92,22 @@ def main():
     check("サンプル" in text, "『サンプル』の表記")
     check("株式会社DC" in text, "『株式会社DC』の表記")
     imgs = re.findall(r"<img\b[^>]*>", html, re.I)
-    check(not imgs, "<img> を使っていない（写真禁止）", f"{len(imgs)}個" if imgs else "")
-    bg = re.findall(r"url\((?!['\"]?data:)(?!#)[^)]*\.(?:jpe?g|png|webp|gif|avif)", html, re.I)
-    check(not bg, "背景画像に写真を使っていない", ", ".join(bg[:3]))
+    is_shop = "demo-lp" in d.resolve().parts  # 実店舗デモ（お手本 templates/ は写真なしでよい）
+    hero = re.search(r'<picture class="fv-bg">[\s\S]*?<img[^>]*fetchpriority="high"', html)
+    if is_shop:
+        check(hero, "トップ画像（Gemini画像を picture＋fetchpriority=high で表示）")
+    bad_attr = [i for i in imgs if not (re.search(r'\balt="[^"]+"', i) and "width=" in i and "height=" in i)]
+    check(not bad_attr, "全画像に alt・width・height", f"{len(bad_attr)}個不足" if bad_attr else "")
+    nolazy = [i for i in imgs if 'fetchpriority="high"' not in i and 'loading="lazy"' not in i]
+    check(not nolazy, "トップ以外の画像は loading=lazy", f"{len(nolazy)}個" if nolazy else "")
+    srcs = re.findall(r'(?:src|srcset)="([^"]+)"', html) + re.findall(r"url\((?!['\"]?data:)(?!#)['\"]?([^)'\"]+)", html)
+    ALLOWED = ("images.unsplash.com", "images.pexels.com", "pixabay.com")
+    ext = [u for u in srcs if u.startswith("http") and re.search(r"\.(jpe?g|png|webp|gif|avif)|unsplash|pexels|pixabay|googleusercontent|ggpht", u, re.I) and not any(x in u for x in ALLOWED)]
+    check(not ext, "画像の出どころが許可リスト内（自前 img/・Unsplash・Pexels・Pixabay）", ", ".join(ext[:3]))
+    check(not re.search(r"googleusercontent\.com|ggpht\.com", html), "Googleの写真を使っていない")
+    big_files = [f.name for f in (d / "img").glob("*") if f.stat().st_size > 300_000] if (d / "img").exists() else []
+    check(not big_files, "画像ファイル1枚300KB以下", "、".join(big_files))
+    check(not imgs or place.get("images"), "place.json の images に写真の出典")
     hit = [w for w in BANNED if w in text]
     check(not hit, "禁止表現なし（index）", "、".join(hit))
     fonts = [f for f in AI_FONTS if re.search(rf"family={f.replace(' ', '[+ ]')}\b|font-family:[^;]*\b{f}\b", html)]
@@ -105,9 +118,8 @@ def main():
 
     # 魅せる機能（features.md）
     illus = re.findall(r'<svg[^>]*role="img"[^>]*aria-label="[^"]*イメージ', html)
-    check(len(illus) >= 3, "イメージイラスト3枚以上", f"{len(illus)}枚")
-    caps = text.count("イメージです")
-    check(not illus or caps >= 1, "『イラストはイメージです』の注記", f"{caps}か所")
+    check(not imgs or "写真はイメージです" in text, "『写真はイメージです』の注記")
+    check(not illus or "イラストはイメージです" in text, "『イラストはイメージです』の注記（SVGを残した時）")
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
@@ -116,8 +128,12 @@ def main():
     check("表示例" in text, "お知らせ欄に『表示例』の明記")
     check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")
     check("navigator.share" in html, "友だちに送るボタン")
+    sns = re.findall(r'class="sns-i"[^>]*aria-label="([^"（]+)', html)
+    check(len(sns) >= 5 and "Instagram" in sns and "LINE" in sns and "連携イメージ" in text, "フッターのSNSロゴ（5種以上）と『連携イメージ』", "、".join(sns))
+    check(re.search(r'<meta[^>]*name="robots"[^>]*noindex', html), "noindex の指定")
+    check('property="og:title"' in html and (not hero or 'property="og:image"' in html), "OGP（og:title、トップ画像があれば og:image）")
     big = [m for m in re.findall(r'<svg[^>]*role="img"[^>]*>[\s\S]*?</svg>', html) if "イメージ" in m and len(m) > 1500]
-    check(not big, "イラストがシンプル（1枚1500文字以内）", f"{len(big)}枚が大きい")
+    check(not big, "残したSVGイラストがシンプル（1枚1500文字以内）", f"{len(big)}枚が大きい")
 
     report(results)
 

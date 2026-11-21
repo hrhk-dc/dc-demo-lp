@@ -38,7 +38,10 @@ def cmd_new(genre, date, slug):
     a = src.index("\nplace = {"); b = src.index("\n}\n", a) + 3
     out_dir = f"demo-lp/{date}/{slug}"
     head = (f'"""実店舗デモ：{out_dir}（お手本 genres/{genre}.py から作成）\n'
-            '文章はすべてお店に合わせて書き換えること。お手本の架空店舗の内容を残さない。"""\n')
+            '文章はすべてお店に合わせて書き換えること。お手本の架空店舗の内容を残さない。\n'
+            'トップ画像：Geminiで作った画像を OUT/img/hero-wide.webp（16:9）・hero-tall.webp（縦長）に置くと自動で使う。\n'
+            'ほかの写真：photo("https://images.unsplash.com/…", "説明") を svg の代わりに渡す（出典は place.json の images）。\n'
+            'SNS：お店の実アカウントが分かれば place.json の sns に {"Instagram": "URL"} を入れる。"""\n')
     body = src[src.index("from engine import *"):a]
     body += (f'\nimport json, pathlib\nOUT = "{out_dir}"\nTEMPLATE = "{genre}"\n'
              'place = json.load(open(pathlib.Path(__file__).parents[3] / OUT / "place.json", encoding="utf-8"))\n')
@@ -55,11 +58,17 @@ def cmd_new(genre, date, slug):
 def cmd_build(path):
     m = load(path)
     tpl = load(HERE / "genres" / f"{m.TEMPLATE}.py").place
+    out = ROOT / m.OUT
+    if not m.G.get("hero_img") and (out / "img" / "hero-wide.webp").exists():
+        tall = (out / "img" / "hero-tall.webp").exists()
+        m.G["hero_img"] = {"wide": "img/hero-wide.webp", "tall": "img/hero-tall.webp" if tall else None,
+                           "alt": f'{m.place["name"]}のイメージ写真'}
+    if m.place.get("sns") and not m.G.get("sns"):
+        m.G["sns"] = m.place["sns"]
     html = __import__("engine").page(m.G)
     left = [v for v in (tpl["name"], tpl["phone"], tpl["address"].split("（")[0], "テスト用の架空店舗", "お手本用の架空店舗") if v and v in html]
     if left:
         sys.exit("NG お手本の架空店舗の情報が残っています: " + " / ".join(left))
-    out = ROOT / m.OUT
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html, encoding="utf-8")
     print(f"built {m.OUT}/index.html ({len(html)//1024}KB)  お手本: {m.TEMPLATE}")
