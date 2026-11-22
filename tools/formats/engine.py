@@ -271,6 +271,12 @@ def page(G):
     btn2 = G.get("btn2", ("#reserve", "予約する"))
     fixed2 = G.get("fixed2", ("#reserve", "予約"))
     name_html = G.get("name_html") or f'<small>{G.get("name_small","")}</small><span class="nm">{G["name_big"]}</span>'
+    def _fit_nm(m):
+        seg = re.sub(r"<[^>]+>", "", m.group(2))
+        w = max((sum(0.55 if ord(c) < 0x250 else 1 for c in re.sub(r"&\w+;", "x", p)) for p in re.split(r"<br\s*/?>", m.group(2))), default=4)
+        w = max(w, 2)
+        return f'<span class="nm"{m.group(1)} style="--n:{w:.2f}">{m.group(2)}</span>'
+    name_html = re.sub(r'<span class="nm"([^>]*)>(.*?)</span>', _fit_nm, name_html, flags=re.S)
     hi = G.get("hero_img")  # {"wide": "img/hero-wide.webp", "tall": "img/hero-tall.webp", "alt": "…"}  Geminiで作ったトップ画像
     if hi:
         hero_html = (f'<picture class="fv-bg"><source media="(max-width:700px)" srcset="{hi.get("tall") or hi["wide"]}">'
@@ -324,6 +330,7 @@ const HOURS={hours_js(P)};
 {STATUS_JS}
 document.getElementById("share").onclick=()=>{{const u=location.href,t={json.dumps(G["share_title"], ensure_ascii=False)};if(navigator.share){{navigator.share({{title:t,url:u}}).catch(()=>{{}})}}else{{window.open("https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(u),"_blank","noopener")}}}};
 {G.get("js","")}
+(function(){{const fit=()=>document.querySelectorAll(".fv h1 .nm,.fv h1 .nm2").forEach(e=>{{e.style.fontSize="";const box=e.parentElement.clientWidth;let f=parseFloat(getComputedStyle(e).fontSize),n=0;e.style.display="inline-block";let w=e.scrollWidth;e.style.display="";while(w>box&&f>14&&n++<40){{f=f*Math.max(.8,box/w*.98);e.style.fontSize=f+"px";e.style.display="inline-block";w=e.scrollWidth;e.style.display=""}}}});fit();addEventListener("resize",fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit)}})();
 </script>
 </body>
 </html>'''
@@ -353,7 +360,10 @@ section{{padding:64px 0;position:relative}}
 .fv .area{{font-size:14px;letter-spacing:.18em;opacity:.85}}
 .fv h1{{font-family:{namefont};font-weight:{nameweight};line-height:1.05;letter-spacing:.06em}}
 .fv h1 small{{display:block;font-size:20px;letter-spacing:.3em;font-weight:700;margin-bottom:6px}}
-.fv h1 .nm{{font-size:clamp(64px,19vw,140px);display:block}}
+.fv h1{{container-type:inline-size}}
+.fv h1 .nm{{font-size:min(clamp(64px,19vw,140px),calc(100cqw / (var(--n,6) * 1.1)));display:block;white-space:nowrap}}
+.fv h1 .nm2{{white-space:nowrap;max-width:100%}}
+h1,h2,h3,.catch,.area,.kana,.fv h1 small{{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere;line-break:strict}}
 .fv .kana{{font-size:13px;letter-spacing:.5em;opacity:.75}}
 .fv .catch{{font-family:{head};font-size:19px;margin-top:6px}}
 .status{{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid color-mix(in srgb,var(--on) 30%,transparent);padding:6px 14px;border-radius:30px;font-size:14px;width:fit-content;margin-top:8px}}

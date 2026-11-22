@@ -32,7 +32,7 @@ G = dict(
  fonts_href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@700;900&family=BIZ+UDPGothic:wght@400;700&display=swap",
  font_head='"Zen Old Mincho",serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="4px", rv_menu=True,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
- defs=defs, area_line='戸田市・上戸田\u3000売買・賃貸・管理・リフォーム', name_html='<small>有限会社</small><span class="nm">アルファー<br>プランニング</span>',
+ defs=defs, area_line='戸田市・上戸田\u3000売買・賃貸・管理・リフォーム', name_html='<small>有限会社</small><span class="nm">アルファープランニング</span>',
  catch='お客様のお立場に立って、<br>最適なお住まいを<br>ご紹介します。', hero=hero, btn2=("#reserve", "ご相談を予約"), fixed2=("#reserve", "相談予約"),
  nav=[("#tesu", "手数料", "bag"), ("#menu", "事業内容", "menu"), ("#first", "流れ", "first"), ("#access", "アクセス", "pin")],
  share_title='有限会社 アルファープランニング（戸田市の不動産）', schema="RealEstateAgent",
