@@ -6,17 +6,17 @@ from pathlib import Path
 ROOT = Path("/home/claude/dc-demo-lp")
 
 CSS = """<style>
-:root{--ink:#1F1B18;--paper:#F4F1EC;--red:#C0392B;--line:#D8D0C4}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Hiragino Sans","Noto Sans JP",sans-serif;letter-spacing:.03em}
-header{background:#1F1B18;color:#F4F1EC;padding:28px 20px 24px}header h1{margin:0;font-size:26px;letter-spacing:.06em}header p{margin:.3em 0 0;font-size:14px;opacity:.85}
+:root{--ink:#2B211A;--paper:#F7F2E8;--red:#B85A1E;--line:#E3D9C6}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.9 "Noto Serif JP",serif;letter-spacing:.03em}
+header{background:#2A1D12;color:#F7F2E8;padding:28px 20px 24px}header h1{margin:0;font-size:26px;letter-spacing:.06em}header p{margin:.3em 0 0;font-size:14px;opacity:.85}
 main{max-width:760px;margin:0 auto;padding:24px 20px 60px}
 h2{font-size:20px;border-left:6px solid var(--red);padding-left:.6em;margin:1.6em 0 .6em}
 ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 li{border-bottom:1px solid var(--line)}
 li a{display:block;padding:14px 4px;text-decoration:none;min-height:56px}
-li a b{display:block;font-size:18px}li a span{font-size:14px;color:#5B524A}
+li a b{display:block;font-size:18px}li a span{font-size:14px;color:#6E5F4E}
 a:focus-visible{outline:3px solid var(--red)}
-.note{font-size:14px;color:#5B524A}
+.note{font-size:14px;color:#6E5F4E}
 .back{display:inline-block;margin:0 0 12px;font-size:14px}
 </style>"""
 
@@ -58,7 +58,7 @@ for g in sorted(groups, key=lambda x: GORDER.index(x) if x in GORDER else 99):
 if groups:
     files["templates/index.html"] = page("ジャンル別お手本（フォーマットv2）", "業種・ジャンルごとのデモの型。店名・住所・電話・価格はすべて架空です",
         '<a class="back" href="../">デモLP一覧に戻る</a>' + tbody + '<p class="note">新しいデモは、店のジャンルに合うお手本をもとに作ります。</p>')
-tlink = '<p><a href="all/" style="display:block;background:#C0392B;color:#fff;padding:14px 16px;text-decoration:none;font-weight:700;margin-bottom:8px">全件を検索して見る（' + str(len(MANIFEST)) + '件）</a></p><p><a href="templates/" style="display:block;background:#1F1B18;color:#F4F1EC;padding:14px 16px;text-decoration:none;font-weight:700">ジャンル別お手本（フォーマット一覧）を見る</a></p>' if groups else ""
+tlink = '<p><a href="all/" style="display:block;background:#B85A1E;color:#fff;border-radius:16px;padding:14px 16px;text-decoration:none;font-weight:700;margin-bottom:8px">全件を検索して見る（' + str(len(MANIFEST)) + '件）</a></p><p><a href="templates/" style="display:block;background:#2A1D12;color:#F7F2E8;border-radius:16px;padding:14px 16px;text-decoration:none;font-weight:700">ジャンル別お手本（フォーマット一覧）を見る</a></p>' if groups else ""
 files["index.html"] = page("デモLP一覧", "MISERU+（株式会社DC）営業用サンプル（日付のフォルダごと）", tlink + top + '<p class="note">各ページは営業用のサンプルです。検索エンジンには載せない設定にしています。</p>')
 _rows = "".join(f'<li data-q="{html.escape((m["name"]+" "+m["category"]+" "+m["area"]+" "+m["date"]).lower())}"><a href="../demo-lp/{m["date"]}/{html.escape(m["slug"])}/"><b>{html.escape(m["name"])}</b><span>{m["date"]}／{html.escape(m["category"])}／{html.escape(m["area"])}</span></a></li>' for m in sorted(MANIFEST, key=lambda x: (x["date"], x["name"]), reverse=True))
 _search = ('<p><input id="q" type="search" placeholder="店名・業種・地域・日付で絞り込み" style="width:100%;font:inherit;padding:12px;border:2px solid #1F1B18;background:#fff"></p>'

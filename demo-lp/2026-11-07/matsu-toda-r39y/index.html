@@ -155,7 +155,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 }
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet"></head>
 <body>
 <svg class="defs" aria-hidden="true"><defs><linearGradient id="gStick" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#E9CF9E"/><stop offset="1" stop-color="#B98B52"/></linearGradient>
 <radialGradient id="gK" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#D98A48"/><stop offset=".6" stop-color="#A9592A"/><stop offset="1" stop-color="#6E3016"/></radialGradient>
@@ -329,5 +329,12 @@ renderStatus();setInterval(renderStatus,60000);
 document.getElementById("share").onclick=()=>{const url=location.href,t="居酒屋 松（戸田市上戸田）";
  if(navigator.share){navigator.share({title:t,url}).catch(()=>{})}else{window.open("https://social-plugins.line.me/lineit/share?url="+encodeURIComponent(url),"_blank","noopener")}};
 </script>
-</body>
+<style>:root{--bg:#2A1D12;--paper:#F7F2E8;--paper2:#FFFEFA;--ink:#2B211A;--mute:#6E5F4E;--red:#B85A1E;--red2:#96450F;--gold:#C08552;--pine:#2A1D12;--pine2:#3A2A1A;--ai:#3A2A1A;--hair:#E3D9C6;}
+body{font-family:"Noto Serif JP",serif!important}
+h1,h2,h3,h4,footer .fn,.btn{font-family:"Shippori Mincho","Noto Serif JP",serif!important}
+.btn{border-radius:999px!important}
+.m-card{border:1px solid #E3D9C6!important;border-radius:20px!important;box-shadow:0 12px 32px -20px rgba(59,42,20,.35)!important}
+footer{background:#2A1D12!important}
+img{border-radius:20px}
+</style></body>
 </html>

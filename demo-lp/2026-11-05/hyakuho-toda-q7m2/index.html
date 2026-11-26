@@ -209,7 +209,7 @@ footer p{margin:.2em 0;font-size:14px}
 @media(max-width:600px){.n-list li{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
 </style>
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet"></head>
 <body>
 <svg class="defs" aria-hidden="true" focusable="false"><defs>
 <linearGradient id="gBowlOut" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#D23C2C"/><stop offset=".55" stop-color="#A52619"/><stop offset="1" stop-color="#5E130C"/></linearGradient>
@@ -466,5 +466,12 @@ document.getElementById("share").onclick=async()=>{const u=location.href,t="ç™¾æ
   if(navigator.share){try{await navigator.share({title:t,url:u})}catch(e){}}
   else{window.open("https://line.me/R/msg/text/?"+encodeURIComponent(t+" "+u),"_blank","noopener")}};
 </script>
-</body>
+<style>:root{--ink:#2B211A;--paper:#F7F2E8;--red:#B85A1E;--redd:#96450F;--gold:#C08552;--line:#E3D9C6;--sub:#6E5F4E;}
+body{font-family:"Noto Serif JP",serif!important}
+h1,h2,h3,h4,footer .fn,.btn{font-family:"Shippori Mincho","Noto Serif JP",serif!important}
+.btn{border-radius:999px!important}
+.m-card{border:1px solid #E3D9C6!important;border-radius:20px!important;box-shadow:0 12px 32px -20px rgba(59,42,20,.35)!important}
+footer{background:#2A1D12!important}
+img{border-radius:20px}
+</style></body>
 </html>
