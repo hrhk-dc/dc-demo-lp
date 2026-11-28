@@ -43,6 +43,13 @@ pair = sec("pair", "pair", h2("今日の料理に、<br>合うワインは。", 
   '<div class="pout"><svg viewBox="0 0 120 200" aria-hidden="true">' + glass(10, 10, 100, "#6B1522", "wine") + '</svg><div><b id="pw">しっかりした赤</b><p id="pd">肉のうまみには、コクのある赤を合わせて。</p></div></div></div>'
   '<p class="note">組み合わせは一般的な目安です。お店のワインの種類・価格は、店頭のメニューをご覧ください。</p>')
 
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+HERO = dict(wide=U("photo-1770678724766-08268bbc61e2", 1600, 900), tall=U("photo-1770678724766-08268bbc61e2", 900, 1200), alt="ピザやパスタ、サラダが並ぶテーブルのイメージ写真")
+SORA = dict(eyebrow="KAWAGUCHI EDO — ITALIAN RESTAURANT", tate="家族でも、ひとりでも。",
+            marquee=["パスタ・ドリア・ピザ", "11:00〜24:00（Googleマップ表示）", "川口市・江戸のイタリアン", "ワインとおつまみも"],
+            wm={"scene": "Famiglia", "menu": "Menu", "pair": "Vino", "access": "Benvenuti"}, dark="#1F3B2D")
+
 C = dict(main="#1F3B2D", main2="#2A4B3A", paper="#F6F1E7", wood="#EFE6D4", acc="#7A1F2B", ink="#1B2A22", gold="#E9B23A", line="#ddd3bf", on="#F6F1E7", sub="#5b6359")
 G = dict(
  place=place, title_genre="イタリアンレストラン", description="埼玉県川口市江戸の「サイゼリヤ 川口江戸店」。パスタ・ドリア・ピザなどのイタリアン。営業時間・電話・アクセスをまとめました。",
@@ -50,16 +57,15 @@ G = dict(
  font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', font_name='"Shippori Mincho B1",serif', name_weight=700, colors=C, radius="2px",
  tex=dict(paper=noise(.5,.45,.35,.05,".8",4), wood=noise(.5,.45,.35,.07,".8",6), main=stripes("#fff", .03, 16), alt=noise(.5,.45,.35,.05,".8",4)),
  defs=defs, area_line="川口市・江戸　イタリアンレストラン", name_small="サイゼリヤ", name_big="川口江戸店",
- catch="パスタも、ドリアも、ピザも。<br>家族でも、ひとりでも、<br>気軽に立ち寄れる一軒です。", hero=hero, btn2=("#menu", "メニューを見る"), fixed2=("#menu", "メニュー"),
+ catch="パスタも、ドリアも、ピザも。<br>家族でも、ひとりでも、<br>気軽に立ち寄れる一軒です。", hero=hero, hero_img=HERO, btn2=("#menu", "メニューを見る"), fixed2=("#menu", "メニュー"),
  nav=[("#menu", "メニュー", "menu"), ("#pair", "ワイン", "talk"), ("#news", "お知らせ", "cal"), ("#access", "営業時間", "pin")],
  share_title="サイゼリヤ 川口江戸店（川口市のイタリアン）", schema="Restaurant",
  sections=[
   scene("どんな食事に<br>しますか。", "ひとりのお昼から、家族での夕食まで。", [("ひとりで", "さっと<br>一皿", "#menu", ICONS["seat"]), ("家族で", "みんなで<br>取り分け", "#menu", ICONS["house"]), ("友だちと", "おしゃべり<br>しながら", "#menu", ICONS["talk"]), ("軽く一杯", "ワインと<br>おつまみ", "#pair", ICONS["menu"])], style="tile"),
   menu_cards("メニューの例", "ジャンル別に、よく選ばれる料理のイメージをご紹介します。", [
-    ("パスタ", "", None, "ソースを選んで楽しむ、定番のイタリアン", dish("パスタ", "pasta")),
-    ("前菜・サラダ", "", None, "取り分けやすい、軽めのひと皿", dish("前菜・サラダ", "pate")),
-    ("肉料理", "", None, "しっかり食べたい日のメイン", dish("肉料理", "steak"))],
-    [("ドリア・グラタン", ""), ("ピザ", ""), ("デザート", ""), ("ワイン・ドリンク", "")], note="料理のイメージです。実際のメニュー・価格は、店頭の表示でご確認ください。"),
+    ("パスタ", "", None, "ソースを選んで楽しむ、定番のイタリアン", photo(U("photo-1708518369786-c7a0cc6c08a5"), "肉と野菜のスパゲッティのイメージ写真", 900, 600)),
+    ("ピザ", "", None, "みんなで取り分けやすい一枚", photo(U("photo-1651980979183-79425af50103"), "お皿に盛られたピザのイメージ写真", 900, 600))],
+    [("前菜・サラダ", ""), ("肉料理", ""), ("ドリア・グラタン", ""), ("デザート", ""), ("ワイン・ドリンク", "")], note="料理のイメージです。実際のメニュー・価格は、店頭の表示でご確認ください。"),
   pair,
   reserve("席のご予約", "日にち・人数・時間を選ぶだけのイメージです。実際にご予約を受け付けるかどうかは、お店のご方針に合わせます。", line_text="新メニューや営業時間のお知らせをお届け。"),
   news([("12月01日", "年末年始の営業時間をお知らせします。"), ("11月20日", "冬の新メニューが始まりました。"), ("11月01日", "営業時間を変更する場合は、ここでお知らせします。")], "店休日（なし・要確認）"),

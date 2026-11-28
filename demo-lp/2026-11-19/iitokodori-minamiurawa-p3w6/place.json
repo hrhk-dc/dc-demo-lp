@@ -84,5 +84,35 @@
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
- "fetched_at": "2026-11-18"
+ "fetched_at": "2026-11-18",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "https://images.unsplash.com/photo-1763604048392-18f8383a6542",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1766762462673-85a4dbfff363",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1783788357923-649e29b7b006",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
 }

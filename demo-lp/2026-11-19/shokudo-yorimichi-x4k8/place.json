@@ -78,5 +78,35 @@
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
- "fetched_at": "2026-11-18"
+ "fetched_at": "2026-11-18",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "https://images.unsplash.com/photo-1777018712030-e96a4c9ccab4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/japanese-set-meal-pork（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1794825908413-d1bdbd20f564",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/japanese-set-meal-pork（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1706513045864-e122d45f2f1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1794380725220-f103fd6830a6",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
 }

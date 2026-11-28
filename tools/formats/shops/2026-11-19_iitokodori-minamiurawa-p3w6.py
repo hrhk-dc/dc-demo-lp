@@ -81,6 +81,13 @@ sig = sec("buimap", "parts", h2("どこの串か、<br>知っていますか。"
   "".join(f'<button type="button" style="left:{x}%;top:{y}%" data-n="{n}" data-p="{p}" data-d="{d}" aria-label="{n}（{p}）">{i+1}</button>' for i, (n, p, x, y, d) in enumerate(PARTS)) +
   '</div><p class="bout" id="bout" aria-live="polite">番号を押してください</p><p class="note">部位の説明は一般的な内容です。その日の串はお店でお尋ねください。</p>')
 
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+HERO = dict(wide=U("photo-1763604048392-18f8383a6542", 1600, 900), tall=U("photo-1763604048392-18f8383a6542", 900, 1200), alt="湯気の立つ焼き鳥の串焼きのイメージ写真")
+SORA = dict(eyebrow="IITOKODORI — YAKITORI & SAKE", tate="串の香りと、一杯。",
+            marquee=["大山鶏の焼き鳥", "げんこつ唐揚げ", "飲み放題つき宴会コース", "南浦和駅から徒歩3分"],
+            wm={"scene": "Tonight", "menu": "Yakitori", "parts": "Parts", "access": "Welcome"}, dark="#2A1D17")
+
 C = dict(main="#2A1D17", main2="#B8301E", paper="#F3EDE2", wood="#D9B98A", acc="#B8301E", ink="#1E1A17", gold="#E8B04A", line="#cbb796", on="#F3EDE2", sub="#6a5a4a")
 
 def karaage(label):
@@ -95,15 +102,15 @@ G = dict(
  tex=dict(paper=fibers(.55,.45,.33), wood=noise(.45,.32,.18,.14,".7",5), main=grain_wood(.08,.04,.02,1.1), alt=asanoha("#B8301E", .08)),
  defs=defs, topper='<div class="lanterns" aria-hidden="true"><svg viewBox="0 0 90 170"><use href="#chochin"/></svg><svg viewBox="0 0 90 170"><use href="#chochin"/></svg></div>',
  area_line="南浦和店　駅から徒歩3分", name_small="焼き鳥居酒屋", name_big="いいとこ鶏",
- catch="大山鶏の焼き鳥を、<br>一本ずつ串打ち。<br>仕事帰りの一杯に。", hero=hero, btn2=("#reserve", "席を予約する"),
+ catch="大山鶏の焼き鳥を、<br>一本ずつ串打ち。<br>仕事帰りの一杯に。", hero=hero, hero_img=HERO, btn2=("#reserve", "席を予約する"),
  nav=[("#menu", "メニュー", "menu"), ("#parts", "部位マップ", "talk"), ("#reserve", "ご予約", "cal"), ("#access", "営業時間", "pin")],
  share_title="いいとこ鶏 南浦和店（南浦和の焼き鳥居酒屋）", schema="Restaurant",
  sections=[
   scene("今日は、<br>どんな一杯に。", "仕事帰りの一杯から、みんなでの宴会まで。", [("まずは", "焼き鳥を<br>一本ずつ", "#menu", ICONS["menu"]), ("名物を", "げんこつ<br>唐揚げ", "#menu", ICONS["first"]), ("みんなで", "飲み放題の<br>宴会コース", "#reserve", ICONS["seat"]), ("串の話を", "部位<br>マップ", "#parts", ICONS["talk"])], style="fuda"),
   menu_cards("メニュー", "グルメサイトなどで紹介されている、お店の看板です。", [
-    ("焼き鳥（大山鶏）", "", "看板", "鳥取県産の大山鶏を、職人が一本ずつ串打ちして焼くという紹介があります", mori("焼き鳥の盛り合わせ", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba"])),
-    ("鶏のげんこつ唐揚げ", "", "推し", "「五感で味わう」唐揚げとして紹介されている名物", karaage("鶏のげんこつ唐揚げ")),
-    ("飲み放題つき宴会コース", "4,000円〜", None, "送迎会などのご相談も。内容・料金は変わる場合があります", mori("宴会コースの串盛り", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba","sk-negima","sk-momo"]))],
+    ("焼き鳥（大山鶏）", "", "看板", "鳥取県産の大山鶏を、職人が一本ずつ串打ちして焼くという紹介があります", photo(U("photo-1766762462673-85a4dbfff363"), "木のテーブルに置かれた焼き鳥と飲み物のイメージ写真", 900, 600)),
+    ("鶏のげんこつ唐揚げ", "", "推し", "「五感で味わう」唐揚げとして紹介されている名物", photo(U("photo-1788931285595-d54b16c88cf4"), "かごに盛られた唐揚げのイメージ写真", 900, 600)),
+    ("飲み放題つき宴会コース", "4,000円〜", None, "送迎会などのご相談も。内容・料金は変わる場合があります", photo(U("photo-1783788357923-649e29b7b006"), "串焼きと卵黄のたれのイメージ写真", 900, 600))],
     [("レモンサワー", "種類が豊富"), ("半個室", "あり"), ("お支払い", "カード・QR決済")], note="価格は税込の目安です。実際のメニュー・料金は、店頭・お電話でご確認ください。"),
   sig,
   work("串を打ち、<br>焼き台へ。", work_svg, [("産地", "鳥取県産の大山鶏を使っています。"), ("串打", "焼き鳥は、職人が一本ずつ串を打っていると紹介されています。"), ("酒", "レモンサワーの種類が豊富という紹介もあります。")], "内容は、お店の実際のやり方に合わせて書き直します。"),

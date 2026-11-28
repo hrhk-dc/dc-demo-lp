@@ -58,5 +58,28 @@
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
- "fetched_at": "2026-11-18"
+ "fetched_at": "2026-11-18",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "https://images.unsplash.com/photo-1770678724766-08268bbc61e2",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1708518369786-c7a0cc6c08a5",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1651980979183-79425af50103",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
 }

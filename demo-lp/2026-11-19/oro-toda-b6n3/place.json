@@ -60,5 +60,28 @@
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
- "fetched_at": "2026-11-18"
+ "fetched_at": "2026-11-18",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "https://images.unsplash.com/photo-1532117472055-4d0734b51f31",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/italian-restaurant-pasta（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1616299915952-04c803388e5f",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/italian-restaurant-pasta（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー・こだわりなど",
+   "url": "https://images.unsplash.com/photo-1498579150354-977475b7ea0b",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/italian-restaurant-pasta（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
 }

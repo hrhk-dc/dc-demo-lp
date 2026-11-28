@@ -43,6 +43,13 @@ pair = sec("pair", "pair", h2("今夜の一皿に、<br>合うワインは。", 
   '<div class="pout"><svg viewBox="0 0 120 200" aria-hidden="true">' + glass(10, 10, 100, "#6B1522", "wine") + '</svg><div><b id="pw">しっかりした赤</b><p id="pd">肉のうまみには、コクのある赤を合わせて。</p></div></div></div>'
   '<p class="note">組み合わせは一般的な目安です。お店のワインの種類・価格は、店頭のメニューをご覧ください。</p>')
 
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+HERO = dict(wide=U("photo-1532117472055-4d0734b51f31", 1600, 900), tall=U("photo-1532117472055-4d0734b51f31", 900, 1200), alt="ワイングラスと料理が並ぶ夜のテーブルのイメージ写真")
+SORA = dict(eyebrow="ORO — ITALIAN & WINE BAR", tate="ゆっくり過ごす、夜のイタリアン。",
+            marquee=["夜は24時まで", "グラスワインと一緒に", "戸田市・本町のイタリア料理", "ご予約はお電話から"],
+            wm={"scene": "Serata", "menu": "Menu", "pair": "Vino", "access": "Oro"}, dark="#1B2A22")
+
 C = dict(main="#1F3B2D", main2="#2A4B3A", paper="#F6F1E7", wood="#EFE6D4", acc="#7A1F2B", ink="#1B2A22", gold="#E9B23A", line="#ddd3bf", on="#F6F1E7", sub="#5b6359")
 G = dict(
  place=place, title_genre="イタリア料理", description="埼玉県戸田市本町のイタリア料理店「oro（オーロ）」。夜は24時まで。営業時間・電話・アクセスをまとめました。",
@@ -50,15 +57,14 @@ G = dict(
  font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', font_name='"Cormorant Garamond",serif', name_weight=600, colors=C, radius="2px",
  tex=dict(paper=noise(.5,.45,.35,.05,".8",4), wood=noise(.5,.45,.35,.07,".8",6), main=stripes("#fff", .03, 16), alt=noise(.5,.45,.35,.05,".8",4)),
  defs=defs, area_line="戸田市・本町　イタリア料理", name_small="Italian", name_big="oro",
- catch="イタリアンと、<br>ゆっくり過ごす夜に。<br>グラスワインと一緒にどうぞ。", hero=hero, btn2=("#reserve", "席を予約する"),
+ catch="イタリアンと、<br>ゆっくり過ごす夜に。<br>グラスワインと一緒にどうぞ。", hero=hero, hero_img=HERO, btn2=("#reserve", "席を予約する"),
  nav=[("#menu", "Menu", "menu"), ("#pair", "ワイン", "talk"), ("#reserve", "ご予約", "cal"), ("#access", "Access", "pin")],
  share_title="oro（戸田市のイタリア料理）", schema="Restaurant",
  sections=[
   scene("どんな夜に<br>しますか。", "仕事帰りの一杯から、ふたりの食事まで。", [("一杯だけ", "グラス<br>ワイン", "#pair", ICONS["talk"]), ("ふたりで", "料理を<br>シェア", "#menu", ICONS["menu"]), ("ゆっくり", "夜は24時<br>まで", "#access", ICONS["first"]), ("席を", "ご予約<br>のイメージ", "#reserve", ICONS["cal"])], style="tile"),
   menu_cards("Menu", "ジャンル別の見せ方のイメージです。料理名と価格は、お店のメニューに合わせて入れます。", [
-    ("前菜", "", None, "お店の前菜の名前と、ひと言の説明を入れます", dish("前菜", "pate")),
-    ("パスタ", "", None, "お店のパスタの名前と、ひと言の説明を入れます", dish("パスタ", "pasta")),
-    ("メイン", "", None, "お店のメイン料理の名前と、ひと言の説明を入れます", dish("メイン料理", "steak"))],
+    ("前菜", "", None, "お店の前菜の名前と、ひと言の説明を入れます", photo(U("photo-1616299915952-04c803388e5f"), "白いお皿に盛られた前菜のイメージ写真", 900, 600)),
+    ("パスタ", "", None, "お店のパスタの名前と、ひと言の説明を入れます", photo(U("photo-1498579150354-977475b7ea0b"), "トマトを添えたパスタのイメージ写真", 900, 600))],
     None, note="料理のイメージです。実際のメニュー・価格は、お店に確認して入れます。"),
   pair,
   greeting("ごあいさつ", ["イタリアンを、", "気負わず楽しんでいただける店でありたいと思っています。", "ゆっくりと、夜のひとときをお過ごしください。"], "店主", "oro", None, vertical=False),
