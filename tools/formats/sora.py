@@ -19,7 +19,7 @@ import html as _h
 
 LABELS = {"scene": "SCENE", "menu": "MENU", "toki": "MENU", "higawari": "DAY & NIGHT", "pair": "PAIRING", "parts": "PARTS MAP",
           "work": "CRAFT", "seats": "SEATS", "aisatsu": "MESSAGE", "reserve": "RESERVE", "takeout": "TAKEOUT",
-          "news": "NEWS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL"}
+          "news": "NEWS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL"}
 
 CSS = """
 :root{--s-dark:%(dark)s;--s-acc:%(acc)s;--s-gold:%(gold)s;--s-paper:%(paper)s;--s-ink:%(ink)s;--s-line:%(line)s;--s-sub:%(sub)s}
@@ -37,6 +37,18 @@ body{letter-spacing:.04em}
 .s-eyebrow{position:absolute;top:50px;left:34px;right:70px;z-index:4;display:flex;align-items:center;gap:14px;font-size:10px;letter-spacing:.22em;white-space:nowrap;overflow:hidden;color:#EBD7B0;text-shadow:none;font-family:"Playfair Display","Shippori Mincho",serif}
 .s-eyebrow i{flex:1;max-width:220px;height:1px;background:linear-gradient(90deg,rgba(235,215,176,.9),transparent)}
 .s-tate{position:absolute;right:36px;top:96px;z-index:4;writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-size:16px;letter-spacing:.42em;color:#F6EAD0;border-right:1px solid rgba(235,215,176,.55);padding-right:12px;line-height:1.2;max-height:52%%;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+/* ---- 強み3つ（写真カード） ---- */
+.str3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px;padding:12px;background:#fffdf8;box-shadow:0 0 0 1px var(--s-line),0 22px 40px -30px rgba(40,24,8,.4)}
+.str-c{position:relative;min-height:340px;overflow:hidden;box-shadow:0 0 0 1px var(--s-ink)}
+.str-c img{position:absolute;inset:0;width:100%%;height:100%%;object-fit:cover;border-radius:0}
+.str-c::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.15) 0%%,rgba(20,12,6,.55) 45%%,rgba(20,12,6,.9) 100%%)}
+.str-t{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px 20px 22px;color:#F6EAD0}
+.str-n{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.18em;color:var(--s-gold);margin-bottom:10px}
+.str-n i{flex:1;height:1px;background:rgba(232,200,150,.5)}
+.str-n em{font-style:italic;font-family:"Playfair Display",serif}
+.str-t h3{font-family:"Shippori Mincho",serif;font-size:21px;line-height:1.55;color:#fff;margin-bottom:8px}
+.str-t p:last-child{font-size:13px;line-height:1.9;color:#eadfc9}
+@media(max-width:760px){.str3{grid-template-columns:1fr}.str-c{min-height:300px}}
 .lanterns{display:none!important}
 .fv .status{background:rgba(0,0,0,.28);border-color:rgba(235,215,176,.5)}
 .fv .btn.acc{background:#F6EAD0;color:#2a1d12;border-radius:999px}

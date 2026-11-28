@@ -138,3 +138,9 @@ tabs.forEach(t=>t.onclick=()=>sel(t));const {m}=nowJST();sel(m<11*60?tabs[0]:m<1
 )
 
 SORA = dict(eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#2A1D12")
+
+
+# --- 参考デモ（Cafe Sora）と同じ並びにする ---
+from sora_struct import strengths as _st, restructure as _rs
+G["sections"] = _rs(G["sections"] + [_st("こもれびの強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('自家焙煎', '豆は店の奥で、<br>週に二度焼く。', '少しずつ焼くので、いつも新しい豆。<br>看板のブレンドは、この豆です。', 'https://images.unsplash.com/photo-1484157239365-80e635261db7?auto=format&fit=crop&w=700&h=760&q=70', '白いカップに入ったコーヒーのイメージ写真'), ('一杯ずつ', '淹れるのは、<br>注文を受けてから。', 'ペーパーでゆっくりと。待つ時間も、<br>窓ぎわの席でどうぞ。', 'img/work.webp', 'ドリッパーでコーヒーを淹れるイメージ写真'), ('朝の光の窓', 'いちばん明るい窓に、<br>カウンターを置いた。', '朝の光がきれいに入る窓ぎわ6席。<br>おひとりでも長居しやすい席です。', 'img/hero-wide.webp', '窓から光が入る席のイメージ写真')])])
+SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}

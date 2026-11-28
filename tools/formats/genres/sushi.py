@@ -148,3 +148,9 @@ G = dict(
 )
 
 SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、江戸前。", wm={"scene": "Edomae", "menu": "Nigiri", "demae": "Delivery", "access": "Welcome"}, dark="#1B1714")
+
+
+# --- 参考デモ（Cafe Sora）と同じ並びにする ---
+from sora_struct import strengths as _st, restructure as _rs
+G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('仕入れ', '朝、市場で見て<br>その日の魚を決める。', 'いい魚がない日は、無理に握りません。<br>品書きは毎日変わります。', 'https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=700&h=760&q=70', '握り寿司のイメージ写真'), ('シャリ', '赤酢の、<br>少しかための酢飯。', 'ネタの味を引き立てる、きりっとした酢飯。<br>一貫ずつ、手で握ります。', 'https://images.unsplash.com/photo-1724115890005-a610449d9ab7?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真'), ('カウンター', '目の前で握る、<br>一貫ずつの間合い。', 'おまかせも、お好みも。<br>食べるペースに合わせてお出しします。', 'https://images.unsplash.com/photo-1563612116625-3012372fccce?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真')])])
+SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}

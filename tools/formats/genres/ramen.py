@@ -160,3 +160,9 @@ f.addEventListener("change",upd);upd();})();""",
 )
 
 SORA = dict(eyebrow="ITTO — CHUKA SOBA", tate="鶏と煮干し、炊き上げ。", wm={"scene": "Ramen", "menu": "Soba", "first": "First", "access": "Welcome"}, dark="#161413")
+
+
+# --- 参考デモ（Cafe Sora）と同じ並びにする ---
+from sora_struct import strengths as _st, restructure as _rs
+G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('スープ', '鶏と煮干しを、<br>毎朝、炊き上げる。', '仕込みは朝から。<br>日によって、少しずつ味が変わります。', 'https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真'), ('麺', '自家製の、<br>細めのストレート麺。', 'かたさはお好みで。<br>食券を買うときにお伝えください。', 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真'), ('一杯', '丼の中が、<br>そのまま看板。', 'トッピングで、好みの一杯に。<br>はじめての方は、基本の一杯からどうぞ。', 'https://images.unsplash.com/photo-1779453873118-0321c47aa1fd?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真')])])
+SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}

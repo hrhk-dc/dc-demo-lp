@@ -159,3 +159,9 @@ h2{font-weight:400;letter-spacing:.06em}
 )
 
 SORA = dict(eyebrow="TORIKYU — CHARCOAL YAKITORI", tate="備長炭で、一本ずつ。", marquee=["備長炭で一本ずつ", "お持ち帰りもできます（表示例）", "仕事帰りの一杯に", "平成元年創業"], wm={"scene": "Sumibi", "menu": "Yakitori", "takeout": "Takeout", "access": "Welcome"}, dark="#2A1D17")
+
+
+# --- 参考デモ（Cafe Sora）と同じ並びにする ---
+from sora_struct import strengths as _st, restructure as _rs
+G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('備長炭', '炭は、<br>火力の強い備長炭。', '遠赤外線でじっくり焼くから、<br>外は香ばしく、中はふっくら。', 'https://images.unsplash.com/photo-1775379995350-43098b52d8ed?auto=format&fit=crop&w=700&h=760&q=70', '焼き鳥のイメージ写真'), ('仕込み', '串打ちは、<br>毎日、店で。', '鶏は朝に届いたものを、その日のうちに串へ。<br>部位ごとに切り方を変えています。', 'https://images.unsplash.com/photo-1766762462673-85a4dbfff363?auto=format&fit=crop&w=700&h=760&q=70', '串のイメージ写真'), ('タレと塩', 'タレは、<br>継ぎ足しの味。', '塩とタレは、部位に合わせてお選びいただけます。<br>迷ったらお声がけください。', 'https://images.unsplash.com/photo-1783788357923-649e29b7b006?auto=format&fit=crop&w=700&h=760&q=70', '焼き鳥のイメージ写真')])])
+SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}

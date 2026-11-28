@@ -89,7 +89,7 @@ G = dict(
  nav=[("#menu", "品書き", "menu"), ("#enkai", "宴会", "talk"), ("#reserve", "ご予約", "cal"), ("#access", "営業時間", "pin")],
  share_title="大衆酒場 まるよし（浜松の居酒屋）", schema="Restaurant",
  sections=[
-  scene("今夜は、<br>どんな飲み会に。", "一人でふらっと、から、40名様の宴会まで。", [("一人で", "カウンターで<br>さくっと", "#seats"), ("仲間と", "テーブルで<br>わいわい", "#seats"), ("会社の宴会", "2階座敷<br>最大24名", "#enkai"), ("早い時間に", "ハッピー<br>アワー", "#news")]),
+  scene("今夜は、<br>どんな飲み会に。", "一人でふらっと、から、40名様の宴会まで。", [("一人で", "カウンターで<br>さくっと", "#seats"), ("仲間と", "テーブルで<br>わいわい", "#seats"), ("会社の宴会", "2階座敷<br>最大24名", "#enkai"), ("早い時間に", "ハッピー<br>アワー", "#reserve")]),
   menu, planner,
   space("席のご案内", plan_svg, [("1階カウンター", "9席。一人飲みにどうぞ。"), ("1階テーブル", "4名様×2卓。"), ("2階座敷", "12名様×2部屋。つなげて最大24名様。貸切は40名様までご相談ください。")]),
   greeting("ごあいさつ", ["駅から少し歩いた路地で、", "毎晩、赤提灯を灯しています。", "煮込みは開店のときから同じ鍋で。", "仕事帰りにふらっと一杯、", "それくらいの気軽さで来てもらえたら", "うれしいです。"], "店主", "まるよし", None, vertical=False),
@@ -151,3 +151,10 @@ document.querySelector(".plf").addEventListener("input",upd);upd();})();""",
 )
 
 SORA = dict(eyebrow="MARUYOSHI — TAISHU SAKABA", tate="赤提灯の、その先へ。", wm={"scene": "Sakaba", "menu": "Menu", "enkai": "Enkai", "kanji": "Kanji", "access": "Welcome"}, dark="#2A1B16")
+
+
+# --- 参考デモ（Cafe Sora）と同じ並びにする ---
+from sora_struct import strengths as _st, restructure as _rs
+_w = work("仕込みは、<br>毎日、朝から。", photo("https://images.unsplash.com/photo-1496113811466-78d040e80004?auto=format&fit=crop&w=900&h=600&q=70", "小鉢と一品料理が並ぶ居酒屋のイメージ写真", 900, 600), [("仕入れ", "魚と野菜は、その日に入るものを。"), ("仕込む", "煮込みは前の日から、じっくり。"), ("出す", "注文を受けてから、一品ずつ。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。")
+G["sections"] = _rs(G["sections"] + [_w, _st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('品数', '一品300円台から、<br>何品でも。', '壁の短冊がそのまま品書き。<br>少しずつ、いろいろ頼めます。', 'https://images.unsplash.com/photo-1496113811466-78d040e80004?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋の料理のイメージ写真'), ('宴会', '人数が増えても、<br>席を組み替えます。', '6名から30名まで。<br>幹事さんのご相談もお電話でどうぞ。', 'https://images.unsplash.com/photo-1788931285595-d54b16c88cf4?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋の料理のイメージ写真'), ('のれん', '仕事帰りに、<br>ふらっと一杯。', 'ひとりでも入りやすい、カウンター席があります。<br>赤提灯が目印です。', 'https://images.unsplash.com/photo-1758384075930-6e3835d22b1d?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋のイメージ写真')])])
+SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
