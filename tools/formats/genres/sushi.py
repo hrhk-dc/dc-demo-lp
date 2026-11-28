@@ -81,7 +81,7 @@ signature = sec("yuno", "neta", '<span class="big" aria-hidden="true">魚</span>
   '<div class="cup"><div class="kanji" id="kanji">' + "".join(f'<button type="button" data-y="{y}" data-s="{s}" aria-label="{k}（{y}）">{k}</button>' for k, y, s in FISH) +
   '</div><p class="yomi" id="yomi" aria-live="polite">気になる字を押してください</p></div><p class="note">旬は一般的な目安です。その日のネタは大将にお尋ねください。</p>')
 
-C = dict(main="#14181D", main2="#1F2A35", paper="#F3F1EA", wood="#E4DAC4", acc="#B3302A", ink="#1E1C1A", gold="#C9A65A", line="#cfc7b2", on="#F3EEE4", sub="#5f625f")
+C = dict(main="#14181D", main2="#1F2A35", paper="#E8EDEF", wood="#D9E2E6", acc="#B3302A", ink="#1E1C1A", gold="#C9A65A", line="#cfc7b2", on="#F3EEE4", sub="#5f625f")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -154,3 +154,10 @@ SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、
 from sora_struct import strengths as _st, restructure as _rs
 G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('仕入れ', '朝、市場で見て<br>その日の魚を決める。', 'いい魚がない日は、無理に握りません。<br>品書きは毎日変わります。', 'https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=700&h=760&q=70', '握り寿司のイメージ写真'), ('シャリ', '赤酢の、<br>少しかための酢飯。', 'ネタの味を引き立てる、きりっとした酢飯。<br>一貫ずつ、手で握ります。', 'https://images.unsplash.com/photo-1724115890005-a610449d9ab7?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真'), ('カウンター', '目の前で握る、<br>一貫ずつの間合い。', 'おまかせも、お好みも。<br>食べるペースに合わせてお出しします。', 'https://images.unsplash.com/photo-1563612116625-3012372fccce?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
+
+SORA["css"] = 'body{background:#E8EDEF}.scene,.str{background:#EEF2F3}.seats,.demae{background:#DCE4E8}.s-band{background-image:repeating-linear-gradient(90deg,rgba(20,24,29,.10) 0 14px,transparent 14px 28px)}.s-sc .n{border-color:#B3302A;color:#B3302A}'
+SORA["dark_sections"] = ['work', 'faq']
+SORA["dark_sections"] = ['work', 'faq']
+
+SORA["dark_sections"] = []
+SORA["css"] += ".work,.rv{background:#D3DDE3}"

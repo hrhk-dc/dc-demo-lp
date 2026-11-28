@@ -64,7 +64,7 @@ plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取�
             + "".join(f'<circle cx="{x}" cy="{y}" r="16" fill="#efe6d4" stroke="#2F4A3A" stroke-width="2"/>' for x, y in [(60,110),(130,110),(200,110),(60,160),(130,160)]) +
             '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="182" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
 
-C = dict(main="#2F4A3A", main2="#3C5C49", paper="#F4F1E4", wood="#E3DAC0", acc="#B5761C", ink="#22302A", gold="#D8A23A", line="#d6cfb4", on="#F7F3EA", sub="#5f6b62")
+C = dict(main="#2F4A3A", main2="#3C5C49", paper="#EEF0E0", wood="#DDE3C6", acc="#B5761C", ink="#22302A", gold="#D8A23A", line="#d6cfb4", on="#F7F3EA", sub="#5f6b62")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': 'こだわり（ハンドドリップ）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/coffee-on-white-ceramic-mug-rwwMB7kTNes', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
@@ -144,3 +144,10 @@ SORA = dict(eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの�
 from sora_struct import strengths as _st, restructure as _rs
 G["sections"] = _rs(G["sections"] + [_st("こもれびの強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('自家焙煎', '豆は店の奥で、<br>週に二度焼く。', '少しずつ焼くので、いつも新しい豆。<br>看板のブレンドは、この豆です。', 'https://images.unsplash.com/photo-1484157239365-80e635261db7?auto=format&fit=crop&w=700&h=760&q=70', '白いカップに入ったコーヒーのイメージ写真'), ('一杯ずつ', '淹れるのは、<br>注文を受けてから。', 'ペーパーでゆっくりと。待つ時間も、<br>窓ぎわの席でどうぞ。', 'img/work.webp', 'ドリッパーでコーヒーを淹れるイメージ写真'), ('朝の光の窓', 'いちばん明るい窓に、<br>カウンターを置いた。', '朝の光がきれいに入る窓ぎわ6席。<br>おひとりでも長居しやすい席です。', 'img/hero-wide.webp', '窓から光が入る席のイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
+
+SORA["css"] = 'body{background:#EEF0E0}.scene,.str,.demae{background:#F4F5E8}.seats{background:#E6EAD2}.s-band{background-image:repeating-linear-gradient(90deg,rgba(47,74,58,.14) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,rgba(47,74,58,.14) 0 14px,transparent 14px 28px)}'
+SORA["dark_sections"] = []
+SORA["dark_sections"] = []
+
+SORA["dark_sections"] = []
+SORA["css"] += ".work,.rv{background:#E1E8CC}"

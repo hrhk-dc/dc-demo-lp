@@ -88,7 +88,7 @@ sig = sec("buimap", "parts", h2("どこの串か、<br>知っていますか。"
   "".join(f'<button type="button" style="left:{x}%;top:{y}%" data-n="{n}" data-p="{p}" data-d="{d}" aria-label="{n}（{p}）">{i+1}</button>' for i, (n, p, x, y, d) in enumerate(PARTS)) +
   '</div><p class="bout" id="bout" aria-live="polite">番号を押してください</p><p class="note">部位の説明は一般的な内容です。その日の串はお店でお尋ねください。</p>')
 
-C = dict(main="#1E1411", main2="#3A1F17", paper="#EFE5D5", wood="#E9D6B5", acc="#D2451E", ink="#1E1A17", gold="#E8A33A", line="#cdb48f", on="#F3EDE2", sub="#6a5546")
+C = dict(main="#1E1411", main2="#3A1F17", paper="#E9DFD0", wood="#D9CAB4", acc="#D2451E", ink="#1E1A17", gold="#E8A33A", line="#cdb48f", on="#F3EDE2", sub="#6a5546")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -165,3 +165,10 @@ SORA = dict(eyebrow="TORIKYU — CHARCOAL YAKITORI", tate="備長炭で、一本
 from sora_struct import strengths as _st, restructure as _rs
 G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('備長炭', '炭は、<br>火力の強い備長炭。', '遠赤外線でじっくり焼くから、<br>外は香ばしく、中はふっくら。', 'https://images.unsplash.com/photo-1775379995350-43098b52d8ed?auto=format&fit=crop&w=700&h=760&q=70', '焼き鳥のイメージ写真'), ('仕込み', '串打ちは、<br>毎日、店で。', '鶏は朝に届いたものを、その日のうちに串へ。<br>部位ごとに切り方を変えています。', 'https://images.unsplash.com/photo-1766762462673-85a4dbfff363?auto=format&fit=crop&w=700&h=760&q=70', '串のイメージ写真'), ('タレと塩', 'タレは、<br>継ぎ足しの味。', '塩とタレは、部位に合わせてお選びいただけます。<br>迷ったらお声がけください。', 'https://images.unsplash.com/photo-1783788357923-649e29b7b006?auto=format&fit=crop&w=700&h=760&q=70', '焼き鳥のイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
+
+SORA["css"] = 'body{background:#E9DFD0}.scene,.str{background:#EFE6D8}.s-band{background-image:repeating-linear-gradient(90deg,rgba(210,69,30,.22) 0 14px,transparent 14px 28px)}'
+SORA["dark_sections"] = ['work', 'seats', 'faq']
+SORA["dark_sections"] = ['work', 'seats', 'faq']
+
+SORA["dark_sections"] = []
+SORA["css"] += ".work,.rv{background:#E0CDB0}"

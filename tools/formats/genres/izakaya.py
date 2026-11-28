@@ -67,7 +67,7 @@ plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見
             '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="192" fill="#D2462B" text-anchor="middle">入口</text>'
             '<text x="254" y="70" text-anchor="middle">座敷A（〜12名）</text><text x="254" y="158" text-anchor="middle">座敷B（〜12名）</text><text x="254" y="202" text-anchor="middle">2階・つなげて24名</text><text x="88" y="24" text-anchor="middle">1階</text></g></svg>')
 
-C = dict(main="#1F2F45", main2="#2A3F5C", paper="#EDE5D3", wood="#C9A06A", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d0c3a3", on="#F3EEE4", sub="#575a63")
+C = dict(main="#1F2F45", main2="#2A3F5C", paper="#E7E0CE", wood="#D6CBB0", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d0c3a3", on="#F3EEE4", sub="#575a63")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -158,3 +158,10 @@ from sora_struct import strengths as _st, restructure as _rs
 _w = work("仕込みは、<br>毎日、朝から。", photo("https://images.unsplash.com/photo-1496113811466-78d040e80004?auto=format&fit=crop&w=900&h=600&q=70", "小鉢と一品料理が並ぶ居酒屋のイメージ写真", 900, 600), [("仕入れ", "魚と野菜は、その日に入るものを。"), ("仕込む", "煮込みは前の日から、じっくり。"), ("出す", "注文を受けてから、一品ずつ。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。")
 G["sections"] = _rs(G["sections"] + [_w, _st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('品数', '一品300円台から、<br>何品でも。', '壁の短冊がそのまま品書き。<br>少しずつ、いろいろ頼めます。', 'https://images.unsplash.com/photo-1496113811466-78d040e80004?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋の料理のイメージ写真'), ('宴会', '人数が増えても、<br>席を組み替えます。', '6名から30名まで。<br>幹事さんのご相談もお電話でどうぞ。', 'https://images.unsplash.com/photo-1788931285595-d54b16c88cf4?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋の料理のイメージ写真'), ('のれん', '仕事帰りに、<br>ふらっと一杯。', 'ひとりでも入りやすい、カウンター席があります。<br>赤提灯が目印です。', 'https://images.unsplash.com/photo-1758384075930-6e3835d22b1d?auto=format&fit=crop&w=700&h=760&q=70', '居酒屋のイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
+
+SORA["css"] = 'body{background:#E7E0CE}.scene,.str{background:#EDE6D4}.s-band{background-image:repeating-linear-gradient(90deg,rgba(23,36,58,.16) 0 14px,transparent 14px 28px)}'
+SORA["dark_sections"] = ['work', 'seats', 'faq']
+SORA["dark_sections"] = ['work', 'seats', 'faq']
+
+SORA["dark_sections"] = []
+SORA["css"] += ".work,.rv{background:#D9CDB0}"

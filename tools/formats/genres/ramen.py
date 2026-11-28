@@ -75,7 +75,7 @@ konomi = sec("konomi", "konomi", h2("好みの一杯を、<br>えらんでみる
   '<fieldset><legend>トッピング</legend>' + "".join(f'<label><input type="checkbox" name="top" value="{k}"{" checked" if k in ("chashu","menma","naruto","nori") else ""}><span>{v}</span></label>' for k, v in [("tama", "味玉 +120円"), ("negi", "ねぎ増し +100円"), ("chashu", "チャーシュー"), ("nori", "のり"), ("menma", "メンマ"), ("naruto", "なると")]) +
   '</fieldset><p class="kout" id="kout" aria-live="polite"></p></div></div><p class="note">好みの調整ができるかどうかは、お店に確認して記入します（表示はイメージです）。</p>')
 
-C = dict(main="#161413", main2="#2A2420", paper="#F7EBCF", wood="#F3E3B0", acc="#D1342B", ink="#161413", gold="#F2C230", line="#dccb9c", on="#F4EEDF", sub="#5f5440")
+C = dict(main="#161413", main2="#2A2420", paper="#F7E9C4", wood="#F0D88A", acc="#D1342B", ink="#161413", gold="#F2C230", line="#dccb9c", on="#F4EEDF", sub="#5f5440")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -166,3 +166,10 @@ SORA = dict(eyebrow="ITTO — CHUKA SOBA", tate="鶏と煮干し、炊き上げ�
 from sora_struct import strengths as _st, restructure as _rs
 G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('スープ', '鶏と煮干しを、<br>毎朝、炊き上げる。', '仕込みは朝から。<br>日によって、少しずつ味が変わります。', 'https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真'), ('麺', '自家製の、<br>細めのストレート麺。', 'かたさはお好みで。<br>食券を買うときにお伝えください。', 'https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真'), ('一杯', '丼の中が、<br>そのまま看板。', 'トッピングで、好みの一杯に。<br>はじめての方は、基本の一杯からどうぞ。', 'https://images.unsplash.com/photo-1779453873118-0321c47aa1fd?auto=format&fit=crop&w=700&h=760&q=70', 'ラーメンのイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
+
+SORA["css"] = 'body{background:#F7E9C4}.scene,.str,.demae{background:#FBF0D2}.s-band{background-image:repeating-linear-gradient(90deg,rgba(209,52,43,.22) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,rgba(209,52,43,.22) 0 14px,transparent 14px 28px)}'
+SORA["dark_sections"] = ['work', 'seats']
+SORA["dark_sections"] = ['work', 'seats']
+
+SORA["dark_sections"] = []
+SORA["css"] += ".work,.rv{background:#F5DE8E}"

@@ -129,7 +129,7 @@ def apply(html, G, S):
     pal = dict(dark=S.get("dark") or C.get("main", "#2A1D12"), acc=C.get("acc", "#B85A1E"), gold=C.get("gold", "#C08552"),
                paper=C.get("paper", "#F7F2E8"), ink=C.get("ink", "#2B211A"), line=C.get("line", "#E3D9C6"), sub=C.get("sub", "#6E5F4E"), card=S.get("card", "#FFFDF8"), main2=C.get("main2", "#3A2A1A"), wood=C.get("wood", "#EFE7D6"))
     css = CSS % pal
-    html = html.replace("</head>", LINK + f'<style id="sora">{css}</style></head>', 1)
+    html = html.replace("</head>", LINK + f'<style id="sora">{css}</style><style id="sora-theme">{S.get("css","")}</style></head>', 1)
 
     # ティッカー：既存を外して、ヒーロー直下に◆区切りで置く
     html = re.sub(r'<div class="ticker".*?</div></div>', "", html, count=1, flags=re.S)
