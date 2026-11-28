@@ -234,11 +234,11 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 .note{font-size:13px;color:var(--sub);margin-top:10px;text-align:center}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><style id="sora">
-:root{--s-dark:#1B1714;--s-acc:#B03A2E;--s-gold:#C9A65A;--s-paper:#F3EEE4;--s-ink:#1E1C1A;--s-line:#cdbf9f;--s-sub:#6b6356}
+:root{--main:#12161B;--main2:#1F2A35;--paper:#F3F1EA;--wood:#E4DAC4;--acc:#B3302A;--ink:#1E1C1A;--gold:#C9A65A;--line:#cfc7b2;--sub:#5f625f;--s-card:#FBFAF5;--s-dark:#12161B;--s-acc:#B3302A;--s-gold:#C9A65A;--s-paper:#F3F1EA;--s-ink:#1E1C1A;--s-line:#cfc7b2;--s-sub:#5f625f}
 body{letter-spacing:.04em}
 /* ---- ヒーロー ---- */
 .fv-photo{min-height:min(96vh,820px)}
-.fv-photo::after{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.36) 30%,rgba(0,0,0,.62) 60%,rgba(0,0,0,.9) 100%),radial-gradient(120% 80% at 20% 100%,#1B1714 0%,transparent 60%)}
+.fv-photo::after{background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.36) 30%,rgba(0,0,0,.62) 60%,rgba(0,0,0,.9) 100%),radial-gradient(120% 80% at 20% 100%,#12161B 0%,transparent 60%)}
 .fv-photo .wrap{padding:0 34px 52px}
 .s-frame{position:absolute;inset:14px;border:1px solid rgba(232,200,150,.6);z-index:3;pointer-events:none}
 .s-frame::after{content:"";position:absolute;inset:5px;border:1px solid rgba(232,200,150,.22)}
@@ -290,7 +290,7 @@ section .lead{line-height:2.15;letter-spacing:.08em;color:var(--s-sub)}
 .menu,.menu.dark{background:var(--s-paper)!important;color:var(--s-ink)!important}
 .menu.dark h2,.menu.dark .lead{color:var(--s-ink)!important}
 .menu.dark .lead{color:var(--s-sub)!important}
-.menu .mcards,.menu .tiers{margin-top:30px;background:#FFFDF8;padding:28px 20px;box-shadow:0 0 0 1px var(--s-ink),inset 0 0 0 7px #FFFDF8,inset 0 0 0 8px var(--s-line),0 22px 40px -28px rgba(40,24,8,.45);gap:0!important;display:grid}
+.menu .mcards,.menu .tiers{margin-top:30px;background:var(--s-card);padding:28px 20px;box-shadow:0 0 0 1px var(--s-ink),inset 0 0 0 7px var(--s-card),inset 0 0 0 8px var(--s-line),0 22px 40px -28px rgba(40,24,8,.45);gap:0!important;display:grid}
 .menu .mcard,.menu .tier{background:transparent!important;border:0!important;border-bottom:1px solid var(--s-line)!important;border-radius:0!important;color:var(--s-ink)!important;padding:22px 4px!important;box-shadow:none!important}
 .menu .mcard:last-child,.menu .tier:last-child{border-bottom:0!important}
 .menu .mcard .row{display:flex;align-items:baseline;gap:10px}
@@ -304,7 +304,7 @@ section .lead{line-height:2.15;letter-spacing:.08em;color:var(--s-sub)}
 .menu .mill img.ph,.menu .mill img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-bottom:14px;display:block}
 .menu .tier img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-top:12px;display:block}
 .dishes img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block}
-.menu .ala{background:#FFFDF8;margin-top:0;padding:0 20px 22px;box-shadow:0 0 0 1px var(--s-ink)}
+.menu .ala{background:var(--s-card);margin-top:0;padding:0 20px 22px;box-shadow:0 0 0 1px var(--s-ink)}
 .menu .ala li{color:var(--s-ink)}
 .menu .cap{color:var(--s-sub)}
 .s-band{height:44px;background:var(--s-paper);background-image:repeating-linear-gradient(90deg,color-mix(in srgb,var(--s-acc) 14%,transparent) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,color-mix(in srgb,var(--s-acc) 14%,transparent) 0 14px,transparent 14px 28px);border-top:1px solid var(--s-line);border-bottom:1px solid var(--s-line)}

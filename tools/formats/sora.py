@@ -22,7 +22,7 @@ LABELS = {"scene": "SCENE", "menu": "MENU", "toki": "MENU", "higawari": "DAY & N
           "news": "NEWS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL"}
 
 CSS = """
-:root{--s-dark:%(dark)s;--s-acc:%(acc)s;--s-gold:%(gold)s;--s-paper:%(paper)s;--s-ink:%(ink)s;--s-line:%(line)s;--s-sub:%(sub)s}
+:root{--main:%(dark)s;--main2:%(main2)s;--paper:%(paper)s;--wood:%(wood)s;--acc:%(acc)s;--ink:%(ink)s;--gold:%(gold)s;--line:%(line)s;--sub:%(sub)s;--s-card:%(card)s;--s-dark:%(dark)s;--s-acc:%(acc)s;--s-gold:%(gold)s;--s-paper:%(paper)s;--s-ink:%(ink)s;--s-line:%(line)s;--s-sub:%(sub)s}
 body{letter-spacing:.04em}
 /* ---- ヒーロー ---- */
 .fv-photo{min-height:min(96vh,820px)}
@@ -78,7 +78,7 @@ section .lead{line-height:2.15;letter-spacing:.08em;color:var(--s-sub)}
 .menu,.menu.dark{background:var(--s-paper)!important;color:var(--s-ink)!important}
 .menu.dark h2,.menu.dark .lead{color:var(--s-ink)!important}
 .menu.dark .lead{color:var(--s-sub)!important}
-.menu .mcards,.menu .tiers{margin-top:30px;background:#FFFDF8;padding:28px 20px;box-shadow:0 0 0 1px var(--s-ink),inset 0 0 0 7px #FFFDF8,inset 0 0 0 8px var(--s-line),0 22px 40px -28px rgba(40,24,8,.45);gap:0!important;display:grid}
+.menu .mcards,.menu .tiers{margin-top:30px;background:var(--s-card);padding:28px 20px;box-shadow:0 0 0 1px var(--s-ink),inset 0 0 0 7px var(--s-card),inset 0 0 0 8px var(--s-line),0 22px 40px -28px rgba(40,24,8,.45);gap:0!important;display:grid}
 .menu .mcard,.menu .tier{background:transparent!important;border:0!important;border-bottom:1px solid var(--s-line)!important;border-radius:0!important;color:var(--s-ink)!important;padding:22px 4px!important;box-shadow:none!important}
 .menu .mcard:last-child,.menu .tier:last-child{border-bottom:0!important}
 .menu .mcard .row{display:flex;align-items:baseline;gap:10px}
@@ -92,7 +92,7 @@ section .lead{line-height:2.15;letter-spacing:.08em;color:var(--s-sub)}
 .menu .mill img.ph,.menu .mill img{width:100%%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-bottom:14px;display:block}
 .menu .tier img{width:100%%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-top:12px;display:block}
 .dishes img{width:100%%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block}
-.menu .ala{background:#FFFDF8;margin-top:0;padding:0 20px 22px;box-shadow:0 0 0 1px var(--s-ink)}
+.menu .ala{background:var(--s-card);margin-top:0;padding:0 20px 22px;box-shadow:0 0 0 1px var(--s-ink)}
 .menu .ala li{color:var(--s-ink)}
 .menu .cap{color:var(--s-sub)}
 .s-band{height:44px;background:var(--s-paper);background-image:repeating-linear-gradient(90deg,color-mix(in srgb,var(--s-acc) 14%%,transparent) 0 14px,transparent 14px 28px),repeating-linear-gradient(0deg,color-mix(in srgb,var(--s-acc) 14%%,transparent) 0 14px,transparent 14px 28px);border-top:1px solid var(--s-line);border-bottom:1px solid var(--s-line)}
@@ -127,7 +127,7 @@ LINK = ('<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:i
 def apply(html, G, S):
     C = G.get("colors", {})
     pal = dict(dark=S.get("dark") or C.get("main", "#2A1D12"), acc=C.get("acc", "#B85A1E"), gold=C.get("gold", "#C08552"),
-               paper=C.get("paper", "#F7F2E8"), ink=C.get("ink", "#2B211A"), line=C.get("line", "#E3D9C6"), sub=C.get("sub", "#6E5F4E"))
+               paper=C.get("paper", "#F7F2E8"), ink=C.get("ink", "#2B211A"), line=C.get("line", "#E3D9C6"), sub=C.get("sub", "#6E5F4E"), card=S.get("card", "#FFFDF8"), main2=C.get("main2", "#3A2A1A"), wood=C.get("wood", "#EFE7D6"))
     css = CSS % pal
     html = html.replace("</head>", LINK + f'<style id="sora">{css}</style></head>', 1)
 

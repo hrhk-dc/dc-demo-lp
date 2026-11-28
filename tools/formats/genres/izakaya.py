@@ -67,7 +67,7 @@ plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見
             '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="192" fill="#D2462B" text-anchor="middle">入口</text>'
             '<text x="254" y="70" text-anchor="middle">座敷A（〜12名）</text><text x="254" y="158" text-anchor="middle">座敷B（〜12名）</text><text x="254" y="202" text-anchor="middle">2階・つなげて24名</text><text x="88" y="24" text-anchor="middle">1階</text></g></svg>')
 
-C = dict(main="#23332B", main2="#2E4238", paper="#F3EEE4", wood="#C9A06A", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d3c6a8", on="#F3EEE4", sub="#5e584c")
+C = dict(main="#1F2F45", main2="#2A3F5C", paper="#EDE5D3", wood="#C9A06A", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d0c3a3", on="#F3EEE4", sub="#575a63")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -150,7 +150,7 @@ document.getElementById("det").textContent=`${c.dataset.k}コース ${c.dataset.
 document.querySelector(".plf").addEventListener("input",upd);upd();})();""",
 )
 
-SORA = dict(eyebrow="MARUYOSHI — TAISHU SAKABA", tate="赤提灯の、その先へ。", wm={"scene": "Sakaba", "menu": "Menu", "enkai": "Enkai", "kanji": "Kanji", "access": "Welcome"}, dark="#2A1B16")
+SORA = dict(eyebrow="MARUYOSHI — TAISHU SAKABA", tate="赤提灯の、その先へ。", wm={"scene": "Sakaba", "menu": "Menu", "enkai": "Enkai", "kanji": "Kanji", "access": "Welcome"}, dark="#17243A", card="#FAF4E4")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---

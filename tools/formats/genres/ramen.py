@@ -75,7 +75,7 @@ konomi = sec("konomi", "konomi", h2("好みの一杯を、<br>えらんでみる
   '<fieldset><legend>トッピング</legend>' + "".join(f'<label><input type="checkbox" name="top" value="{k}"{" checked" if k in ("chashu","menma","naruto","nori") else ""}><span>{v}</span></label>' for k, v in [("tama", "味玉 +120円"), ("negi", "ねぎ増し +100円"), ("chashu", "チャーシュー"), ("nori", "のり"), ("menma", "メンマ"), ("naruto", "なると")]) +
   '</fieldset><p class="kout" id="kout" aria-live="polite"></p></div></div><p class="note">好みの調整ができるかどうかは、お店に確認して記入します（表示はイメージです）。</p>')
 
-C = dict(main="#161413", main2="#2A2420", paper="#F4EEDF", wood="#F2C230", acc="#C8322B", ink="#161413", gold="#F2C230", line="#d6cbb2", on="#F4EEDF", sub="#5f564a")
+C = dict(main="#161413", main2="#2A2420", paper="#F7EBCF", wood="#F3E3B0", acc="#D1342B", ink="#161413", gold="#F2C230", line="#dccb9c", on="#F4EEDF", sub="#5f5440")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -159,7 +159,7 @@ function upd(){const v=n=>f.querySelector(`input[name=${n}]:checked`).value;
 f.addEventListener("change",upd);upd();})();""",
 )
 
-SORA = dict(eyebrow="ITTO — CHUKA SOBA", tate="鶏と煮干し、炊き上げ。", wm={"scene": "Ramen", "menu": "Soba", "first": "First", "access": "Welcome"}, dark="#161413")
+SORA = dict(eyebrow="ITTO — CHUKA SOBA", tate="鶏と煮干し、炊き上げ。", wm={"scene": "Ramen", "menu": "Soba", "first": "First", "access": "Welcome"}, dark="#161413", card="#FFF8E4")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---

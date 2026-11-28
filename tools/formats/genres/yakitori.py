@@ -88,7 +88,7 @@ sig = sec("buimap", "parts", h2("どこの串か、<br>知っていますか。"
   "".join(f'<button type="button" style="left:{x}%;top:{y}%" data-n="{n}" data-p="{p}" data-d="{d}" aria-label="{n}（{p}）">{i+1}</button>' for i, (n, p, x, y, d) in enumerate(PARTS)) +
   '</div><p class="bout" id="bout" aria-live="polite">番号を押してください</p><p class="note">部位の説明は一般的な内容です。その日の串はお店でお尋ねください。</p>')
 
-C = dict(main="#2A1D17", main2="#B8301E", paper="#F3EDE2", wood="#D9B98A", acc="#B8301E", ink="#1E1A17", gold="#E8B04A", line="#cbb796", on="#F3EDE2", sub="#6a5a4a")
+C = dict(main="#1E1411", main2="#3A1F17", paper="#EFE5D5", wood="#E9D6B5", acc="#D2451E", ink="#1E1A17", gold="#E8A33A", line="#cdb48f", on="#F3EDE2", sub="#6a5546")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -158,7 +158,7 @@ h2{font-weight:400;letter-spacing:.06em}
  js="""(function(){const m=document.querySelector(".bmap"),o=document.getElementById("bout");m.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;m.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");o.innerHTML=`<b>${b.dataset.n}</b><small>${b.dataset.p}</small><br>${b.dataset.d}`})})();""",
 )
 
-SORA = dict(eyebrow="TORIKYU — CHARCOAL YAKITORI", tate="備長炭で、一本ずつ。", marquee=["備長炭で一本ずつ", "お持ち帰りもできます（表示例）", "仕事帰りの一杯に", "平成元年創業"], wm={"scene": "Sumibi", "menu": "Yakitori", "takeout": "Takeout", "access": "Welcome"}, dark="#2A1D17")
+SORA = dict(eyebrow="TORIKYU — CHARCOAL YAKITORI", tate="備長炭で、一本ずつ。", marquee=["備長炭で一本ずつ", "お持ち帰りもできます（表示例）", "仕事帰りの一杯に", "平成元年創業"], wm={"scene": "Sumibi", "menu": "Yakitori", "takeout": "Takeout", "access": "Welcome"}, dark="#1E1411", card="#FBF5EA")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---

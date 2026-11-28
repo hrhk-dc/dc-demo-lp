@@ -81,7 +81,7 @@ signature = sec("yuno", "neta", '<span class="big" aria-hidden="true">魚</span>
   '<div class="cup"><div class="kanji" id="kanji">' + "".join(f'<button type="button" data-y="{y}" data-s="{s}" aria-label="{k}（{y}）">{k}</button>' for k, y, s in FISH) +
   '</div><p class="yomi" id="yomi" aria-live="polite">気になる字を押してください</p></div><p class="note">旬は一般的な目安です。その日のネタは大将にお尋ねください。</p>')
 
-C = dict(main="#1C2833", main2="#25384B", paper="#F3EEE4", wood="#E8D7B6", acc="#B03A2E", ink="#1E1C1A", gold="#C9A65A", line="#cdbf9f", on="#F3EEE4", sub="#6b6356")
+C = dict(main="#14181D", main2="#1F2A35", paper="#F3F1EA", wood="#E4DAC4", acc="#B3302A", ink="#1E1C1A", gold="#C9A65A", line="#cfc7b2", on="#F3EEE4", sub="#5f625f")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
 def U(i, w=900, h=600):
     return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
@@ -147,7 +147,7 @@ G = dict(
  js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",
 )
 
-SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、江戸前。", wm={"scene": "Edomae", "menu": "Nigiri", "demae": "Delivery", "access": "Welcome"}, dark="#1B1714")
+SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、江戸前。", wm={"scene": "Edomae", "menu": "Nigiri", "demae": "Delivery", "access": "Welcome"}, dark="#12161B", card="#FBFAF5")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---
