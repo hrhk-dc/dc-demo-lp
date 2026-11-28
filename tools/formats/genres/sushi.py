@@ -83,9 +83,14 @@ signature = sec("yuno", "neta", '<span class="big" aria-hidden="true">魚</span>
 
 C = dict(main="#1C2833", main2="#25384B", paper="#F3EEE4", wood="#E8D7B6", acc="#B03A2E", ink="#1E1C1A", gold="#C9A65A", line="#cdbf9f", on="#F3EEE4", sub="#6b6356")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+_L = "Unsplash License（商用利用可・クレジット不要）"
+
 IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': 'こだわり（仕込み）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': '出前・お持ち帰り', 'url': 'img/demae.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+IMAGES += [{"use": "品書き（並）", "url": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56", "source": "Unsplash", "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）", "license": _L}, {"use": "品書き（上）", "url": "https://images.unsplash.com/photo-1724115890005-a610449d9ab7", "source": "Unsplash", "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）", "license": _L}, {"use": "品書き（特上）", "url": "https://images.unsplash.com/photo-1563612116625-3012372fccce", "source": "Unsplash", "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）", "license": _L}]
 work_ph = photo("img/work.webp", "まな板の上でまぐろの柵を包丁で切り分けるイメージ写真")
 demae_ph = photo("img/demae.webp", "黒い器に盛り合わせたにぎり寿司のイメージ写真")
 
@@ -104,9 +109,9 @@ G = dict(
   scene("どんな時に、<br>いらっしゃいますか。", "お一人の晩酌から、ご法事のお料理まで。使い方に合わせてご案内します。",
         [("カウンターで", "一人でも、<br>一貫から", "#menu"), ("ご家族で", "小上がりで<br>ゆっくりと", "#seats"), ("法事・宴会に", "2階座敷<br>最大20名", "#seats"), ("出前・桶で", "ご自宅や<br>集まりの席に", "#demae")]),
   menu_tiers("にぎりの<br>お品書き", "並・上・特上の三つから。ネタはその日の仕入れで変わります。", [
-   ("並", "並にぎり", "1,650", "円（8貫）", None, "まぐろ赤身・白身・光り物・海老・玉子など", tier_svg("並にぎり", ["n-maguro","n-tai","n-kohada","n-ebi","n-tamago"]), False),
-   ("上", "上にぎり", "2,420", "円（10貫）", "人気", "並の内容に、いくら・季節の貝などが加わります", tier_svg("上にぎり", ["n-maguro","n-tai","n-ikura","n-kohada","n-ebi","n-tamago"]), False),
-   ("特上", "特上にぎり", "3,630", "円（10貫＋巻物）", "看板", "中とろ・うになど、その日いちばんのネタで", tier_svg("特上にぎり", ["n-maguro","n-maguro","n-ikura","n-tai","n-kohada","n-ebi","n-tamago"]), True)],
+   ("並", "並にぎり", "1,650", "円（8貫）", None, "まぐろ赤身・白身・光り物・海老・玉子など", photo(U("photo-1617196034796-73dfa7b1fd56"), "黒いお皿に盛った寿司のイメージ写真", 900, 600), False),
+   ("上", "上にぎり", "2,420", "円（10貫）", "人気", "並の内容に、いくら・季節の貝などが加わります", photo(U("photo-1724115890005-a610449d9ab7"), "黒いお皿に盛り合わせた寿司のイメージ写真", 900, 600), False),
+   ("特上", "特上にぎり", "3,630", "円（10貫＋巻物）", "看板", "中とろ・うになど、その日いちばんのネタで", photo(U("photo-1563612116625-3012372fccce"), "木の大皿に盛った寿司のイメージ写真", 900, 600), True)],
    [("昼のにぎり（平日）", "1,100円"), ("海鮮ちらし", "2,200円")]),
   signature,
   work("ひと手間の、<br>江戸前の仕事。", work_ph, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),

@@ -77,8 +77,13 @@ konomi = sec("konomi", "konomi", h2("好みの一杯を、<br>えらんでみる
 
 C = dict(main="#161413", main2="#2A2420", paper="#F4EEDF", wood="#F2C230", acc="#C8322B", ink="#161413", gold="#F2C230", line="#d6cbb2", on="#F4EEDF", sub="#5f564a")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+_L = "Unsplash License（商用利用可・クレジット不要）"
+
 IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': 'こだわり（麺）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+IMAGES += [{"use": "品書き（中華そば）", "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c", "source": "Unsplash", "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）", "license": _L}, {"use": "品書き（特製）", "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce", "source": "Unsplash", "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）", "license": _L}, {"use": "品書き（塩）", "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd", "source": "Unsplash", "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）", "license": _L}]
 work_ph = photo("img/work.webp", "丼から箸で麺を持ち上げたラーメンのイメージ写真")
 
 G = dict(
@@ -94,9 +99,9 @@ G = dict(
  sections=[
   scene("どんな一杯に<br>しますか。", "はじめてなら中華そば。おなかが空いていたら特製を。", [("はじめてなら", "まずは<br>中華そばを", "#menu"), ("しっかり", "特製で<br>全部のせ", "#menu"), ("好みで", "麺や味を<br>えらぶ", "#konomi"), ("家でも", "お持ち帰り<br>セット", "#reserve")], style="tile"),
   menu_cards("品書き", "スープは一種類。醤油と塩から選べます。", [
-    ("中華そば", "850円", "人気", "鶏と煮干しの醤油。チャーシュー・メンマ・ねぎ・のり", bowl("中華そば", ["men", "abura", "chashu", "menma", "negi", "nori"])),
-    ("特製中華そば", "1,200円", "看板", "チャーシュー増し・味玉・ワンタン入り", bowl("特製中華そば", ["men", "abura", "chashu", "menma", "naruto", "tama", "negi", "nori"])),
-    ("塩そば", "850円", None, "白醤油と塩で、スープの香りをそのまま", bowl("塩そば", ["men", "chashu", "menma", "negi"]))],
+    ("中華そば", "850円", "人気", "鶏と煮干しの醤油。チャーシュー・メンマ・ねぎ・のり", photo(U("photo-1526318896980-cf78c088247c"), "醤油ラーメンのイメージ写真", 900, 600)),
+    ("特製中華そば", "1,200円", "看板", "チャーシュー増し・味玉・ワンタン入り", photo(U("photo-1612927601601-6638404737ce"), "卵とねぎをのせたラーメンのイメージ写真", 900, 600)),
+    ("塩そば", "850円", None, "白醤油と塩で、スープの香りをそのまま", photo(U("photo-1779453873118-0321c47aa1fd"), "豚肉と卵をのせたラーメンのイメージ写真", 900, 600))],
     [("味玉", "120円"), ("チャーシュー増し", "300円"), ("大盛り", "150円"), ("ライス", "150円")]),
   konomi,
   work("鶏と、煮干しと、<br>自家製の麺。", work_ph, [("炊く", "毎朝、鶏ガラと煮干しを寸胴で炊きます。"), ("打つ", "麺は店の奥で打つ中細麺。スープに合わせて加水を変えます。"), ("合わす", "醤油ダレは三種の醤油を合わせています。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),

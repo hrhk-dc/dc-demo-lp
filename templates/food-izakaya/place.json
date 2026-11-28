@@ -67,6 +67,27 @@
    "source": "Unsplash",
    "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
    "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
  ],
  "template": {

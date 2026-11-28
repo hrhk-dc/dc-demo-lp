@@ -1,5 +1,8 @@
 """飲食店／居酒屋・大衆酒場のお手本。架空店舗「大衆酒場 まるよし」"""
 from engine import *
+
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
 import illust_kit as K
 
 SLUG, LABEL, GROUP, ORDER = "food-izakaya", "居酒屋・大衆酒場", "飲食店", 40
@@ -48,7 +51,7 @@ def dish(label, sym):
     return f'<svg viewBox="0 0 200 140" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#{sym}"/></g></svg>'
 menu = sec("menu", "menu", h2("今日の<br>品書き", "壁の短冊がそのまま品書き。一品300円台から、何品でも頼みやすく。") +
   '<div class="mgrid"><div>' + tanz_html + '</div><div>' + board +
-  '<div class="dishes"><figure>' + dish("もつ煮込み", "motsuni") + '<figcaption>名物 もつ煮込み</figcaption></figure><figure>' + dish("唐揚げ", "karaage") + '<figcaption>唐揚げ</figcaption></figure><figure>' + dish("刺身三点盛り", "sashimi") + '<figcaption>刺身三点盛り</figcaption></figure></div>' + CAP +
+  '<div class="dishes"><figure>' + photo(U("photo-1496113811466-78d040e80004"), "ソースをかけた肉料理のイメージ写真", 600, 450) + '<figcaption>名物 もつ煮込み</figcaption></figure><figure>' + photo(U("photo-1788931285595-d54b16c88cf4"), "かごに盛った唐揚げのイメージ写真", 600, 450) + '<figcaption>唐揚げ</figcaption></figure><figure>' + photo(U("photo-1758384075930-6e3835d22b1d"), "マグロ・サーモン・エビの刺身盛り合わせのイメージ写真", 600, 450) + '<figcaption>刺身三点盛り</figcaption></figure></div>' + PCAP +
   '</div></div><p class="cap">価格はすべて税込です。</p>', dark=True)
 
 COURSES = [("竹", "竹コース", 3500, 7, 120), ("松", "松コース", 4500, 8, 150), ("特", "特選コース", 5500, 9, 150)]
@@ -66,8 +69,13 @@ plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見
 
 C = dict(main="#23332B", main2="#2E4238", paper="#F3EEE4", wood="#C9A06A", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d3c6a8", on="#F3EEE4", sub="#5e584c")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+_L = "Unsplash License（商用利用可・クレジット不要）"
+
 IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': '幹事さんへ（宴会料理）', 'url': 'img/kanji.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+IMAGES += [{"use": "名物（もつ煮込みのイメージ）", "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004", "source": "Unsplash", "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）", "license": _L}, {"use": "名物（唐揚げ）", "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4", "source": "Unsplash", "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）", "license": _L}, {"use": "名物（刺身）", "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d", "source": "Unsplash", "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）", "license": _L}]
 kanji_ph = photo("img/kanji.webp", "白い器に盛った宴会料理（焼き魚と玉子焼き）のイメージ写真")
 
 G = dict(

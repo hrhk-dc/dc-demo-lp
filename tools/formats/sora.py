@@ -78,6 +78,8 @@ section .lead{line-height:2.15;letter-spacing:.08em;color:var(--s-sub)}
 .menu .mcard .badge{order:1;flex:none;white-space:nowrap;background:var(--s-dark);color:#F6EAD0;font-size:11px;padding:2px 8px;border-radius:2px;letter-spacing:.1em;font-weight:700}
 .menu .mcard p{color:var(--s-sub);font-size:14px;line-height:1.9;margin-top:6px}
 .menu .mill img.ph,.menu .mill img{width:100%%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-bottom:14px;display:block}
+.menu .tier img{width:100%%;height:auto;aspect-ratio:3/2;object-fit:cover;border:1px solid var(--s-line);margin-top:12px;display:block}
+.dishes img{width:100%%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block}
 .menu .ala{background:#FFFDF8;margin-top:0;padding:0 20px 22px;box-shadow:0 0 0 1px var(--s-ink)}
 .menu .ala li{color:var(--s-ink)}
 .menu .cap{color:var(--s-sub)}

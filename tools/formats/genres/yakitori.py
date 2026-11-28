@@ -90,9 +90,14 @@ sig = sec("buimap", "parts", h2("どこの串か、<br>知っていますか。"
 
 C = dict(main="#2A1D17", main2="#B8301E", paper="#F3EDE2", wood="#D9B98A", acc="#B8301E", ink="#1E1A17", gold="#E8B04A", line="#cbb796", on="#F3EDE2", sub="#6a5a4a")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
+def U(i, w=900, h=600):
+    return f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&h={h}&q=70"
+_L = "Unsplash License（商用利用可・クレジット不要）"
+
 IMAGES = [{'use': 'トップ', 'url': 'img/hero-wide.webp, img/hero-tall.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-plate-of-food-on-a-wooden-table-wklODYfFvmg', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': 'こだわり（焼き台）', 'url': 'img/work.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/grilled-meat-skewers-on-a-serving-platter-z4MYbjYb5p0', 'license': 'Unsplash License（商用利用可・クレジット不要）'},
           {'use': 'お持ち帰り', 'url': 'img/takeout.webp', 'source': 'Unsplash', 'page': 'https://unsplash.com/photos/a-close-up-of-food-on-a-plate-on-a-table-t8GpZPPJkLk', 'license': 'Unsplash License（商用利用可・クレジット不要）'}]
+IMAGES += [{"use": "品書き（五本盛り）", "url": "https://images.unsplash.com/photo-1775379995350-43098b52d8ed", "source": "Unsplash", "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）", "license": _L}, {"use": "品書き（七本盛り）", "url": "https://images.unsplash.com/photo-1766762462673-85a4dbfff363", "source": "Unsplash", "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）", "license": _L}, {"use": "品書き（十本盛り）", "url": "https://images.unsplash.com/photo-1783788357923-649e29b7b006", "source": "Unsplash", "page": "https://unsplash.com/s/photos/yakitori（検索結果から選定）", "license": _L}]
 work_ph = photo("img/work.webp", "小さな焼き台の網の上で焼かれる串のイメージ写真")
 takeout_ph = photo("img/takeout.webp", "ねぎをのせた焼き鳥の串のアップのイメージ写真")
 
@@ -109,9 +114,9 @@ G = dict(
  sections=[
   scene("今日は、<br>どんな一杯に。", "一人の晩酌から、仲間うちの飲み会まで。", [("カウンターで", "焼き台の<br>目の前で", "#seats"), ("仲間と", "小上がり<br>最大12名", "#seats"), ("おまかせで", "迷ったら<br>串盛りを", "#menu"), ("持ち帰りで", "ご家庭の<br>夕飯に", "#takeout")]),
   menu_tiers("串の<br>品書き", "迷ったら、その日のおすすめを盛り合わせる串盛りを。", [
-    ("五", "五本盛り", "1,000", "円", None, "もも・ねぎま・つくね・かわ・レバー", mori("五本盛り", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba"]), False),
-    ("七", "七本盛り", "1,400", "円", "人気", "五本に、その日のおすすめ二本", mori("七本盛り", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba","sk-negima","sk-momo"]), False),
-    ("十", "十本盛り", "2,000", "円", "看板", "二人で分けるのにちょうどいい量", mori("十本盛り", ["sk-momo","sk-negima","sk-tsukune","sk-kawa","sk-reba","sk-negima","sk-momo","sk-kawa","sk-tsukune","sk-reba"]), True)],
+    ("五", "五本盛り", "1,000", "円", None, "もも・ねぎま・つくね・かわ・レバー", photo(U("photo-1775379995350-43098b52d8ed"), "レモンを添えた焼き鳥の串のイメージ写真", 900, 600), False),
+    ("七", "七本盛り", "1,400", "円", "人気", "五本に、その日のおすすめ二本", photo(U("photo-1766762462673-85a4dbfff363"), "木のテーブルに置かれた串焼きのイメージ写真", 900, 600), False),
+    ("十", "十本盛り", "2,000", "円", "看板", "二人で分けるのにちょうどいい量", photo(U("photo-1783788357923-649e29b7b006"), "串焼きと卵黄のたれのイメージ写真", 900, 600), True)],
     [("もも・ねぎま（1本）", "200円"), ("つくね（1本）", "220円"), ("かわ・レバー（1本）", "180円"), ("生ビール（中）", "550円")]),
   sig,
   work("炭と、串と、<br>継ぎ足しのタレ。", work_ph, [("打つ", "朝のうちに一本ずつ串を打ちます。大きさをそろえると焼きむらが出ません。"), ("焼く", "備長炭の遠火で、返しながらじっくり焼きます。"), ("継ぐ", "タレは創業から継ぎ足し。塩とタレ、お好みで。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
