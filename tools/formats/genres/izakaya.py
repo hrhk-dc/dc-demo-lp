@@ -141,3 +141,5 @@ document.getElementById("room").textContent=k<=8?"1階テーブル、または�
 document.getElementById("det").textContent=`${c.dataset.k}コース ${c.dataset.n}品・飲み放題${+c.dataset.h+(ext.checked?30:0)}分 × ${k}名`;}
 document.querySelector(".plf").addEventListener("input",upd);upd();})();""",
 )
+
+SORA = dict(eyebrow="MARUYOSHI — TAISHU SAKABA", tate="赤提灯の、その先へ。", wm={"scene": "Sakaba", "menu": "Menu", "enkai": "Enkai", "kanji": "Kanji", "access": "Welcome"}, dark="#2A1B16")

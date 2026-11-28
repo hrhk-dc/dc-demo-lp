@@ -141,3 +141,5 @@ G = dict(
 """,
  js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",
 )
+
+SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、江戸前。", wm={"scene": "Edomae", "menu": "Nigiri", "demae": "Delivery", "access": "Welcome"}, dark="#1B1714")

@@ -152,3 +152,5 @@ h2{font-weight:400;letter-spacing:.06em}
 """,
  js="""(function(){const m=document.querySelector(".bmap"),o=document.getElementById("bout");m.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;m.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");o.innerHTML=`<b>${b.dataset.n}</b><small>${b.dataset.p}</small><br>${b.dataset.d}`})})();""",
 )
+
+SORA = dict(eyebrow="TORIKYU — CHARCOAL YAKITORI", tate="備長炭で、一本ずつ。", marquee=["備長炭で一本ずつ", "お持ち帰りもできます（表示例）", "仕事帰りの一杯に", "平成元年創業"], wm={"scene": "Sumibi", "menu": "Yakitori", "takeout": "Takeout", "access": "Welcome"}, dark="#2A1D17")

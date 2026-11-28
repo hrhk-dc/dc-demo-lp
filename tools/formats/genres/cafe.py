@@ -130,3 +130,5 @@ h2{font-weight:600;letter-spacing:.06em}
 document.getElementById(b.getAttribute("aria-controls")).style.background=b.dataset.c+"55"}
 tabs.forEach(t=>t.onclick=()=>sel(t));const {m}=nowJST();sel(m<11*60?tabs[0]:m<14*60?tabs[1]:tabs[2]);})();""",
 )
+
+SORA = dict(eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#2A1D12")

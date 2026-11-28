@@ -20,6 +20,9 @@ def build(name):
                            "tall": "img/hero-tall.webp" if (out / "img" / "hero-tall.webp").exists() else None,
                            "alt": m.G.get("hero_alt") or f'{m.G["place"]["name"]}のイメージ写真'}
     html = engine.page(m.G)
+    if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
+        import sora
+        html = sora.apply(html, m.G, m.SORA)
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html, encoding="utf-8")
     meta = dict(m.G["place"])

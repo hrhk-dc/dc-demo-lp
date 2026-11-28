@@ -153,3 +153,5 @@ function upd(){const v=n=>f.querySelector(`input[name=${n}]:checked`).value;
  out.textContent=`麺${v("katasa")}・味${v("koisa")}・油${v("abura")}`+(extra.length?`／${extra.join("・")}`:"")+"　で注文するイメージです";}
 f.addEventListener("change",upd);upd();})();""",
 )
+
+SORA = dict(eyebrow="ITTO — CHUKA SOBA", tate="鶏と煮干し、炊き上げ。", wm={"scene": "Ramen", "menu": "Soba", "first": "First", "access": "Welcome"}, dark="#161413")
