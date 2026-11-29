@@ -132,3 +132,6 @@ h2{font-weight:900;letter-spacing:.04em}
 """,
  js="""(function(){const bs=[...document.querySelectorAll(".ftabs button")],cs=[...document.querySelectorAll(".case")];bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f))})})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "koumuten")

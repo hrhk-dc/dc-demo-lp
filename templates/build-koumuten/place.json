@@ -53,6 +53,43 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空の会社。社名・住所・電話・事例・金額はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8830259/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/8829896/pexels-photo-8829896.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8829896/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/17410734/pexels-photo-17410734.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17410734/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8820187/pexels-photo-8820187.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8820187/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/8830259/pexels-photo-8830259.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8830259/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "工務店・注文住宅・リフォーム",
   "group": "建築・土木",

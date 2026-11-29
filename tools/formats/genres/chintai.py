@@ -97,3 +97,6 @@ const rows=[["敷金",r*s],["礼金",r*k],["仲介手数料",Math.round(r*.55)],
 $("cll").innerHTML=rows.map(x=>`<li><span>${x[0]}</span><span>${x[1].toLocaleString()}円</span></li>`).join("");$("clt").textContent=rows.reduce((a,x)=>a+x[1],0).toLocaleString()+"円"}
 ["clr","cls","clk"].forEach(i=>$(i).oninput=u);u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "chintai")

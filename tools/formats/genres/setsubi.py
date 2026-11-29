@@ -94,3 +94,6 @@ G = dict(
 document.getElementById("trs").textContent=t[0];document.getElementById("trm").textContent=t[1];document.getElementById("trl").innerHTML=t[2].map(r=>`<li><span>${r[0]}</span><b>${r[1]}</b></li>`).join("")}
 bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % str([[s, m, [list(r) for r in rows]] for _, _, s, m, rows in TR]).replace("'", '"'),
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "setsubi")

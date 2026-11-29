@@ -95,3 +95,6 @@ document.getElementById("hyp").textContent=s.toLocaleString()+"円";if(!m){docum
 const d=new Date(Date.now()+9*36e5);let k=0;while(k<m){d.setUTCDate(d.getUTCDate()+1);if(!closed(d))k++}document.getElementById("hyd").textContent=`${d.getUTCMonth()+1}/${d.getUTCDate()}（${W[d.getUTCDay()]}）から`}
 L.forEach((li,i)=>{const o=li.querySelector("output");o.value=i===0?3:0;const[b1,b2]=li.querySelectorAll("button");b1.onclick=()=>{o.value=Math.max(0,+o.value-1);u()};b2.onclick=()=>{o.value=+o.value+1;u()}});u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "hanyou")

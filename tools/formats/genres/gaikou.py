@@ -91,3 +91,6 @@ G = dict(
  js="""(function(){const is=[...document.querySelectorAll(".pll input")];function u(){const s=is.filter(i=>i.checked).reduce((a,i)=>a+ +i.value,0);
 document.getElementById("plt").textContent=s?Math.round(s/10000)+"万円〜":"選んでください"}is.forEach(i=>i.onchange=u);u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "gaikou")

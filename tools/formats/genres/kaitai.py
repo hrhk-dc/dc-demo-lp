@@ -97,3 +97,6 @@ G = dict(
 lo=Math.round(t*p*1.1/10000),hi=Math.round(t*p*1.1*1.3/10000);document.getElementById("ksn").textContent=t;document.getElementById("ksp").textContent=`${lo}〜${hi}万円`}
 r.oninput=u;document.querySelectorAll(".kst input").forEach(i=>i.onchange=u);u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "kaitai")

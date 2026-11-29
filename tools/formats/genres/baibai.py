@@ -89,3 +89,6 @@ if(p<=2e6)f=p*.05;else if(p<=4e6)f=p*.04+2e4;else f=p*.03+6e4;f=Math.floor(f*1.1
 document.getElementById("tsr").textContent=f.toLocaleString()+"円";document.getElementById("tsf").textContent=`${(p/10000).toLocaleString()}万円で売れた場合の上限です。`}
 i.oninput=u;u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "baibai")

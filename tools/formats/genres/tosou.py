@@ -100,3 +100,6 @@ base=m*(+c.value)+m*3000+250000,lo=Math.round(base*1.1/10000),hi=Math.round(base
 document.getElementById("gsn").textContent=t;document.getElementById("gsp").textContent=`${lo}〜${hi}万円`;document.getElementById("gsf").textContent=`壁の面積の目安 約${Math.round(m)}㎡　もちの目安 ${c.dataset.y}`}
 r.oninput=u;document.querySelectorAll(".gst input").forEach(i=>i.onchange=u);u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "tosou")

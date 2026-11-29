@@ -117,3 +117,6 @@ function u(){let m=T[S[0]][S[1]];if(S[2]===1)m=Math.round(m*1.6/100)*100;const n
 document.getElementById("gp-m").textContent=m.toLocaleString()+"円";document.getElementById("gp-h").innerHTML=`${n}回<small>約${Math.round(n*80/60)}時間</small>`}
 gs.forEach((k,i)=>k.onclick=e=>{const b=e.target.closest("button");if(!b)return;k.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");S[i]=+b.dataset.v;u()});u();})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "juku")
