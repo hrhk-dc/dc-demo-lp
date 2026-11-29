@@ -182,12 +182,12 @@ add("juku", hero=5905443, photos=[7054755, 5905452, 5905439, 6958531, 5905435],
     str=[("学習", "一人ひとりの、<br>ペースで学ぶ。", "つまずいたところから丁寧にさかのぼります。<br>学習計画はご相談のうえ決めます。", 2, "ノートと文具のイメージ写真"),
          ("相談", "体験と相談から、<br>気軽に。", "お子さまの状況をうかがい、進め方をご提案します。<br>入塾を急ぐことはありません。", 3, "開いたノートのイメージ写真"),
          ("環境", "集中できる、<br>静かな教室。", "落ち着いて学べる机と環境を整えています。<br>自習のご相談も承ります。", 4, "教室の机のイメージ写真")])
-add("hanyou", hero=14953886, photos=[5583116, 5534767, 7054755, 12955837, 14953886],
-    alt="設計図と工具のイメージ写真", eyebrow="SERVICE — YOUR LOCAL SHOP", tate="まず、気軽にご相談を。",
+add("hanyou", hero=3735185, light_name=True, photos=[34153867, 19418844, 38519174, 28726701, 34153867],
+    alt="明るく落ち着いたお店の店内のイメージ写真", eyebrow="SERVICE — YOUR LOCAL SHOP", tate="まず、気軽にご相談を。",
     wm={'scene': 'Welcome', 'hayami': 'Guide', 'menu': 'Menu', 'access': 'Welcome'},
-    str=[("相談", "困りごとから、<br>お聞かせください。", "ご用件をうかがい、できることをご案内します。<br>お電話・LINEでもどうぞ。", 2, "図面と道具のイメージ写真"),
-         ("料金", "料金の目安を、<br>分かりやすく。", "メニューごとの目安を事前にお伝えします。<br>実際の金額はお店が決めます（サンプル）。", 3, "作業道具のイメージ写真"),
-         ("対応", "誠実に、<br>丁寧に。", "分からない点はその都度ご説明します。<br>安心してご利用ください。", 4, "ノートと文具のイメージ写真")])
+    str=[("相談", "困りごとから、<br>お聞かせください。", "ご用件をうかがい、できることをご案内します。<br>お電話・LINEでもどうぞ。", 2, "落ち着いたお店の店内のイメージ写真"),
+         ("料金", "料金の目安を、<br>分かりやすく。", "メニューごとの目安を事前にお伝えします。<br>実際の金額はお店が決めます（サンプル）。", 3, "木のカウンターがあるお店のイメージ写真"),
+         ("対応", "誠実に、<br>丁寧に。", "分からない点はその都度ご説明します。<br>安心してご利用ください。", 4, "丸い木の「open」看板のイメージ写真")])
 
 
 def _swap(sec, imgs, alts):
@@ -218,6 +218,6 @@ def apply_sora(g, name):
     secs.append(strengths("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", items))
     G["sections"] = restructure_any(secs)
     wm = {**c["wm"], "strengths": "Strengths", "seats": "Seats"}
-    g["SORA"] = dict(eyebrow=c["eyebrow"], tate=c["tate"], wm=wm, dark=C["main"], card=C.get("paper", "#FFFDF8"), css=sora_css(C), dark_sections=[])
+    g["SORA"] = dict(eyebrow=c["eyebrow"], tate=c["tate"], wm=wm, dark=C["main"], card=C.get("paper", "#FFFDF8"), css=sora_css(C) + (".fv-photo h1 .nm,.fv-photo h1 .nm2{color:#F6EAD0!important}" if c.get("light_name") else ""), dark_sections=[])
     g["IMAGES"] = [{"use": "トップ", "url": "img/hero-wide.webp, img/hero-tall.webp", "source": "Pexels", "page": f"https://www.pexels.com/photo/{c['hero']}/", "license": "Pexels License（商用利用可・クレジット不要）"}] + [
         {"use": f"写真{i+1}", "url": PX(p), "source": "Pexels", "page": f"https://www.pexels.com/photo/{p}/", "license": "Pexels License（商用利用可・クレジット不要）"} for i, p in enumerate(dict.fromkeys(ph))]
