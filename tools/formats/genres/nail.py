@@ -111,3 +111,7 @@ document.getElementById("smr").textContent=`${cn}の${dn}　${dp}（税込）`}
 document.querySelector(".sw").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll(".sw button").forEach(x=>x.setAttribute("aria-pressed",x===b));col=b.dataset.c;cn=b.dataset.n;upd()};
 document.querySelector(".dz").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll(".dz button").forEach(x=>x.setAttribute("aria-pressed",x===b));des=b.dataset.d;dp=b.dataset.p;dn=b.firstChild.textContent;upd()};upd();})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "nail")

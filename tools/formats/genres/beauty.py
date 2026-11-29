@@ -140,3 +140,7 @@ function sel(b){tabs.forEach(t=>t.setAttribute("aria-selected",t===b));u.setAttr
 document.getElementById("mh-n").textContent=b.textContent;document.getElementById("mh-d").textContent=b.dataset.d;document.getElementById("mh-m").textContent="おすすめ："+b.dataset.m;document.getElementById("mh-t").textContent="目安 "+b.dataset.t;}
 tabs.forEach(t=>t.onclick=()=>sel(t));sel(tabs[1]);})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "beauty")

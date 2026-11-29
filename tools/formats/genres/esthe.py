@@ -97,3 +97,7 @@ G = dict(
  js="""(function(){const bs=[...document.querySelectorAll(".ndb button")];function sel(b){bs.forEach(x=>x.setAttribute("aria-pressed",x===b));document.getElementById("ndc").textContent=b.dataset.c;document.getElementById("ndt").textContent=b.dataset.t;document.getElementById("ndp").textContent=b.dataset.p;document.getElementById("ndd").textContent=b.dataset.d}
 bs.forEach(b=>b.onclick=()=>sel(b));sel(bs[0]);})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "esthe")

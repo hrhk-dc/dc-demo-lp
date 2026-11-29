@@ -94,3 +94,7 @@ h2{font-weight:900}
 document.getElementById("cbt").textContent=p.toLocaleString();document.getElementById("cbm").textContent=c.length?`${c.map(x=>x.dataset.n.replace(/（.*）/,"")).join("・")}　だいたい${t}分`:"メニューを選んでください"}
 o.addEventListener("change",upd);upd();})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "barber")
