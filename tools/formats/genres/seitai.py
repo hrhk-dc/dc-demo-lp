@@ -95,3 +95,7 @@ document.querySelectorAll(".ckl input").forEach(i=>i.onchange=()=>{const on=[...
 document.querySelectorAll(".ck .pt circle").forEach(c=>c.classList.toggle("on",on.includes(c.id.slice(2))));
 r.textContent=on.length?`${on.length}つ当てはまりました。来院の時に「${on.map(k=>L[k]).join("・")}」を一緒に見ていきましょう。`:"当てはまるものを選んでください。"});})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "seitai")

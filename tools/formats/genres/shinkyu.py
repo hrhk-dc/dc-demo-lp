@@ -91,3 +91,7 @@ G = dict(
 const bs=[...document.querySelectorAll(".hqb button")];function s(b){const i=+b.dataset.i;bs.forEach(x=>x.setAttribute("aria-selected",x===b));document.getElementById("hqt").textContent=A[i];document.getElementById("hqi").innerHTML=I[i]}
 bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % (str([a for _, _, a, _ in QA]).replace("'", '"')),
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "shinkyu")

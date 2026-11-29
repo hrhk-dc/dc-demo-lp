@@ -92,3 +92,7 @@ document.getElementById("tmm").textContent=m;document.getElementById("tmp").text
 const e=new Date(Date.now()+9*36e5+t*6e4);document.getElementById("tmn").textContent=`合計${t}分。いま始めると ${e.getUTCHours()}:${String(e.getUTCMinutes()).padStart(2,"0")} ごろ終わります。`}
 r.oninput=u;f.onchange=u;u();})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "relax")

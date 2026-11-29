@@ -113,3 +113,7 @@ h2{letter-spacing:.04em}
  js="""(function(){const f=document.querySelector(".bmfig"),o=document.getElementById("bout");f.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;f.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");
 o.innerHTML=`<b>${b.dataset.n}</b>　${b.dataset.s}<p>${b.dataset.d}</p><span class="m">合うメニュー：${b.dataset.m}</span>`})})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "seikotsu")
