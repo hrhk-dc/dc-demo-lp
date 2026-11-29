@@ -53,6 +53,43 @@
   "test_fixture"
  ],
  "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/25068164/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/30667030/pexels-photo-30667030.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/30667030/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/18946615/pexels-photo-18946615.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/18946615/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/20140442/pexels-photo-20140442.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/20140442/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/25068164/pexels-photo-25068164.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/25068164/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
  "template": {
   "genre": "パン・洋菓子・和菓子",
   "group": "飲食店",

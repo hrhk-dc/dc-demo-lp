@@ -115,3 +115,7 @@ document.getElementById("gh").innerHTML=HOW[c.value].map(s=>`<li>${s}</li>`).joi
 const k=Math.min(c.value==="reito"?12:n*6,12);pl.innerHTML=Array.from({length:k},(_,i)=>`<use href="#gyoza" x="${20+(i%6)*26}" y="${30+Math.floor(i/6)*20}" width="56" height="28"/>`).join("")}
 document.querySelector(".gcf").addEventListener("change",upd);document.getElementById("gm").onclick=()=>{n=Math.max(1,n-1);upd()};document.getElementById("gp").onclick=()=>{n=Math.min(20,n+1);upd()};upd();})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "chuka")

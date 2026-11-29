@@ -107,3 +107,7 @@ h2{font-weight:400}
 """,
  js="""(function(){const m=document.querySelector(".bmap"),o=document.getElementById("bout");m.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;m.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");o.innerHTML=`<b>${b.dataset.n}</b><small>${b.dataset.p}</small><br>${b.dataset.d}`})})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "yakiniku")

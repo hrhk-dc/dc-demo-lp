@@ -96,3 +96,7 @@ h2{font-weight:900}
  js="""(function(){const {m}=nowJST();const lis=[...document.querySelectorAll("#ytl li")];let nextSet=false;
 lis.forEach(li=>{const t=toMin(li.dataset.t),e=li.querySelector("em");if(m>=t&&m<t+60){li.classList.add("hot");e.textContent="焼きたて"}else if(m>=t+60){li.classList.add("done");e.textContent="並んでいます"}else if(!nextSet){li.classList.add("next");e.textContent="次の焼き上がり";nextSet=true}});})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "bakery")

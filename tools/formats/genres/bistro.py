@@ -104,3 +104,7 @@ h2{letter-spacing:.08em}
 """,
  js="""(function(){const bs=[...document.querySelectorAll(".pbtn button")],w=document.getElementById("wine");bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));w.setAttribute("fill",b.dataset.c);document.getElementById("pw").textContent=b.dataset.w;document.getElementById("pd").textContent=b.dataset.d})})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "bistro")

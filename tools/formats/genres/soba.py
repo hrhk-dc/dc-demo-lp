@@ -103,3 +103,7 @@ h2{letter-spacing:.1em}
  js="""(function(){const bs=[...document.querySelectorAll(".wtabs button")];function sel(b){bs.forEach(x=>x.setAttribute("aria-selected",x===b));const p=+b.dataset.p;document.getElementById("wb").style.width=p+"%";document.getElementById("wp").textContent=p;document.getElementById("wq").textContent=100-p;document.getElementById("wd").textContent=b.dataset.d;document.getElementById("we").textContent="おすすめ："+b.dataset.e}
 bs.forEach(b=>b.onclick=()=>sel(b));sel(bs[1]);})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "soba")

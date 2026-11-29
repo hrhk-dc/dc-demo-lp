@@ -26,3 +26,30 @@ def restructure(sections):
         for k in grp:
             if k in by: out.append(by[k]); break
     return out
+
+
+# ---- 残り27ジャンル用（上5つと同じ並びに揃える）----
+_DROP = {"aisatsu", "review", "news"}
+_KNOWN = {"scene": 0, "menu": 2, "work": 3, "strengths": 4, "seats": 5,
+          "takeout": 6, "demae": 6, "first": 6, "kanji": 6, "reserve": 7, "faq": 8, "access": 9}
+
+def restructure_any(sections):
+    """上5つと同じ並び。ジャンル独自の仕掛け（id が既知でないもの）は「02 いま」の位置にそのまま置く。
+    あいさつ・評判・お知らせは載せない。"""
+    slots = {i: [] for i in range(10)}
+    for s in sections:
+        if not s: continue
+        i = _id(s)
+        if i in _DROP: continue
+        slots[_KNOWN.get(i, 1)].append(s)
+    return [s for i in range(10) for s in slots[i]]
+
+def sora_css(C):
+    """ジャンルの配色 C から、上5つと同じ作りの背景・帯・見出し色の CSS を作る"""
+    p, w, a = C["paper"], C["wood"], C["acc"]
+    return (f"body{{background:{p}}}"
+            f".scene,.str{{background:color-mix(in srgb,{p} 55%,#fff)}}"
+            f".seats,.demae{{background:{w}}}"
+            f".work,.rv{{background:color-mix(in srgb,{w} 82%,{p})}}"
+            f".s-band{{background-image:repeating-linear-gradient(90deg,color-mix(in srgb,{a} 18%,transparent) 0 14px,transparent 14px 28px),"
+            f"repeating-linear-gradient(0deg,color-mix(in srgb,{a} 18%,transparent) 0 14px,transparent 14px 28px)}}")

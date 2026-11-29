@@ -99,3 +99,7 @@ h2{font-weight:400}
 """,
  js="""(function(){const {d}=nowJST();document.querySelectorAll("#week li").forEach(li=>{if(+li.dataset.w===d){li.classList.add("today");li.querySelector("em").textContent="今日"}});})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "teishoku")

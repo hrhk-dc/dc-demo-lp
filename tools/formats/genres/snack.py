@@ -99,3 +99,7 @@ const t=n*+s.value+n*e*1000+k*100;document.getElementById("kt").textContent=t.to
 document.getElementById("kd").textContent=`${s.dataset.m}分セット ${(+s.value).toLocaleString()}円×${n}人`+(e?`＋延長${e*30}分`:"")+(k?`＋カラオケ${k}曲`:"");}
 f.addEventListener("input",upd);upd();})();""",
 )
+
+
+from sora_conf import apply_sora
+apply_sora(globals(), "snack")
