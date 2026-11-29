@@ -92,3 +92,6 @@ G = dict(
  js="""(function(){const bs=[...document.querySelectorAll(".snb button")];function s(b){bs.forEach(x=>x.setAttribute("aria-pressed",x===b));for(const k of["k","d","p"])document.getElementById("sn"+k).textContent=b.dataset[k]}
 bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "gofuku")

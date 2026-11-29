@@ -95,3 +95,6 @@ G = dict(
  js="""(function(){const bs=[...document.querySelectorAll(".cdb button")];function s(b){bs.forEach(x=>x.setAttribute("aria-pressed",x===b));document.getElementById("cdt").setAttribute("fill",b.dataset.t);document.getElementById("cdb").setAttribute("fill",b.dataset.b);
 document.getElementById("cdn").textContent=b.dataset.n;document.getElementById("cdd").textContent=b.dataset.d}bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "select")

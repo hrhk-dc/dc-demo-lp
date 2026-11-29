@@ -91,3 +91,6 @@ G = dict(
  js="""(function(){const bs=[...document.querySelectorAll(".erb button")];function s(b){bs.forEach(x=>x.setAttribute("aria-selected",x===b));document.getElementById("erf").setAttribute("fill",b.dataset.c);
 document.getElementById("ern").textContent=b.dataset.n;document.getElementById("erd").textContent=b.dataset.d}bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""",
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "furugi")

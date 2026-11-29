@@ -91,3 +91,6 @@ G = dict(
 function s(b){bs.forEach(x=>x.setAttribute("aria-pressed",x===b));ul.innerHTML=R[+b.dataset.i].map(r=>`<li><span>${r[0]}</span><b>${r[1]}</b><small>目安 ${r[2]}</small></li>`).join("")}
 bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % str([[list(x) for x in rows] for _, _, rows in RP]).replace("'", '"'),
 )
+
+from sora_conf import apply_sora
+apply_sora(globals(), "kutsu")
