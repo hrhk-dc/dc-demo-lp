@@ -47,7 +47,8 @@ def restructure_any(sections):
 def sora_css(C):
     """ジャンルの配色 C から、上5つと同じ作りの背景・帯・見出し色の CSS を作る"""
     p, w, a = C["paper"], C["wood"], C["acc"]
-    return (f"body{{background:{p}}}"
+    return (".fv-photo .area,.fv-photo .catch,.fv-photo .kana,.fv-photo .est,.fv-photo h1 small,.fv-photo .status,.fv-photo .btn.line{color:#F6EAD0!important}"
+            f"body{{background:{p}}}"
             f".scene,.str{{background:color-mix(in srgb,{p} 55%,#fff)}}"
             f".seats,.demae{{background:{w}}}"
             f".work,.rv{{background:color-mix(in srgb,{w} 82%,{p})}}"
