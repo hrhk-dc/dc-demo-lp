@@ -217,6 +217,39 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 @media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.fuda b{min-height:6.4em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+/* 品書き・ひと手間：縦書き（見出しは右、中身は左） */
+section.menu .wrap,section.work .wrap{display:grid;direction:rtl;grid-template-columns:auto auto minmax(0,1fr);column-gap:18px;align-items:start}
+section.menu .wrap>*,section.work .wrap>*{direction:ltr}
+section.menu .s-sc,section.work .s-sc{grid-column:1/-1;grid-row:1;direction:ltr}
+section.menu .wrap>h2,section.work .wrap>h2{grid-column:1;grid-row:2/span 4;writing-mode:vertical-rl;margin:0;line-height:1.5;letter-spacing:.14em;direction:ltr}
+section.menu .wrap>.lead{grid-column:2;grid-row:2/span 4;writing-mode:vertical-rl;margin:0;max-height:19em;line-height:2;letter-spacing:.08em;font-size:14px}
+section.menu .tiers{grid-column:3;grid-row:2;margin-top:0!important;direction:rtl}
+section.menu .wrap>.cap{grid-column:3;grid-row:auto}
+section.menu .wrap>.ala{grid-column:3;grid-row:auto}
+section.work .wrap>.grid{grid-column:2/-1;grid-row:2}
+section.work .wrap>.cap{grid-column:2/-1;grid-row:auto}
+.tier{display:grid!important;direction:rtl;grid-template-columns:auto 1fr;column-gap:14px;align-items:start}
+.tier>div:not(.head){display:contents}
+.tier .ph{grid-column:1/-1;grid-row:1;direction:ltr}
+.tier .head{grid-column:1;grid-row:2;display:flex;flex-direction:column;align-items:center;gap:10px;direction:ltr}
+.tier .head .row{display:flex!important;flex-direction:row-reverse;gap:6px;align-items:flex-start}
+.tier .head .nm,.tier .head .pr{writing-mode:vertical-rl;display:block!important;flex:none!important}
+.tier .head .nm::before,.tier .head .nm::after{display:none!important}
+.tier .head .badge{display:inline-block;margin:6px 0 0;writing-mode:horizontal-tb}
+.tier .head .pr small{display:block;font-size:11px}
+.tier>div>p{grid-column:2;grid-row:2;writing-mode:vertical-rl;line-height:1.9;font-size:13px;margin:0;max-height:11em}
+.jobs{grid-template-columns:repeat(3,1fr)!important;direction:rtl}
+.job{direction:rtl;align-items:start;grid-template-columns:auto 1fr;min-height:15em}
+section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
+.job p{writing-mode:vertical-rl;max-height:11em;line-height:1.8;font-size:13px;direction:ltr}
+@media(max-width:600px){
+section.menu .wrap>h2,section.work .wrap>h2,section.menu .wrap>.lead{grid-row:2}
+section.menu .tiers{grid-column:1/-1;grid-row:3;margin-top:22px!important}
+section.menu .wrap>.cap{grid-column:1/-1;grid-row:auto}
+section.menu .wrap>.ala{grid-column:1/-1;grid-row:auto}
+section.work .wrap>.grid{grid-column:1/-1;grid-row:3;margin-top:22px}
+section.work .wrap>.cap{grid-column:1/-1;grid-row:auto}
+.jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:9em}}
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 @media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}
 .noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
