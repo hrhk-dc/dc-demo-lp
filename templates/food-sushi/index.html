@@ -218,12 +218,13 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* トップ：営業中の時間・電話・席の予約ボタン以外は縦書き */
-.fv-photo .wrap{min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:26px;row-gap:22px;align-items:start;justify-content:center}
+.fv-photo{min-height:min(96vh,900px)!important}
+.fv-photo .wrap{padding-bottom:34px!important;min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:26px;row-gap:14px;align-items:start;justify-content:center}
 .fv-photo .wrap>*{direction:ltr}
 .fv-photo .area{grid-column:1;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
 .fv-photo h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
 .fv-photo h1 small{margin:0!important;writing-mode:vertical-rl;letter-spacing:.3em}
-.fv-photo h1 .nm{font-size:clamp(80px,min(15vw,calc((min(96vh,820px) - 260px) / 2.71)),230px)!important;white-space:normal!important;writing-mode:vertical-rl;letter-spacing:.08em;line-height:1.05}
+.fv-photo h1 .nm{font-size:clamp(80px,min(22vw,calc((min(96vh,900px) - 285px) / 2.16)),300px)!important;white-space:normal!important;writing-mode:vertical-rl;letter-spacing:.08em;line-height:1.05}
 .fv-photo .kana{grid-column:3;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
 .fv-photo .catch{grid-column:4;grid-row:1;writing-mode:vertical-rl;line-height:1.8;margin:0}
 .fv-photo .hero-box{grid-column:5;grid-row:1;align-self:end;display:flex;flex-direction:row-reverse;gap:6px;margin:0;justify-content:flex-start;direction:ltr}
