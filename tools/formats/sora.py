@@ -36,6 +36,7 @@ body{letter-spacing:.04em}
 @keyframes s-dust{to{background-position:0 -310px,60px -150px,120px -390px}}
 .s-eyebrow{position:absolute;top:50px;left:34px;right:70px;z-index:4;display:flex;align-items:center;gap:14px;font-size:10px;letter-spacing:.22em;white-space:nowrap;overflow:hidden;color:#EBD7B0;text-shadow:none;font-family:"Playfair Display","Shippori Mincho",serif}
 @media(max-width:480px){.s-eyebrow{letter-spacing:.1em;right:48px}}
+@media(max-width:360px){.s-eyebrow{font-size:9px;letter-spacing:.05em}}
 .s-eyebrow i{flex:1;max-width:220px;height:1px;background:linear-gradient(90deg,rgba(235,215,176,.9),transparent)}
 .s-tate{position:absolute;right:36px;top:96px;z-index:4;writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-size:16px;letter-spacing:.42em;color:#F6EAD0;border-right:1px solid rgba(235,215,176,.55);padding-right:12px;line-height:1.2;max-height:52%%;text-shadow:0 2px 12px rgba(0,0,0,.5)}
 /* ---- 強み3つ（写真カード） ---- */

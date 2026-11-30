@@ -372,12 +372,16 @@ section{{padding:88px 0;position:relative}}
 .fv h1{{container-type:inline-size}}
 .fv h1 .nm{{font-size:min(clamp(64px,19vw,140px),calc(100cqw / (var(--n,6) * 1.1)));display:block;white-space:nowrap}}
 .fv h1 .nm2{{white-space:nowrap;max-width:100%}}
-h1,.catch,.area,.kana,.fv h1 small{{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere;line-break:strict}}
-h2,h3{{text-wrap:balance;word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
-p,li,td,th,summary,dd,.lead,.cap,.note,.tag,small,button,figcaption{{text-wrap:balance;word-break:auto-phrase;line-break:strict;overflow-wrap:anywhere}}
+h1,.fv h1 small{{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere;line-break:strict}}
+.catch,.area,.kana{{text-wrap-style:balance;word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}}
+footer,footer b,em,dd,dt,label,a,span{{text-wrap-style:balance;word-break:auto-phrase;line-break:strict}}
+th,td{{overflow-wrap:break-word}}
+h2,h3{{text-wrap-style:balance;word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
+p,li,td,th,summary,dd,.lead,.cap,.note,.tag,small,button,figcaption{{text-wrap-style:balance;word-break:auto-phrase;line-break:strict;overflow-wrap:anywhere}}
 b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .tag{{white-space:nowrap}}
 .fv .kana{{font-size:13px;letter-spacing:.5em;opacity:.75}}
+@media(max-width:380px){{.fv .kana{{letter-spacing:.25em}}}}
 .fv .catch{{font-family:{head};font-size:19px;margin-top:6px}}
 .status{{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid color-mix(in srgb,var(--on) 30%,transparent);padding:6px 14px;border-radius:999px;font-size:14px;width:fit-content;margin-top:8px}}
 .status .dot{{width:9px;height:9px;border-radius:50%;background:#999}}
@@ -488,6 +492,7 @@ b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .line-box p,.line-box .tag{{overflow-wrap:anywhere}}.line-box .tag{{white-space:normal!important}}
 .line-box{{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);padding:18px;margin-top:26px;max-width:560px;border-radius:var(--r);box-shadow:var(--sh)}}
 .qr{{width:110px;height:110px;background:repeating-conic-gradient(#1e1c1a 0 25%,#fff 0 50%) 0 0/14px 14px;border:6px solid #fff;outline:1px solid #ccc}}
+@media(max-width:380px){{.fv .kana{{letter-spacing:.25em}}.line-box{{grid-template-columns:84px 1fr;gap:12px;padding:14px}}.line-box .qr{{width:84px;height:84px}}.line-box .tag{{white-space:normal}}}}
 .lbtn{{display:inline-flex;min-height:48px;align-items:center;padding:0 20px;background:#06C755;color:#fff;border-radius:999px;font-weight:700;margin-top:8px;opacity:.9;cursor:not-allowed}}
 .news{{background:var(--paper)}}
 .news ul{{list-style:none}}
@@ -540,6 +545,8 @@ img.ph{{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;b
 .sns-n{{font-size:11px;opacity:.75}}
 footer{{background:var(--main);color:color-mix(in srgb,var(--on) 82%,transparent);text-align:center;padding:40px 20px calc(96px + env(safe-area-inset-bottom));font-size:13px}}
 footer b{{display:block;font-family:{head};font-size:22px;color:var(--on);margin-bottom:8px}}
+@media(max-width:380px){{h2{{font-size:6.8vw!important}}th{{font-size:13px;padding-left:6px;padding-right:6px}}}}
+@media(min-width:340px) and (max-width:380px){{button,th,.cap,b,em{{overflow-wrap:normal}}button{{padding-left:.7em;padding-right:.7em}}}}
 @media(min-width:760px){{
  h2{{font-size:36px}}
  .fv .wrap{{grid-template-columns:1fr 1.1fr;align-items:end}}

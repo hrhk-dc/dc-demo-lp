@@ -210,8 +210,8 @@ section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!impo
 .s-eyebrow{display:none!important}
 .sizes{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}.sizes>*,.grid{min-width:0}.sizes div{padding:12px 4px!important;font-size:13px!important}.sizes b{font-size:15px!important}.grid{grid-template-columns:minmax(0,1fr)!important}
 .fv-photo .wrap{column-gap:9px!important;padding-left:22px!important;padding-right:22px!important}
-.fv-photo h1 .nm{font-size:88px!important}
-.fv-photo .catch{font-size:17px!important}
+.fv-photo h1 .nm{font-size:clamp(62px,22.5vw,88px)!important}
+.fv-photo .catch{font-size:clamp(14px,4.4vw,17px)!important}
 section .wrap>h2,section .wrap>.lead{grid-row:2}
 @media(max-height:780px){.s-tate{display:none}}
 section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
@@ -238,6 +238,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-t
 .yomi{min-height:3.6em;margin-top:16px;text-align:center;background:#fff;border:1px solid var(--line);padding:10px;font-size:15px}
 .yomi b{font-family:"Shippori Mincho B1",serif;font-size:22px;margin-right:6px}
 .note{font-size:13px;color:var(--sub);margin-top:10px;text-align:center}
+@media(max-width:1000px){section .wrap>h2,section .wrap>.lead{grid-row:2!important}section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1!important;grid-row:auto!important;margin-top:22px}section .wrap{grid-template-columns:auto auto 1fr!important}}
 """,
  js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",
 )

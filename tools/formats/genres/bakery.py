@@ -81,9 +81,11 @@ h2{font-weight:900}
 .ytl::before{content:"";position:absolute;left:52px;top:10px;bottom:10px;width:3px;background:#4A2E1E;opacity:.25}
 .ytl li{display:grid;grid-template-columns:52px 60px 1fr auto;gap:10px;align-items:center;padding:8px 0}
 .ytl time{font-weight:900;font-size:16px}
+@media(max-width:380px){.ytl li{grid-template-columns:50px 46px 1fr auto;gap:6px}.ytl em{padding:2px 7px;font-size:11px}}
+@media(max-width:340px){.ytl li{grid-template-columns:46px 36px 1fr auto;gap:4px}.ytl em{padding:2px 5px;font-size:10px}.ytl time{font-size:14px}}
 .yi svg{width:60px;display:block}
 .ytl b{font-size:16px}
-.ytl em{font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}
+.ytl em{white-space:nowrap;font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}
 .ytl li.done em{background:#fff;color:#6e5b4a}
 .ytl li.hot em{background:#C2542D;color:#fff;animation:blink 1.6s infinite}
 .ytl li.next em{background:#F7D07A;color:#3A2418}
