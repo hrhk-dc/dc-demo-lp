@@ -1,0 +1,61 @@
+{
+ "name": "シガヤ洋品店",
+ "name_kana": null,
+ "category": "婦人服店",
+ "types": [
+  "clothing_store"
+ ],
+ "address": "埼玉県川口市芝4丁目8-8",
+ "postal_code": "333-0866",
+ "area": "川口市・芝",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": 5.0,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A057)"
+ ],
+ "notes": "案件番号 A057、訪問 2026-12-01。電話は未掲載。日曜定休。マップ上は18:00まで営業の表示（曜日未確認）。他曜日の営業時間・取扱・価格・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/pBkkVKb4aM9XfZ8Z7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": []
+}

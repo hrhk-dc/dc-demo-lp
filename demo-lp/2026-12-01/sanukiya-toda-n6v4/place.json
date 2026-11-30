@@ -1,0 +1,64 @@
+{
+ "name": "さぬきや",
+ "name_kana": null,
+ "category": "うどん店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市上戸田１丁目 上戸田１０１−３",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": "048-443-3783",
+ "phone_digits": "0484433783",
+ "hours": [
+  {
+   "day": "月",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜（終了時間はお店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "木",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "金",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "土",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": 4.4,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A050",
+  "Googleマップ（評価4.4、日曜定休、火曜11:00営業開始の表示）"
+ ],
+ "notes": "案件番号 A050、訪問 2026-12-01。確認できたのは店名・うどん屋・住所・電話・評価4.4・日曜定休・火曜11:00営業開始の表示のみ。メニュー・価格・席数・駅徒歩・他曜日の営業時間は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/hLwAkmpnJds1gJB18",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": []
+}

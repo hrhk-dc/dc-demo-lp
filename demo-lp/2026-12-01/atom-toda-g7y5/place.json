@@ -1,0 +1,71 @@
+{
+ "name": "株式会社 アトム",
+ "name_kana": "あとむ",
+ "category": "中古車販売",
+ "types": [
+  "store",
+  "car_dealer"
+ ],
+ "address": "埼玉県戸田市上戸田2丁目14-13",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": "048-242-3955",
+ "phone_digits": "0482423955",
+ "hours": [
+  {
+   "day": "月",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "火",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "水",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "木",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "金",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "土",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": 4.8,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-12-01)",
+  "完了報告アプリ demo-queue A056"
+ ],
+ "notes": "案件番号 A056、訪問 2026-12-01。確認できたのは店名・中古車販売業者・住所・電話・Googleマップ評価4.8・日曜定休・マップ上で17:00まで営業の表示のみ。",
+ "google_maps_url": "https://maps.app.goo.gl/zKiKZrRSrDcB9UK56",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "自作のSVGイラスト（DC制作・写真ではない）",
+   "page": "",
+   "license": "自作"
+  }
+ ]
+}

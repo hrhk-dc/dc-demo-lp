@@ -1,6 +1,51 @@
 {
- "count": 18,
+ "count": 25,
  "demos": [
+  {
+   "date": "2026-12-01",
+   "slug": "suzunari-warabi-t8f2",
+   "name": "鈴なり",
+   "category": "居酒屋",
+   "area": "蕨市・錦町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/suzunari-warabi-t8f2/",
+   "google_maps_url": "https://maps.app.goo.gl/nsfmAoECvY9VL5RG7"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "atom-toda-g7y5",
+   "name": "株式会社 アトム",
+   "category": "中古車販売",
+   "area": "戸田市・上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/atom-toda-g7y5/",
+   "google_maps_url": "https://maps.app.goo.gl/zKiKZrRSrDcB9UK56"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "minicar-century-warabi-d3k9",
+   "name": "ミニカーショップセンチュリー",
+   "category": "ホビーショップ",
+   "area": "蕨市・北町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/minicar-century-warabi-d3k9/",
+   "google_maps_url": "https://maps.app.goo.gl/dMsGFNBZ61vfQcWu8"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "shigaya-yohinten-kawaguchi-m4q8",
+   "name": "シガヤ洋品店",
+   "category": "婦人服店",
+   "area": "川口市・芝",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/shigaya-yohinten-kawaguchi-m4q8/",
+   "google_maps_url": "https://maps.app.goo.gl/pBkkVKb4aM9XfZ8Z7"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "sanukiya-toda-n6v4",
+   "name": "さぬきや",
+   "category": "うどん店",
+   "area": "戸田市・上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/sanukiya-toda-n6v4/",
+   "google_maps_url": "https://maps.app.goo.gl/hLwAkmpnJds1gJB18"
+  },
   {
    "date": "2026-11-30",
    "slug": "heibei-onigiri-toda-c2x7",
@@ -45,6 +90,24 @@
    "area": "戸田市・本町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-30/menya-ichiryu-toda-h9t5/",
    "google_maps_url": "https://maps.app.goo.gl/JGGbcKfk8NDdLxQT6"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "salt-moon-toda-r5j3",
+   "name": "salt moon",
+   "category": "ベーカリー",
+   "area": "戸田市・新曽",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-30/salt-moon-toda-r5j3/",
+   "google_maps_url": "https://maps.app.goo.gl/dPjSWKRnDTQBzBqk8"
+  },
+  {
+   "date": "2026-11-30",
+   "slug": "moana-toda-s2h6",
+   "name": "moana",
+   "category": "指圧・マッサージ",
+   "area": "戸田市・中町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-30/moana-toda-s2h6/",
+   "google_maps_url": "https://maps.app.goo.gl/F54cZ95pwkD7AVPU7"
   },
   {
    "date": "2026-11-20",

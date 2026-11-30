@@ -1,0 +1,64 @@
+{
+ "name": "salt moon",
+ "name_kana": null,
+ "category": "ベーカリー",
+ "types": [
+  "bakery",
+  "food"
+ ],
+ "address": "埼玉県戸田市新曽81-1",
+ "postal_code": "335-0021",
+ "area": "戸田市・新曽",
+ "phone": "048-229-2208",
+ "phone_digits": "0482292208",
+ "hours": [
+  {
+   "day": "月",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "火",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "水",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "木",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "金",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "土",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": 4.4,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A048 / A054（同一店・統合）",
+  "Googleマップ（評価4.4、日曜定休、17:00まで営業の表示、Instagramの案内あり）"
+ ],
+ "notes": "案件番号 A048（A054と同一店）、訪問 2026-11-30。確認できたのは店名・ベーカリー・住所・電話・評価4.4・日曜定休・Instagramあり（URL未確認のため載せない）のみ。他曜日の営業時間・メニュー・価格・席数・駅徒歩などは未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/dPjSWKRnDTQBzBqk8",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-30",
+ "images": []
+}

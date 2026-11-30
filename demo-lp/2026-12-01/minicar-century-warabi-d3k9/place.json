@@ -1,0 +1,70 @@
+{
+ "name": "ミニカーショップセンチュリー",
+ "name_kana": null,
+ "category": "ホビーショップ",
+ "types": [
+  "store"
+ ],
+ "address": "埼玉県蕨市北町1丁目22-13",
+ "postal_code": "335-0001",
+ "area": "蕨市・北町",
+ "phone": "090-4541-1265",
+ "phone_digits": "09045411265",
+ "hours": [
+  {
+   "day": "月",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "火",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "水",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "木",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "金",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "土",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": 4.6,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-12-01)",
+  "完了報告アプリ demo-queue A052"
+ ],
+ "notes": "案件 A052、訪問 2026-12-01。確認できたのは店名・ホビーショップ・住所・電話（携帯番号の可能性）・Google評価4.6・日曜定休・マップ上19:00まで営業の表示のみ。Xアカウントあり（URL未確認）。",
+ "google_maps_url": "https://maps.app.goo.gl/dMsGFNBZ61vfQcWu8",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "自作のSVGイラスト（DC制作・写真ではない）",
+   "page": "",
+   "license": "自作"
+  }
+ ]
+}

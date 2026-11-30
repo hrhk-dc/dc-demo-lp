@@ -1,0 +1,64 @@
+{
+ "name": "鈴なり",
+ "name_kana": null,
+ "category": "居酒屋",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県蕨市錦町1丁目15-24 錦町コーポ",
+ "postal_code": "335-0005",
+ "area": "蕨市・錦町",
+ "phone": "048-445-0300",
+ "phone_digits": "0484450300",
+ "hours": [
+  {
+   "day": "月",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "火",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "水",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "木",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "金",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "土",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜22:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.2,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A051",
+  "Googleマップ（評価4.2、日曜11:30〜22:00、火曜は11:30開店の表示）"
+ ],
+ "notes": "案件番号 A051、訪問 2026-12-01。確認できたのは店名・居酒屋・住所・電話・評価4.2・日曜11:30〜22:00・火曜11:30開店の表示のみ。メニュー・価格・席数・駅徒歩・定休日などは未確認。画像はSVGイラストのみ（写真なし）。",
+ "google_maps_url": "https://maps.app.goo.gl/nsfmAoECvY9VL5RG7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": []
+}
