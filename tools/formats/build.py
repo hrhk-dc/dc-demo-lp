@@ -23,6 +23,11 @@ def build(name):
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         import sora
         html = sora.apply(html, m.G, m.SORA)
+    if not m.G.get("mq"):  # マーキー（お店の特徴）：エリア・キャッチ・定休日から作る
+        import re as __re
+        P = m.G["place"]; cp = __re.sub(r"<[^>]+>", "", (m.G.get("catch") or "").replace("<br>", "")).strip()
+        m.G["mq"] = [x for x in (__re.sub(r"[　 ]+", "　", m.G.get("area_line", "")), cp, P.get("closed_days") and f'{P["closed_days"]}は定休日') if x]
+    html = engine.finalize(html, m.G)  # 共通UI：ハンバーガー・固定バーの出入り・スクロール連動・マーキー・横スワイプ
     if m.G.get("kanji_num"):  # 時間・電話番号以外の数字を漢数字にする
         import kanji_num
         html = kanji_num.convert(html)
