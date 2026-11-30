@@ -63,9 +63,9 @@
   {
    "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "自作のSVGイラスト（DC制作・写真ではない）",
+   "source": "AI生成画像",
    "page": "",
-   "license": "自作"
+   "license": "AI生成画像（DC秘書がGeminiで生成、営業用サンプル。お店の実写ではありません）"
   }
  ]
 }

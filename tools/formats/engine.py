@@ -283,7 +283,7 @@ def page(G):
     if hi:
         hero_html = (f'<picture class="fv-bg"><source media="(max-width:700px)" srcset="{hi.get("tall") or hi["wide"]}">'
                      f'<img src="{hi["wide"]}" alt="{E(hi["alt"])}" width="1600" height="900" fetchpriority="high" decoding="async"></picture>')
-        hero_box = f'<div class="hero-box">{est}{CAP if G.get("hero_illust") else PCAP}</div>'
+        hero_box = f'<div class="hero-box">{est}{('<p class="cap">'+G["hero_cap"]+"</p>") if G.get("hero_cap") else (CAP if G.get("hero_illust") else PCAP)}</div>'
     else:
         hero_html = ""
         hero_box = f'<div class="hero-box">{est}{G["hero"]}{capfor(G["hero"])}</div>'

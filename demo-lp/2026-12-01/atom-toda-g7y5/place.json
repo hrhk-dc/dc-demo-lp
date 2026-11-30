@@ -61,11 +61,11 @@
  "fetched_at": "2026-12-01",
  "images": [
   {
-   "use": "トップ（自作のイメージイラスト。お店の画像が取得できなかったため仮）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "自作SVGイラスト",
+   "source": "AI生成画像",
    "page": "",
-   "license": "自作"
+   "license": "AI生成画像（DC秘書がGeminiで生成、営業用サンプル。お店の実写ではありません）"
   }
  ]
 }

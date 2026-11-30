@@ -47,7 +47,7 @@ G = dict(
  fonts_href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=BIZ+UDPGothic:wght@400;700&display=swap",
  font_head='"M PLUS Rounded 1c",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=800, colors=C, radius="14px", rv_menu=False,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
- hero_img=dict(wide="img/hero-wide.webp", tall="img/hero-tall.webp", alt="中古車のイメージイラスト"),
+ hero_img=dict(wide="img/hero-wide.webp", tall="img/hero-tall.webp", alt="店先に中古車が並ぶ中古車販売店のイメージ画像"),
  defs=defs, ticker=["日曜日は定休日です", "営業時間は、お出かけ前にお店へご確認ください"],
  area_line="戸田市上戸田　中古車販売　日曜定休", name_small="中古車販売", name_big="アトム",
  catch="中古車のご相談は、<br>株式会社 アトムへ。<br>まずはお電話でも。", hero=hero, btn2=("#sharyou", "取扱車両"), fixed2=("#sharyou", "取扱車両"),
@@ -82,6 +82,5 @@ G = dict(
 )
 
 # 2026-11-30 確認修正：白いステータス表示の文字色、トップ画像の上の文字を読みやすく
-G["hero_illust"] = True
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'

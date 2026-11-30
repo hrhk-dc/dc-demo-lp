@@ -118,8 +118,8 @@ def main():
 
     # 魅せる機能（features.md）
     illus = re.findall(r'<svg[^>]*role="img"[^>]*aria-label="[^"]*イメージ', html)
-    check(not imgs or "写真はイメージです" in text or "イラストはイメージです" in text, "『写真はイメージです』の注記")
-    check(not illus or "イラストはイメージです" in text, "『イラストはイメージです』の注記（SVGを残した時）")
+    check(not imgs or "写真はイメージです" in text or "イラストはイメージです" in text or "お店の外観の写真をもとにしています" in text, "『写真はイメージです』の注記")
+    check(not illus or "イラストはイメージです" in text or "お店の外観の写真をもとにしています" in text, "『イラストはイメージです』の注記（SVGを残した時）")
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
