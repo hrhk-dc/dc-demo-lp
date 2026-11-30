@@ -127,6 +127,7 @@ G = dict(
        ("苦手な食材やアレルギーは伝えられますか？", None), ("出前はどのあたりまで届けてもらえますか？", None), ("法事の料理は何日前までに頼めばいいですか？", None), ("駐車場はありますか？", None), ("カードや電子マネーは使えますか？", None)]),
   access(place, "JR船橋駅から歩いて5分", "%E8%88%B9%E6%A9%8B%E9%A7%85"),
  ],
+ kanji_num=True,
  css="""
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 @media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}

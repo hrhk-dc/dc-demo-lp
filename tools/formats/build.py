@@ -23,6 +23,9 @@ def build(name):
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         import sora
         html = sora.apply(html, m.G, m.SORA)
+    if m.G.get("kanji_num"):  # 時間・電話番号以外の数字を漢数字にする
+        import kanji_num
+        html = kanji_num.convert(html)
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html, encoding="utf-8")
     meta = dict(m.G["place"])
