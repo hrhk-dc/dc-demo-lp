@@ -274,6 +274,14 @@ nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
 .s-menu.on{display:block}
 .s-menu ul{list-style:none;display:grid;gap:4px;padding:0;margin:0}
 .s-menu a{display:block;color:#F6EAD0;text-decoration:none;font-size:24px;letter-spacing:.14em;padding:16px 0;border-bottom:1px solid rgba(235,215,176,.25)}
+</style><style id="sr">
+@media(prefers-reduced-motion:no-preference){
+html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
+html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
+html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
+html.sr-on .sr.in{opacity:1;transform:none}
+body{overflow-x:clip}
+}
 </style></head>
 <body class="">
 <svg class="defs" aria-hidden="true" focusable="false"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="1"/></filter><symbol id="hanger" viewBox="0 0 80 40"><path d="M40 14q0-8 6-8t6 6-12 8L6 34h68L40 20" fill="none" stroke="#3D3A36" stroke-width="2.5" stroke-linejoin="round"/></symbol><symbol id="rack" viewBox="0 0 300 200"><path d="M20 20h260M30 20v176M270 20v176M20 196h260" stroke="#3D3A36" stroke-width="3"/></symbol><symbol id="tee" viewBox="0 0 80 90"><path d="M24 4l-20 14 10 14 8-6v60h36V26l8 6 10-14-20-14q-6 8-16 8t-16-8z" stroke="#3D3A36" stroke-width="2"/></symbol><symbol id="dress" viewBox="0 0 80 120"><path d="M28 4h24l4 30 20 82H4l20-82z" stroke="#3D3A36" stroke-width="2"/></symbol></defs></svg>
@@ -346,5 +354,17 @@ if(r){var down=false,sx=0,sl=0,moved=false;
  window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
  window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
  r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+})();</script><script>(function(){
+if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
+if(!els.length)return;
+document.documentElement.classList.add("sr-on");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
+els.forEach(function(e,i){e.classList.add("sr");
+ var p=e.parentElement,k=[].indexOf.call(p.children,e);
+ if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
+ else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
+ io.observe(e)});
 })();</script></body>
 </html>

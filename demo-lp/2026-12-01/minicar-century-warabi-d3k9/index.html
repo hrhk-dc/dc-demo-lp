@@ -269,6 +269,14 @@ nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
 .s-menu.on{display:block}
 .s-menu ul{list-style:none;display:grid;gap:4px;padding:0;margin:0}
 .s-menu a{display:block;color:#F6EAD0;text-decoration:none;font-size:24px;letter-spacing:.14em;padding:16px 0;border-bottom:1px solid rgba(235,215,176,.25)}
+</style><style id="sr">
+@media(prefers-reduced-motion:no-preference){
+html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
+html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
+html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
+html.sr-on .sr.in{opacity:1;transform:none}
+body{overflow-x:clip}
+}
 </style></head>
 <body class="">
 <svg class="defs" aria-hidden="true" focusable="false"><defs><symbol id="car" viewBox="0 0 120 56"><path d="M6 40q0-10 10-12l16-14q4-3 10-3h30q8 0 14 5l14 11q10 1 14 6v7H6z" fill="#D7263D" stroke="#1d2a3a" stroke-width="2.5" stroke-linejoin="round"/><path d="M38 17h26l-3 12H30zM68 17q8 1 14 12H66z" fill="#BFE3F5" stroke="#1d2a3a" stroke-width="2"/><circle cx="32" cy="44" r="10" fill="#1d2a3a"/><circle cx="32" cy="44" r="4" fill="#ddd"/><circle cx="92" cy="44" r="10" fill="#1d2a3a"/><circle cx="92" cy="44" r="4" fill="#ddd"/></symbol><symbol id="car2" viewBox="0 0 120 56"><path d="M6 40q0-8 12-10l12-12q4-4 12-4h28q8 0 12 4l14 12q14 1 18 8v6H6z" fill="#F2C14E" stroke="#1d2a3a" stroke-width="2.5" stroke-linejoin="round"/><path d="M42 19h22l4 11H34zM70 19q8 2 12 11H72z" fill="#BFE3F5" stroke="#1d2a3a" stroke-width="2"/><circle cx="32" cy="44" r="10" fill="#1d2a3a"/><circle cx="32" cy="44" r="4" fill="#ddd"/><circle cx="92" cy="44" r="10" fill="#1d2a3a"/><circle cx="92" cy="44" r="4" fill="#ddd"/></symbol><symbol id="shelf" viewBox="0 0 320 20"><rect x="0" y="4" width="320" height="12" rx="3" fill="#8a6a45" stroke="#1d2a3a" stroke-width="2"/></symbol></defs></svg>
@@ -340,5 +348,17 @@ if(r){var down=false,sx=0,sl=0,moved=false;
  window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
  window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
  r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+})();</script><script>(function(){
+if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
+if(!els.length)return;
+document.documentElement.classList.add("sr-on");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
+els.forEach(function(e,i){e.classList.add("sr");
+ var p=e.parentElement,k=[].indexOf.call(p.children,e);
+ if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
+ else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
+ io.observe(e)});
 })();</script></body>
 </html>

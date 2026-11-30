@@ -269,6 +269,14 @@ nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
 .s-menu.on{display:block}
 .s-menu ul{list-style:none;display:grid;gap:4px;padding:0;margin:0}
 .s-menu a{display:block;color:#F6EAD0;text-decoration:none;font-size:24px;letter-spacing:.14em;padding:16px 0;border-bottom:1px solid rgba(235,215,176,.25)}
+</style><style id="sr">
+@media(prefers-reduced-motion:no-preference){
+html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
+html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
+html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
+html.sr-on .sr.in{opacity:1;transform:none}
+body{overflow-x:clip}
+}
 </style></head>
 <body class="">
 <svg class="defs" aria-hidden="true" focusable="false"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="47"/><feDisplacementMap in="SourceGraphic" scale="1"/></filter><symbol id="tomato" viewBox="0 0 60 60"><circle cx="30" cy="34" r="22" fill="#D9482B" stroke="#2b3a1f" stroke-width="2"/><path d="M18 18q12 6 24 0M30 12v8" stroke="#3F7A32" stroke-width="4" fill="none" stroke-linecap="round"/></symbol><symbol id="daikon" viewBox="0 0 40 100"><path d="M12 30q8-8 16 0l-4 64q-4 6-8 0z" fill="#F7F4E8" stroke="#2b3a1f" stroke-width="2"/><path d="M20 30q-14-10-12-26M20 30q0-18 4-28M20 30q14-10 14-24" stroke="#3F7A32" stroke-width="4" fill="none" stroke-linecap="round"/></symbol><symbol id="kabocha" viewBox="0 0 70 56"><ellipse cx="35" cy="32" rx="30" ry="22" fill="#3F7A32" stroke="#2b3a1f" stroke-width="2"/><path d="M35 10v44M20 14q-8 18 0 38M50 14q8 18 0 38" stroke="#2b3a1f" stroke-width="1.5" fill="none"/><path d="M35 10q2-8 8-8" stroke="#6b4a1f" stroke-width="4" fill="none" stroke-linecap="round"/></symbol><symbol id="ringo" viewBox="0 0 60 60"><path d="M30 18q-24-10-24 16 0 20 14 22 6 0 10-3 4 3 10 3 14-2 14-22 0-26-24-16z" fill="#E4572E" stroke="#2b3a1f" stroke-width="2"/><path d="M30 18q0-10 6-14" stroke="#6b4a1f" stroke-width="3" fill="none" stroke-linecap="round"/></symbol><symbol id="kago" viewBox="0 0 120 50"><path d="M4 8h112l-12 38H16z" fill="#C79A5B" stroke="#2b3a1f" stroke-width="2"/><path d="M14 20h92M18 32h84" stroke="#8a6532" stroke-width="2"/></symbol></defs></svg>
@@ -340,5 +348,17 @@ if(r){var down=false,sx=0,sl=0,moved=false;
  window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
  window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
  r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+})();</script><script>(function(){
+if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
+if(!els.length)return;
+document.documentElement.classList.add("sr-on");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
+els.forEach(function(e,i){e.classList.add("sr");
+ var p=e.parentElement,k=[].indexOf.call(p.children,e);
+ if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
+ else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
+ io.observe(e)});
 })();</script></body>
 </html>

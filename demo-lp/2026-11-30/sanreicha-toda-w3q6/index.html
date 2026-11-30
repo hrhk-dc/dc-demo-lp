@@ -355,6 +355,14 @@ nav.fixed a.tel{background:var(--s-acc);border-color:var(--s-acc)}
 .hs-hint{font-size:12px;opacity:.7;margin-top:2px}
 nav.fixed{transition:transform .7s cubic-bezier(.22,.7,.2,1),opacity .6s ease}
 nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
+</style><style id="sr">
+@media(prefers-reduced-motion:no-preference){
+html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
+html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
+html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
+html.sr-on .sr.in{opacity:1;transform:none}
+body{overflow-x:clip}
+}
 </style></head>
 <body class="">
 <svg class="defs" aria-hidden="true" focusable="false"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter><symbol id="gyoza" viewBox="0 0 80 40"><path d="M6 30q34-34 68 0q-34 14-68 0z" fill="#F6E7C6" stroke="#8a6a3e" stroke-width="1.5"/><path d="M6 30q34 10 68 0l-2 6q-32 8-64 0z" fill="#C98A3E"/><path d="M18 16q3 4 0 8" stroke="#c9b48a" stroke-width="1.5" fill="none"/><path d="M28 18q3 4 0 8" stroke="#c9b48a" stroke-width="1.5" fill="none"/><path d="M38 20q3 4 0 8" stroke="#c9b48a" stroke-width="1.5" fill="none"/><path d="M48 18q3 4 0 8" stroke="#c9b48a" stroke-width="1.5" fill="none"/><path d="M58 16q3 4 0 8" stroke="#c9b48a" stroke-width="1.5" fill="none"/></symbol><symbol id="sara" viewBox="0 0 200 100"><ellipse cx="100" cy="62" rx="94" ry="32" fill="#fff" stroke="#1d1d1d" stroke-width="2"/><ellipse cx="100" cy="60" rx="80" ry="24" fill="none" stroke="#C8322B" stroke-width="3" stroke-dasharray="6 4"/></symbol><symbol id="chahan" viewBox="0 0 200 100"><use href="#sara"/><path d="M40 62q60-70 120 0z" fill="#EBC56A"/><circle cx="70" cy="46" r="2.6" fill="#7FA34B"/><circle cx="90" cy="36" r="2.6" fill="#E5536A"/><circle cx="110" cy="40" r="2.6" fill="#7FA34B"/><circle cx="128" cy="48" r="2.6" fill="#F2D27A"/><circle cx="100" cy="52" r="2.6" fill="#E5536A"/><circle cx="80" cy="56" r="2.6" fill="#7FA34B"/><circle cx="118" cy="56" r="2.6" fill="#7FA34B"/></symbol><symbol id="mabo" viewBox="0 0 200 100"><ellipse cx="100" cy="66" rx="80" ry="28" fill="#1d1d1d"/><ellipse cx="100" cy="58" rx="80" ry="26" fill="#fff" stroke="#1d1d1d" stroke-width="2"/><ellipse cx="100" cy="58" rx="66" ry="18" fill="#B8301E"/><rect x="60" y="50" width="14" height="10" rx="2" fill="#FBF3E2"/><rect x="84" y="56" width="14" height="10" rx="2" fill="#FBF3E2"/><rect x="106" y="48" width="14" height="10" rx="2" fill="#FBF3E2"/><rect x="124" y="58" width="14" height="10" rx="2" fill="#FBF3E2"/><rect x="96" y="62" width="14" height="10" rx="2" fill="#FBF3E2"/><path d="M70 46h4M120 50h4" stroke="#7FA34B" stroke-width="4"/></symbol><symbol id="renge" viewBox="0 0 80 40"><path d="M4 18q20-14 44-6l26-6-2 8-24 6q-22 16-44-2z" fill="#fff" stroke="#1d1d1d" stroke-width="1.5"/><path d="M60 8l4 6" stroke="#C8322B" stroke-width="2"/></symbol></defs></svg>
@@ -429,5 +437,17 @@ if(r){var down=false,sx=0,sl=0,moved=false;
  window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
  window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
  r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+})();</script><script>(function(){
+if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
+if(!els.length)return;
+document.documentElement.classList.add("sr-on");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
+els.forEach(function(e,i){e.classList.add("sr");
+ var p=e.parentElement,k=[].indexOf.call(p.children,e);
+ if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
+ else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
+ io.observe(e)});
 })();</script></body>
 </html>

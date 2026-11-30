@@ -721,3 +721,38 @@ def finalize(html, G):
     html = html.replace("</footer>", "</footer>" + ui, 1)
     html = html.replace("</body>", f"<script>{js_burger}{_UX_JS}</script></body>", 1)
     return html
+
+
+# ---- 2026-11-30 スクロールで動きが出る仕掛け（全デモ共通）----
+# 見出し・本文・カード等がスクロールに合わせてふわっと現れる／横からスライドして入る。
+# JSが動いた時だけhtmlに sr-on が付き、動かない環境では普通に表示される。軽量（IntersectionObserver＋transform/opacityのみ）。
+_SR_CSS = """
+@media(prefers-reduced-motion:no-preference){
+html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
+html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
+html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
+html.sr-on .sr.in{opacity:1;transform:none}
+body{overflow-x:clip}
+}
+"""
+_SR_JS = """(function(){
+if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
+var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
+var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
+if(!els.length)return;
+document.documentElement.classList.add("sr-on");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
+els.forEach(function(e,i){e.classList.add("sr");
+ var p=e.parentElement,k=[].indexOf.call(p.children,e);
+ if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
+ else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
+ io.observe(e)});
+})();"""
+
+_finalize_base = finalize
+
+
+def finalize(html, G):  # noqa: F811
+    html = _finalize_base(html, G)
+    html = html.replace("</head>", f'<style id="sr">{_SR_CSS}</style></head>', 1)
+    return html.replace("</body>", f"<script>{_SR_JS}</script></body>", 1)
