@@ -123,7 +123,7 @@ def main():
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
-    check("5万円プランの機能イメージ" in text, "予約イメージ（5万円プランのタグ）")
+    check("5万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
     check("3万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
     check("表示例" in text, "お知らせ欄に『表示例』の明記")
     check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")

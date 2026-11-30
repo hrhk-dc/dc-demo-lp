@@ -191,6 +191,8 @@ def reserve(title="ご予約", lead="日にち・人数・時間を選ぶだけ�
             '<label>時間</label><div class="chips" id="rv-times"></div><button type="submit" id="rv-go">この内容で予約する</button><p id="rv-msg" role="status"></p></form>')
     line = (f'<div class="line-box"><div class="qr" aria-hidden="true"></div><div><span class="tag">3万円プランの機能イメージ</span>'
             f'<p><b>LINEで友だち追加</b><br>{line_text}</p><span class="lbtn" aria-disabled="true">友だち追加</span></div></div>')
+    if mode == "none":  # 予約のない業態：LINEの案内だけ出す
+        return sec("rv", "reserve", h2(title, lead, "3万円プランの機能イメージ") + line, extra=' data-noreserve="1"')
     return sec("rv", "reserve", h2(title, lead, "5万円プランの機能イメージ") + form + line)
 
 def news(items, closed_label):
