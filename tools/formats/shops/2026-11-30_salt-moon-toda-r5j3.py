@@ -70,3 +70,5 @@ h2{font-weight:900}
 SORA = dict(eyebrow="SALT MOON — BAKERY", tate="戸田の、ベーカリー。", wm={"scene": "Bakery", "menu": "Menu", "access": "Welcome"}, dark="#4A2E1E", card="#FFFDF8")
 SORA["css"] = 'body{background:#FBF6EC}'
 SORA["dark_sections"] = []
+
+G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"
