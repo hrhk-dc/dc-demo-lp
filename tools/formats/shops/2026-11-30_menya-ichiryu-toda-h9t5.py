@@ -104,4 +104,6 @@ h2{font-weight:400;letter-spacing:.04em}
 SORA = dict(eyebrow="MENYA ICHIRYU — TODA", tate="一杯、いかがですか。", wm={"scene": "Ramen", "menu": "Menu", "access": "Welcome"}, dark="#161413", card="#FFF8E4")
 SORA["css"] = 'body{background:#F7E9C4}.scene,.str,.demae{background:#FBF0D2}'
 SORA["dark_sections"] = []
-G["mq"] = ["戸田市本町のラーメン店", "日曜は昼も夜も営業（11:00〜15:00・17:00〜22:00）", "看板の一杯（表示例）", "サイドとトッピング（表示例）", "Googleマップで場所を確認できます"]
+G["mq"] = ["戸田市本町のラーメン店", "日曜は昼も夜も営業（11:00〜15:00・17:00〜22:00）", "看板の一杯（表示例）", "替え玉・トッピング（表示例）", "Googleマップで場所を確認できます"]
+G["mq_style"] = {"bg": "#111111", "fg": "#F2C230", "sep": "▲", "sepc": "#D1342B", "font": "bold", "border": "border-top:2px solid #F2C230;border-bottom:2px solid #F2C230"}
+G["gallery"] = {"title": "ラーメンのイメージ", "items": [{"src": "img/g1.webp", "cap": "濃厚なスープの一杯（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "チャーシューと味玉（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "麺のすくい上げ（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "トッピングの盛り付け（イメージ）", "w": 800, "h": 600}]}

@@ -67,6 +67,34 @@
    "source": "Unsplash",
    "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
    "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（唐揚げの小鉢（イメージ））",
+   "url": "img/g1.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（お刺身（イメージ））",
+   "url": "img/g2.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（お肉料理とお酒（イメージ））",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（盛り合わせの一皿（イメージ））",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
  ]
 }

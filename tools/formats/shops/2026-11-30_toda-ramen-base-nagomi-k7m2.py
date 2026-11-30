@@ -104,4 +104,6 @@ SORA["css"] = 'body{background:#F7E9C4}.scene{background:#FBF0D2}.rv{background:
 SORA["dark_sections"] = []
 G["css"] += '.fv h1 .nm{line-height:1.25;margin-bottom:.12em}.fv .kana{margin-top:.4em}'
 G["css"] += '.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.55) 0%,rgba(20,24,30,.62) 45%,rgba(20,24,30,.88) 100%)}'
-G["mq"] = ["戸田市上戸田のラーメン店", "出前館でもご注文いただけます", "日曜は11:00〜15:00の営業", "電話 048-278-8112", "おすすめの一杯は、お店に確認して記入します（表示例）"]
+G["mq"] = ["戸田市上戸田のラーメン店", "湯気の立つ一杯を、どうぞ", "出前館でもご注文いただけます", "日曜は11:00〜15:00の営業", "電話 048-278-8112", "麺・スープ・トッピングは、お店に確認して記入します（表示例）"]
+G["mq_style"] = {"bg": "#D1342B", "fg": "#FFF4D6", "sep": "◆", "sepc": "#F2C230", "font": "bold", "border": "border-bottom:3px solid #161413"}
+G["gallery"] = {"title": "ラーメンのイメージ", "items": [{"src": "img/g1.webp", "cap": "麺を持ち上げる一杯（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "具だくさんのラーメン（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "チャーシューと味玉の一杯（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "麺とスープ（イメージ）", "w": 800, "h": 600}]}

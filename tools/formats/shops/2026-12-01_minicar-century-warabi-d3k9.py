@@ -80,4 +80,6 @@ G = dict(
 # 2026-11-30 確認修正：白いステータス表示の文字色、トップ画像の上の文字を読みやすく
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
-G["mq"] = ["蕨市北町のミニカー専門店", "ホビーショップ", "日曜は定休日", "取扱品（表示例）", "入荷情報は、お店に確認して記入します"]
+G["mq"] = ["蕨市北町のミニカー専門店", "ミニカー・ホビー用品（表示例）", "日曜は定休日", "入荷情報は、お店に確認して記入します", "Googleマップで場所を確認できます"]
+G["mq_style"] = {"bg": "#D92B2B", "fg": "#FFFFFF", "sep": "▶", "sepc": "#FFE066", "font": "bold", "check": True}
+G["gallery"] = {"title": "ミニカーのイメージ", "items": [{"src": "img/g1.webp", "cap": "ケースに入ったミニカー（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "ずらりと並ぶミニカーの棚（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "駐車場風に並べたミニカー（イメージ）", "w": 800, "h": 600}]}

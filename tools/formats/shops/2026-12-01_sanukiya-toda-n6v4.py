@@ -73,4 +73,6 @@ h2{letter-spacing:.1em}
 SORA = dict(eyebrow="SANUKIYA — UDON, TODA", tate="戸田の、うどん屋。", wm={"scene": "Udon", "menu": "Menu", "access": "Welcome"}, dark="#1E1B18", card="#F4EFE4")
 SORA["css"] = ""
 SORA["dark_sections"] = []
-G["mq"] = ["戸田市上戸田のうどん屋", "日曜は定休日", "火曜は11:00から営業", "電話 048-443-3783", "うどんと天ぷら（表示例）"]
+G["mq"] = ["戸田市上戸田のうどん屋", "日曜は定休日", "火曜は11:00から営業", "電話 048-443-3783", "うどん・天ぷら・お持ち帰り（表示例）"]
+G["mq_style"] = {"bg": "#1F3A5F", "fg": "#F0EDE4", "sep": "◇", "sepc": "#9CC3E6", "font": "serif"}
+G["gallery"] = {"title": "麺のイメージ", "items": [{"src": "img/g1.webp", "cap": "天ぷらを添えた一膳（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "お盆にのった一杯（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "卵をのせたあたたかい麺（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "麺をすくう箸（イメージ）", "w": 800, "h": 600}]}

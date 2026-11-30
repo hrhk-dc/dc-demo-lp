@@ -96,3 +96,5 @@ G["sections"] = _rs(G["sections"])
 SORA["css"] = 'body{background:#E7E0CE}.scene{background:#EDE6D4}.rv{background:#D9CDB0}'
 SORA["dark_sections"] = []
 G["mq"] = ["蕨市錦町の居酒屋", "日曜は11:30〜22:00の営業", "電話 048-445-0300", "お酒と一品料理（表示例）", "席のご予約は、お店に確認して記入します"]
+G["mq_style"] = {"bg": "#1B2A4A", "fg": "#F4C46A", "sep": "●", "sepc": "#D4442C", "font": "bold"}
+G["gallery"] = {"title": "お料理とお酒のイメージ", "items": [{"src": "img/g1.webp", "cap": "唐揚げの小鉢（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "お刺身（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "お肉料理とお酒（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "盛り合わせの一皿（イメージ）", "w": 800, "h": 600}]}

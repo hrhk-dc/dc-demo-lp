@@ -83,4 +83,6 @@ G = dict(
 # 2026-11-30 確認修正：白いステータス表示の文字色、トップ画像の上の文字を読みやすく
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
-G["mq"] = ["戸田市本町の八百屋", "野菜と果物のお店", "日曜は定休日", "電話 048-441-6220", "旬の品ぞろえは、お店に確認して記入します（表示例）"]
+G["mq"] = ["戸田市本町の八百屋", "旬の野菜・果物（表示例）", "日曜は定休日", "電話 048-441-6220", "お取り置き・ご相談は、お電話でも"]
+G["mq_style"] = {"bg": "#2E6B34", "fg": "#FDF6D8", "sep": "●", "sepc": "#F26B3A"}
+G["gallery"] = {"title": "野菜と果物のイメージ", "items": [{"src": "img/g1.webp", "cap": "野菜が並ぶ売り場（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "野菜と果物の売り場（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "葉物野菜（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "野菜の棚（イメージ）", "w": 800, "h": 600}]}

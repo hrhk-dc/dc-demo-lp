@@ -77,3 +77,5 @@ G = dict(
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
 G["mq"] = ["戸田市中町の指圧・マッサージ", "日曜は9:00〜18:00", "コース・料金は、お店に確認して記入します（表示例）", "Googleマップで場所を確認できます"]
+G["mq_style"] = {"bg": "#2F7F7C", "fg": "#F4FFFC", "sep": "〜", "sepc": "#BFEDE8", "font": "serif"}
+G["gallery"] = {"title": "施術室のイメージ", "items": [{"src": "img/g1.webp", "cap": "落ち着く施術室（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "タオルとキャンドル（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "足のケア（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "肩・脚のほぐし（イメージ）", "w": 800, "h": 600}]}

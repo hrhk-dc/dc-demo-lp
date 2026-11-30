@@ -84,4 +84,6 @@ G = dict(
 # 2026-11-30 確認修正：白いステータス表示の文字色、トップ画像の上の文字を読みやすく
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
-G["mq"] = ["戸田市上戸田の中古車販売", "日曜は定休日", "電話 048-242-3955", "取扱車両（表示例）", "ご相談は、お電話でも"]
+G["mq"] = ["戸田市上戸田の中古車販売", "展示車両（表示例）", "日曜は定休日", "電話 048-242-3955", "ご相談は、お電話でも"]
+G["mq_style"] = {"bg": "#14416E", "fg": "#FFFFFF", "sep": "▶", "sepc": "#7FC4FF"}
+G["gallery"] = {"title": "展示車両のイメージ", "items": [{"src": "img/g1.webp", "cap": "並ぶ中古車（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "広い展示場の車（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "ショールームの車（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "展示車両（イメージ）", "w": 800, "h": 600}]}

@@ -83,4 +83,6 @@ from sora_struct import sora_css
 SORA = dict(eyebrow="SANREICHA — CHINESE KITCHEN", tate="ふらっと、中華。",
             marquee=["戸田・本町の中華料理店", "日曜は11時から15時、17時から22時30分", "ほかの曜日はお店にご確認ください"],
             wm={"scene": "Chuka", "menu": "Menu", "access": "Welcome"}, dark=C["main"], card=C["paper"], css=sora_css(C), dark_sections=[])
-G["mq"] = ["戸田市本町の中華料理店", "日曜は11:00〜15:00・17:00〜22:30", "電話 048-446-3846", "炒飯・餃子・麻婆豆腐（表示例）", "おすすめは、お店に確認して記入します（表示例）"]
+G["mq"] = ["戸田市本町の中華料理店", "炒飯・餃子・麻婆豆腐（表示例）", "日曜は11:00〜15:00・17:00〜22:30", "電話 048-446-3846", "ランチ・夜のご利用は、お店に確認して記入します（表示例）"]
+G["mq_style"] = {"bg": "#8F1D14", "fg": "#F7D154", "sep": "✦", "sepc": "#FFF1C2", "font": "serif"}
+G["gallery"] = {"title": "中華料理のイメージ", "items": [{"src": "img/g1.webp", "cap": "焼き餃子（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "餃子の盛り合わせ（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "もちもちの水餃子（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "餃子と一杯（イメージ）", "w": 800, "h": 600}]}

@@ -70,4 +70,6 @@ h2{font-weight:900}
 SORA = dict(eyebrow="SALT MOON — BAKERY", tate="戸田の、ベーカリー。", wm={"scene": "Bakery", "menu": "Menu", "access": "Welcome"}, dark="#4A2E1E", card="#FFFDF8")
 SORA["css"] = 'body{background:#FBF6EC}'
 SORA["dark_sections"] = []
-G["mq"] = ["戸田市新曽のベーカリー", "日曜は定休日", "電話 048-229-2208", "パンの種類は、お店に確認して記入します（表示例）", "取り置きの方法は、お店に確認して記入します"]
+G["mq"] = ["戸田市新曽のベーカリー", "日曜は定休日", "電話 048-229-2208", "食事パン・菓子パン・焼き菓子（表示例）", "取り置きの方法は、お店に確認して記入します"]
+G["mq_style"] = {"bg": "#F2E4C9", "fg": "#5A3820", "sep": "☾", "sepc": "#B8892E", "font": "serif", "border": "border-top:1px dashed #B8892E;border-bottom:1px dashed #B8892E"}
+G["gallery"] = {"title": "パンとお店のイメージ", "items": [{"src": "img/g1.webp", "cap": "木のケースに並ぶパン（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "棚に立てかけたパン（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "かごに入ったパン（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "パン屋の店先（イメージ）", "w": 800, "h": 600}]}

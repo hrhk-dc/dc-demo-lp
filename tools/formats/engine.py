@@ -662,6 +662,15 @@ html{overflow-x:hidden}/* スクロール演出（右からスライド）で、
 .hs-c.hs-photo span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:12px}
 .hs-hint{font-size:12px;opacity:.7;margin-top:2px}
 .mq-t{animation:mqscroll 36s linear infinite!important}
+.mq{--sep:currentColor}
+.mq-t span i{font-style:normal;color:var(--sep);margin-right:.7em}
+.mq.mq-serif{font-family:"Shippori Mincho","Noto Serif JP",serif;letter-spacing:.2em}
+.mq.mq-bold{font-weight:900;letter-spacing:.18em;font-size:15px}
+.mq.mq-check::before,.mq.mq-check::after{content:"";display:block;height:8px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/16px 16px}
+.mq.mq-check{padding:0}.mq.mq-check .mq-t{padding:9px 0}
+.hs-fig{flex:0 0 min(78%,320px);margin:0;scroll-snap-align:start;border-radius:var(--r,14px);overflow:hidden;background:#111;position:relative;box-shadow:var(--sh,0 6px 18px rgba(0,0,0,.18))}
+.hs-fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hs-fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;color:#fff;font-size:13px;line-height:1.5;background:linear-gradient(transparent,rgba(0,0,0,.72))}
 nav.fixed{transition:transform .7s cubic-bezier(.22,.7,.2,1),opacity .6s ease}
 nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
 """
@@ -682,6 +691,8 @@ def finalize(html, G):
     P = G["place"]
     css = _UX_COMMON_CSS
     ui = ""
+    # 自動スクロールはトップ画像下のマーキー1つだけ（上部の流れる帯は作らない）
+    html = re.sub(r'<div class="ticker".*?</div></div>\s*', "", html, flags=re.S)
     nav = re.findall(r'<li><a href="(#[^"]+)"><svg[^>]*>.*?</svg>([^<]+)</a></li>', html, flags=re.S)
     if 'class="s-burger"' not in html:
         css += _UX_CSS
@@ -694,71 +705,23 @@ def finalize(html, G):
                      'document.addEventListener("keydown",function(e){if(e.key==="Escape")t(false)})})();')
     else:
         js_burger = ""
-    # マーキー（トップ画像のすぐ下）。店ごとの特徴・おすすめ（G["mq"]）。無ければ場所と営業の基本情報から作る
+    # マーキー：店ごとの特徴（G["mq"]）と見た目（G["mq_style"]：色・区切り記号・書体・模様）
     mq = G.get("mq") or [f'{P.get("area", "")}の{P.get("category", "お店")}', P.get("closed_days") and f'{P["closed_days"]}は定休日']
     mq = [x for x in mq if x]
-    one = "".join(f"<span>◆　{E(x)}</span>" for x in mq)
-    mqh = f'<div class="mq" aria-label="お店の特徴"><div class="mq-t">{one * 4}</div></div>'
-    html = html.replace("</header>", "</header>" + mqh, 1)
-    # 横スクロールのカード列（ナビの直後）
-    cards = []
-    if G.get("hero_img"):
-        hi = G["hero_img"]
-        cards.append(f'<a class="hs-c hs-photo" href="#top"><img src="{hi.get("tall") or hi["wide"]}" alt="{E(P["name"])}のイメージ写真" width="450" height="563" loading="lazy"><span>※写真はイメージです。</span></a>')
-    cards.append(f'<a class="hs-c" href="{E(P["google_maps_url"])}" target="_blank" rel="noopener"><small>PLACE</small><b>場所</b><p>{E(P["address"])}</p></a>')
-    known = []
-    for h in P.get("hours", []):
-        t = h.get("text", "")
-        if t and "確認" not in t:
-            known.append(f'{h["day"]}曜　{t}')
-    hp = "<br>".join(E(x) for x in known[:3]) if known else "お店に確認して記入します"
-    cards.append(f'<a class="hs-c" href="#access"><small>HOURS</small><b>営業時間</b><p>{hp}</p></a>')
-    if P.get("phone") and P.get("phone_digits"):
-        cards.append(f'<a class="hs-c" href="tel:{E(P["phone_digits"])}"><small>TEL</small><b>お電話</b><p>{E(P["phone"])}</p></a>')
-    for h, t in nav:
-        if h not in ("#access",):
-            cards.append(f'<a class="hs-c" href="{h}"><small>{E(h[1:].upper())}</small><b>{E(t)}</b><p>ページ内で見る</p></a>')
-    if 'id="news"' in html:
-        cards.append('<a class="hs-c" href="#news"><small>CALENDAR</small><b>今月の店休日</b><p>カレンダーで見る</p></a>')
-    hs = (f'<section class="hs" id="hs"><div class="wrap"><h2>ひと目で、お店のこと</h2><p class="lead">横にスワイプして見られます。</p>'
-          f'<div class="hs-row" tabindex="0" aria-label="お店のポイント（横にスクロール）">{"".join(cards)}</div><p class="hs-hint">← 左右にスクロール →</p></div></section>')
-    html = re.sub(r'(<nav class="pnav".*?</nav>)', lambda m: m.group(1) + hs, html, count=1, flags=re.S)
+    st = G.get("mq_style") or {}
+    sep = E(st.get("sep", "◆"))
+    one = "".join(f'<span><i>{sep}</i>{E(x)}</span>' for x in mq)
+    cls = "mq" + (f' mq-{st["font"]}' if st.get("font") else "") + (" mq-check" if st.get("check") else "")
+    sty = ";".join(x for x in (st.get("bg") and f'background:{st["bg"]}', st.get("fg") and f'color:{st["fg"]}', st.get("sepc") and f'--sep:{st["sepc"]}', st.get("border")) if x)
+    html = html.replace("</header>", "</header>" + f'<div class="{cls}" aria-label="お店の特徴" style="{sty}"><div class="mq-t">{one * 4}</div></div>', 1)
+    # 横スワイプ：業態に合った画像（G["gallery"]＝{"title":…, "items":[{"src","cap","w","h"}]}）。画像はフリー素材で、出典は place.json
+    gal = G.get("gallery")
+    if gal:
+        figs = "".join(f'<figure class="hs-fig"><img src="{E(g["src"])}" alt="{E(g["cap"])}" width="{g.get("w", 800)}" height="{g.get("h", 600)}" loading="lazy"><figcaption>{E(g["cap"])}</figcaption></figure>' for g in gal["items"])
+        hs = (f'<section class="hs" id="hs"><div class="wrap"><h2>{E(gal["title"])}</h2><p class="lead">横にスワイプして見られます。※写真はイメージです。</p>'
+              f'<div class="hs-row" tabindex="0" aria-label="{E(gal["title"])}（横にスクロール）">{figs}</div><p class="hs-hint">← 左右にスクロール →</p></div></section>')
+        html = re.sub(r'(<nav class="pnav".*?</nav>)', lambda m: m.group(1) + hs, html, count=1, flags=re.S)
     html = html.replace("</head>", f"<style id=\"ux\">{css}</style></head>", 1)
     html = html.replace("</footer>", "</footer>" + ui, 1)
     html = html.replace("</body>", f"<script>{js_burger}{_UX_JS}</script></body>", 1)
     return html
-
-
-# ---- 2026-11-30 スクロールで動きが出る仕掛け（全デモ共通）----
-# 見出し・本文・カード等がスクロールに合わせてふわっと現れる／横からスライドして入る。
-# JSが動いた時だけhtmlに sr-on が付き、動かない環境では普通に表示される。軽量（IntersectionObserver＋transform/opacityのみ）。
-_SR_CSS = """
-@media(prefers-reduced-motion:no-preference){
-html.sr-on .sr{opacity:0;transform:translate3d(0,26px,0);transition:opacity .8s ease,transform .8s cubic-bezier(.22,.7,.2,1);transition-delay:var(--srd,0s)}
-html.sr-on .sr.sr-l{transform:translate3d(-28px,0,0)}
-html.sr-on .sr.sr-r{transform:translate3d(28px,0,0)}
-html.sr-on .sr.in{opacity:1;transform:none}
-body{overflow-x:clip}
-}
-"""
-_SR_JS = """(function(){
-if(!("IntersectionObserver" in window)||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches))return;
-var sel="section h2,section .lead,section .wrap>p,section .wrap>ul>li,.cards>*,.menu>*,.mcard,.fuda,.jobs>*,.hs-c,.cal,section.news .wrap>*,section .wrap>div:not(.hs-row),footer .wrap>*";
-var els=[].slice.call(document.querySelectorAll(sel)).filter(function(e){return !e.closest("header,.mq,.s-menu,nav.fixed")&&!e.querySelector(".sr")});
-if(!els.length)return;
-document.documentElement.classList.add("sr-on");
-var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.01,rootMargin:"0px"});
-els.forEach(function(e,i){e.classList.add("sr");
- var p=e.parentElement,k=[].indexOf.call(p.children,e);
- if(e.matches(".hs-c,.cards>*,.menu>*,.mcard,.fuda,.jobs>*")){e.style.setProperty("--srd",Math.min(k,5)*.08+"s")}
- else if(e.matches("section .wrap>div,section .wrap>ul>li")){e.classList.add(k%2?"sr-r":"sr-l")}
- io.observe(e)});
-})();"""
-
-_finalize_base = finalize
-
-
-def finalize(html, G):  # noqa: F811
-    html = _finalize_base(html, G)
-    html = html.replace("</head>", f'<style id="sr">{_SR_CSS}</style></head>', 1)
-    return html.replace("</body>", f"<script>{_SR_JS}</script></body>", 1)
