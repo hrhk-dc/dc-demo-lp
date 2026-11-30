@@ -134,11 +134,11 @@ G = dict(
 .fv-photo .wrap{padding-bottom:34px!important;min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:26px;row-gap:14px;align-items:start;justify-content:center}
 .fv-photo .wrap>*{direction:ltr}
 .fv-photo .area{grid-column:1;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
-.fv-photo h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
+.fv-photo h1{grid-column:3;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
 .fv-photo h1 small{margin:0!important;writing-mode:vertical-rl;letter-spacing:.3em}
 .fv-photo h1 .nm{font-size:clamp(80px,min(22vw,calc((min(96vh,900px) - 285px) / 2.16)),300px)!important;white-space:normal!important;writing-mode:vertical-rl;letter-spacing:.08em;line-height:1.05}
-.fv-photo .kana{grid-column:3;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
-.fv-photo .catch{grid-column:4;grid-row:1;writing-mode:vertical-rl;line-height:1.8;margin:0}
+.fv-photo .kana{grid-column:2;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
+.fv-photo .catch{grid-column:4;grid-row:1;align-self:end;writing-mode:vertical-rl;line-height:1.8;margin:0}
 .fv-photo .hero-box{grid-column:5;grid-row:1;align-self:end;display:flex;flex-direction:row-reverse;gap:6px;margin:0;justify-content:flex-start;direction:ltr}
 .fv-photo .est{writing-mode:vertical-rl;padding:10px 5px;margin:0;letter-spacing:.3em}
 .fv-photo .hero-box .cap{writing-mode:vertical-rl;text-align:start;padding:0;max-height:18em;line-height:1.6;font-size:10px;margin:0}
