@@ -132,8 +132,8 @@ G = dict(
 /* トップ：営業中の時間・電話・席の予約ボタン以外は縦書き */
 .fv-photo .wrap{min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:26px;row-gap:22px;align-items:start;justify-content:center}
 .fv-photo .wrap>*{direction:ltr}
-.fv-photo .area{grid-column:1;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
-.fv-photo h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
+.fv-photo .area{grid-column:2;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
+.fv-photo h1{grid-column:1;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
 .fv-photo h1 small{margin:0!important;writing-mode:vertical-rl;letter-spacing:.3em}
 .fv-photo h1 .nm{font-size:clamp(90px,13vw,150px)!important;white-space:normal!important;writing-mode:vertical-rl;letter-spacing:.08em;line-height:1.05}
 .fv-photo .kana{grid-column:3;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
@@ -189,10 +189,12 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
 .job p{writing-mode:vertical-rl;max-height:11em;line-height:1.8;font-size:13px;direction:ltr}
 @media(max-width:600px){
+.s-eyebrow{display:none!important}
 .fv-photo .wrap{column-gap:9px!important;padding-left:22px!important;padding-right:22px!important}
 .fv-photo h1 .nm{font-size:74px!important}
 .fv-photo .catch{font-size:17px!important}
 section .wrap>h2,section .wrap>.lead{grid-row:2}
+@media(max-height:780px){.s-tate{display:none}}
 section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
 #work .wrap>.grid{grid-column:1/-1}
 .jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:9em}
