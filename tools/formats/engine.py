@@ -612,8 +612,11 @@ def _jp_wrap(html):
 def page(G):
     html = _page_raw(G)
     html = re.sub(r'<section class="aisatsu[^"]*" id="aisatsu"[^>]*>.*?</section>\s*', "", html, flags=re.S)
-    # 「お知らせ」セクション（見出し・本文・店休日カレンダーの枠ごと）は作らない。メニュー・導線のリンクも外す
-    html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', "", html, flags=re.S)
+    # 「お知らせ」は作らない（見出し・投稿部分は削除）。ただし店休日カレンダーだけは単独のセクションとして残す。メニュー・導線の#newsリンクも外す
+    def _cal_only(m):
+        c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
+        return f'<section class="news cal-only" id="news"><div class="wrap">{c.group(0)}</div></section>\n' if c else ""
+    html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', _cal_only, html, flags=re.S)
     html = re.sub(r'<li><a href="#news">.*?</a></li>', "", html, flags=re.S)
     html = re.sub(r'<a href="#news"[^>]*>.*?</a>', "", html, flags=re.S)
     html = html.replace("</style>", ".nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}"
