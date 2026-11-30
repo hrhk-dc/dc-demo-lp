@@ -116,12 +116,12 @@ G = dict(
   signature,
   work("ひと手間の、<br>江戸前の仕事。", work_ph, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   greeting("ごあいさつ", ["昭和四十八年に先代が", "のれんを掲げてから、", "この町で寿司を握っております。", "近所の方が昼に一貫、", "ご家族の集まりに桶を一つ。", "そんな毎日の寿司屋で", "ありたいと思っています。", "どうぞ気軽に、", "のれんをくぐってください。"], "二代目店主", "潮見", "潮<br>見", kari="仮の文章です。ご契約時に、大将のお言葉で書き直します。"),
-  space("席のご案内", plan_svg, [("カウンター", "8席。大将の前で、お好みで一貫から。"), ("小上がり", "4名様×2卓。お子様連れのご家族に。"), ("2階座敷", "最大20名様。ご法事・ご宴会はご予算に合わせてご相談ください。")]),
+  space("席のご案内", plan_svg, [("カウンター", "8席。大将の前で、お好みで一貫から。"), ("小上がり", "4名様×2卓。<br>お子様連れのご家族に。"), ("2階座敷", "最大20名様。ご法事・ご宴会はご予算に合わせてご相談ください。")]),
   review(place, ["昼のにぎりが手ごろ", "一人でも入りやすい", "出前や法事にも"]),
   flow("demae", "出前・お持ち帰り", "ご自宅での集まりやご法事に、桶でお届けします。", demae_ph,
        '<div class="sizes"><div><b>2〜3人前</b>小桶</div><div><b>4〜5人前</b>中桶</div><div><b>6人前〜</b>大桶</div></div>',
-       [("お電話でご注文", "人数・にぎりの種類・お届けかお受け取りかをお伝えください。"), ("時間を決めます", "ご希望の時間に合わせて握ります。前日までにご注文いただくと安心です。"), ("お届け・お受け取り", "桶は後日、引き取りにうかがいます。")]),
-  reserve("席のご予約", line_text="季節のネタや臨時休業をお知らせ。出前のご注文もLINEで。"),
+       [("お電話でご注文", "人数・にぎりの種類・お届けかお受け取りかをお伝えください。"), ("時間を決めます", "ご希望の時間に合わせて握ります。前日までにご注文いただくと安心です。"), ("お届け・お受け取り", "桶は後日、<br>引き取りにうかがいます。")]),
+  reserve("席のご予約", line_text="季節のネタや臨時休業をお知らせ。<br>出前のご注文もLINEで。"),
   news([("12月01日", "年末のお寿司・桶のご予約を承ります。"), ("11月15日", "寒ぶりなど、冬のネタが入り始めました。"), ("11月01日", "年末年始の営業日のご案内。")], "店休日（毎週火曜）"),
   faq([("定休日はいつですか？", "毎週火曜日です。祝日の営業はお店にご確認ください。"), ("一人でも入れますか？", "はい、カウンター席がございます。"), ("子ども連れでも大丈夫ですか？", "小上がりのお席が使いやすいです。"),
        ("苦手な食材やアレルギーは伝えられますか？", None), ("出前はどのあたりまで届けてもらえますか？", None), ("法事の料理は何日前までに頼めばいいですか？", None), ("駐車場はありますか？", None), ("カードや電子マネーは使えますか？", None)]),
@@ -129,6 +129,11 @@ G = dict(
  ],
  kanji_num=True,
  css="""
+/* 文節の途中で改行しない */
+.tag{white-space:nowrap}
+footer{text-wrap:balance}
+p,li,span,div,h1,h2,h3,summary,.lead,.cap{word-break:auto-phrase;line-break:strict;overflow-wrap:break-word}
+footer,footer p,.sns-n,.note,.lead,.cap,.str-t p,.seatlist span,.job p,.tier>div>p,.flow li div,.line-box p{text-wrap:balance}
 /* トップ：営業中の時間・電話・席の予約ボタン以外は縦書き */
 .fv-photo{min-height:min(96vh,900px)!important}
 .fv-photo .wrap{padding-bottom:34px!important;min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:26px;row-gap:14px;align-items:start;justify-content:center}
@@ -198,9 +203,9 @@ section .wrap>h2,section .wrap>.lead{grid-row:2}
 @media(max-height:780px){.s-tate{display:none}}
 section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
 #work .wrap>.grid{grid-column:1/-1}
-.jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:9em}
+.jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:13em}
 .seatlist{flex-wrap:wrap}
-.flow li div{max-height:11em}}
+.flow li div{max-height:15em}}
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 @media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}
 .fv-photo .noren{display:none}
