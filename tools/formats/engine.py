@@ -606,6 +606,6 @@ def page(G):
     html = _page_raw(G)
     html = re.sub(r'<section class="aisatsu[^"]*" id="aisatsu"[^>]*>.*?</section>\s*', "", html, flags=re.S)
     html = html.replace("</style>", ".nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}"
-                        "@media(max-width:700px){.s-tate,.s-eyebrow{display:none}}"
+                        "@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}"
                         ".mcard .badge{white-space:nowrap}</style>", 1)
     return _jp_wrap(html)
