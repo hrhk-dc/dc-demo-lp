@@ -605,6 +605,10 @@ def _jp_wrap(html):
 def page(G):
     html = _page_raw(G)
     html = re.sub(r'<section class="aisatsu[^"]*" id="aisatsu"[^>]*>.*?</section>\s*', "", html, flags=re.S)
+    # 「お知らせ」セクション（見出し・本文・店休日カレンダーの枠ごと）は作らない。メニュー・導線のリンクも外す
+    html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', "", html, flags=re.S)
+    html = re.sub(r'<li><a href="#news">.*?</a></li>', "", html, flags=re.S)
+    html = re.sub(r'<a href="#news"[^>]*>.*?</a>', "", html, flags=re.S)
     html = html.replace("</style>", ".nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}"
                         "@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}"
                         ".mcard .badge{white-space:nowrap}</style>", 1)
