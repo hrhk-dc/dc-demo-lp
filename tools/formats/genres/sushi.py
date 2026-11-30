@@ -129,6 +129,7 @@ G = dict(
  ],
  css="""
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
+@media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}
 .noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
 .noren span{flex:1;background:var(--main2);border-radius:0 0 3px 3px;transform-origin:top;animation:sway 3.2s ease-in-out 1}
 .noren span:nth-child(2){animation-delay:.12s}.noren span:nth-child(3){animation-delay:.24s}.noren span:nth-child(4){animation-delay:.36s}
