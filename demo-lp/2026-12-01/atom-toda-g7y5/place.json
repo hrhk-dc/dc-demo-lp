@@ -61,9 +61,9 @@
  "fetched_at": "2026-12-01",
  "images": [
   {
-   "use": "トップ",
+   "use": "トップ（自作のイメージイラスト。お店の画像が取得できなかったため仮）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "自作のSVGイラスト（DC制作・写真ではない）",
+   "source": "自作SVGイラスト",
    "page": "",
    "license": "自作"
   }

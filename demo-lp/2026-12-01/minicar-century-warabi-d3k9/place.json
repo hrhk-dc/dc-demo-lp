@@ -60,11 +60,11 @@
  "fetched_at": "2026-12-01",
  "images": [
   {
-   "use": "トップ",
+   "use": "トップ（お店の実際の画像をもとに作成）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "自作のSVGイラスト（DC制作・写真ではない）",
-   "page": "",
-   "license": "自作"
+   "source": "お店のGoogleマップに掲載の最初の画像",
+   "page": "https://maps.app.goo.gl/dMsGFNBZ61vfQcWu8",
+   "license": "お店の実際の画像をもとにした営業用サンプル（要・お店の確認）"
   }
  ]
 }
