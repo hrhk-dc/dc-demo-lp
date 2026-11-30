@@ -125,7 +125,6 @@ def main():
     check("output=embed" in html, "地図の埋め込み")
     check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
     check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
-    check("表示例" in text, "お知らせ欄に『表示例』の明記")
     check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")
     check("navigator.share" in html, "友だちに送るボタン")
     sns = re.findall(r'class="sns-i"[^>]*aria-label="([^"（]+)', html)

@@ -26,6 +26,9 @@ def build(name):
     if m.G.get("kanji_num"):  # 時間・電話番号以外の数字を漢数字にする
         import kanji_num
         html = kanji_num.convert(html)
+    # 流れるお知らせ（ティッカー）は載せない
+    import re as _re
+    html = _re.sub(r'<div class="ticker".*?</div></div>', "", html, flags=_re.S)
     html = html.replace("円・", "円・<wbr>")
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html, encoding="utf-8")
