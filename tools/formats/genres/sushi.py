@@ -238,6 +238,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-t
 .yomi{min-height:3.6em;margin-top:16px;text-align:center;background:#fff;border:1px solid var(--line);padding:10px;font-size:15px}
 .yomi b{font-family:"Shippori Mincho B1",serif;font-size:22px;margin-right:6px}
 .note{font-size:13px;color:var(--sub);margin-top:10px;text-align:center}
+@media(min-width:901px) and (max-width:1100px){.str-t{padding-left:2px!important;padding-right:2px!important;gap:8px!important}}
 @media(max-width:1000px){section .wrap>h2,section .wrap>.lead{grid-row:2!important}section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1!important;grid-row:auto!important;margin-top:22px}section .wrap{grid-template-columns:auto auto 1fr!important}}
 """,
  js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",

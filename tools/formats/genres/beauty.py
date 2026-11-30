@@ -120,6 +120,7 @@ h2{letter-spacing:.1em}
 .mtabs button{min-height:48px;border:1px solid #1F2A2E;border-radius:999px;background:#fff;font:inherit;font-weight:700;cursor:pointer}
 .mtabs button[aria-selected="true"]{background:#1F2A2E;color:#fff}
 .mview svg{width:100%;max-width:300px;display:block;margin:0 auto}
+@media(min-width:600px) and (max-width:1100px) and (orientation:portrait){.mh{grid-template-columns:minmax(0,560px)!important;justify-content:center}.mview{margin:0 auto}}
 .mout{background:#fff;border:1px solid #dfe3e1;border-radius:18px;padding:16px;margin-top:10px}
 .mout b{font-family:"Zen Old Mincho",serif;font-size:22px}
 .mm{display:flex;gap:10px;margin-top:6px}
