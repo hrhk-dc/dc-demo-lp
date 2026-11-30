@@ -217,13 +217,29 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 @media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.fuda b{min-height:6.4em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+/* トップ：営業中の時間・電話・席の予約ボタン以外は縦書き */
+.fv-photo .wrap{display:grid!important;direction:rtl;grid-template-columns:repeat(4,auto) minmax(0,1fr)!important;column-gap:12px;row-gap:18px;align-items:start;justify-content:start}
+.fv-photo .wrap>*{direction:ltr}
+.fv-photo .area{grid-column:1;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
+.fv-photo h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
+.fv-photo h1 small{margin:0!important;writing-mode:vertical-rl;letter-spacing:.3em}
+.fv-photo h1 .nm{font-size:clamp(60px,13vw,104px)!important;white-space:normal!important;writing-mode:vertical-rl;letter-spacing:.08em;line-height:1.05}
+.fv-photo .kana{grid-column:3;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
+.fv-photo .catch{grid-column:4;grid-row:1;writing-mode:vertical-rl;line-height:1.8;margin:0}
+.fv-photo .hero-box{grid-column:5;grid-row:1;align-self:end;display:flex;flex-direction:row-reverse;gap:6px;margin:0;justify-content:flex-start;direction:ltr}
+.fv-photo .est{writing-mode:vertical-rl;padding:10px 5px;margin:0;letter-spacing:.3em}
+.fv-photo .hero-box .cap{writing-mode:vertical-rl;text-align:start;padding:0;max-height:18em;line-height:1.6;font-size:10px;margin:0}
+.fv-photo .status,.fv-photo .btns{grid-column:1/-1;grid-row:2;direction:ltr;justify-self:start;width:fit-content}
+.fv-photo .btns{grid-row:3;margin-top:0}
+.s-eyebrow{writing-mode:vertical-rl;left:16px!important;right:auto!important;top:96px!important;flex-direction:row;max-height:40%;overflow:hidden}
+.s-eyebrow i{width:1px!important;height:auto!important;max-width:none!important;max-height:80px;background:linear-gradient(180deg,rgba(235,215,176,.9),transparent)!important}
 /* 縦書き：見出しは右、リード文はその左、中身は左側 */
 #scene .wrap,#neta .wrap,#menu .wrap,#work .wrap,#strengths .wrap,#seats .wrap,#demae .wrap,#reserve .wrap,#faq .wrap,#access .wrap{display:grid;direction:rtl;grid-template-columns:auto auto minmax(0,1fr);column-gap:18px;align-items:start}
-.wrap>*{direction:ltr}
-.wrap>.s-sc{grid-column:1/-1;grid-row:1}
-.wrap>h2{grid-column:1;grid-row:2/span 9;writing-mode:vertical-rl;margin:0;line-height:1.5;letter-spacing:.14em}
-.wrap>.lead{grid-column:2;grid-row:2/span 9;writing-mode:vertical-rl;margin:0;max-height:19em;line-height:2;letter-spacing:.08em;font-size:14px}
-.wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:auto}
+section .wrap>*{direction:ltr}
+section .wrap>.s-sc{grid-column:1/-1;grid-row:1}
+section .wrap>h2{grid-column:1;grid-row:2/span 9;writing-mode:vertical-rl;margin:0;line-height:1.5;letter-spacing:.14em}
+section .wrap>.lead{grid-column:2;grid-row:2/span 9;writing-mode:vertical-rl;margin:0;max-height:19em;line-height:2;letter-spacing:.08em;font-size:14px}
+section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:auto}
 #work .wrap>.grid{grid-column:2/-1}
 #menu .tiers{margin-top:0!important;direction:rtl}
 #menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
@@ -261,8 +277,8 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
 .job p{writing-mode:vertical-rl;max-height:11em;line-height:1.8;font-size:13px;direction:ltr}
 @media(max-width:600px){
-.wrap>h2,.wrap>.lead{grid-row:2}
-.wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
+section .wrap>h2,section .wrap>.lead{grid-row:2}
+section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
 #work .wrap>.grid{grid-column:1/-1}
 .jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:9em}
 .seatlist{flex-wrap:wrap}
