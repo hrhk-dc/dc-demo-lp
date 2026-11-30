@@ -1,0 +1,71 @@
+{
+ "name": "八百豊",
+ "name_kana": "やおとよ",
+ "category": "八百屋",
+ "types": [
+  "store",
+  "food"
+ ],
+ "address": "埼玉県戸田市本町3丁目1-27 寺尾ビル",
+ "postal_code": "335-0023",
+ "area": "戸田市・本町",
+ "phone": "048-441-6220",
+ "phone_digits": "0484416220",
+ "hours": [
+  {
+   "day": "月",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "火",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "水",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "木",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "金",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "土",
+   "text": "営業時間はお店に確認します"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-11-30)",
+  "完了報告アプリ demo-queue A044"
+ ],
+ "notes": "案件番号 A044、訪問 2026-11-30。確認できたのは店名・住所・電話・日曜定休・マップ上で19:00まで営業の表示のみ。同じマップリンクで別案件A053にも「八百豊」の名前あり。",
+ "google_maps_url": "https://maps.app.goo.gl/kzRa8kTVKAMi2vdq7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-30",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "自作のSVGイラスト（DC制作・写真ではない）",
+   "page": "",
+   "license": "自作"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "name": "戸田ラーメンベース 和み食堂",
+ "name_kana": "とだらーめんべーす なごみしょくどう",
+ "category": "ラーメン店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市上戸田1丁目19-16",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": "048-278-8112",
+ "phone_digits": "0482788112",
+ "hours": [
+  {
+   "day": "月",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "火",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "水",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "木",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "金",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "土",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜15:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.3,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A043 / A049（同一店・統合）",
+  "Googleマップ（評価4.3、日曜11:00〜15:00、出前館・Instagramの案内あり）"
+ ],
+ "notes": "案件番号 A043（A049と同一店）、訪問 2026-11-30。確認できたのは店名・住所・電話・ラーメン屋・評価4.3・日曜の営業時間・出前館で注文可・Instagramあり（URL未確認のため載せない）のみ。メニュー・価格・席数・駅徒歩などは未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/fZDSTHNBZXv2rngF9",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-30",
+ "images": [
+  {
+   "use": "トップ（イメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "めんや 壱龍",
+ "name_kana": "めんや いちりゅう",
+ "category": "ラーメン店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市本町4丁目3-9 プランドール戸田公園 101B",
+ "postal_code": "335-0023",
+ "area": "戸田市・本町",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜15:00, 17:00〜22:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 3.5,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A046)"
+ ],
+ "notes": "案件番号 A046、訪問 2026-11-30。電話は未掲載。営業時間は日曜のみ確認、他曜日・定休日は未確認。メニュー・価格・席数・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/JGGbcKfk8NDdLxQT6",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-30",
+ "images": []
+}

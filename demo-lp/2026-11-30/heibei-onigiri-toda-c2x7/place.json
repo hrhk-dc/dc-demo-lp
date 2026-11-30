@@ -1,0 +1,65 @@
+{
+ "name": "飲めるおにぎり屋 へいべい",
+ "name_kana": "のめるおにぎりや へいべい",
+ "category": "和食店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市本町1丁目16-13",
+ "postal_code": "335-0023",
+ "area": "戸田市・本町",
+ "phone": "048-278-7277",
+ "phone_digits": "0482787277",
+ "hours": [
+  {
+   "day": "月",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "火",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "水",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "木",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "金",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "土",
+   "text": "お店に確認して記入します"
+  },
+  {
+   "day": "日",
+   "text": "お店に確認して記入します"
+  }
+ ],
+ "closed_days": null,
+ "rating": 3.6,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [
+  "出前館で注文できる"
+ ],
+ "website": null,
+ "sources": [
+  "google_maps_page (2026-11-30)",
+  "完了報告アプリ demo-queue A047"
+ ],
+ "notes": "案件番号 A047。営業時間はマップ上『15:00まで営業中』の表示のみ。オーナー投稿の 9am-3pm / 6pm-10pm は臨時の投稿のため通常時間として断定しない。姉妹店 HEYCOFFEE あり（詳細は載せない）。Instagramあり（URL未確認）。",
+ "google_maps_url": "https://maps.app.goo.gl/RZu2fYWyYbyw8KWP7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-11-30",
+ "images": []
+}

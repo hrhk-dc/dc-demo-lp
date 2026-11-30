@@ -1,0 +1,31 @@
+{
+ "name": "サンレイチャ",
+ "name_kana": "サンレイチャ（常来吃）",
+ "category": "中華料理店",
+ "genre": "飲食店/中華",
+ "address": "埼玉県戸田市本町5丁目13-18",
+ "postal_code": "335-0023",
+ "area": "戸田・本町",
+ "phone": "048-446-3846",
+ "phone_digits": "0484463846",
+ "hours": [
+  {"day": "月", "text": "要確認"},
+  {"day": "火", "text": "要確認"},
+  {"day": "水", "text": "要確認"},
+  {"day": "木", "text": "要確認"},
+  {"day": "金", "text": "要確認"},
+  {"day": "土", "text": "要確認"},
+  {"day": "日", "text": "11:00〜15:00, 17:00〜22:30"}
+ ],
+ "closed_days": null,
+ "rating": 3.9,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/kJjHWXjd2itBb6tdA",
+ "business_status": "OPERATIONAL",
+ "sources": ["完了報告アプリ demo-queue A045（店名・住所・電話・日曜の営業時間・評価）", "Googleマップ共有リンク"],
+ "notes": "案件番号 A045、訪問 2026-11-30。日曜以外の営業時間・定休日・メニュー・駅徒歩は未確認。写真は使わずSVGイラストのみ。",
+ "images": []
+}
