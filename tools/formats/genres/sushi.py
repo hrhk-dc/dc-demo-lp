@@ -132,7 +132,7 @@ G = dict(
 /* バランス調整 */
 section .wrap>h2{font-size:clamp(26px,2.7vw,38px)!important;line-height:1.55}
 .str-c::after{background:linear-gradient(180deg,rgba(20,12,6,.5) 0%,rgba(20,12,6,.62) 50%,rgba(20,12,6,.78) 100%)!important}
-.str-t{padding:24px 16px!important;gap:14px}
+.str-t{padding:24px 12px!important;gap:14px}
 .str-n em{font-style:normal;color:#e8c987}
 .fuda a{min-height:270px;justify-content:flex-start;gap:20px}
 .fuda b{font-size:24px!important}
@@ -173,20 +173,21 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 #menu .tiers{margin-top:0!important;direction:rtl}
 #menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
 /* 強み：写真の上に縦書き */
-.str-t{top:0;display:flex;flex-direction:row-reverse;justify-content:center;align-items:flex-start;gap:12px;padding:22px 14px!important}
+.str-t{top:0;display:flex;flex-direction:row-reverse;justify-content:center;align-items:flex-start;gap:10px;padding:22px 10px!important;box-sizing:border-box;overflow:hidden}
 .str-t>*{writing-mode:vertical-rl;margin:0!important;max-height:290px}
 .str-t h3{font-size:20px!important;line-height:1.6!important}
 .str-t p:last-child{line-height:1.9!important}
 .str-n{display:flex;gap:6px;align-items:center}
 .str-n i{display:none}
 /* 席のご案内：一席ずつ縦書き */
+.rv .wrap>.tag{justify-self:center;width:fit-content}.rv-box,.line-box{width:100%;max-width:560px;justify-self:center;margin-left:auto;margin-right:auto}
 .seatlist{display:flex;direction:rtl;gap:10px}
 .seatlist li{flex:1;display:flex!important;flex-direction:row-reverse;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:16px 8px!important}
 .seatlist b,.seatlist span{direction:ltr;writing-mode:vertical-rl;max-height:16em;line-height:1.8;font-size:14px}
 /* 出前・お持ち帰り */
 .sizes div{writing-mode:vertical-rl;padding:12px 8px!important;line-height:1.7}
 .flow{display:flex!important;direction:rtl;gap:10px}
-.flow li{flex:1;display:flex!important;flex-direction:column;align-items:center;gap:10px!important;direction:ltr}
+.flow li{flex:1;min-width:0;display:flex!important;flex-direction:column;align-items:center;gap:10px!important;direction:ltr}
 .flow li::before{content:counter(f,cjk-decimal)!important;width:34px!important;height:34px!important;font-style:normal!important}
 .flow li div{writing-mode:vertical-rl;max-height:14em;line-height:1.8;font-size:13px}
 .flow li div b{font-size:15px}
@@ -207,6 +208,7 @@ section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!impo
 .job p{writing-mode:vertical-rl;max-height:11em;line-height:1.8;font-size:13px;direction:ltr}
 @media(max-width:600px){
 .s-eyebrow{display:none!important}
+.sizes{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}.sizes>*,.grid{min-width:0}.sizes div{padding:12px 4px!important;font-size:13px!important}.sizes b{font-size:15px!important}.grid{grid-template-columns:minmax(0,1fr)!important}
 .fv-photo .wrap{column-gap:9px!important;padding-left:22px!important;padding-right:22px!important}
 .fv-photo h1 .nm{font-size:88px!important}
 .fv-photo .catch{font-size:17px!important}
@@ -216,7 +218,8 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-t
 #work .wrap>.grid{grid-column:1/-1}
 .jobs{grid-template-columns:1fr!important}.job{min-height:0}.job p{max-height:13em}
 .seatlist{flex-wrap:wrap}
-.flow li div{max-height:15em}}
+.flow li div{max-height:15em}.flow{gap:6px}.flow li div{font-size:12px}.flow li div b{font-size:14px}}
+@media(max-width:900px){.str-t{gap:5px!important;padding:22px 4px!important}.str-t h3{font-size:18px!important}.str-t p:last-child{font-size:12px!important}}
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 @media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}
 .fv-photo .noren{display:none}
