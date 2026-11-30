@@ -116,7 +116,7 @@ G = dict(
   signature,
   work("ひと手間の、<br>江戸前の仕事。", work_ph, [("締める", "光り物は塩と酢で締め、身をほどよく落ち着かせます。"), ("漬ける", "赤身は醤油に漬けて、味をなじませてから握ります。"), ("煮る", "穴子や蛤は、煮てからツメを塗って仕上げます。")], "仕込みの内容は、お店の実際のやり方に合わせて書き直します。"),
   greeting("ごあいさつ", ["昭和四十八年に先代が", "のれんを掲げてから、", "この町で寿司を握っております。", "近所の方が昼に一貫、", "ご家族の集まりに桶を一つ。", "そんな毎日の寿司屋で", "ありたいと思っています。", "どうぞ気軽に、", "のれんをくぐってください。"], "二代目店主", "潮見", "潮<br>見", kari="仮の文章です。ご契約時に、大将のお言葉で書き直します。"),
-  space("席のご案内", plan_svg, [("カウンター", "8席。大将の前で、お好みで一貫から。"), ("小上がり", "4名様×2卓。<br>お子様連れのご家族に。"), ("2階座敷", "最大20名様。ご法事・ご宴会はご予算に合わせてご相談ください。")]),
+  space("席のご案内", plan_svg, [("カウンター", "8席。<br>大将の前で、<br>お好みで一貫から。"), ("小上がり", "4名様×2卓。<br>お子様連れのご家族に。"), ("2階座敷", "最大20名様。<br>ご法事・ご宴会は<br>ご予算に合わせてご相談ください。")]),
   review(place, ["昼のにぎりが手ごろ", "一人でも入りやすい", "出前や法事にも"]),
   flow("demae", "出前・お持ち帰り", "ご自宅での集まりやご法事に、桶でお届けします。", demae_ph,
        '<div class="sizes"><div><b>2〜3人前</b>小桶</div><div><b>4〜5人前</b>中桶</div><div><b>6人前〜</b>大桶</div></div>',
@@ -129,6 +129,17 @@ G = dict(
  ],
  kanji_num=True,
  css="""
+/* バランス調整 */
+section .wrap>h2{font-size:clamp(26px,2.7vw,38px)!important;line-height:1.55}
+.str-c::after{background:linear-gradient(180deg,rgba(20,12,6,.5) 0%,rgba(20,12,6,.62) 50%,rgba(20,12,6,.78) 100%)!important}
+.str-t{padding:24px 16px!important;gap:14px}
+.str-n em{font-style:normal;color:#e8c987}
+.fuda a{min-height:270px;justify-content:flex-start;gap:20px}
+.fuda b{font-size:24px!important}
+.fuda small{font-size:15px!important}
+.job{display:flex!important;flex-direction:row-reverse;justify-content:center;gap:14px}
+.seatlist li{align-items:flex-start;min-height:250px}
+@media(max-width:600px){section .wrap>h2{font-size:28px!important}.fuda a{min-height:230px}}
 /* 文節の途中で改行しない */
 .tag{white-space:nowrap}
 footer{text-wrap:balance}
@@ -163,7 +174,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 #menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
 /* 強み：写真の上に縦書き */
 .str-t{top:0;display:flex;flex-direction:row-reverse;justify-content:center;align-items:flex-start;gap:12px;padding:22px 14px!important}
-.str-t>*{writing-mode:vertical-rl;margin:0!important;max-height:15em}
+.str-t>*{writing-mode:vertical-rl;margin:0!important;max-height:290px}
 .str-t h3{font-size:20px!important;line-height:1.6!important}
 .str-t p:last-child{line-height:1.9!important}
 .str-n{display:flex;gap:6px;align-items:center}
@@ -171,7 +182,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 /* 席のご案内：一席ずつ縦書き */
 .seatlist{display:flex;direction:rtl;gap:10px}
 .seatlist li{flex:1;display:flex!important;flex-direction:row-reverse;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:16px 8px!important}
-.seatlist b,.seatlist span{writing-mode:vertical-rl;max-height:14em;line-height:1.8;font-size:14px}
+.seatlist b,.seatlist span{direction:ltr;writing-mode:vertical-rl;max-height:16em;line-height:1.8;font-size:14px}
 /* 出前・お持ち帰り */
 .sizes div{writing-mode:vertical-rl;padding:12px 8px!important;line-height:1.7}
 .flow{display:flex!important;direction:rtl;gap:10px}
