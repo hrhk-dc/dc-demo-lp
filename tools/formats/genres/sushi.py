@@ -107,7 +107,7 @@ G = dict(
  share_title="寿し処 潮見（船橋・本町の寿司）", schema="Restaurant",
  sections=[
   scene("どんな時に、<br>いらっしゃいますか。", "お一人の晩酌から、ご法事のお料理まで。使い方に合わせてご案内します。",
-        [("カウンターで", "一人でも、<br>一貫から", "#menu"), ("ご家族で", "小上がりで<br>ゆっくりと", "#seats"), ("法事・宴会に", "2階座敷<br>最大20名", "#seats"), ("出前・桶で", "ご自宅や<br>集まりの席に", "#demae")]),
+        [("カウンターで", "一人でも、<br>一貫から", "#menu"), ("ご家族で", "小上がりで<br>ゆっくりと", "#seats"), ("法事・宴会に", "二階座敷<br>最大二十名", "#seats"), ("出前・桶で", "ご自宅や<br>集まりの席に", "#demae")]),
   menu_tiers("にぎりの<br>お品書き", "並・上・特上の三つから。ネタはその日の仕入れで変わります。", [
    ("並", "並にぎり", "1,650", "円（8貫）", None, "まぐろ赤身・白身・光り物・海老・玉子など", photo(U("photo-1617196034796-73dfa7b1fd56"), "黒いお皿に盛った寿司のイメージ写真", 900, 600), False),
    ("上", "上にぎり", "2,420", "円（10貫）", "人気", "並の内容に、いくら・季節の貝などが加わります", photo(U("photo-1724115890005-a610449d9ab7"), "黒いお皿に盛り合わせた寿司のイメージ写真", 900, 600), False),
@@ -128,7 +128,7 @@ G = dict(
   access(place, "JR船橋駅から歩いて5分", "%E8%88%B9%E6%A9%8B%E9%A7%85"),
  ],
  css="""
-.fuda a{align-items:center;justify-content:space-between;padding:30px 6px 22px}.fuda small{writing-mode:vertical-rl;text-orientation:upright;text-combine-upright:digits 2;letter-spacing:.1em;line-height:1.9;margin:16px 0 0;min-height:7.5em;font-size:14px;opacity:1;color:var(--ink);text-align:start}
+.fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 .noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
 .noren span{flex:1;background:var(--main2);border-radius:0 0 3px 3px;transform-origin:top;animation:sway 3.2s ease-in-out 1}
 .noren span:nth-child(2){animation-delay:.12s}.noren span:nth-child(3){animation-delay:.24s}.noren span:nth-child(4){animation-delay:.36s}
