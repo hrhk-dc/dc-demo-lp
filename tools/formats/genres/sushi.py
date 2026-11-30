@@ -128,7 +128,7 @@ G = dict(
   access(place, "JR船橋駅から歩いて5分", "%E8%88%B9%E6%A9%8B%E9%A7%85"),
  ],
  css="""
-.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.12em;line-height:1.7;margin-top:14px;min-height:6.5em;font-size:12px}
+.fuda a{align-items:center;justify-content:space-between;padding:30px 6px 22px}.fuda small{writing-mode:vertical-rl;text-orientation:upright;text-combine-upright:digits 2;letter-spacing:.1em;line-height:1.9;margin:16px 0 0;min-height:7.5em;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 .noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
 .noren span{flex:1;background:var(--main2);border-radius:0 0 3px 3px;transform-origin:top;animation:sway 3.2s ease-in-out 1}
 .noren span:nth-child(2){animation-delay:.12s}.noren span:nth-child(3){animation-delay:.24s}.noren span:nth-child(4){animation-delay:.36s}
