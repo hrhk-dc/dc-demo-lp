@@ -9,13 +9,34 @@
  "phone": "048-446-3846",
  "phone_digits": "0484463846",
  "hours": [
-  {"day": "月", "text": "要確認"},
-  {"day": "火", "text": "要確認"},
-  {"day": "水", "text": "要確認"},
-  {"day": "木", "text": "要確認"},
-  {"day": "金", "text": "要確認"},
-  {"day": "土", "text": "要確認"},
-  {"day": "日", "text": "11:00〜15:00, 17:00〜22:30"}
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜15:00, 17:00〜22:30"
+  }
  ],
  "closed_days": null,
  "rating": 3.9,
@@ -25,7 +46,18 @@
  "website": null,
  "google_maps_url": "https://maps.app.goo.gl/kJjHWXjd2itBb6tdA",
  "business_status": "OPERATIONAL",
- "sources": ["完了報告アプリ demo-queue A045（店名・住所・電話・日曜の営業時間・評価）", "Googleマップ共有リンク"],
+ "sources": [
+  "完了報告アプリ demo-queue A045（店名・住所・電話・日曜の営業時間・評価）",
+  "Googleマップ共有リンク"
+ ],
  "notes": "案件番号 A045、訪問 2026-11-30。日曜以外の営業時間・定休日・メニュー・駅徒歩は未確認。写真は使わずSVGイラストのみ。",
- "images": []
+ "images": [
+  {
+   "use": "トップ（お店の実際の画像をもとに作成）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "お店のGoogleマップに掲載の最初の画像",
+   "page": "https://maps.app.goo.gl/kJjHWXjd2itBb6tdA",
+   "license": "お店の実際の画像をもとにした営業用サンプル（要・お店の確認）"
+  }
+ ]
 }

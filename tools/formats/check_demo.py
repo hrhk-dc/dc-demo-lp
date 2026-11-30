@@ -95,7 +95,7 @@ def main():
     is_shop = "demo-lp" in d.resolve().parts  # 実店舗デモ（お手本 templates/ は写真なしでよい）
     hero = re.search(r'<picture class="fv-bg">[\s\S]*?<img[^>]*fetchpriority="high"', html)
     if is_shop:
-        check(hero, "トップ画像（Gemini画像を picture＋fetchpriority=high で表示）")
+        check(hero, "トップ画像（お店の画像をもとにした img/hero-* を picture＋fetchpriority=high で表示）")
     bad_attr = [i for i in imgs if not (re.search(r'\balt="[^"]+"', i) and "width=" in i and "height=" in i)]
     check(not bad_attr, "全画像に alt・width・height", f"{len(bad_attr)}個不足" if bad_attr else "")
     nolazy = [i for i in imgs if 'fetchpriority="high"' not in i and 'loading="lazy"' not in i]
