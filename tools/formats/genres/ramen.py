@@ -124,6 +124,7 @@ G = dict(
 .fv h1 small{font-size:22px}
 h2{font-weight:400;letter-spacing:.04em}
 .pnav{color:#161413}
+.scene .cards.tile{grid-template-columns:repeat(3,1fr);gap:10px}.tile a{padding:18px 4px 16px}.tile b{font-size:15px}.tile small{font-size:11px}
 .tile a{border:2px solid #161413;box-shadow:4px 4px 0 #161413;border-radius:0}
 .tile b{font-family:"Dela Gothic One",sans-serif;font-weight:400}
 .menu.dark{background:#C8322B!important}
