@@ -74,4 +74,3 @@ SORA = dict(eyebrow="SANUKIYA — UDON, TODA", tate="戸田の、うどん屋。
 SORA["css"] = ""
 SORA["dark_sections"] = []
 
-G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"

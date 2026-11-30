@@ -96,4 +96,3 @@ G["sections"] = _rs(G["sections"])
 SORA["css"] = 'body{background:#E7E0CE}.scene{background:#EDE6D4}.rv{background:#D9CDB0}'
 SORA["dark_sections"] = []
 
-G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"

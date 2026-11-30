@@ -105,4 +105,3 @@ SORA = dict(eyebrow="MENYA ICHIRYU — TODA", tate="一杯、いかがですか�
 SORA["css"] = 'body{background:#F7E9C4}.scene,.str,.demae{background:#FBF0D2}'
 SORA["dark_sections"] = []
 
-G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"

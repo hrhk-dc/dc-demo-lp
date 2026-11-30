@@ -556,3 +556,56 @@ footer b{{display:block;font-family:{head};font-size:22px;color:var(--on);margin
 @media(max-width:600px){{.jobs{{grid-template-columns:1fr}}.cards{{grid-template-columns:repeat(2,1fr)}}.fuda b{{min-height:6.4em}}}}
 @media(prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important;scroll-behavior:auto!important}}}}
 """
+
+
+# ---- 2026-11-30 共通の後処理（全デモに適用）----
+# 1) 「ごあいさつ」セクションは作らない  2) 文節の途中で切れる改行を直す（br→自然な位置で折り返す）
+_page_raw = page
+_CJK = r"぀-ヿ一-鿿"
+_PART = "をにでがはもとへの"
+
+
+def _jp_text(t):
+    t = t.replace("（表示例）", '<span class="nw">（表示例）</span>')
+    t = re.sub(r"([、。])(?=[" + _CJK + r"])", r"\1<wbr>", t)
+    t = re.sub(r"([" + _PART + r"])(?=[ァ-ヿ一-鿿])", r"\1<wbr>", t)
+    return t
+
+
+def _jp_wrap(html):
+    i = html.find("<body")
+    head, body = html[:i], html[i:]
+    # 流れる文字（ティッカー）は折り返さない（<wbr>で折れてしまうため、そのまま戻す）
+    keep = re.findall(r'<div class="ticker".*?</div></div>', body, flags=re.S)
+    for n, k in enumerate(keep):
+        body = body.replace(k, f"@@TICKER{n}@@", 1)
+    toks = re.split(r"(<[^>]+>)", body)
+    # <br> を、読点・助詞のあとなら「折り返し候補」(<wbr>) に置き換える（。のあと・（の前は残す）
+    for k, t in enumerate(toks):
+        if re.fullmatch(r"<br\s*/?>", t) and k > 0 and k + 1 < len(toks):
+            prev, nxt = toks[k - 1], toks[k + 1]
+            if prev and not prev.startswith("<") and nxt and not nxt.startswith("<"):
+                if re.search(r"[、" + _PART + r"]$", prev) and re.match(r"[" + _CJK + r"]", nxt) and not nxt.startswith("（"):
+                    toks[k] = "<wbr>"
+    out, skip = [], 0
+    for t in toks:
+        if t.startswith("<"):
+            m = re.match(r"<(/?)(script|style|svg|title|textarea)\b", t, re.I)
+            if m:
+                skip += -1 if m.group(1) else 1
+            out.append(t)
+        else:
+            out.append(t if skip > 0 or not t.strip() else _jp_text(t))
+    res = head + "".join(out)
+    for n, k in enumerate(keep):
+        res = res.replace(f"@@TICKER{n}@@", k, 1)
+    return res
+
+
+def page(G):
+    html = _page_raw(G)
+    html = re.sub(r'<section class="aisatsu[^"]*" id="aisatsu"[^>]*>.*?</section>\s*', "", html, flags=re.S)
+    html = html.replace("</style>", ".nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}"
+                        "@media(max-width:700px){.s-tate,.s-eyebrow{display:none}}"
+                        ".mcard .badge{white-space:nowrap}</style>", 1)
+    return _jp_wrap(html)

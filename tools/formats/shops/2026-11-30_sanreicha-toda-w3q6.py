@@ -84,4 +84,3 @@ SORA = dict(eyebrow="SANREICHA — CHINESE KITCHEN", tate="ふらっと、中華
             marquee=["戸田・本町の中華料理店", "日曜は11時から15時、17時から22時30分", "ほかの曜日はお店にご確認ください"],
             wm={"scene": "Chuka", "menu": "Menu", "access": "Welcome"}, dark=C["main"], card=C["paper"], css=sora_css(C), dark_sections=[])
 
-G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"

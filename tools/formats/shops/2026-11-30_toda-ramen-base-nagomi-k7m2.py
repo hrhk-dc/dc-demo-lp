@@ -104,4 +104,3 @@ SORA["css"] = 'body{background:#F7E9C4}.scene{background:#FBF0D2}.rv{background:
 SORA["dark_sections"] = []
 G["css"] += '.fv h1 .nm{line-height:1.25;margin-bottom:.12em}.fv .kana{margin-top:.4em}'
 G["css"] += '.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.55) 0%,rgba(20,24,30,.62) 45%,rgba(20,24,30,.88) 100%)}'
-G["hero_cap"] = "※トップの写真は、お店の外観の写真をもとにしています。"

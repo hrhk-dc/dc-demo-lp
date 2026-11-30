@@ -39,7 +39,7 @@ def cmd_new(genre, date, slug):
     out_dir = f"demo-lp/{date}/{slug}"
     head = (f'"""実店舗デモ：{out_dir}（お手本 genres/{genre}.py から作成）\n'
             '文章はすべてお店に合わせて書き換えること。お手本の架空店舗の内容を残さない。\n'
-            'トップ画像：その店に合うオリジナルのイメージ画像（Gemini生成など）を OUT/img/hero-wide.webp（16:9）・hero-tall.webp（縦長）に置くと自動で使う。実店舗の写真はもとにしない。\n'
+            'トップ画像：その店の業態に似たフリー素材の画像を OUT/img/hero-wide.webp（16:9）・hero-tall.webp（縦長）に置くと自動で使う。実店舗の写真・生成画像は使わない。\n'
             'ほかの写真：photo("https://images.unsplash.com/…", "説明") を svg の代わりに渡す（出典は place.json の images）。\n'
             'SNS：お店の実アカウントが分かれば place.json の sns に {"Instagram": "URL"} を入れる。"""\n')
     body = src[src.index("from engine import *"):a]

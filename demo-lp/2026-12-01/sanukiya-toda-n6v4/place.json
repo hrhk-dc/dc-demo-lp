@@ -62,11 +62,11 @@
  "fetched_at": "2026-12-01",
  "images": [
   {
-   "use": "トップ（お店の実際の画像をもとに作成）",
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "お店のGoogleマップに掲載の最初の画像",
-   "page": "https://maps.app.goo.gl/hLwAkmpnJds1gJB18",
-   "license": "お店の実際の画像をもとにした営業用サンプル（要・お店の確認）"
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2098135/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ]
 }

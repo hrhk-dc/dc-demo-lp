@@ -61,11 +61,11 @@
  "fetched_at": "2026-12-01",
  "images": [
   {
-   "use": "トップ",
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "AI生成画像",
-   "page": "",
-   "license": "AI生成画像（DC秘書がGeminiで生成、営業用サンプル。お店の実写ではありません）"
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/vintage-cars-parked-on-parking-lot-4665699/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ]
 }
