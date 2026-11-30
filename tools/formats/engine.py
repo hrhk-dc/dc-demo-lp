@@ -87,7 +87,7 @@ def sns_row(links=None):
             out += f'<a class="sns-i" href="{E(links[n])}" target="_blank" rel="noopener" aria-label="{n}">{ic}</a>'
         else:
             out += f'<span class="sns-i" role="img" aria-label="{n}（連携イメージ）" aria-disabled="true">{ic}</span>'
-    return (f'<div class="sns"><p class="sns-t">SNSとの連携イメージ</p><div class="sns-row">{out}</div>'
+    return (f'<div class="sns"><p class="sns-t">SNSとの連携イメージ<span class="tag">3万円プランの機能イメージ</span></p><div class="sns-row">{out}</div>'
             '<p class="sns-n">ご契約後、お店のアカウントとつなげます（リンクはサンプルのため無効）</p></div>')
 DNUM = {"日": 0, "月": 1, "火": 2, "水": 3, "木": 4, "金": 5, "土": 6}
 
