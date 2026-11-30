@@ -219,18 +219,19 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 @media(min-width:340px) and (max-width:380px){button,th,.cap,b,em{overflow-wrap:normal}button{padding-left:.7em;padding-right:.7em}}
 @media(min-width:760px){
  h2{font-size:36px}
- .fv .wrap{grid-template-columns:1fr 1.1fr;align-items:end}
+ .fv .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end}
  .hero-box{grid-row:1/8;grid-column:2}
  .hero-ill{max-width:none}
- .tiers,.mcards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
- .mcards.c2,.pgroups{grid-template-columns:1fr 1fr}
- .work .grid,.seats .grid,.demae .grid,.news .grid,.access .grid{grid-template-columns:1fr 1fr;align-items:start}
+ .tiers,.mcards.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mcards.c2,.pgroups{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .work .grid,.seats .grid,.demae .grid,.news .grid,.access .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
  .jobs{grid-template-columns:1fr}
- .points{grid-template-columns:repeat(3,1fr)}
+ .points{grid-template-columns:repeat(3,minmax(0,1fr))}
  .fixed{left:auto;right:20px;bottom:20px;width:440px;border-radius:999px;overflow:hidden}
  footer{padding-bottom:40px}
 }
-@media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.fuda b{min-height:6.4em}}
+@media(min-width:900px){.tiers,.mcards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.fuda b{min-height:6.4em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .fv{background:#FAFAF6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cpath d='M22 0V22H0' fill='none' stroke='%231F3A5A' stroke-opacity='0.06'/%3E%3C/svg%3E");color:#1b2633}
@@ -255,7 +256,7 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 .menu{background:#EAF1F6}
 .job{border-top-color:#F2C14E}.job b{color:#1F3A5A}
 .aisatsu{background:#2F5D50!important}
-.nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}</style>
+.nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}.nmt{min-width:0;overflow-wrap:anywhere}</style>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><style id="sora">
 :root{--main:#1F3A5A;--main2:#284a6e;--paper:#FAFAF6;--wood:#EAF1F6;--acc:#E2683C;--ink:#1b2633;--gold:#F2C14E;--line:#dbe3ea;--sub:#5a6672;--s-card:#FAFAF6;--s-dark:#1F3A5A;--s-acc:#E2683C;--s-gold:#F2C14E;--s-paper:#FAFAF6;--s-ink:#1b2633;--s-line:#dbe3ea;--s-sub:#5a6672}
 body{letter-spacing:.04em}

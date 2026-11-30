@@ -219,18 +219,19 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 @media(min-width:340px) and (max-width:380px){button,th,.cap,b,em{overflow-wrap:normal}button{padding-left:.7em;padding-right:.7em}}
 @media(min-width:760px){
  h2{font-size:36px}
- .fv .wrap{grid-template-columns:1fr 1.1fr;align-items:end}
+ .fv .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:end}
  .hero-box{grid-row:1/8;grid-column:2}
  .hero-ill{max-width:none}
- .tiers,.mcards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
- .mcards.c2,.pgroups{grid-template-columns:1fr 1fr}
- .work .grid,.seats .grid,.demae .grid,.news .grid,.access .grid{grid-template-columns:1fr 1fr;align-items:start}
+ .tiers,.mcards.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mcards.c2,.pgroups{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .work .grid,.seats .grid,.demae .grid,.news .grid,.access .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
  .jobs{grid-template-columns:1fr}
- .points{grid-template-columns:repeat(3,1fr)}
+ .points{grid-template-columns:repeat(3,minmax(0,1fr))}
  .fixed{left:auto;right:20px;bottom:20px;width:440px;border-radius:999px;overflow:hidden}
  footer{padding-bottom:40px}
 }
-@media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.fuda b{min-height:6.4em}}
+@media(min-width:900px){.tiers,.mcards.c3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.jobs{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.fuda b{min-height:6.4em}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 .fv{background:#F8FBF9;color:#1d332f}
@@ -252,7 +253,7 @@ footer b{display:block;font-family:"Shippori Mincho","Noto Serif JP",serif;font-
 .note{font-size:13px;color:var(--sub);margin-top:10px}
 .menu{background:#DDF0EA}
 .job{border-top-color:#E8833A}.job b{color:#24524A}
-.nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}</style>
+.nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}.nmt{min-width:0;overflow-wrap:anywhere}</style>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet"><style id="sora">
 :root{--main:#24524A;--main2:#2e6359;--paper:#F8FBF9;--wood:#DDF0EA;--acc:#E8833A;--ink:#1d332f;--gold:#9fd0c3;--line:#d6e6e0;--sub:#58686a;--s-card:#F8FBF9;--s-dark:#24524A;--s-acc:#E8833A;--s-gold:#9fd0c3;--s-paper:#F8FBF9;--s-ink:#1d332f;--s-line:#d6e6e0;--s-sub:#58686a}
 body{letter-spacing:.04em}
