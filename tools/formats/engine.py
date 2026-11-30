@@ -647,6 +647,32 @@ _UX_CSS = """
 .s-menu a{display:block;color:#F6EAD0;text-decoration:none;font-size:24px;letter-spacing:.14em;padding:16px 0;border-bottom:1px solid rgba(235,215,176,.25)}
 """
 _UX_COMMON_CSS = """
+/* ---- 中央揃え：要素は基本的に中央に置き、左右に寄せない ---- */
+.fv .wrap{grid-template-columns:minmax(0,1fr)!important;text-align:center;justify-items:center}
+.fv .hero-box{grid-column:1!important;grid-row:auto!important}
+.fv .wrap>h1,.fv .wrap>.area,.fv .wrap>.kana,.fv .wrap>.catch,.fv .wrap>.hero-box{justify-self:stretch;width:100%}
+.fv h1,.fv .area,.fv .kana,.fv .catch,.fv .cap,.fv .est{text-align:center}
+.fv .status{margin-inline:auto;justify-self:center}
+.fv .btns{justify-content:center}
+.fv .catch,.fv .lead{margin-inline:auto}
+.s-eyebrow{justify-content:center!important;left:24px!important;right:24px!important}
+.s-eyebrow i{display:none!important}
+section .wrap>h2,section .wrap>.lead,section .wrap>.cap,section .wrap>.tag,section .wrap>.note,section .wrap>.kari,.hs-hint,.hs .wrap>*{text-align:center}
+section .wrap>.lead,.lead{margin-inline:auto}
+section h2::after{margin-inline:auto!important}
+section .wrap>h2+.tag,section .wrap>.tag{display:table;margin-inline:auto}
+.s-sc{justify-content:center!important}
+.s-sc i{flex:0 1 140px!important}
+.s-wm{left:0!important;right:0!important;text-align:center;display:flex;justify-content:center}
+.pgroup>h3,.cal h3,.cal .legend{text-align:center}
+.pgroup>h3{display:table;margin-inline:auto}
+.cal,.line-box,.rv-box,.sns{margin-inline:auto}
+.cal{max-width:560px}
+.rv-box .chips,.rv-box label,.rv-box button,.cal .legend,.sns{justify-content:center;text-align:center}
+.hs-row{width:fit-content;max-width:100%;margin-inline:auto;justify-content:safe center}
+.mcards,.tiers,.pgroups,.cards,.points,.jobs{justify-content:center}
+.btns,.fv .btns{justify-content:center}
+.wrap>p.cap,.wrap>p.note{margin-inline:auto}
 html{overflow-x:hidden}/* スクロール演出（右からスライド）で、表示前に横にはみ出さないように */
 .mq{overflow:hidden;white-space:nowrap;background:var(--acc);color:#fff;padding:13px 0;font-weight:700;letter-spacing:.12em;font-size:14px;position:relative;z-index:2}
 .mq-t{display:inline-block;animation:mqscroll 36s linear infinite;will-change:transform}
