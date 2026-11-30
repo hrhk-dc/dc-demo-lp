@@ -108,7 +108,7 @@ G = dict(
  sections=[
   scene("どんな時に、<br>いらっしゃいますか。", "お一人の晩酌から、ご法事のお料理まで。使い方に合わせてご案内します。",
         [("カウンターで", "一人でも、<br>一貫から", "#menu"), ("ご家族で", "小上がりで<br>ゆっくりと", "#seats"), ("法事・宴会に", "二階座敷<br>最大二十名", "#seats"), ("出前・桶で", "ご自宅や<br>集まりの席に", "#demae")]),
-  menu_tiers("にぎりの<br>お品書き", "並・上・特上の三つから。ネタはその日の仕入れで変わります。", [
+  menu_tiers("にぎりの<br>お品書き", "並・上・特上の三つから。ネタは<wbr>その日の<wbr>仕入れで<wbr>変わります。", [
    ("並", "並にぎり", "1,650", "円（8貫）", None, "まぐろ赤身・白身・光り物・海老・玉子など", photo(U("photo-1617196034796-73dfa7b1fd56"), "黒いお皿に盛った寿司のイメージ写真", 900, 600), False),
    ("上", "上にぎり", "2,420", "円（10貫）", "人気", "並の内容に、いくら・季節の貝などが加わります", photo(U("photo-1724115890005-a610449d9ab7"), "黒いお皿に盛り合わせた寿司のイメージ写真", 900, 600), False),
    ("特上", "特上にぎり", "3,630", "円（10貫＋巻物）", "看板", "中とろ・うになど、その日いちばんのネタで", photo(U("photo-1563612116625-3012372fccce"), "木の大皿に盛った寿司のイメージ写真", 900, 600), True)],
@@ -249,7 +249,7 @@ SORA = dict(eyebrow="SUSHIDOKORO SHIOMI — EDOMAE SUSHI", tate="一貫ずつ、
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---
 from sora_struct import strengths as _st, restructure as _rs
-G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('仕入れ', '朝、市場で見て<br>その日の魚を決める。', 'いい魚がない日は、無理に握りません。<br>品書きは毎日変わります。', 'https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=700&h=760&q=70', '握り寿司のイメージ写真'), ('シャリ', '赤酢の、<br>少しかための酢飯。', 'ネタの味を引き立てる、きりっとした酢飯。<br>一貫ずつ、手で握ります。', 'https://images.unsplash.com/photo-1724115890005-a610449d9ab7?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真'), ('カウンター', '目の前で握る、<br>一貫ずつの間合い。', 'おまかせも、お好みも。<br>食べるペースに合わせてお出しします。', 'https://images.unsplash.com/photo-1563612116625-3012372fccce?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真')])])
+G["sections"] = _rs(G["sections"] + [_st("当店の強みは、<br>この3つです。", "派手なことはしません。代わりに、この3つを毎日続けています。", [('仕入れ', '朝、市場で見て<br>その日の魚を決める。', 'いい魚がない日は、無理に握りません。<br>品書きは毎日変わります。', 'https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?auto=format&fit=crop&w=700&h=760&q=70', '握り寿司のイメージ写真'), ('シャリ', '赤酢の、<br>少しかための酢飯。', 'ネタの味を引き立てる、きりっとした酢飯。<br>一貫ずつ、手で握ります。', 'https://images.unsplash.com/photo-1724115890005-a610449d9ab7?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真'), ('カウンター', '目の前で握る、<br>一貫ずつ。', 'おまかせも、お好みも。<br>食べるペースに合わせてお出しします。', 'https://images.unsplash.com/photo-1563612116625-3012372fccce?auto=format&fit=crop&w=700&h=760&q=70', '寿司のイメージ写真')])])
 SORA["wm"] = {**SORA.get("wm", {}), "strengths": "Strengths", "seats": "Seats"}
 
 SORA["css"] = 'body{background:#E8EDEF}.scene,.str{background:#EEF2F3}.seats,.demae{background:#DCE4E8}.s-band{background-image:repeating-linear-gradient(90deg,rgba(20,24,29,.10) 0 14px,transparent 14px 28px)}.s-sc .n{border-color:#B3302A;color:#B3302A}'
