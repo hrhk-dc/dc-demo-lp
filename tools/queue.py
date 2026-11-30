@@ -6,7 +6,7 @@
 合言葉は環境変数 DC_INTEGRATION_TOKEN。"""
 import json, os, sys, urllib.request
 
-APP = "https://kanryouhoukoku-kanri.pages.dev"
+APP = "https://kanryohkk-app.pages.dev"
 TOKEN = os.environ.get("DC_INTEGRATION_TOKEN", "").strip()
 
 def call(method, path, body=None):
