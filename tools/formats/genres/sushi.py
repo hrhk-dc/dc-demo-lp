@@ -130,7 +130,7 @@ G = dict(
  kanji_num=True,
  css="""
 /* トップ：営業中の時間・電話・席の予約ボタン以外は縦書き */
-.fv-photo .wrap{display:grid!important;direction:rtl;grid-template-columns:repeat(4,auto) minmax(0,1fr)!important;column-gap:12px;row-gap:18px;align-items:start;justify-content:start}
+.fv-photo .wrap{min-width:0;box-sizing:border-box;width:100%;display:grid!important;direction:rtl;grid-template-columns:repeat(5,auto)!important;column-gap:18px;row-gap:22px;align-items:start;justify-content:center}
 .fv-photo .wrap>*{direction:ltr}
 .fv-photo .area{grid-column:1;grid-row:1;writing-mode:vertical-rl;letter-spacing:.3em}
 .fv-photo h1{grid-column:2;grid-row:1;writing-mode:vertical-rl;container-type:normal!important;display:flex;flex-direction:row-reverse;gap:8px;line-height:1.1}
@@ -141,8 +141,8 @@ G = dict(
 .fv-photo .hero-box{grid-column:5;grid-row:1;align-self:end;display:flex;flex-direction:row-reverse;gap:6px;margin:0;justify-content:flex-start;direction:ltr}
 .fv-photo .est{writing-mode:vertical-rl;padding:10px 5px;margin:0;letter-spacing:.3em}
 .fv-photo .hero-box .cap{writing-mode:vertical-rl;text-align:start;padding:0;max-height:18em;line-height:1.6;font-size:10px;margin:0}
-.fv-photo .status,.fv-photo .btns{grid-column:1/-1;grid-row:2;direction:ltr;justify-self:start;width:fit-content}
-.fv-photo .btns{grid-row:3;margin-top:0}
+.fv-photo .status,.fv-photo .btns{grid-column:1/-1;grid-row:2;direction:ltr;justify-self:center;width:fit-content}
+.fv-photo .btns{grid-row:3;margin-top:0;justify-content:center}
 .s-eyebrow{writing-mode:vertical-rl;left:16px!important;right:auto!important;top:96px!important;flex-direction:row;max-height:40%;overflow:hidden}
 .s-eyebrow i{width:1px!important;height:auto!important;max-width:none!important;max-height:80px;background:linear-gradient(180deg,rgba(235,215,176,.9),transparent)!important}
 /* 縦書き：見出しは右、リード文はその左、中身は左側 */
@@ -189,6 +189,9 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 section.menu .wrap>.ala{width:100%;max-width:none!important;margin:14px 0 0!important;box-sizing:border-box}
 .job p{writing-mode:vertical-rl;max-height:11em;line-height:1.8;font-size:13px;direction:ltr}
 @media(max-width:600px){
+.fv-photo .wrap{column-gap:9px!important;padding-left:22px!important;padding-right:22px!important}
+.fv-photo h1 .nm{font-size:56px!important}
+.fv-photo .catch{font-size:17px!important}
 section .wrap>h2,section .wrap>.lead{grid-row:2}
 section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-top:22px}
 #work .wrap>.grid{grid-column:1/-1}
@@ -197,6 +200,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-t
 .flow li div{max-height:11em}}
 .fuda a{flex-direction:row-reverse;align-items:flex-start;justify-content:center;gap:14px;padding:34px 8px 22px;min-height:230px}.fuda b{min-height:0}.fuda small{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.1em;line-height:1.9;margin:6px 0 0;font-size:14px;opacity:1;color:var(--ink);text-align:start}
 @media(max-width:600px){.fuda a{min-height:0;padding:32px 6px 30px;gap:12px}.fuda small{font-size:14px}}
+.fv-photo .noren{display:none}
 .noren{display:flex;gap:4px;height:64px;padding:0 6%;position:relative;z-index:2}
 .noren span{flex:1;background:var(--main2);border-radius:0 0 3px 3px;transform-origin:top;animation:sway 3.2s ease-in-out 1}
 .noren span:nth-child(2){animation-delay:.12s}.noren span:nth-child(3){animation-delay:.24s}.noren span:nth-child(4){animation-delay:.36s}
