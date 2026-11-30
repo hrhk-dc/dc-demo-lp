@@ -623,3 +623,101 @@ def page(G):
                         "@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}"
                         ".mcard .badge{white-space:nowrap}</style>", 1)
     return _jp_wrap(html)
+
+
+# ---- 2026-11-30 共通UI（全デモに適用）----
+# 1) 右上のハンバーガー（固定表示）  2) 下部の固定バーは下スクロールで消え、上スクロールで出る
+# 3) 横スクロールできるカード列  4) トップ直下に流れ続けるマーキー（店ごとの特徴）
+_UX_CSS = """
+.s-demo{position:fixed;top:14px;left:14px;z-index:60;background:var(--s-dark,var(--main));color:#F1E3C6;font-size:10px;letter-spacing:.3em;padding:8px 14px;font-weight:700}
+.s-burger{position:fixed;top:14px;right:14px;z-index:61;width:48px;height:48px;border:1px solid rgba(235,215,176,.7);background:var(--s-dark,var(--main));color:#F6EAD0;display:grid;place-items:center;cursor:pointer;padding:0}
+.s-burger span,.s-burger span::before,.s-burger span::after{display:block;width:22px;height:2px;background:currentColor;content:"";position:relative}
+.s-burger span::before{position:absolute;top:-7px}.s-burger span::after{position:absolute;top:7px}
+.s-menu{position:fixed;inset:0;z-index:59;background:color-mix(in srgb,var(--s-dark,var(--main)) 96%,#000);display:none;padding:96px 34px 40px;overflow:auto}
+.s-menu.on{display:block}
+.s-menu ul{list-style:none;display:grid;gap:4px;padding:0;margin:0}
+.s-menu a{display:block;color:#F6EAD0;text-decoration:none;font-size:24px;letter-spacing:.14em;padding:16px 0;border-bottom:1px solid rgba(235,215,176,.25)}
+"""
+_UX_COMMON_CSS = """
+.mq{overflow:hidden;white-space:nowrap;background:var(--acc);color:#fff;padding:13px 0;font-weight:700;letter-spacing:.12em;font-size:14px;position:relative;z-index:2}
+.mq-t{display:inline-block;animation:mqscroll 36s linear infinite;will-change:transform}
+.mq-t span{display:inline-block;margin-right:2.2em}
+@keyframes mqscroll{to{transform:translateX(-25%)}}
+.hs{padding:44px 0 36px}
+.hs .wrap{min-width:0}
+.hs h2{margin-bottom:8px}
+.hs-row{display:flex;gap:14px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;padding:10px 4px 16px;margin-top:14px;cursor:grab;scrollbar-width:thin}
+.hs-row.drag{cursor:grabbing;scroll-snap-type:none}
+.hs-c{flex:0 0 min(72%,290px);scroll-snap-align:start;background:var(--card,#fff);color:var(--ink,#222);border:1px solid var(--line,#ddd);border-radius:var(--r,16px);padding:18px;text-decoration:none;display:flex;flex-direction:column;gap:6px;min-height:150px;box-shadow:var(--sh,0 6px 18px rgba(0,0,0,.08));overflow:hidden}
+.hs-c b{font-size:18px;line-height:1.5}
+.hs-c small{font-size:12px;letter-spacing:.2em;color:var(--acc)}
+.hs-c p{font-size:14px;line-height:1.8;opacity:.85;overflow-wrap:anywhere}
+.hs-c.hs-photo{padding:0;min-height:220px;position:relative;color:#fff}
+.hs-c.hs-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hs-c.hs-photo span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-size:12px}
+.hs-hint{font-size:12px;opacity:.7;margin-top:2px}
+nav.fixed{transition:transform .7s cubic-bezier(.22,.7,.2,1),opacity .6s ease}
+nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
+"""
+_UX_JS = """(function(){
+var f=document.querySelector("nav.fixed"),last=window.pageYOffset||0,tk=false;
+if(f){window.addEventListener("scroll",function(){if(tk)return;tk=true;requestAnimationFrame(function(){var y=window.pageYOffset||0,d=y-last;
+ if(y<80||d<-6)f.classList.remove("is-hidden");else if(d>6)f.classList.add("is-hidden");if(Math.abs(d)>6)last=y;tk=false})},{passive:true})}
+var r=document.querySelector(".hs-row");
+if(r){var down=false,sx=0,sl=0,moved=false;
+ r.addEventListener("pointerdown",function(e){if(e.pointerType!=="mouse")return;down=true;moved=false;sx=e.clientX;sl=r.scrollLeft});
+ window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
+ window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
+ r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+})();"""
+
+
+def finalize(html, G):
+    P = G["place"]
+    css = _UX_COMMON_CSS
+    ui = ""
+    nav = re.findall(r'<li><a href="(#[^"]+)"><svg[^>]*>.*?</svg>([^<]+)</a></li>', html, flags=re.S)
+    if 'class="s-burger"' not in html:
+        css += _UX_CSS
+        items = "".join(f'<li><a href="{h}">{E(t)}</a></li>' for h, t in nav) + ("" if any(h == "#access" for h, _ in nav) else '<li><a href="#access">アクセス</a></li>')
+        ui = ('<div class="s-demo">SAMPLE DEMO</div><button class="s-burger" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span></button>'
+              f'<div class="s-menu" role="dialog" aria-label="メニュー"><ul>{items}</ul></div>')
+        js_burger = ('(function(){var b=document.querySelector(".s-burger"),m=document.querySelector(".s-menu");if(!b)return;'
+                     'function t(o){m.classList.toggle("on",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"メニューを閉じる":"メニューを開く")}'
+                     'b.onclick=function(){t(!m.classList.contains("on"))};m.addEventListener("click",function(e){if(e.target.closest("a"))t(false)});'
+                     'document.addEventListener("keydown",function(e){if(e.key==="Escape")t(false)})})();')
+    else:
+        js_burger = ""
+    # マーキー（トップ画像のすぐ下）。店ごとの特徴・おすすめ（G["mq"]）。無ければ場所と営業の基本情報から作る
+    mq = G.get("mq") or [f'{P.get("area", "")}の{P.get("category", "お店")}', P.get("closed_days") and f'{P["closed_days"]}は定休日']
+    mq = [x for x in mq if x]
+    one = "".join(f"<span>◆　{E(x)}</span>" for x in mq)
+    mqh = f'<div class="mq" aria-label="お店の特徴"><div class="mq-t">{one * 4}</div></div>'
+    html = html.replace("</header>", "</header>" + mqh, 1)
+    # 横スクロールのカード列（ナビの直後）
+    cards = []
+    if G.get("hero_img"):
+        hi = G["hero_img"]
+        cards.append(f'<a class="hs-c hs-photo" href="#top"><img src="{hi.get("tall") or hi["wide"]}" alt="{E(P["name"])}のイメージ写真" width="450" height="563" loading="lazy"><span>※写真はイメージです。</span></a>')
+    cards.append(f'<a class="hs-c" href="{E(P["google_maps_url"])}" target="_blank" rel="noopener"><small>PLACE</small><b>場所</b><p>{E(P["address"])}</p></a>')
+    known = []
+    for h in P.get("hours", []):
+        t = h.get("text", "")
+        if t and "確認" not in t:
+            known.append(f'{h["day"]}曜　{t}')
+    hp = "<br>".join(E(x) for x in known[:3]) if known else "お店に確認して記入します"
+    cards.append(f'<a class="hs-c" href="#access"><small>HOURS</small><b>営業時間</b><p>{hp}</p></a>')
+    if P.get("phone") and P.get("phone_digits"):
+        cards.append(f'<a class="hs-c" href="tel:{E(P["phone_digits"])}"><small>TEL</small><b>お電話</b><p>{E(P["phone"])}</p></a>')
+    for h, t in nav:
+        if h not in ("#access",):
+            cards.append(f'<a class="hs-c" href="{h}"><small>{E(h[1:].upper())}</small><b>{E(t)}</b><p>ページ内で見る</p></a>')
+    if 'id="news"' in html:
+        cards.append('<a class="hs-c" href="#news"><small>CALENDAR</small><b>今月の店休日</b><p>カレンダーで見る</p></a>')
+    hs = (f'<section class="hs" id="hs"><div class="wrap"><h2>ひと目で、お店のこと</h2><p class="lead">横にスワイプして見られます。</p>'
+          f'<div class="hs-row" tabindex="0" aria-label="お店のポイント（横にスクロール）">{"".join(cards)}</div><p class="hs-hint">← 左右にスクロール →</p></div></section>')
+    html = re.sub(r'(<nav class="pnav".*?</nav>)', lambda m: m.group(1) + hs, html, count=1, flags=re.S)
+    html = html.replace("</head>", f"<style id=\"ux\">{css}</style></head>", 1)
+    html = html.replace("</footer>", "</footer>" + ui, 1)
+    html = html.replace("</body>", f"<script>{js_burger}{_UX_JS}</script></body>", 1)
+    return html

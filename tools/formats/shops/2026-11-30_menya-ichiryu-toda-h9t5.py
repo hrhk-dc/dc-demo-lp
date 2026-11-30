@@ -104,4 +104,4 @@ h2{font-weight:400;letter-spacing:.04em}
 SORA = dict(eyebrow="MENYA ICHIRYU — TODA", tate="一杯、いかがですか。", wm={"scene": "Ramen", "menu": "Menu", "access": "Welcome"}, dark="#161413", card="#FFF8E4")
 SORA["css"] = 'body{background:#F7E9C4}.scene,.str,.demae{background:#FBF0D2}'
 SORA["dark_sections"] = []
-
+G["mq"] = ["戸田市本町のラーメン店", "日曜は昼も夜も営業（11:00〜15:00・17:00〜22:00）", "看板の一杯（表示例）", "サイドとトッピング（表示例）", "Googleマップで場所を確認できます"]

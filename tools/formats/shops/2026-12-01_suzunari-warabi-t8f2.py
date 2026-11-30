@@ -95,4 +95,4 @@ from sora_struct import restructure as _rs
 G["sections"] = _rs(G["sections"])
 SORA["css"] = 'body{background:#E7E0CE}.scene{background:#EDE6D4}.rv{background:#D9CDB0}'
 SORA["dark_sections"] = []
-
+G["mq"] = ["蕨市錦町の居酒屋", "日曜は11:30〜22:00の営業", "電話 048-445-0300", "お酒と一品料理（表示例）", "席のご予約は、お店に確認して記入します"]

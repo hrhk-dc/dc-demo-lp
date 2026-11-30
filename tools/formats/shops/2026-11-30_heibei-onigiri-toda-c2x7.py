@@ -84,4 +84,4 @@ h2{font-weight:400}
 SORA = dict(eyebrow="HEIBEI — ONIGIRI & DRINKS", tate="ふらっと、へいべい。",
             marquee=["おにぎりと一杯", "出前館で注文できます", "戸田市本町", "営業時間はお問い合わせください"],
             wm={"scene": "Onigiri", "higawari": "Onigiri & Drinks", "menu": "Menu", "access": "Welcome"}, dark="#2a2118", dark_sections=["higawari"])
-
+G["mq"] = ["戸田市本町の飲めるおにぎり屋", "おにぎりと和食", "出前館でもご注文いただけます", "電話 048-278-7277", "おにぎりと一杯（表示例）"]

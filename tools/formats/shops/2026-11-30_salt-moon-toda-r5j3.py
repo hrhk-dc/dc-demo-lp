@@ -70,4 +70,4 @@ h2{font-weight:900}
 SORA = dict(eyebrow="SALT MOON — BAKERY", tate="戸田の、ベーカリー。", wm={"scene": "Bakery", "menu": "Menu", "access": "Welcome"}, dark="#4A2E1E", card="#FFFDF8")
 SORA["css"] = 'body{background:#FBF6EC}'
 SORA["dark_sections"] = []
-
+G["mq"] = ["戸田市新曽のベーカリー", "日曜は定休日", "電話 048-229-2208", "パンの種類は、お店に確認して記入します（表示例）", "取り置きの方法は、お店に確認して記入します"]

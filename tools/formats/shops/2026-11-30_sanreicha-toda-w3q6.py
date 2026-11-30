@@ -83,4 +83,4 @@ from sora_struct import sora_css
 SORA = dict(eyebrow="SANREICHA — CHINESE KITCHEN", tate="ふらっと、中華。",
             marquee=["戸田・本町の中華料理店", "日曜は11時から15時、17時から22時30分", "ほかの曜日はお店にご確認ください"],
             wm={"scene": "Chuka", "menu": "Menu", "access": "Welcome"}, dark=C["main"], card=C["paper"], css=sora_css(C), dark_sections=[])
-
+G["mq"] = ["戸田市本町の中華料理店", "日曜は11:00〜15:00・17:00〜22:30", "電話 048-446-3846", "炒飯・餃子・麻婆豆腐（表示例）", "おすすめは、お店に確認して記入します（表示例）"]
