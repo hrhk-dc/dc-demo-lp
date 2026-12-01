@@ -1,0 +1,98 @@
+{
+ "name": "リラクゼーションAnhinayu",
+ "name_kana": null,
+ "category": "リラクゼーション",
+ "types": [
+  "health",
+  "spa"
+ ],
+ "address": "埼玉県戸田市中町1丁目28-57 マンハイム戸田 302",
+ "postal_code": "335-0012",
+ "area": "戸田市・中町",
+ "phone": "070-4407-1510",
+ "phone_digits": "07044071510",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A059)"
+ ],
+ "notes": "案件番号 A059、訪問 2026-12-02。Googleマップのカテゴリは「エステティック サロン」。営業時間は火曜 9:00〜21:00 のみ確認、他曜日・定休日・メニュー・料金は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/499ogrha7DEzk6nQ7",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（アロマと小物（イメージ））",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7795827/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（キャンドルとトレイ（イメージ））",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6724539/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（足のケア（イメージ））",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/19695966/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（ハーブとキャンドル（イメージ））",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3865773/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}

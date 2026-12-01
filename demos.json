@@ -1,6 +1,15 @@
 {
- "count": 25,
+ "count": 26,
  "demos": [
+  {
+   "date": "2026-12-02",
+   "slug": "anhinayu-toda-q5t8",
+   "name": "リラクゼーションAnhinayu",
+   "category": "リラクゼーション",
+   "area": "戸田市・中町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-02/anhinayu-toda-q5t8/",
+   "google_maps_url": "https://maps.app.goo.gl/499ogrha7DEzk6nQ7"
+  },
   {
    "date": "2026-12-01",
    "slug": "suzunari-warabi-t8f2",
