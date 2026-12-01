@@ -1,5 +1,5 @@
 {
- "count": 26,
+ "count": 27,
  "demos": [
   {
    "date": "2026-12-02",
@@ -36,6 +36,15 @@
    "area": "蕨市・北町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/minicar-century-warabi-d3k9/",
    "google_maps_url": "https://maps.app.goo.gl/dMsGFNBZ61vfQcWu8"
+  },
+  {
+   "date": "2026-12-01",
+   "slug": "pottery-fancy-glaze-toda-k6w2",
+   "name": "ポタリーペインティング倶楽部 ファンシーグレイズ",
+   "category": "ポタリーペインティング（カルチャースクール）",
+   "area": "戸田市・下前",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-01/pottery-fancy-glaze-toda-k6w2/",
+   "google_maps_url": "https://maps.app.goo.gl/Q5TG7STaSBHMTkYo9"
   },
   {
    "date": "2026-12-01",

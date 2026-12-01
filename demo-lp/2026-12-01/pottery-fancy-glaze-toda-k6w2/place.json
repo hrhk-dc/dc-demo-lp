@@ -1,0 +1,98 @@
+{
+ "name": "ポタリーペインティング倶楽部 ファンシーグレイズ",
+ "name_kana": null,
+ "category": "ポタリーペインティング（カルチャースクール）",
+ "types": [
+  "school",
+  "art"
+ ],
+ "address": "埼玉県戸田市下前1丁目6-22",
+ "postal_code": "335-0016",
+ "area": "戸田市・下前",
+ "phone": "048-433-0256",
+ "phone_digits": "0484330256",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": "https://fancy-glaze.com",
+ "sources": [
+  "google_maps (チャットで直接渡されたリンク)"
+ ],
+ "notes": "Googleマップのカテゴリは「カルチャー スクール」。ホームページあり（fancy-glaze.com）。営業時間・定休日・コース・料金は未確認。訪問日 2026-12-01（今日）。案件番号なし（キューに該当なし）。",
+ "google_maps_url": "https://maps.app.goo.gl/Q5TG7STaSBHMTkYo9",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-01",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/person-painting-on-mug-2310883/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（筆で絵付けをする様子（イメージ））",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4241337/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（お皿に絵付け（イメージ））",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/14120338/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（色とりどりの器（イメージ））",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/13385627/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（工房の雰囲気（イメージ））",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/18267464/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
