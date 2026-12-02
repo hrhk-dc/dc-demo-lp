@@ -1,0 +1,98 @@
+{
+ "name": "寿司和",
+ "name_kana": null,
+ "category": "寿司店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市上戸田4丁目6-5",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": "048-443-2600",
+ "phone_digits": "0484432600",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜20:00"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.1,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A065)"
+ ],
+ "notes": "案件番号 A065、訪問 2026-12-03。確認できたのは店名・寿司店・住所・電話・評価4.1・火曜の営業時間(11:00〜20:00)の表示のみ。メニュー・価格・席数・定休日・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/8sabqRjXPJVrL97o8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1599569958048-2051d3f9a3e9",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（穴子のにぎり）",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11661143/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（穴子の押し寿司）",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/858496/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（巻き寿司とわさび）",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1599569958048-2051d3f9a3e9",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（寿司の盛り合わせ）",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1678312546873-61495b72a76f",
+   "license": "Unsplash License（商用利用可）"
+  }
+ ]
+}
