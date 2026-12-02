@@ -1,0 +1,83 @@
+{
+ "name": "うな仁",
+ "name_kana": null,
+ "category": "うなぎ料理",
+ "types": [
+  "restaurant"
+ ],
+ "address": "埼玉県戸田市上戸田4丁目7-21",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A064)"
+ ],
+ "notes": "案件番号 A064、訪問 2026-12-03。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/a2PSyKySt45VqE5k8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "PAKUTASO",
+   "page": "https://www.pakutaso.com/en/20261037274post-58653.html",
+   "license": "PAKUTASO 利用規約（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（うな重のイメージ）",
+   "url": "img/g1.webp",
+   "source": "PAKUTASO",
+   "page": "https://www.pakutaso.com/en/20190913273post-23443.html",
+   "license": "PAKUTASO 利用規約（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（うな丼のイメージ）",
+   "url": "img/g2.webp",
+   "source": "PAKUTASO",
+   "page": "https://www.pakutaso.com/en/20250730205post-54868.html",
+   "license": "PAKUTASO 利用規約（商用利用可・クレジット不要）"
+  }
+ ]
+}
