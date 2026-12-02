@@ -285,7 +285,7 @@ section .lead{margin-top:6px}
 .band{height:clamp(110px,22vw,240px)}
 .scene{background:var(--paper) linear-gradient(rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/28px 28px!important}
 #works{background:#FFFDF8 repeating-linear-gradient(90deg,rgba(138,90,51,.16) 0 1px,transparent 1px 18px)!important}
-#menu{background:linear-gradient(160deg,#E9E0CF,#D9C8A6)!important}
+#menu{background:linear-gradient(rgba(138,90,51,.16) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(138,90,51,.16) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(160deg,#E9E0CF,#D9C8A6)!important}
 #work{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(135deg,#EADFC8 0%,#DCCBA8 100%)!important}
 #standard{background:var(--paper) linear-gradient(rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/24px 24px!important}
 #diag{background:repeating-linear-gradient(8deg,rgba(138,90,51,.15) 0 3px,transparent 3px 11px),#E9E0CF!important}
