@@ -109,6 +109,13 @@ IMAGES += [_U("写真帯1", "1777613359399-d13a513aa571", "https://unsplash.com/
  _U("写真帯2", "1709746837880-f96b4f588ce5", "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-wooden-floor-4Qfr0FF_2m0"),
  _U("写真帯3", "1777740718372-75b8d23d3cc0", "https://unsplash.com/photos/sunlight-streams-down-a-wooden-hallway-in-an-old-building-4jAhqZRzsVI")]
 
+def price_tabs(title, lead, groups, note, tag=None):
+    """工事の種類ごとのタブで切り替える費用の目安（engine の price_table と同じ表の形・クラスを使う）"""
+    tabs = "".join(f'<button type="button" role="tab" id="pt-{i}" aria-controls="pp-{i}" aria-selected="{"true" if i == 0 else "false"}"{"" if i == 0 else " tabindex=\"-1\""}>{g}</button>' for i, (g, _) in enumerate(groups))
+    panels = "".join(f'<div class="pgroup" role="tabpanel" id="pp-{i}" aria-labelledby="pt-{i}"{"" if i == 0 else " hidden"}><h3>{g}の費用の目安</h3><table class="ptable">' + "".join(
+        f'<tr><th>{m}</th><td class="tm">{tm}</td><td class="pp">{pr}</td></tr>' for m, tm, pr in rows) + '</table></div>' for i, (g, rows) in enumerate(groups))
+    return sec("menu", "menu", h2(title, lead, tag) + f'<div class="ptabs" role="tablist" aria-label="工事の種類">{tabs}</div><div class="pgroups">{panels}</div><p class="cap">{note}</p>')
+
 C = dict(main="#2B2A26", main2="#38352F", paper="#F3EEE4", wood="#E9E0CF", acc="#8A5A33", ink="#2A2520", gold="#B8996B", line="#D9CEB9", on="#F3EEE4", sub="#6B6254")
 G = dict(
  place=place, title_genre="工務店・注文住宅・リフォーム", description="つくば市の工務店「森下工務店」。地元の木で建てる注文住宅から、水まわりのリフォーム、手すり一本の小さな工事まで。",
@@ -123,7 +130,7 @@ G = dict(
   scene("どんなことを<br>お考えですか。", "大きな工事も、小さな修理も、まずはご相談ください。", [("家を建てる", "注文住宅<br>平屋・二世帯", "#works", ICONS["house"]), ("直したい", "キッチン<br>浴室・外壁", "#works", ICONS["menu"]), ("小さな工事", "手すり・段差<br>網戸・建具", "#works", ICONS["seat"]), ("まず話を聞きたい", "無料相談<br>見学会・資料請求", "#reserve", ICONS["talk"])], style="tile"),
   jirei,
   B1,
-  price_table("工事の種類と費用の目安", "建物の状態で変わります。現地を見てから、内訳つきのお見積もりを出します。", [
+  price_tabs("工事の種類と費用の目安", "建物の状態で変わります。現地を見てから、内訳つきのお見積もりを出します。", [
     ("新築", [("注文住宅（木造2階建て）", "5〜6か月", "お問い合わせ"), ("平屋", "4〜5か月", "お問い合わせ")]),
     ("リフォーム", [("キッチンの入れ替え", "1〜2週間", "80万円〜"), ("浴室（ユニットバス）", "1週間", "100万円〜"), ("外壁の塗り替え", "2〜3週間", "120万円〜")]),
     ("小さな工事", [("手すりの取り付け", "半日", "2万円〜"), ("網戸・障子の張り替え", "1日", "3,000円〜")])],
@@ -293,6 +300,17 @@ section .lead{margin-top:6px}
 #review .score .n,#review h2,#access h2{color:#F3EEE4}
 #review h2::before,#access h2::before{color:#E2C48F;background-image:linear-gradient(#E2C48F,#E2C48F)}
 @media(max-width:380px){.case dl{grid-template-columns:1fr}}
+.ptabs{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding:2px 2px 8px;scroll-snap-type:x proximity;scrollbar-width:none}
+.ptabs::-webkit-scrollbar{display:none}
+.ptabs button{flex:0 0 auto;scroll-snap-align:start;min-height:48px;padding:0 20px;border:1px solid var(--acc);background:#fff;color:var(--acc);font:inherit;font-weight:700;font-size:15px;letter-spacing:.06em;cursor:pointer;border-radius:2px}
+.ptabs button[aria-selected=true]{background:var(--acc);color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.ptabs button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#menu .pgroups{margin-top:6px!important;display:block}
+#menu .pgroup[hidden]{display:none}
+#menu .pgroup{background:#fff;border:1px solid var(--line);padding:14px 16px;animation:ptin .25s ease}
+#menu .pgroup h3{font-size:16px}
+@keyframes ptin{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#menu .pgroup{animation:none}}
 .cwrap{position:relative;margin-top:16px}
 .cases{display:flex!important;grid-template-columns:none!important;gap:16px!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:4px 20px 14px;margin:0 -20px!important;scrollbar-width:thin;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .cases .case{flex:0 0 84%;min-width:0;scroll-snap-align:start;grid-column:auto!important}
@@ -313,6 +331,8 @@ function st(){if(!sc||!pv||!nx)return;pv.disabled=sc.scrollLeft<=4;nx.disabled=s
 function mv(d){const c=cs.find(x=>!x.hidden),w=c?c.getBoundingClientRect().width+16:sc.clientWidth;sc.scrollBy({left:d*w,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
 if(sc&&pv&&nx){pv.onclick=()=>mv(-1);nx.onclick=()=>mv(1);sc.addEventListener("scroll",st,{passive:true});addEventListener("resize",st);}
 bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f));up();if(sc)sc.scrollLeft=0;st()});up();st();
+const pts=[...document.querySelectorAll(".ptabs [role=tab]")];function pick(t,f){pts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on});if(f)t.focus();t.scrollIntoView({block:"nearest",inline:"nearest"})}
+pts.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();pick(pts[(i+d+pts.length)%pts.length],1)}}});
 const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);document.getElementById(x.getAttribute("aria-controls")).hidden=!on})});})();""",
 )
 
