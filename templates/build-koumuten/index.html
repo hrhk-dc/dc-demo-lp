@@ -352,6 +352,35 @@ body{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3
 .band span{position:absolute;left:20px;bottom:18px;z-index:1;color:#fff;font-family:"Shippori Mincho",serif;font-size:clamp(16px,4.4vw,26px);letter-spacing:.12em;text-shadow:0 1px 10px rgba(0,0,0,.5)}
 .works h2::before,.spec h2::before,.stdspec h2::before{content:"";display:block;width:120px;height:9px;margin-bottom:14px;border:solid var(--acc);border-width:0 1px;background:linear-gradient(var(--acc),var(--acc)) center/100% 1px no-repeat;opacity:.55}
 @media(min-width:760px){.band span{left:max(20px,calc((100vw - 1080px)/2 + 20px))}}
+
+/* 第4ラウンド：全セクションに見える背景・余白圧縮・見出し番号 */
+body{counter-reset:sec}
+section{padding:40px 0!important;counter-increment:sec}
+@media(min-width:760px){section{padding:56px 0!important}}
+section[id] h2::before{content:counter(sec,decimal-leading-zero);display:block;width:150px;padding-bottom:3px;margin:0 0 8px;font-family:"Shippori Mincho",serif;font-size:15px;letter-spacing:.25em;color:var(--acc);background:linear-gradient(var(--acc),var(--acc)) 0 100%/100% 1px no-repeat;border:0;opacity:1}
+section .lead{margin-top:6px}
+.tag{margin-bottom:6px}
+.cards,.tiers,.pgroups,.mcards,.pgrid,.sgrid{margin-top:18px}
+.stabs,.dg{margin-top:16px}.tl{margin-top:20px}.spanel{margin-top:18px}
+.rv-box,.line-box{margin-top:16px}
+.cases{gap:24px 20px}
+.band{height:clamp(110px,22vw,240px)}
+.scene{background:var(--paper) linear-gradient(rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/28px 28px!important}
+#works{background:#FFFDF8 repeating-linear-gradient(90deg,rgba(138,90,51,.16) 0 1px,transparent 1px 18px)!important}
+#menu{background:linear-gradient(160deg,#E9E0CF,#D9C8A6)!important}
+#work{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(135deg,#EADFC8 0%,#DCCBA8 100%)!important}
+#standard{background:var(--paper) linear-gradient(rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,rgba(138,90,51,0.2) 1px,transparent 1px) 0 0/24px 24px!important}
+#diag{background:repeating-linear-gradient(8deg,rgba(138,90,51,.15) 0 3px,transparent 3px 11px),#E9E0CF!important}
+#flow{background:linear-gradient(90deg,transparent 0 11px,rgba(138,90,51,.2) 11px 12px,transparent 12px),linear-gradient(180deg,#F3EEE4,#E6DAC0)!important}
+#people{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E"),#E4D8BE!important}
+#area{background:var(--paper) linear-gradient(rgba(138,90,51,0.18) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(138,90,51,0.18) 1px,transparent 1px) 0 0/40px 40px!important}
+#review{background:linear-gradient(rgba(255,255,255,0.1) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,0.1) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(160deg,#2B2A26,#46392B)!important}
+#reserve{background:repeating-linear-gradient(45deg,rgba(138,90,51,.13) 0 2px,transparent 2px 14px),linear-gradient(180deg,#EFE6D2,#DDCFAE)!important}
+#news{background:#FFFDF8 linear-gradient(rgba(138,90,51,0.16) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(138,90,51,0.16) 1px,transparent 1px) 0 0/32px 32px!important}
+#faq{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E"),#F3EEE4!important}
+#access{background:linear-gradient(rgba(255,255,255,0.1) 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,rgba(255,255,255,0.1) 1px,transparent 1px) 0 0/36px 36px,linear-gradient(180deg,#3a2f22,#26221C)!important}
+#review .score .n,#review h2,#access h2{color:#F3EEE4}
+#review h2::before,#access h2::before{color:#E2C48F;background-image:linear-gradient(#E2C48F,#E2C48F)}
 @media(max-width:380px){.case dl{grid-template-columns:1fr}}
 .nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}.nmt{min-width:0;overflow-wrap:anywhere}</style>
 <style id="ux">

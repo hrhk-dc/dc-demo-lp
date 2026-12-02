@@ -252,6 +252,34 @@ h2::after{{content:"";position:absolute;left:0;right:-6px;bottom:0;height:8px;ba
 @media(prefers-reduced-motion:reduce){{.trouble::after,.report::before{{transform:none}}}}
 """
 
+
+def _ln(a, c=N): return f"repeating-linear-gradient(180deg,transparent 0 28px,rgba(31,58,90,{a}) 28px 29px)"
+THEME_CSS += f"""
+body{{counter-reset:sec}}
+section,section.dark{{padding:40px 0}}
+@media(min-width:760px){{section,section.dark{{padding:56px 0}}}}
+section h2{{margin:0}}.tag{{margin-bottom:8px}}.lead{{margin-top:6px}}
+section h2:first-of-type::before{{counter-increment:sec;content:"No." counter(sec,decimal-leading-zero);display:block;width:fit-content;margin:0 0 8px;padding:2px 12px;background:{Y};color:{N};font:900 13px "Zen Maru Gothic",sans-serif;letter-spacing:.1em;border-radius:3px;transform:rotate(-2deg);box-shadow:0 2px 0 rgba(31,58,90,.25);outline:2px solid {ACC};outline-offset:2px}}
+.fusens,.gp,.tt,.steps,.tcs,.rp-wrap{{margin-top:14px}}.steps{{margin-top:14px}}.ph{{margin-top:14px}}
+.pgroups,.demae .grid,.seats .grid,.news .grid,.access .grid,.mcards,.tiers{{margin-top:14px}}.pgroups{{gap:14px}}
+section.trouble{{background:#FFF3C4 {grid(N,.16,24)}}}
+section.geppi{{background:linear-gradient(160deg,#CFE2F3,#EAF2FA 60%,#FDF1C9)}}
+section.week{{background:#fff {_ln(.2)}}}
+section.menu{{background:#fff {grid(N,.18,22)}}}
+section.testprep{{background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.14),transparent 45%),radial-gradient(circle at 85% 80%,rgba(255,255,255,.1),transparent 40%),#2F5D50}}
+section.report{{background:repeating-linear-gradient(135deg,#FDF1C9 0 14px,#FBE9AE 14px 28px)}}
+section.teachers{{background:#CFE6DB radial-gradient(rgba(47,93,80,.28) 1.6px,transparent 1.8px) 0 0/16px 16px}}
+section.demae{{background:#fff {_ln(.22)};background-image:linear-gradient(90deg,transparent 22px,rgba(201,80,31,.45) 22px 24px,transparent 24px),{_ln(.22)}}}
+section.seats{{background:#DCE8F4 {grid(N,.2,20)}}}
+section.rep{{background:linear-gradient(150deg,#1F3A5A,#2F5D7A)!important;color:#fff}}
+section.rv{{background:repeating-linear-gradient(135deg,#FFF0B8 0 16px,#FFE79A 16px 32px)}}
+section.news{{background:#E6EFF8 {_ln(.2)}}}
+section.faq{{background:#fff {grid(N,.16,26)}}}
+section.access{{background:#1F3A5A radial-gradient(rgba(242,193,78,.28) 1.6px,transparent 1.8px) 0 0/18px 18px!important;color:#fff}}
+section.aisatsu{{background:#2F5D50 {_ln(.16)}!important}}
+section.rep h2,section.access h2,section.aisatsu h2,section.rep .lead{{color:#fff}}
+"""
+
 def THEME(html, G):
     import re
     P = G["place"]

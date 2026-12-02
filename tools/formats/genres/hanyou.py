@@ -268,6 +268,34 @@ section::before,section::after{content:"";position:absolute;pointer-events:none;
 .hx::before{content:"";position:absolute;right:-70px;top:-50px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(126,196,214,.35),rgba(126,196,214,0) 70%);pointer-events:none}
 .hx .hxw{position:relative;z-index:1}
 @media(prefers-reduced-motion:no-preference){.price::before,.stain::before{animation:fl 9s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-12px)}}}
+
+/* 第4ラウンド：無地ゼロ・余白詰め・見出し飾り */
+section{padding:40px 0!important;counter-increment:sec}
+@media(min-width:760px){section{padding:56px 0!important}}
+body{counter-reset:sec}
+section .wrap>h2{margin-top:0;margin-bottom:6px}
+section .wrap>.lead{margin-top:4px;margin-bottom:0}
+section h2::before{display:table;margin:0 auto 8px;padding:3px 12px 3px 28px;border-radius:99px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 20'%3E%3Cpath d='M8 1q6 7 6 11a6 6 0 0 1-12 0q0-4 6-11z' fill='%232A9DB8'/%3E%3C/svg%3E") 8px center/12px 15px no-repeat,#fff;border:1.5px solid #7EC4D6;font:700 12px "BIZ UDPGothic",sans-serif;letter-spacing:.14em;color:#176360}
+.dark h2::before,.stain h2::before{background-color:#E6F4FA}
+.price h2::before{content:"01  PRICE"}.finish h2::before{content:"02  FINISH"}.care h2::before{content:"03  CARE LABEL"}.stain h2::before{content:"04  STAIN"}
+.flow2 h2::before{content:"05  FLOW"}.svc h2::before{content:"06  SERVICE"}.rep h2::before{content:"07  VOICE"}.rv h2::before{content:"08  RESERVE"}
+.news h2::before{content:"09  NEWS"}.faq h2::before{content:"10  Q&A"}.access h2::before{content:"11  ACCESS"}
+.tabs{margin-top:10px}.cbs,.sl,.tl,.svg3,.cmp{margin-top:12px}.cmp-ph-w{margin:12px 0}.tl li{padding-bottom:12px}
+section.price{background:radial-gradient(circle at 90% 14%,rgba(42,157,184,.30) 0 48px,transparent 50px),radial-gradient(circle at 80% 30%,rgba(126,196,214,.45) 0 22px,transparent 24px),radial-gradient(circle at 8% 88%,rgba(42,157,184,.26) 0 64px,transparent 66px),radial-gradient(circle at 18% 70%,rgba(126,196,214,.4) 0 16px,transparent 18px),linear-gradient(180deg,#fff,#C9E8F3)}
+section.finish{background:repeating-linear-gradient(90deg,rgba(15,76,74,.12) 0 2px,transparent 2px 16px),linear-gradient(180deg,#DCF0F8,#EAF6FB)}
+section.care{background:radial-gradient(rgba(15,76,74,.25) 2.2px,transparent 2.6px) 0 0/20px 20px,#F2FAFC}
+section.stain{background:radial-gradient(circle at 12% 20%,transparent 0 34px,rgba(255,255,255,.28) 35px 37px,transparent 38px),radial-gradient(circle at 88% 78%,transparent 0 50px,rgba(126,196,214,.4) 51px 54px,transparent 55px),radial-gradient(circle at 70% 14%,rgba(255,255,255,.18) 0 14px,transparent 16px),linear-gradient(160deg,#0F4C4A,#176360)}
+section.flow2{background:linear-gradient(rgba(42,157,184,.22) 1px,transparent 1px) 0 0/26px 26px,linear-gradient(90deg,rgba(42,157,184,.22) 1px,transparent 1px) 0 0/26px 26px,#fff}
+section.svc{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24'%3E%3Cpath d='M0 12q20-14 40 0t40 0' fill='none' stroke='%232A9DB8' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E") 0 8px/80px 24px repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24'%3E%3Cpath d='M0 12q20-14 40 0t40 0' fill='none' stroke='%232A9DB8' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E") 0 calc(100% - 30px)/80px 24px repeat-x,linear-gradient(180deg,#BFE3F0,#E6F4FA)}
+section.rep{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24'%3E%3Cpath d='M0 12q20-14 40 0t40 0' fill='none' stroke='%23fff' stroke-opacity='.22' stroke-width='2'/%3E%3C/svg%3E") 0 12px/80px 24px repeat-x,radial-gradient(circle at 90% 85%,rgba(126,196,214,.3) 0 70px,transparent 72px),linear-gradient(135deg,#0F4C4A,#1d7570)!important;color:#fff}
+section.rv{background:repeating-linear-gradient(135deg,rgba(42,157,184,.16) 0 10px,transparent 10px 24px),#E2F2F8}
+section.news{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24'%3E%3Cpath d='M0 12q20-14 40 0t40 0' fill='none' stroke='%232A9DB8' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E") 0 100%/80px 24px repeat-x,url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='24'%3E%3Cpath d='M0 12q20-14 40 0t40 0' fill='none' stroke='%232A9DB8' stroke-opacity='.35' stroke-width='2'/%3E%3C/svg%3E") 0 calc(100% - 20px)/80px 24px repeat-x,linear-gradient(180deg,#fff,#EAF6FB)}
+section.faq{background:linear-gradient(90deg,rgba(42,157,184,.14) 50%,transparent 50%) 0 0/36px 36px,linear-gradient(rgba(42,157,184,.14) 50%,transparent 50%) 0 0/36px 36px,#F7FBFD}
+section.access{background:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(160deg,#14302F,#0F4C4A)!important;color:#fff}
+section::before,section::after{display:none}
+.hx h1,.hx .hxw{margin-top:0}
+.hx .hxw{padding-top:18px;padding-bottom:16px;gap:12px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 """,
  js="""(function(){
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],W="日月火水木金土";
