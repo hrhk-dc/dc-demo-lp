@@ -73,7 +73,7 @@ G = dict(
 .fv .status{background:#fff;border-color:#e4e0d2}.fv .btn.line{color:#252F2A;border-color:#252F2A}.fv .cap{color:#606a64}
 .tile a{background:#E5ECE4;border:none}
 .jikan{background:#2F3E36;color:#FBF7EE}.jikan h2,.jikan .lead{color:#FBF7EE}
-.tm{background:#FBF7EE;color:#252F2A;border-radius:20px;padding:20px;margin-top:18px}
+div.tm{background:#FBF7EE;color:#252F2A;border-radius:20px;padding:20px;margin-top:18px}
 .tmv{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .tmv b{font-family:"Kiwi Maru",serif;font-size:64px;line-height:1;color:#2F3E36}
 .tmv em{font-style:normal;margin-left:auto;font-size:28px;font-weight:700;color:#C98C4F}
