@@ -356,10 +356,11 @@ CSS = """
 .k-fp strong{font-family:"Shippori Mincho",serif;font-size:26px;color:var(--acc);line-height:1.2}
 """
 
-JS = r"""(function(){
-var t=document.querySelector(".k-aki-t");if(t&&typeof HOURS!=="undefined"){var tm=t.dataset.times.split(","),b=t.querySelector("tbody"),W=["日","月","火","水","木","金","土"],h="",n=0,
+JS = r"""(function(){function go(){
+var H;try{H=HOURS}catch(e){}
+var t=document.querySelector(".k-aki-t");if(t&&H){var tm=t.dataset.times.split(","),b=t.querySelector("tbody"),W=["日","月","火","水","木","金","土"],h="",n=0,
  now=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"})),cur=now.getHours()*60+now.getMinutes(),toM=function(s){var a=s.split(":");return +a[0]*60+ +a[1]};
- for(var i=0;i<10&&n<5;i++){var d=new Date(now.getTime()+i*864e5),w=d.getDay(),sl=HOURS[w];if(!sl||!sl.length)continue;n++;
+ for(var i=0;i<10&&n<5;i++){var d=new Date(now.getTime()+i*864e5),w=d.getDay(),sl=H[w];if(!sl||!sl.length)continue;n++;
   h+="<tr><th>"+(i===0?"今日":i===1?"明日":(d.getMonth()+1)+"/"+d.getDate())+"<small>"+W[w]+"曜</small></th>";
   tm.forEach(function(x,j){var m=toM(x),ok=sl.some(function(s){return m>=toM(s[0])&&m<=toM(s[1])-30});
    if(!ok||(i===0&&m<=cur)){h+='<td class="n">−</td>';return}
@@ -370,6 +371,7 @@ document.querySelectorAll(".k-sl").forEach(function(s){var r=s.querySelector(".k
  function idx(){var c=r.scrollLeft+r.clientWidth/2,k=0;f.forEach(function(e,i){if(e.offsetLeft<=c)k=i});return k}
  r.addEventListener("scroll",function(){var k=idx();d.forEach(function(e,i){e.classList.toggle("on",i===k)})},{passive:true});
  s.querySelectorAll(".k-sl-b").forEach(function(b){b.onclick=function(){var k=Math.max(0,Math.min(f.length-1,idx()+ +b.dataset.d));r.scrollTo({left:f[k].offsetLeft-(r.clientWidth-f[k].clientWidth)/2,behavior:"smooth"})}})});
+}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();
 })();"""
 
 
