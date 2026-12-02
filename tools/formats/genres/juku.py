@@ -221,6 +221,37 @@ def _hero_pic(G):
                 f'alt="{hi.get("alt") or G["place"]["name"] + "のイメージ写真"}" width="1600" height="900" fetchpriority="high" decoding="async"></picture>')
     return f'<img src="{UN(PH_CLASS)}" alt="日本の教室の机と黒板のイメージ写真" width="900" height="675" fetchpriority="high" decoding="async">'
 
+
+THEME_CSS += f"""
+section{{padding:50px 0}}
+section>.wrap{{position:relative;z-index:1}}
+h2{{position:relative;display:inline-block;padding-bottom:6px}}
+h2::after{{content:"";position:absolute;left:0;right:-6px;bottom:0;height:8px;background:linear-gradient(transparent 40%,rgba(242,193,78,.75) 40%);border-radius:4px;z-index:-1}}
+.dark h2::after,.testprep h2::after{{background:linear-gradient(transparent 40%,rgba(242,193,78,.55) 40%)}}
+.trouble{{background:#fff {grid(N,.06,24)}}}
+.trouble::after{{content:"?";position:absolute;right:6%;top:18px;font:900 90px "Zen Maru Gothic",sans-serif;color:rgba(31,58,90,.07);pointer-events:none;transform:rotate(12deg)}}
+.geppi{{background:#EEF3F8}}
+.geppi::before{{content:"";position:absolute;left:14px;right:14px;top:10px;height:0;border-top:2px dashed rgba(31,58,90,.18);pointer-events:none}}
+.gp::before{{content:"";position:absolute}}
+.week{{background:#fff repeating-linear-gradient(180deg,transparent 0 33px,rgba(31,58,90,.07) 33px 34px)}}
+.week .tag,.report .tag{{outline:2px solid {ACC};outline-offset:3px;border-radius:999px}}
+.menu{{background:#FBFCFD {grid(N,.05,22)}}}
+.testprep{{background:#2F5D50;color:#fff;box-shadow:inset 0 0 0 6px #8a6a44,inset 0 0 0 8px rgba(0,0,0,.15)}}
+.testprep h2,.testprep .lead,.testprep .note{{color:#fff}}
+.testprep::after{{content:"";position:absolute;right:18px;bottom:20px;width:46px;height:8px;border-radius:3px;background:#fff;opacity:.8;pointer-events:none}}
+.testprep .steps li{{color:#1b2633}}
+.report{{background:#FDF8E6}}
+.report::before{{content:"";position:absolute;right:-30px;top:30px;width:120px;height:120px;border-radius:50%;border:3px dashed rgba(201,80,31,.25);pointer-events:none}}
+.teachers{{background:#E3F0EA}}
+.demae{{background:#fff repeating-linear-gradient(180deg,transparent 0 31px,rgba(31,58,90,.07) 31px 32px)}}
+.seats{{background:#FBFCFD {grid(N,.05,22)}}}
+.rep{{background:#2F5D50!important}}
+.fs::before{{content:"";position:absolute;left:50%;top:-8px;width:44px;height:14px;margin-left:-22px;background:rgba(255,255,255,.65);border-radius:2px;transform:rotate(-3deg)}}
+.fs{{position:relative}}
+.faq{{background:#fff}}
+@media(prefers-reduced-motion:reduce){{.trouble::after,.report::before{{transform:none}}}}
+"""
+
 def THEME(html, G):
     import re
     P = G["place"]

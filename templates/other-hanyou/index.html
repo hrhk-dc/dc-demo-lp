@@ -296,6 +296,28 @@ section{--ink:#14302F}
 .sv-ic{height:150px;border-radius:14px;background:#E6F4FA;display:grid;place-items:center;margin-bottom:10px;color:#176360}.sv-svg{width:64px;height:64px}
 .svg3 p{margin:6px 0 0}.svg3 b{color:#176360}
 @media(prefers-reduced-motion:no-preference){.cb,.tabs button,.cch button{transition:background .2s,color .2s}}
+
+/* 第3ラウンド：泡・水・ハンガーの飾り（薄く・端に寄せ・本文の下） */
+section{padding:70px 0}
+section>.wrap{position:relative;z-index:1}
+section::before,section::after{content:"";position:absolute;pointer-events:none;z-index:0}
+.price{background:linear-gradient(180deg,#fff,#F1F9FC)}
+.price::before{right:-60px;top:20px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(126,196,214,.35),rgba(126,196,214,0) 70%)}
+.price::after{left:-30px;bottom:30px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(42,157,184,.18),rgba(42,157,184,0) 70%)}
+.finish{background:#E6F4FA}
+.finish::before{left:0;right:0;top:0;height:22px;opacity:.5;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22'%3E%3Cpath d='M0 11q15-12 30 0t30 0' fill='none' stroke='%232A9DB8' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x}
+.care{background:#fff}
+.care::before{right:8px;top:14px;width:90px;height:60px;opacity:.28;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 50'%3E%3Cpath d='M40 14q0-8 7-8t7 7q0 5-14 10L6 44h68L40 24' fill='none' stroke='%23176360' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.stain{background:#0F4C4A;color:#fff}
+.stain h2,.stain .lead,.stain .cap,.stain .sl-l{color:#fff}
+.stain::before{left:6%;top:30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(255,255,255,.22),rgba(255,255,255,0) 70%)}
+.stain::after{right:5%;bottom:40px;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(126,196,214,.3),rgba(126,196,214,0) 70%)}
+.flow2{background:#F7FBFD;background-image:radial-gradient(rgba(42,157,184,.12) 1.5px,transparent 1.5px);background-size:22px 22px}
+.svc{background:linear-gradient(180deg,#E6F4FA,#F4FAFC)}
+.svc::after{right:6px;bottom:6px;width:120px;height:80px;opacity:.25;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 70'%3E%3Cpath d='M10 12h70v48H10zM10 28h70M10 44h70M45 12v48' fill='none' stroke='%23176360' stroke-width='2'/%3E%3C/svg%3E") center/contain no-repeat}
+.hx::before{content:"";position:absolute;right:-70px;top:-50px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(126,196,214,.35),rgba(126,196,214,0) 70%);pointer-events:none}
+.hx .hxw{position:relative;z-index:1}
+@media(prefers-reduced-motion:no-preference){.price::before,.stain::before{animation:fl 9s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-12px)}}}
 .nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}@media(max-width:700px){.s-tate,.s-eyebrow{display:none!important}}.mcard .badge{white-space:nowrap}.nmt{min-width:0;overflow-wrap:anywhere}</style>
 <style id="ux">
 /* ---- 中央揃え：要素は基本的に中央に置き、左右に寄せない ---- */

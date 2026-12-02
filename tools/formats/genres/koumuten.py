@@ -100,6 +100,15 @@ diag = sec("diag", "diag", h2("家づくり相談の簡易診断", "3つの質�
   '<div class="dgres" id="dgres" role="status" aria-live="polite">3つ選ぶと、結果が表示されます。</div></form>' +
   '<p class="note">簡単な目安です。診断で金額や性能は決まりません。</p>')
 
+def band(pid, alt, cap):
+    return f'<div class="band" aria-hidden="false"><img src="{UP(pid, 1600, 560)}" alt="{alt}" width="1600" height="560" loading="lazy" decoding="async"><span>{cap}</span></div>'
+B1 = band("1777613359399-d13a513aa571", "木のルーバー壁の明るい室内のイメージ写真", "木のぬくもりを、暮らしの真ん中に。")
+B2 = band("1709746837880-f96b4f588ce5", "木の床のリビングのイメージ写真", "素材は、手に取って選べます。")
+B3 = band("1777740718372-75b8d23d3cc0", "光が差す木の廊下のイメージ写真", "建てたあとも、同じ町で。")
+IMAGES += [_U("写真帯1", "1777613359399-d13a513aa571", "https://unsplash.com/photos/modern-interior-with-wooden-slatted-walls-and-seating-areas-Vh-PU2TLZHE"),
+ _U("写真帯2", "1709746837880-f96b4f588ce5", "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-wooden-floor-4Qfr0FF_2m0"),
+ _U("写真帯3", "1777740718372-75b8d23d3cc0", "https://unsplash.com/photos/sunlight-streams-down-a-wooden-hallway-in-an-old-building-4jAhqZRzsVI")]
+
 C = dict(main="#2B2A26", main2="#38352F", paper="#F3EEE4", wood="#E9E0CF", acc="#8A5A33", ink="#2A2520", gold="#B8996B", line="#D9CEB9", on="#F3EEE4", sub="#6B6254")
 G = dict(
  place=place, title_genre="工務店・注文住宅・リフォーム", description="つくば市の工務店「森下工務店」。地元の木で建てる注文住宅から、水まわりのリフォーム、手すり一本の小さな工事まで。",
@@ -113,6 +122,7 @@ G = dict(
  sections=[
   scene("どんなことを<br>お考えですか。", "大きな工事も、小さな修理も、まずはご相談ください。", [("家を建てる", "注文住宅<br>平屋・二世帯", "#works", ICONS["house"]), ("直したい", "キッチン<br>浴室・外壁", "#works", ICONS["menu"]), ("小さな工事", "手すり・段差<br>網戸・建具", "#works", ICONS["seat"]), ("まず話を聞きたい", "無料相談<br>見学会・資料請求", "#reserve", ICONS["talk"])], style="tile"),
   jirei,
+  B1,
   price_table("工事の種類と費用の目安", "建物の状態で変わります。現地を見てから、内訳つきのお見積もりを出します。", [
     ("新築", [("注文住宅（木造2階建て）", "5〜6か月", "お問い合わせ"), ("平屋", "4〜5か月", "お問い合わせ")]),
     ("リフォーム", [("キッチンの入れ替え", "1〜2週間", "80万円〜"), ("浴室（ユニットバス）", "1週間", "100万円〜"), ("外壁の塗り替え", "2〜3週間", "120万円〜")]),
@@ -122,8 +132,10 @@ G = dict(
   specs,
   diag,
   flowsec,
+  B2,
   people,
   greeting("ごあいさつ", ["父が大工として始めた工務店を、二代目として継いでいます。", "建てたあとも、同じ町で顔を合わせる仕事です。", "大きな家でも、手すり一本でも、", "同じように話を聞くところから始めます。"], "代表", "森下工務店", None, vertical=False),
+  B3,
   space("対応エリア", area_svg, [("車で30分圏内", "つくば市・土浦市・牛久市・つくばみらい市・阿見町・石岡市"), ("それ以外", "新築はご相談ください。小さな工事は圏内のみです。")], id_="area"),
   review(place, ["打ち合わせが丁寧", "建てたあとも安心", "小さな修理も"]),
   reserve("無料相談・見学会の予約", "日にち・内容・時間を選ぶだけ。定休日は選べないようになっています。資料請求もこちらから。", mode="menu", menus=["家づくりの相談", "リフォームの相談", "完成見学会", "資料請求", "小さな工事の相談"], line_text="見学会の日程や、施工事例の更新をお知らせ。"),
@@ -238,6 +250,19 @@ h2{font-weight:700;letter-spacing:.08em}
 .dgres a{display:inline-flex;min-height:48px;align-items:center;margin-top:10px;padding:0 20px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700}
 @media(min-width:760px){.sgrid{grid-template-columns:repeat(3,1fr)}.pgrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:380px){.sgrid{grid-template-columns:1fr}}
+section{padding:76px 0}
+body{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.works,.news,.faq{background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.scene{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.spec,.people{background:var(--wood) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .38 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.stdspec,.demae{background:var(--paper) linear-gradient(rgba(138,90,51,.09) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(138,90,51,.09) 1px,transparent 1px) 0 0/32px 32px}
+.diag{background:var(--wood) repeating-linear-gradient(90deg,rgba(138,90,51,.05) 0 2px,transparent 2px 14px)}
+.band{position:relative;height:clamp(140px,26vw,300px);overflow:hidden}
+.band img{width:100%;height:100%;object-fit:cover;display:block}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,24,16,.55),rgba(30,24,16,.05) 70%);pointer-events:none}
+.band span{position:absolute;left:20px;bottom:18px;z-index:1;color:#fff;font-family:"Shippori Mincho",serif;font-size:clamp(16px,4.4vw,26px);letter-spacing:.12em;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.works h2::before,.spec h2::before,.stdspec h2::before{content:"";display:block;width:120px;height:9px;margin-bottom:14px;border:solid var(--acc);border-width:0 1px;background:linear-gradient(var(--acc),var(--acc)) center/100% 1px no-repeat;opacity:.55}
+@media(min-width:760px){.band span{left:max(20px,calc((100vw - 1080px)/2 + 20px))}}
 @media(max-width:380px){.case dl{grid-template-columns:1fr}}
 """,
  js="""(function(){const dg=document.querySelector(".dg"),rs=document.getElementById("dgres");if(dg)dg.onchange=()=>{const v=[0,1,2].map(i=>dg.querySelector('input[name=q'+i+']:checked'));if(v.some(x=>!x))return;const [a,b,c]=v.map(x=>+x.value);

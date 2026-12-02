@@ -116,6 +116,27 @@
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/17410734/",
    "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真帯1",
+   "url": "https://images.unsplash.com/photo-1777613359399-d13a513aa571?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/modern-interior-with-wooden-slatted-walls-and-seating-areas-Vh-PU2TLZHE",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "写真帯2",
+   "url": "https://images.unsplash.com/photo-1709746837880-f96b4f588ce5?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-wooden-floor-4Qfr0FF_2m0",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "写真帯3",
+   "url": "https://images.unsplash.com/photo-1777740718372-75b8d23d3cc0?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/sunlight-streams-down-a-wooden-hallway-in-an-old-building-4jAhqZRzsVI",
+   "license": "Unsplash License（商用利用可）"
   }
  ],
  "template": {
