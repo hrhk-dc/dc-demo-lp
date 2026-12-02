@@ -32,7 +32,7 @@ SCN = [("成人式", "振袖", "未婚の女性の、いちばん華やかな装
        ("七五三", "四つ身・被布", "3歳は被布、7歳は帯を結ぶ着物が一般的です。", "レンタル一式 16,500円〜"),
        ("卒業式", "二尺袖と袴", "動きやすく、ブーツを合わせることもできます。", "レンタル一式 22,000円〜"),
        ("ふだん", "小紋・紬", "食事や観劇、お茶会などに。", "仕立て上がり 55,000円〜")]
-scn = sec("scene2", "scene", h2("どこに、<br>着ていきますか。", "場面を選ぶと、ふさわしい着物の種類と目安が出ます。") +
+scn = sec("scene2", "tpo", h2("どこに、<br>着ていきますか。", "場面を選ぶと、ふさわしい着物の種類と目安が出ます。") +
   '<div class="sn"><div class="snb">' + "".join(f'<button type="button" aria-pressed="{"true" if i==0 else "false"}" data-k="{k}" data-d="{d}" data-p="{p}">{s}</button>' for i, (s, k, d, p) in enumerate(SCN)) + '</div>'
   '<div class="snr" aria-live="polite"><small>おすすめの種類</small><b id="snk"></b><p id="snd"></p><p class="snp" id="snp"></p></div></div>'
   '<p class="note">種類と金額は一般的な例です。お店の実際の品ぞろえと料金に合わせて書き直します。</p>')
@@ -44,11 +44,11 @@ G = dict(
  font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', name_weight=800, colors=C, radius="2px", rv_menu=True,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
  defs=defs, area_line="金沢・尾張町　昭和二十八年から", name_small="呉服", name_big="かさね屋",
- catch="おばあさまの着物の相談から、<br>成人式のお支度まで。", hero=hero, btn2=("#scene", "場面でえらぶ"), fixed2=("#reserve", "来店予約"),
- nav=[("#scene", "場面", "first"), ("#menu", "料金", "bag"), ("#first", "お手入れ", "talk"), ("#access", "アクセス", "pin")],
+ catch="おばあさまの着物の相談から、<br>成人式のお支度まで。", hero=hero, btn2=("#tpo", "場面でえらぶ"), fixed2=("#reserve", "来店予約"),
+ nav=[("#tpo", "場面", "first"), ("#menu", "料金", "bag"), ("#first", "お手入れ", "talk"), ("#access", "アクセス", "pin")],
  share_title="呉服 かさね屋（金沢）", schema="ClothingStore",
  sections=[
-  scene("こんなご相談を、<br>よくいただきます。", "", [("レンタル", "成人式・<br>七五三など", "#scene", ICONS["cal"]), ("お手入れ", "染み抜き・<br>丸洗い", "#menu", ICONS["bag"]), ("仕立て直し", "母の着物を<br>自分の寸法に", "#first", ICONS["menu"]), ("着付け", "当日の着付け・<br>教室", "#menu", ICONS["seat"])], style="tile"),
+  scene("こんなご相談を、<br>よくいただきます。", "", [("レンタル", "成人式・<br>七五三など", "#tpo", ICONS["cal"]), ("お手入れ", "染み抜き・<br>丸洗い", "#menu", ICONS["bag"]), ("仕立て直し", "母の着物を<br>自分の寸法に", "#first", ICONS["menu"]), ("着付け", "当日の着付け・<br>教室", "#menu", ICONS["seat"])], style="tile"),
   scn,
   price_table("料金", "すべて税込です。お見積りは無料です。", [
     ("レンタル（着付け込み）", [("振袖一式", "", "98,000円〜"), ("訪問着一式", "", "33,000円〜"), ("七五三一式", "", "16,500円〜")]),

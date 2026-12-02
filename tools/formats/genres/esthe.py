@@ -48,7 +48,7 @@ G = dict(
  nav=[("#nayami", "コース", "menu"), ("#menu", "料金", "bag"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
  share_title="プライベートエステ 和花（福山）", schema="BeautySalon",
  sections=[
-  scene("はじめての方へ、<br>三つのお約束。", "", [("料金は先に", "その日の<br>料金だけ", "#menu", ICONS["menu"]), ("勧誘しない", "回数券は<br>すすめません", "#first", ICONS["talk"]), ("完全個室", "ほかの方と<br>会いません", "#seats", ICONS["house"]), ("ひとりで", "オーナーが<br>担当します", "#aisatsu", ICONS["seat"])], style="tile"),
+  scene("はじめての方へ、<br>三つのお約束。", "", [("料金は先に", "その日の<br>料金だけ", "#menu", ICONS["menu"]), ("勧誘しない", "回数券は<br>すすめません", "#first", ICONS["talk"]), ("完全個室", "ほかの方と<br>会いません", "#seats", ICONS["house"]), ("ひとりで", "オーナーが<br>担当します", "#k-people", ICONS["seat"])], style="tile"),
   shindan,
   price_table("料金", "すべて税込です。表示している料金のほかにはかかりません。", [
     ("フェイシャル", [("保湿フェイシャル", "60分", "6,600円"), ("毛穴ケアフェイシャル", "75分", "8,800円")]),

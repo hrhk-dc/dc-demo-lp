@@ -30,6 +30,8 @@ def build(name):
     html = engine.page(m.G)
     import kata
     html = kata.inject(html, m.G)  # 人気店サイトから学んだ型（G["kata"] に書いたものだけ）
+    import sections
+    html, _gone = sections.apply(html, m.SLUG)  # 項目を10〜12個に絞る（お知らせ・新着は外す）
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         import sora
         html = sora.apply(html, m.G, m.SORA)
