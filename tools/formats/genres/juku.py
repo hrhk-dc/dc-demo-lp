@@ -306,6 +306,20 @@ section.rep h2,section.access h2,section.aisatsu h2,section.rep .lead{{color:#ff
 .jh .jin .btn.line{{border:2px solid #fff;color:#fff;background:rgba(255,255,255,.08)}}
 .jh .cap{{margin-top:2px}}
 @media(min-width:760px){{.fv.jh{{padding:22px 0 24px}}.fv.jh .wrap{{padding-inline:20px}}.jh .jpanel{{min-height:560px;border-radius:28px}}.jh .jin{{padding:44px 40px 36px}}}}
+/* 調整：外のノート背景をしっかり見せ、パネルは一回り小さく・低めに */
+.fv.jh{{padding:24px 0 20px;background:linear-gradient(90deg,transparent 10px,rgba(201,80,31,.45) 10px 12px,transparent 12px),repeating-linear-gradient(180deg,transparent 0 27px,rgba(31,58,90,.22) 27px 28px),#FBFCFD}}
+.fv.jh .wrap{{padding-inline:22px;gap:10px}}
+.jh .jpanel{{min-height:clamp(360px,56vh,460px);border-radius:20px;border-width:3px}}
+.jh .jin{{gap:8px;padding:18px 14px 16px}}
+.jh .jin .nmline{{font-size:12px}}
+.jh .jin h1{{font-size:clamp(26px,7.6vw,50px);line-height:1.3}}
+.jh .jin .lead2{{font-size:14px;line-height:1.6}}
+.jh .jin .chips3{{gap:6px}}.jh .jin .chips3 li{{font-size:12px;padding:2px 10px;border-width:1px}}
+.jh .jin .status{{font-size:12px;padding:4px 12px;margin-top:0}}
+.jh .jin .btns{{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:420px;margin-top:4px}}
+.jh .jin .btn{{min-height:48px;padding:0 10px;font-size:15px;width:100%}}
+.jh .cap{{font-size:12px}}
+@media(min-width:760px){{.fv.jh{{padding:36px 0 28px}}.fv.jh .wrap{{padding-inline:48px}}.jh .jpanel{{min-height:440px;max-width:980px;justify-self:center;border-radius:26px}}.jh .jin{{padding:34px 36px 30px;gap:12px}}.jh .jin .lead2{{font-size:16px}}}}
 """
 
 def THEME(html, G):
@@ -314,10 +328,10 @@ def THEME(html, G):
     hero = (f'<header class="fv jh" id="top"><div class="wrap"><div class="jpanel">{_hero_pic(G)}<div class="jin">'
       f'<p class="nmline">{P["name"]}　<span>{G["area_line"]}</span></p>'
       '<h1><em>分かるまで</em>、<em>何度でも</em><br>聞いていい教室。</h1>'
-      '<p class="lead2">小学生から高校生まで。先生が横に座って、つまずいた所から一緒に進めます。</p>'
-      '<ul class="chips3"><li>先生1人に生徒2人まで</li><li>月謝の目安がその場で分かる</li><li>無料体験授業</li></ul>'
+      '<p class="lead2">先生が横に座って、つまずいた所から一緒に進めます。</p>'
+      '<ul class="chips3"><li>先生1人に生徒2人まで</li><li>無料体験授業あり</li></ul>'
       '<p class="status" id="status" role="status"><span class="dot"></span><span id="status-text">営業時間を確認しています</span></p>'
-      f'<div class="btns"><a class="btn acc" href="tel:{P["phone_digits"]}">電話する　{P["phone"]}</a><a class="btn line" href="#reserve">無料体験を予約</a></div>'
+      f'<div class="btns"><a class="btn acc" href="tel:{P["phone_digits"]}" aria-label="電話する {P["phone"]}">電話する</a><a class="btn line" href="#reserve">無料体験を予約</a></div>'
       '</div></div>'
       '<p class="cap">※写真はイメージです</p></div></header>')
     html = re.sub(r'<header class="fv.*?</header>', lambda m: hero, html, count=1, flags=re.S)
