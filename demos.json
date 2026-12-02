@@ -1,6 +1,15 @@
 {
- "count": 27,
+ "count": 28,
  "demos": [
+  {
+   "date": "2026-12-03",
+   "slug": "lunabelle-toda-m4x7",
+   "name": "アイラッシュサロン Lunabelle",
+   "category": "まつげサロン",
+   "area": "戸田市・本町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/lunabelle-toda-m4x7/",
+   "google_maps_url": "https://maps.app.goo.gl/DcU7WA9PbW4uyfmy8?g_st=ic"
+  },
   {
    "date": "2026-12-02",
    "slug": "anhinayu-toda-q5t8",
