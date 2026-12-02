@@ -62,7 +62,7 @@ plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取�
             '<path d="M20 20h300" stroke="#9fc6cc" stroke-width="8"/><rect x="230" y="120" width="90" height="66" fill="#efe6d4"/><path d="M40 198v-14h50v14" stroke="#D8A23A"/></g>'
             '<path d="M40 44h170" stroke="#2F4A3A" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 34"/><path d="M40 44h170" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 34"/>'
             + "".join(f'<circle cx="{x}" cy="{y}" r="16" fill="#efe6d4" stroke="#2F4A3A" stroke-width="2"/>' for x, y in [(60,110),(130,110),(200,110),(60,160),(130,160)]) +
-            '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="182" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
+            '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="176" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
 
 C = dict(main="#2F4A3A", main2="#3C5C49", paper="#EEF0E0", wood="#DDE3C6", acc="#B5761C", ink="#22302A", gold="#D8A23A", line="#d6cfb4", on="#F7F3EA", sub="#5f6b62")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
@@ -137,7 +137,7 @@ document.getElementById(b.getAttribute("aria-controls")).style.background=b.data
 tabs.forEach(t=>t.onclick=()=>sel(t));const {m}=nowJST();sel(m<11*60?tabs[0]:m<14*60?tabs[1]:tabs[2]);})();""",
 )
 
-SORA = dict(eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#22382C", card="#FEFCF4")
+SORA = dict(labels={"toki": "BY THE HOUR"}, eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#22382C", card="#FEFCF4")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---
@@ -151,3 +151,35 @@ SORA["dark_sections"] = []
 
 SORA["dark_sections"] = []
 SORA["css"] += ".work,.rv{background:#E1E8CC}"
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "週に二度焼く豆と、毎朝焼く焼き菓子です。",
+         "items": [("自家焙煎ブレンド", "550円", "店の奥の焙煎機で、週に二度焼いたコーヒーです。", U("photo-1484157239365-80e635261db7", 900, 900), "コーヒーカップのイメージ写真"),
+                   ("季節のタルト", "600円", "いまは信州のぶどう。季節で果物が変わります。", U("photo-1771556621626-353ce8ecb5e9", 900, 900), "赤いグレーズとミントを添えたタルトのイメージ写真"),
+                   ("厚焼きトースト", "450円", "4センチの厚切りに、バターをたっぷりと。", U("photo-1608100743854-decfbbea206e", 900, 900), "バターを塗ったトーストのイメージ写真")],
+         "more": ("#menu", "メニューをすべて見る")},
+ story={"title": "季節のタルトは、<br>一口ずつ味が変わります。", "lead": "果物の甘さと、生地の香ばしさを順に。",
+        "src": U("photo-1771556621626-353ce8ecb5e9", 900, 1100), "alt": "赤いグレーズとミントを添えたタルトのイメージ写真",
+        "steps": [("起", "まずはフォークを入れた時の、さくっとした生地の音から。"),
+                  ("承", "果物にのったグレーズを一口。季節の甘みが、ふわりと広がります。"),
+                  ("転", "カスタードと一緒に。生地の香ばしさで、甘みがやわらかくなります。"),
+                  ("結", "コーヒーを一口。ブレンドの苦みが、最後の甘さを引き締めます。")]},
+ anshin={"title": "ご来店の前に", "lead": "ひとりでも、長居でも。",
+         "tags": ["当日予約OK", "一人でもOK", "テイクアウトOK", "お子様連れOK", "貸切は小規模まで", "カード可・電子マネー可"],
+         "rows": [("席数", "カウンター5席・テーブル席14席"), ("個室・貸切", "個室はございません。少人数の貸切は、ご予約時にご相談ください。"),
+                  ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル規定", "予約の変更・キャンセルは、前日の夕方までにお電話でお願いします。"),
+                  ("予約の締め切り", "17時まで（当日は空きがあればお電話で承ります）")],
+         "notes": ["混み合う午前は、お席の時間を区切らせていただく場合があります。", "焼き菓子の取り置きは、前日までにご相談ください。", "お子様連れの方は、カウンターを避けてテーブル席へご案内します。"]},
+ people={"title": "お店をひらいたのは、<br>この人です。", "lead": "一杯ずつ淹れて、焼き菓子を毎朝焼いています。",
+         "items": [{"ini": "K", "role": "店主", "name": "かなざわ", "stats": [("12", "年", "喫茶店での経験"), ("2", "回", "週に焙煎する回数"), ("5", "時", "毎朝、焼き菓子を焼き始める時刻")],
+                    "quals": ["喫茶店での修業", "製菓の修業"], "msg": "ひとりで来ても、ゆっくり過ごせる場所を目指しています。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "季節のタルトと、年末の予定です。",
+          "items": [("12.01", "お知らせ", "年末の焼き菓子の取り置きを承ります", U("photo-1670819916757-e8d5935a6c65", 600, 600), "テーブルに並んだ焼き菓子のイメージ写真"),
+                    ("11.20", "季節の新メニュー", "信州のぶどうのタルトを、この冬もお出ししています", U("photo-1771556621626-353ce8ecb5e9", 600, 600), "赤いグレーズとミントを添えたタルトのイメージ写真"),
+                    ("11.03", "今日の焙煎", "朝、生豆を少しずつ焙煎して、ブレンドの味を整えました", "img/work.webp", "ドリッパーの中でふくらむコーヒーの粉のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'linen', 'pat': 'dots', 'alt': 'leaves', 'dark': 'velvet', 'glow': '#fff6df', 'op': '.12'}

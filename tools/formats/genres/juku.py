@@ -77,7 +77,7 @@ G = dict(
   space("教室のご案内", f'<svg viewBox="0 0 340 200" role="img" aria-label="教室の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="{N}" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M180 8v170"/>'
         + "".join(f'<rect x="{x}" y="{y}" width="44" height="30" rx="4" fill="#EAF1F6"/>' for x in (24, 78, 130) for y in (28, 72)) +
         f'<rect x="200" y="28" width="112" height="70" rx="6" fill="#FDF3D6"/><rect x="200" y="114" width="60" height="50" rx="6"/><path d="M60 178v-12h60v12" stroke="{C["acc"]}"/></g>'
-        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="162" fill="{C["acc"]}" text-anchor="middle">入口</text></g></svg>',
+        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="158" fill="{C["acc"]}" text-anchor="middle">入口</text></g></svg>',
         [("個別ブース", "となりを気にせず、先生とだけ話せる仕切りつきの席です。"), ("自習室", "塾生は開いている時間ならいつでも使えます。"), ("面談室", "保護者の方との面談や、進路の相談に使います。"), ("送り迎え", "入口の前に車を一時停車できます。")]),
   review(place, ["質問しやすい", "連絡がこまめ", "自習室が静か"]),
   reserve("無料体験・学習相談の予約", "日にちとご用件を選ぶだけ。日曜日は選べないようになっています。", mode="menu", menus=["無料体験授業", "学習相談（保護者の方）", "自習室の見学"], line_text="時間割の変更や、季節講習のお知らせをお届けします。"),
@@ -91,7 +91,7 @@ G = dict(
 .fv{{background:#FAFAF6 {grid(N, .06, 22)};color:#1b2633}}
 .fv .area,.fv .catch{{color:#1b2633}}
 .fv h1 small{{color:{G2}}}
-.fv h1 .nm{{font-size:clamp(68px,20.5vw,140px);color:{N};white-space:nowrap;display:inline-block;width:fit-content;padding:0 .04em;background:linear-gradient(transparent 72%,rgba(242,193,78,.75) 72%,rgba(242,193,78,.75) 94%,transparent 94%)}}
+.fv h1 .nm{{font-size:clamp(68px,20.5vw,140px);color:{N};white-space:nowrap;display:inline-block;width:fit-content;line-height:1.1;letter-spacing:0;padding:0 .06em;background:linear-gradient(transparent 66%,rgba(242,193,78,.75) 66%,rgba(242,193,78,.75) 90%,transparent 90%)}}
 .fv .status{{background:#fff;border-color:#dbe3ea}}.fv .btn.line{{color:#1b2633;border-color:#1b2633}}.fv .cap{{color:#5a6672}}
 .tile a{{background:#fff;border:2px solid #EAF1F6}}
 .geppi{{background:#fff}}
@@ -120,3 +120,26 @@ gs.forEach((k,i)=>k.onclick=e=>{const b=e.target.closest("button");if(!b)return;
 
 from sora_conf import apply_sora
 apply_sora(globals(), "juku")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ anshin={"title": "ご入塾の前に", "lead": "体験授業で、教室の雰囲気をご覧ください。",
+         "tags": ["無料体験授業あり", "1対1・1対2の個別指導", "自習室あり", "送り迎え（一時停車）OK", "定期テスト対策あり", "小学生から高校生まで"],
+         "rows": [("対象", "小学生・中学生・高校生"), ("授業", "1回80分・週1回から（曜日と時間は選べます）"),
+                  ("個室・ブース", "仕切りつきの個別ブース、面談室あり"), ("お支払い", "月謝（お支払い方法はご相談ください）"),
+                  ("キャンセル規定", "授業の振替は、前日までにお電話でご連絡ください。"), ("予約の締め切り", "無料体験は、ご希望日の前日の20時まで（日曜日はお休みです）")],
+         "notes": ["無料体験のあと、無理に入塾をすすめることはありません。", "学習相談は、保護者の方も一緒にご参加いただけます。", "季節講習は、希望した方だけご案内します。"]},
+ updates={"title": "最近の、<br>塾だより。", "lead": "冬の講習と、テスト対策のお知らせです。",
+          "items": [("12.01", "お知らせ", "冬期講習の受付を始めました。希望した方だけご案内します", PX(7054755, 600, 600), "学習机とノートのイメージ写真"),
+                    ("11.20", "塾だより", "中学生の期末テスト対策の日程をお知らせします", PX(5905452, 600, 600), "勉強のイメージ写真"),
+                    ("11.01", "塾だより", "高校受験の学習相談を受け付けています", PX(5905439, 600, 600), "勉強のイメージ写真")]},
+ people={"title": "教えるのは、<br>この2人です。", "lead": "分からない所まで、一緒に戻ります。",
+         "items": [{"ini": "H", "role": "塾長", "name": "ことば", "stats": [("20", "年", "指導の経験"), ("300", "人", "指導してきた生徒の数"), ("2", "つ", "資格（教員免許ほか）")],
+                    "quals": ["教員免許（中学・高校）", "学習アドバイザー"], "msg": "「分からない」と言えることが、いちばんの一歩です。"},
+                   {"ini": "M", "role": "数学担当の講師", "name": "まつもと", "stats": [("8", "年", "数学の指導経験"), ("120", "人", "高校受験の生徒の数"), ("1", "つ", "資格（数学の検定）")],
+                    "quals": ["数学検定 準1級"], "msg": "計算の途中で止まったところから、一緒に見直します。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'grid', 'alt': 'dots', 'dark': 'velvet', 'darkpat': 'grid', 'glow': '#ffffff', 'op': '.10'}

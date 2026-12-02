@@ -59,7 +59,7 @@ G = dict(
        [("確かめる", "載せる前に、空いているかを確かめます。"), ("歩く", "駅やスーパーまで、実際に歩いた時間をお伝えします。"), ("伝える", "日当たりや音など、気になるところも正直に。")]),
   greeting("ごあいさつ", ["ネットで見つけた部屋が、", "もう埋まっていた。そんな話をよく聞きます。", "うちでは、空いている部屋だけをご紹介します。", "気軽に相談に来てください。"], "代表・宅地建物取引士", "日向 大輔", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24405A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/>' + "".join(f'<rect x="{x}" y="40" width="80" height="44" rx="6" fill="#FCE9B8"/>' for x in (30, 130)) + '<rect x="240" y="30" width="76" height="70" rx="6"/><rect x="30" y="112" width="180" height="40" rx="6"/><path d="M250 178v-12h50v12" stroke="#E0782F"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1f2f3c"><text x="70" y="66" text-anchor="middle">相談席</text><text x="170" y="66" text-anchor="middle">相談席</text><text x="278" y="70" text-anchor="middle">キッズ</text><text x="120" y="137" text-anchor="middle">物件資料の棚</text><text x="275" y="162" fill="#E0782F" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1f2f3c"><text x="70" y="66" text-anchor="middle">相談席</text><text x="170" y="66" text-anchor="middle">相談席</text><text x="278" y="70" text-anchor="middle">キッズ</text><text x="120" y="137" text-anchor="middle">物件資料の棚</text><text x="275" y="158" fill="#E0782F" text-anchor="middle">入口</text></g></svg>',
         [("相談席", "2席。ゆっくりご相談いただけます。"), ("キッズスペース", "お子さま連れでもどうぞ。"), ("駐車場", "店の前に3台。")]),
   review(place, ["初期費用の説明", "周りの環境まで", "空いている部屋だけ"]),
   reserve("来店・内見の予約", "日にち・ご用件・時間を選ぶだけ。", mode="menu", menus=["来店して相談", "内見", "オンライン相談", "契約"], line_text="ご希望に合うお部屋が出たら、LINEでお知らせします。"),
@@ -100,3 +100,24 @@ $("cll").innerHTML=rows.map(x=>`<li><span>${x[0]}</span><span>${x[1].toLocaleStr
 
 from sora_conf import apply_sora
 apply_sora(globals(), "chintai")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ anshin={"title": "ご相談の前に", "lead": "はじめての方も、お電話やご来店で気軽に。",
+         "tags": ["相談無料", "来店・内見OK", "オンライン相談OK", "駐車場あり（3台）", "キッズスペースあり", "ペット可の物件あり"],
+         "rows": [("相談・見積もり", "無料（ご相談・ご案内は無料です）"), ("対応エリア", "熊本市の中央区・東区・西区を中心に（表示例）"),
+                  ("お支払い", "仲介手数料は、ご契約の時に現金または振込でお支払いいただきます"), ("駐車場", "店の前に3台"),
+                  ("キャンセル規定", "内見は前日までにお電話でご連絡ください。")],
+         "notes": ["ご希望の家賃・場所・広さを、ご来店前に教えていただけるとスムーズです。", "物件の空き状況は、ご相談の時点で管理会社に確認します。", "仲介手数料は、宅地建物取引業法の上限の範囲でご案内します。"]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "新着の物件と、春に向けたご相談のお知らせです。",
+          "items": [("12.01", "お知らせ", "春の新生活に向けた相談を受け付けています", PX(31656143, 600, 600), "お部屋のイメージ写真"),
+                    ("11.15", "新着物件", "ペットと暮らせるお部屋が増えました", PX(12955837, 600, 600), "お部屋のイメージ写真"),
+                    ("11.01", "おすすめ物件", "駅から徒歩8分、日当たりのよい2DKのご紹介を始めました", PX(34134899, 600, 600), "お部屋のイメージ写真")]},
+ people={"title": "ご案内するのは、<br>この人です。", "lead": "内見の時は、車でご案内します。",
+         "items": [{"ini": "T", "role": "担当・宅地建物取引士", "name": "たかさき", "stats": [("12", "年", "賃貸仲介の経験"), ("800", "件", "ご案内した物件の数"), ("2", "つ", "資格（宅地建物取引士ほか）")],
+                    "quals": ["宅地建物取引士", "賃貸不動産経営管理士"], "msg": "空いている部屋だけを、ご紹介します。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'blueprint', 'alt': 'dots', 'dark': 'velvet', 'darkpat': 'grid', 'glow': '#ffffff', 'op': '.10'}

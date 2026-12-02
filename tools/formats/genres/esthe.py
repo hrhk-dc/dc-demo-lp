@@ -48,7 +48,7 @@ G = dict(
  nav=[("#nayami", "コース", "menu"), ("#menu", "料金", "bag"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
  share_title="プライベートエステ 和花（福山）", schema="BeautySalon",
  sections=[
-  scene("はじめての方へ、<br>三つのお約束。", "", [("料金は先に", "その日の<br>料金だけ", "#menu", ICONS["menu"]), ("勧誘しない", "回数券は<br>すすめません", "#first", ICONS["talk"]), ("完全個室", "ほかの方と<br>会いません", "#seats", ICONS["house"]), ("ひとりで", "オーナーが<br>担当します", "#aisatsu", ICONS["seat"])], style="tile"),
+  scene("はじめての方へ、<br>三つのお約束。", "", [("料金は先に", "その日の<br>料金だけ", "#menu", ICONS["menu"]), ("勧誘しない", "回数券は<br>すすめません", "#first", ICONS["talk"]), ("完全個室", "ほかの方と<br>会いません", "#seats", ICONS["house"]), ("ひとりで", "オーナーが<br>担当します", "#k-people", ICONS["seat"])], style="tile"),
   shindan,
   price_table("料金", "すべて税込です。表示している料金のほかにはかかりません。", [
     ("フェイシャル", [("保湿フェイシャル", "60分", "6,600円"), ("毛穴ケアフェイシャル", "75分", "8,800円")]),
@@ -60,7 +60,7 @@ G = dict(
        [("聞く", "その日の体調と、気になることを伺います。"), ("ほぐす", "手のぬくもりで、ゆっくりていねいに。"), ("休む", "終わったあとも、少し横になっていてかまいません。")]),
   greeting("ごあいさつ", ["大きなサロンで働いていたころ、", "勧誘がにがてだという声をたくさん聞きました。", "ここでは、その日の施術だけ。", "ゆっくり休みに来てください。"], "オーナー", "和花", None, vertical=False),
   space("お部屋のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="サロンの見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#6D7F73" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="16"/><rect x="24" y="24" width="190" height="140" rx="12" fill="#E9EFE9"/><rect x="230" y="24" width="86" height="60" rx="10" fill="#FAF8F4"/><path d="M250 178v-12h50v12" stroke="#B07A62"/></g><use href="#ebed" x="40" y="60" width="160" height="64"/>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#3A3F3B"><text x="120" y="150" text-anchor="middle">施術室（完全個室）</text><text x="273" y="58" text-anchor="middle">パウダー</text><text x="275" y="162" fill="#B07A62" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#3A3F3B"><text x="120" y="150" text-anchor="middle">施術室（完全個室）</text><text x="273" y="58" text-anchor="middle">パウダー</text><text x="275" y="158" fill="#B07A62" text-anchor="middle">入口</text></g></svg>',
         [("施術室", "完全個室1室。ほかのお客様と会いません。"), ("パウダールーム", "お化粧直しにどうぞ。"), ("お子様", "ご相談ください。")]),
   review(place, ["勧誘がない", "完全個室", "料金が明確"]),
   reserve("ネット予約", "日にち・コース・時間を選ぶだけ。", mode="menu", menus=["保湿フェイシャル", "毛穴ケア", "リンパボディ", "光脱毛"], line_text="空いている日や、季節のコースをお知らせ。勧誘のメッセージは送りません。"),
@@ -72,7 +72,7 @@ G = dict(
  css="""
 .fv{background:#FAF8F4;color:#3A3F3B}
 .fv .area,.fv .catch{color:#3A3F3B}
-.fv h1 .nm{font-size:clamp(90px,28vw,180px);color:#6D7F73;letter-spacing:.1em}
+.fv h1 .nm{font-size:clamp(90px,28vw,180px);color:#EEF3EE;text-shadow:0 2px 22px rgba(0,0,0,.4);letter-spacing:.1em}
 .fv h1 small{font-size:16px;letter-spacing:.3em}
 .fv .status{background:#fff;border-color:#e2e4dc}.fv .btn.line{color:#3A3F3B;border-color:#3A3F3B}.fv .cap{color:#6a706b}
 .pnav{background:#fff}
@@ -101,3 +101,26 @@ bs.forEach(b=>b.onclick=()=>sel(b));sel(bs[0]);})();""",
 
 from sora_conf import apply_sora
 apply_sora(globals(), "esthe")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ campaign={"title": "冬の定額フェイシャル", "period": "12月1日〜12月28日", "lead": "乾燥が気になる季節に、保湿のコースをお得な定額でご用意しました。",
+           "items": [("保湿フェイシャル60分", "5,500円", "うるおいを入れて、ふっくらとした肌に。通常より1,100円お得です。", PX(35884499, 600, 600), "フェイシャルエステのイメージ写真"),
+                     ("毛穴ケアフェイシャル75分", "7,700円", "毛穴の汚れをやさしく取り、なめらかな肌に。", PX(1926811, 600, 600), "エステサロンのイメージ写真"),
+                     ("両わき光脱毛（1回）", "1,980円", "はじめての方の1回目におすすめです。", PX(374148, 600, 600), "施術室のイメージ写真")],
+           "btn": ("#reserve", "このコースで予約する")},
+ anshin={"title": "ご来店の前に", "lead": "完全個室で、ほかのお客様と会うことはありません。",
+         "tags": ["完全個室", "当日予約OK", "はじめての方に説明あり", "2回目以降の特典あり", "駐車場あり", "カード・電子マネー可"],
+         "rows": [("お部屋", "完全個室・1部屋"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "前日までにお電話で"), ("予約の締め切り", "来店の1時間前まで")]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "施術の様子やお知らせを、Instagramから並べています。",
+          "items": [("12.01", "お知らせ", "年末は12月27日まで営業します", PX(1926811, 600, 600), "エステサロンの店内のイメージ写真"),
+                    ("11.24", "施術", "冬の乾燥ケアに、保湿フェイシャルのご案内", PX(35884499, 600, 600), "フェイシャルエステのイメージ写真"),
+                    ("11.12", "お店", "お部屋の照明を、やわらかい色に替えました", PX(7795827, 600, 600), "施術室のイメージ写真")]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "お肌の状態を見て、そのとき必要なケアだけをご提案します。",
+         "items": [{"ini": "W", "role": "オーナー・エステティシャン", "name": "わか", "stats": [("12", "年", "エステ歴"), ("6", "千人", "施術したお客様"), ("15", "年", "美容皮膚の勉強歴")],
+                    "quals": ["エステティック試験 合格"], "msg": "無理にすすめないことを、いちばん大切にしています。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'soft', 'pat': 'ripple', 'alt': 'sparkle', 'dark': 'velvet', 'glow': '#fff4ef', 'op': '.10'}

@@ -60,7 +60,7 @@ G = dict(
        [("見る", "まず状態を見て、直せるかをお伝えします。"), ("見積り", "料金とかかる日数を、先にお伝えします。"), ("直す", "店の奥の作業場で直しています。")]),
   greeting("ごあいさつ", ["足に合わない靴は、つらいものです。", "測って、履いて、歩いてみて、", "納得のいく一足を一緒にさがしましょう。", "古くなった靴も、まずは見せてください。"], "二代目", "石田 誠", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2F2620" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M24 24h180M24 24v120" stroke-width="6"/><rect x="60" y="80" width="90" height="30" rx="15"/><rect x="236" y="24" width="80" height="80" fill="#E9DFCF"/><rect x="236" y="116" width="80" height="44"/><path d="M110 178v-12h60v12" stroke="#B4532A"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2F2620"><text x="114" y="44" text-anchor="middle">靴の棚</text><text x="105" y="100" text-anchor="middle">ベンチ</text><text x="276" y="68" text-anchor="middle">修理の作業場</text><text x="276" y="142" text-anchor="middle">レジ</text><text x="140" y="162" fill="#B4532A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2F2620"><text x="114" y="44" text-anchor="middle">靴の棚</text><text x="105" y="100" text-anchor="middle">ベンチ</text><text x="276" y="68" text-anchor="middle">修理の作業場</text><text x="276" y="142" text-anchor="middle">レジ</text><text x="140" y="158" fill="#B4532A" text-anchor="middle">入口</text></g></svg>',
         [("ベンチ", "座って、ゆっくり履いてみられます。"), ("作業場", "修理は店の奥でしています。"), ("駐車場", "近くの提携駐車場（30分無料）。")]),
   review(place, ["足を測ってくれる", "修理の料金が分かる", "親子二代"]),
   reserve("修理・計測の予約", "待たずにご案内できるよう、日にちと時間をどうぞ。", mode="people", line_text="修理の仕上がりのお知らせや、新しく入った靴をお届けします。"),
@@ -72,7 +72,7 @@ G = dict(
  css="""
 .fv{background:#F5EEE2;color:#2F2620}
 .fv .area,.fv .catch{color:#2F2620}
-.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#2F2620;letter-spacing:.06em;white-space:nowrap}
+.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#F4EADB;text-shadow:0 2px 22px rgba(0,0,0,.45);letter-spacing:.06em;white-space:nowrap}
 .fv .status{background:#fff;border-color:#ddd0bb}.fv .btn.line{color:#2F2620;border-color:#2F2620}.fv .cap{color:#6a5e52}
 .tile a{background:#fff;border:1px solid #ddd0bb}
 .repair{background:#2F2620;color:#F5EEE2}.repair h2,.repair .lead{color:#F5EEE2}
@@ -94,3 +94,32 @@ bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % str([[list(x) for x in row
 
 from sora_conf import apply_sora
 apply_sora(globals(), "kutsu")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ arrivals={"title": "新着の靴と鞄", "lead": "足に合う幅や、長く履ける素材を選んで入荷しています。",
+           "items": [("ハルモニア", "幅広のレザーブーツ", "24,200円", PX(135620, 600, 750), "レザーブーツのイメージ写真"),
+                     ("コルク＆ソール", "やわらかい婦人パンプス", "13,200円", PX(219023, 600, 750), "パンプスのイメージ写真"),
+                     ("ふくろう舎", "牛革の2wayトートバッグ", "18,700円", PX(9327162, 600, 750), "革のバッグのイメージ写真"),
+                     ("アルプス工房", "防水のスニーカー", "11,000円", PX(11817096, 600, 750), "スニーカーのイメージ写真")],
+           "btn": "取り置きを相談する"},
+ brands={"title": "取り扱いブランド", "lead": "足にやさしい靴と、丈夫な鞄を選んでいます。",
+         "brands": ["ハルモニア", "コルク＆ソール", "ふくろう舎", "アルプス工房", "しなの靴工房", "ことり革鞄", "おかげさま製靴"],
+         "concept": ["靴は、足に合ってこそ長く履けます。測って、履いて、歩いてみてから決めてください。",
+                     "修理も、ほとんどの靴と鞄に対応しています。古くなった一足も、ぜひ相談してください。"],
+         "origin": "イシダは、創業から続く店の名前です。ご家族の足に、長くつきあえる一足を届けたいという思いを込めました。"},
+ updates={"title": "入荷のお知らせ", "lead": "新しく入った靴と鞄を、Instagramから並べています。",
+          "items": [("12.01", "入荷", "冬のブーツが入りました。幅は3種類", PX(6069079, 600, 600), "ブーツのイメージ写真"),
+                    ("11.25", "入荷", "革の鞄を、色違いで入荷しました", PX(9327162, 600, 600), "革のバッグのイメージ写真"),
+                    ("11.15", "お知らせ", "年末は修理が混みます。お早めにどうぞ", PX(135620, 600, 600), "靴の修理のイメージ写真")]},
+ anshin={"title": "ご来店の前に", "lead": "足のサイズを測ってから、ゆっくり選べます。",
+         "tags": ["足を測れます", "試し履きOK", "修理受付", "取り置きOK", "駐車場あり", "カード可"],
+         "rows": [("計測", "無料で足の長さと幅を測ります"), ("試し履き", "店内で歩いてから決められます"), ("修理", "ヒール・ファスナー・ソールなど。見積もりは無料です"), ("取り置き", "3日間、お電話で承ります"), ("お支払い", "現金・クレジットカード・交通系IC・QR決済")]},
+ people={"title": "足のことは、<br>二代目にご相談ください。", "lead": "計測から、修理の相談まで、ひとりずつ丁寧にお伺いします。",
+         "items": [{"ini": "イ", "role": "二代目・靴職人", "name": "いしだ", "stats": [("25", "年", "靴の仕事"), ("4", "千足", "計測した靴"), ("1", "万", "修理の受付数（累計）")],
+                    "quals": ["足の計測・フィッティング研修修了"], "msg": "足に合わない靴は、つらいものです。測るところから一緒にやりましょう。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'leather', 'pat': 'pinstripe', 'alt': 'none', 'dark': 'leather', 'glow': '#fff4e6', 'op': '.06'}

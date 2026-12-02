@@ -66,7 +66,7 @@ ken_svg = ('<svg viewBox="0 0 320 200" role="img" aria-label="券売機のイメ
 plan_svg = ('<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#161413" stroke-width="2"><rect x="8" y="8" width="324" height="190"/>'
             '<rect x="30" y="26" width="200" height="40" fill="#F2C230" opacity=".35"/><path d="M30 66h200"/><rect x="250" y="26" width="64" height="44" fill="#efe6d4"/><rect x="250" y="90" width="64" height="44" fill="#efe6d4"/><rect x="40" y="130" width="60" height="50" fill="#e6e2d8"/><path d="M250 198v-14h50v14" stroke="#C8322B"/></g>'
             '<path d="M42 80h176" stroke="#161413" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 25"/><path d="M42 80h176" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 25"/>'
-            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#161413"><text x="130" y="50" text-anchor="middle">厨房</text><text x="130" y="108" text-anchor="middle">カウンター 8席</text><text x="282" y="52" text-anchor="middle">4名</text><text x="282" y="116" text-anchor="middle">4名</text><text x="70" y="160" text-anchor="middle">券売機</text><text x="275" y="178" text-anchor="middle" fill="#C8322B">入口</text></g></svg>')
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#161413"><text x="130" y="50" text-anchor="middle">厨房</text><text x="130" y="108" text-anchor="middle">カウンター 8席</text><text x="282" y="52" text-anchor="middle">4名</text><text x="282" y="116" text-anchor="middle">4名</text><text x="70" y="160" text-anchor="middle">券売機</text><text x="275" y="176" text-anchor="middle" fill="#C8322B">入口</text></g></svg>')
 
 OPTS = [("麺のかたさ", "katasa", ["やわめ", "ふつう", "かため"]), ("味の濃さ", "koisa", ["うすめ", "ふつう", "こいめ"]), ("油の量", "abura", ["少なめ", "ふつう", "多め"])]
 konomi = sec("konomi", "konomi", h2("好みの一杯を、<br>えらんでみる。", "麺のかたさ・味の濃さ・油の量と、トッピングを選ぶと、丼の絵が変わります。") +
@@ -126,6 +126,7 @@ h2{font-weight:400;letter-spacing:.04em}
 .pnav{color:#161413}
 .scene .cards.tile{grid-template-columns:repeat(3,1fr);gap:10px}
 @media(max-width:400px){.scene .cards.tile{gap:6px}.scene .cards.tile a{padding-left:6px;padding-right:6px}.scene .cards.tile b{font-size:14px;letter-spacing:0}}.tile a{padding:18px 4px 16px}.tile b{font-size:15px}.tile small{font-size:11px}
+@media(max-width:600px){.scene .cards.tile{grid-template-columns:repeat(3,minmax(0,1fr))!important}.scene .cards.tile>:last-child:nth-child(odd){grid-column:auto!important}}
 .tile a{border:2px solid #161413;box-shadow:4px 4px 0 #161413;border-radius:0}
 .tile b{font-family:"Dela Gothic One",sans-serif;font-weight:400}
 .menu.dark{background:#C8322B!important}
@@ -175,3 +176,35 @@ SORA["dark_sections"] = ['work', 'seats']
 
 SORA["dark_sections"] = []
 SORA["css"] += ".work,.rv{background:#F5DE8E}"
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "スープは醤油と塩の二種類。麺は中細麺です。",
+         "items": [("特製中華そば", "1,200円", "チャーシュー増し・味玉・ワンタン入り。いちばん全部のせの一杯です。", U("photo-1612927601601-6638404737ce", 900, 900), "卵とねぎをのせたラーメンのイメージ写真"),
+                   ("中華そば", "850円", "鶏と煮干しの醤油。チャーシュー・メンマ・ねぎ・のり。", U("photo-1526318896980-cf78c088247c", 900, 900), "醤油ラーメンのイメージ写真"),
+                   ("塩そば", "850円", "白醤油と塩で、スープの香りをそのまま味わえます。", U("photo-1779453873118-0321c47aa1fd", 900, 900), "豚肉と卵をのせたラーメンのイメージ写真")],
+         "more": ("#menu", "品書きをすべて見る")},
+ story={"title": "特製は、<br>四つの順で食べます。", "lead": "はじめの一口は、スープから。",
+        "src": U("photo-1612927601601-6638404737ce", 900, 1100), "alt": "卵とねぎをのせたラーメンのイメージ写真",
+        "steps": [("起", "まずはスープを一口。鶏と煮干しの香りが、あっさりと広がります。"),
+                  ("承", "麺をすすります。中細麺に絡んだ醤油が、スープの味を運びます。"),
+                  ("転", "チャーシューと味玉へ。脂の甘みと、とろりとした黄身が重なります。"),
+                  ("結", "最後はワンタンとスープを残らず。一杯の味を、最後まで楽しめます。")]},
+ anshin={"title": "ご来店の前に", "lead": "お一人でも、ご家族連れでも。ご予約なしでどうぞ。",
+         "tags": ["お一人でもOK", "カウンター席あり", "テーブル席あり", "お子様連れOK", "食券制", "現金・電子マネー可"],
+         "rows": [("席数", "カウンター8席・テーブル4名様×2卓"), ("個室・貸切", "個室・貸切はございません。お子様連れのご家族はテーブル席へご案内します。"),
+                  ("お支払い", "食券（現金・電子マネー・QR決済）"), ("キャンセル規定", "ご予約は承っていません。お席はご来店順です。"),
+                  ("予約の締め切り", "予約不要です。混む時間は店の外でお待ちいただきます。")],
+         "notes": ["混む時間は、店の外に一列でお並びいただきます。", "お子様連れの方は、テーブル席をご案内します。", "スープがなくなり次第、営業を終えることがあります。"]},
+ people={"title": "スープを炊くのは、<br>この人です。", "lead": "毎朝の仕込みから、一杯ずつ。",
+         "items": [{"ini": "M", "role": "店主", "name": "まつざき", "stats": [("20", "年", "ラーメンづくりの経験"), ("6", "時", "毎朝、火を入れる時刻"), ("2", "種類", "醤油と塩のスープ")],
+                    "quals": ["ラーメン店での修業", "食品衛生責任者"], "msg": "スープがなくなったら、その日はおしまいです。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "季節の一杯と、お店の予定です。",
+          "items": [("12.01", "お知らせ", "年末年始の営業日を、店頭に貼り出しました", U("photo-1779453873118-0321c47aa1fd", 600, 600), "豚肉と卵をのせたラーメンのイメージ写真"),
+                    ("11.20", "季節の新メニュー", "寒い季節の限定に、ゆず塩そばを始めました", U("photo-1526318896980-cf78c088247c", 600, 600), "醤油ラーメンのイメージ写真"),
+                    ("11.03", "今日の仕入れ", "朝、鶏ガラと煮干しを寸胴で炊き始めました", "img/work.webp", "丼から箸で麺を持ち上げたラーメンのイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'kraft', 'pat': 'fret', 'alt': 'steam', 'dark': 'velvet', 'darkpat': 'fret', 'glow': '#fff3d0', 'op': '.09'}

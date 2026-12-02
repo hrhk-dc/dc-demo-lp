@@ -61,7 +61,7 @@ G = dict(
        [("みる", "立ち方・座り方のくせを見ます。"), ("つたえる", "どこがどうなっているかを、図でお話しします。"), ("ほぐす", "ボキボキ鳴らす施術はしていません。")]),
   greeting("院長あいさつ", ["整体院に行くのが、こわいという方がいます。", "何をされるか分からないからだと思います。", "ここでは、施術の前にかならず説明します。", "気軽に相談に来てください。"], "院長", "大島 健", None, vertical=False),
   space("院内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="院内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2E4A5A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/><path d="M130 8v170M130 100h202"/><rect x="150" y="30" width="160" height="50" rx="6" fill="#DCE6E8"/><rect x="150" y="116" width="160" height="50" rx="6" fill="#DCE6E8"/><rect x="24" y="30" width="90" height="40" rx="6"/><path d="M50 178v-12h50v12" stroke="#D97B4A"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#22313A"><text x="69" y="54" text-anchor="middle">受付</text><text x="69" y="120" text-anchor="middle">待合</text><text x="230" y="60" text-anchor="middle">施術室1（個室）</text><text x="230" y="146" text-anchor="middle">施術室2（個室）</text><text x="75" y="162" fill="#D97B4A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#22313A"><text x="69" y="54" text-anchor="middle">受付</text><text x="69" y="120" text-anchor="middle">待合</text><text x="230" y="60" text-anchor="middle">施術室1（個室）</text><text x="230" y="146" text-anchor="middle">施術室2（個室）</text><text x="75" y="158" fill="#D97B4A" text-anchor="middle">入口</text></g></svg>',
         [("施術室", "カーテンではなく、扉のある個室が2つ。"), ("着替え", "動きやすい服をお貸しします。"), ("駐車場", "院の前に2台。")]),
   review(place, ["図で説明", "回数を押しつけない", "20時まで"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["初回", "整体", "整体＋骨盤", "産後の骨盤ケア"], line_text="空き状況や、おうちでできる体操をときどきお届けします。"),
@@ -99,3 +99,23 @@ r.textContent=on.length?`${on.length}つ当てはまりました。来院の時�
 
 from sora_conf import apply_sora
 apply_sora(globals(), "seitai")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ aki={"title": "直近の空き状況", "lead": "○ 空きあり　△ 残りわずか　× 満席。平日の夜は混みやすいです。", "times": ["10:00", "11:00", "14:00", "16:00", "18:30", "19:30"]},
+ anshin={"title": "ご来店の前に", "lead": "はじめての方も、施術内容を先にご説明します。",
+         "tags": ["予約なしでも相談OK", "着替え貸出", "施術前に説明あり", "2回目以降の割引あり", "駐車場2台", "カード・電子マネー可"],
+         "rows": [("受付時間", "平日 9:00〜12:00、14:00〜20:00（日曜は13:00まで）"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "前日までにお電話で"), ("予約の締め切り", "来院の1時間前まで")],
+         "notes": ["服装は動きやすいものでお越しください。", "体調が急に変わった時は、来院前にお電話ください。"]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "体の使い方を見て、必要な施術をお伝えします。",
+         "items": [{"ini": "オ", "role": "院長・整体師", "name": "おおしま", "stats": [("15", "年", "整体の施術歴"), ("2", "万人", "施術した方"), ("6", "割", "デスクワークの方")],
+                    "quals": ["整体師（民間資格）"], "msg": "施術の前に、姿勢の図を見ながら説明してから始めます。"}]},
+ updates={"title": "コラムと、<br>お知らせ。", "lead": "体の使い方のコラムや、お知らせを載せています。",
+          "items": [("12.01", "コラム", "長時間座ったあとに、腰を楽にするコツ", PX(5240677, 600, 600), "姿勢のイメージ写真"),
+                    ("11.18", "コラム", "パソコンの高さと、肩のこりの関係", PX(6628700, 600, 600), "デスクワークのイメージ写真"),
+                    ("11.10", "お知らせ", "平日20時の枠を増やしました", PX(19695966, 600, 600), "院内のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'soft', 'pat': 'waves', 'alt': 'dots', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.10'}

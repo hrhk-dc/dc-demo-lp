@@ -57,7 +57,7 @@ G = dict(
   greeting("ごあいさつ", ["父の代から五十年、この通りで鋏を握っています。", "いつもの髪型を、いつも通りに。", "それがいちばんむずかしくて、大事な仕事だと思っています。"], "二代目", "三好", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1d1d1d" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M30 28h220" stroke-width="6" stroke="#CFD8DC"/><rect x="260" y="28" width="56" height="60" fill="#E9E4DA"/><path d="M40 178v-12h50v12" stroke="#B3262D"/></g>'
         + "".join(f'<rect x="{x}" y="44" width="34" height="34" rx="6" fill="#5A2A1E"/>' for x in (40, 110, 180)) + '<rect x="40" y="120" width="120" height="30" fill="#fff" stroke="#1d1d1d"/>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="125" y="100" text-anchor="middle">理容椅子 3台</text><text x="288" y="62" text-anchor="middle">半個室</text><text x="100" y="140" text-anchor="middle">待合</text><text x="65" y="162" fill="#B3262D" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="125" y="100" text-anchor="middle">理容椅子 3台</text><text x="288" y="62" text-anchor="middle">半個室</text><text x="100" y="140" text-anchor="middle">待合</text><text x="65" y="158" fill="#B3262D" text-anchor="middle">入口</text></g></svg>',
         [("理容椅子", "3台。"), ("半個室", "1台。人目が気になる方に。"), ("駐車場", "店の前に2台。")]),
   review(place, ["顔そりが丁寧", "髪型の提案", "朝から通える"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["カット＋顔そり", "カットのみ", "顔そりのみ", "白髪ぼかし"], line_text="空いている時間や、臨時休業をお知らせ。"),
@@ -98,3 +98,26 @@ o.addEventListener("change",upd);upd();})();""",
 
 from sora_conf import apply_sora
 apply_sora(globals(), "barber")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ campaign={"title": "今月の定額メニュー", "period": "12月1日〜12月28日", "lead": "年末に向けて、さっぱりしたい方のための定額メニューです。",
+           "items": [("カット＋顔そり", "5,000円", "仕上げの蒸しタオルまで、いつも通りに。", PX(30911662, 600, 600), "理容室のカットのイメージ写真"),
+                     ("白髪ぼかし＋カット", "5,800円", "白髪をなじませて、若々しい印象に。通常より1,000円お得です。", PX(8218487, 600, 600), "ヘアカラーのイメージ写真"),
+                     ("キッズカット", "2,500円", "小学生までのお子様向けです。", PX(3654937, 600, 600), "子どもの散髪のイメージ写真")],
+           "btn": ("#reserve", "このメニューで予約する")},
+ anshin={"title": "ご来店の前に", "lead": "はじめての方も、気軽にどうぞ。",
+         "tags": ["当日受付OK", "指名OK", "半個室あり", "2回目以降の特典あり", "駐車場2台", "カード・電子マネー可"],
+         "rows": [("席数", "理容椅子3台・半個室1台"), ("お支払い", "現金・クレジットカード・交通系IC・QR決済"), ("キャンセル", "前日までにお電話で"), ("当日のご予約", "空きがあればお電話で承ります")]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "ブログとInstagramの投稿を並べています。",
+          "items": [("12.01", "スタイル", "年末に向けた、さっぱりしたサイドの作り方", PX(30911662, 600, 600), "理容室の店内のイメージ写真"),
+                    ("11.20", "ブログ", "顔そりのあとに、乾燥が気になる方へ", PX(3654937, 600, 600), "顔そりのイメージ写真"),
+                    ("11.01", "お知らせ", "年末年始の営業日について", PX(13138476, 600, 600), "店内のイメージ写真")]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "いつもの髪型を、いつも通りに。経験を数字でお伝えします。",
+         "items": [{"ini": "M", "role": "二代目・理容師", "name": "みよし", "stats": [("35", "年", "理容師歴"), ("8", "千人", "担当したお客様"), ("50", "年", "お店の歴史")],
+                    "quals": ["理容師免許"], "msg": "顔そりは、蒸しタオルで温めてから丁寧に行います。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'concrete', 'pat': 'diag', 'alt': 'none', 'dark': 'leather', 'darkpat': 'pinstripe', 'glow': '#ffffff', 'op': '.05'}

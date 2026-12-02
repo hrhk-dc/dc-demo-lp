@@ -64,7 +64,7 @@ G = dict(
   greeting("ごあいさつ", ["一人でやっている小さなサロンです。", "人と話すのがにがてな方も、ゆっくり座っていてください。", "爪がうすい方、短い方のご相談も歓迎です。"], "オーナー", "Lumi", None, vertical=False),
   space("サロンのなか", '<svg viewBox="0 0 340 200" role="img" aria-label="サロンの見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#5B4A44" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="16"/><rect x="24" y="24" width="140" height="100" rx="12" fill="#F6E3E1"/><rect x="180" y="24" width="136" height="100" rx="12" fill="#FBF7F4"/><path d="M60 178v-12h50v12" stroke="#B5606C"/></g>'
         '<rect x="60" y="54" width="70" height="40" rx="8" fill="#fff" stroke="#5B4A44"/><rect x="210" y="40" width="40" height="70" rx="16" fill="#E8C07A" opacity=".6"/><rect x="260" y="40" width="40" height="70" rx="16" fill="#E8C07A" opacity=".6"/>'
-        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#5B4A44"><text x="94" y="112" text-anchor="middle">ネイル（個室）</text><text x="248" y="118" text-anchor="middle">まつげ（2席）</text><text x="85" y="162" fill="#B5606C" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#5B4A44"><text x="94" y="112" text-anchor="middle">ネイル（個室）</text><text x="248" y="118" text-anchor="middle">まつげ（2席）</text><text x="85" y="158" fill="#B5606C" text-anchor="middle">入口</text></g></svg>',
         [("ネイル", "個室1席。"), ("まつげ", "リクライニングチェア2席。"), ("同時施術", "ネイルとまつげパーマを同じ時間に受けられます。")]),
   review(place, ["もちがいい", "定額で迷わない", "同時施術が便利"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["ワンカラー", "定額アート", "まつげパーマ", "ネイル＋まつげ同時"], line_text="今月の定額デザインや、空いている時間をお知らせ。"),
@@ -115,3 +115,28 @@ document.querySelector(".dz").onclick=e=>{const b=e.target.closest("button");if(
 
 from sora_conf import apply_sora
 apply_sora(globals(), "nail")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ campaign={"title": "冬の定額デザイン", "period": "12月1日〜12月28日", "lead": "クリスマスと年末に向けた、人気のデザインを定額でまとめました。",
+           "items": [("ワンカラー（冬の色）", "5,500円", "ツヤのある冬色から、お好きな1色を。", PX(5238012, 600, 600), "ネイルのイメージ写真"),
+                     ("定額アート（雪の結晶）", "7,700円", "指先に冬の模様をワンポイントで。", PX(12653044, 600, 600), "ネイルアートのイメージ写真"),
+                     ("まつげパーマ＋眉ワックス", "7,150円", "まつげと眉を同じ日に整えます。", PX(3997386, 600, 600), "まつげのイメージ写真")],
+           "btn": ("#reserve", "このメニューで予約する")},
+ anshin={"title": "ご来店の前に", "lead": "ネイルもまつげも、はじめての方に分かりやすく。",
+         "tags": ["当日予約OK", "個室あり", "持ち込み画像OK", "初回オフ無料", "お子様連れOK", "カード可"],
+         "rows": [("席数", "ネイル席4席・まつげ席2席"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "前日までにご連絡ください"), ("予約の締め切り", "来店の2時間前まで")]},
+ updates={"title": "新着ネイル<br>と、お知らせ。", "lead": "新しいデザインを、Instagramから並べています。",
+          "items": [("12.01", "新着", "ツヤのあるベリーに、ゴールドのライン", PX(5238012, 600, 600), "ネイルのイメージ写真"),
+                    ("11.22", "新着", "淡いピンクのシアーグラデーション", PX(12653044, 600, 600), "グラデーションネイルのイメージ写真"),
+                    ("11.10", "お知らせ", "冬季限定の、まつげパーマ＋眉のセットを始めました", PX(3997386, 600, 600), "まつげのイメージ写真")]},
+ people={"title": "担当するのは、<br>この2人です。", "lead": "デザインの好みを聞いて、その方に合う形をご提案します。",
+         "items": [{"ini": "F", "role": "ネイリスト・店長", "name": "ふじい", "stats": [("9", "年", "ネイル歴"), ("3", "千人", "施術したお客様"), ("120", "色", "手持ちのカラー")],
+                    "quals": ["ネイリスト技能検定 1級"], "msg": "オフの時間を短くする施術も得意です。"},
+                   {"ini": "H", "role": "アイリスト", "name": "はやし", "stats": [("5", "年", "まつげ施術歴"), ("1", "千人", "施術したお客様"), ("4", "種類", "まつげパーマの薬剤")],
+                    "quals": ["まつげエクステ技術認定"], "msg": "目を閉じている時間が心地よいよう、やさしく施術します。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'soft', 'pat': 'sparkle', 'alt': 'dots', 'dark': 'velvet', 'darkpat': 'sparkle', 'glow': '#fff0f4', 'op': '.16'}

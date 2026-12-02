@@ -60,7 +60,7 @@ G = dict(
        [("原因", "何が原因かを、見せながらお話しします。"), ("選べる", "直す・取りかえる、の両方の金額をお出しします。"), ("片付け", "作業のあとは、床まで拭いて帰ります。")]),
   greeting("ごあいさつ", ["水や電気のトラブルは、あわてるものです。", "電話では、まず止め方をお伝えします。", "うかがったら、作業の前に金額をお伝えします。", "町の修理屋として、気軽に呼んでください。"], "代表", "丸山 浩二", None, vertical=False),
   space("事務所と車", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と作業車の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1D3557" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/><rect x="24" y="24" width="140" height="70" fill="#DCEAF3"/><rect x="190" y="24" width="56" height="130" rx="8"/><rect x="260" y="24" width="56" height="130" rx="8"/><path d="M60 178v-12h60v12" stroke="#E63946"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#152639"><text x="94" y="64" text-anchor="middle">事務所・部品庫</text><text x="218" y="94" text-anchor="middle">作業車</text><text x="288" y="94" text-anchor="middle">作業車</text><text x="90" y="162" fill="#E63946" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#152639"><text x="94" y="64" text-anchor="middle">事務所・部品庫</text><text x="218" y="94" text-anchor="middle">作業車</text><text x="288" y="94" text-anchor="middle">作業車</text><text x="90" y="158" fill="#E63946" text-anchor="middle">入口</text></g></svg>',
         [("作業車", "2台。よく使う部品は積んでいます。"), ("部品庫", "パッキンなどは、その日に交換できます。"), ("来店", "部品だけのご相談も、事務所でどうぞ。")]),
   review(place, ["先に金額", "夜も電話に出る", "直し方の説明"]),
   reserve("点検・お見積りの予約", "急ぎでない工事は、日にちと時間を選んでください。急ぎの時はお電話を。", mode="menu", menus=["水まわりの点検", "給湯器", "電気", "入れかえ工事"], line_text="こわれたところの写真を送っていただければ、目安の金額をお返事します。"),
@@ -97,3 +97,22 @@ bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % str([[s, m, [list(r) for r
 
 from sora_conf import apply_sora
 apply_sora(globals(), "setsubi")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ anshin={"title": "ご依頼の前に", "lead": "急な水漏れや停電でも、まずお電話ください。",
+         "tags": ["出張費・点検は無料", "見積もりは無料", "当日対応OK（空きがあれば）", "賃貸のお部屋もOK", "夜間の相談OK", "クレジットカード可"],
+         "rows": [("ご依頼", "お電話で状況を伺い、伺う日時を決めます"), ("見積もり", "現場を見てから、その場でお伝えできる内容は即日お出しします"), ("対応エリア", "津市・鈴鹿市・松阪市ほか三重県中央部"), ("お支払い", "現金・クレジットカード・銀行振込"), ("お立ち会い", "大家さんや管理会社への連絡も、ご相談できます")],
+         "notes": ["作業の前に、どこを直すかを写真でお見せします。", "見積もりの金額は、作業の前にご確認いただきます。"]},
+ updates={"title": "施工事例と、<br>お知らせ。", "lead": "直した場所や、お知らせを載せています。",
+          "items": [("12.01", "施工事例", "キッチンの水栓を、入れかえました", PX(5534767, 600, 600), "キッチンの水栓のイメージ写真"),
+                    ("11.20", "施工事例", "賃貸アパートのコンセントを増設しました", PX(14953886, 600, 600), "コンセントのイメージ写真"),
+                    ("11.05", "お知らせ", "年末は12月29日まで受け付けています", PX(7532498, 600, 600), "工具のイメージ写真")]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "修理の経験を、数字でお伝えします。",
+         "items": [{"ini": "マ", "role": "代表・電気工事士", "name": "まるやま", "stats": [("20", "年", "設備の仕事"), ("5000", "件", "修理・点検の対応"), ("2", "種", "取得した国家資格")],
+                    "quals": ["第一種電気工事士"], "msg": "直し方を説明してから、作業を始めます。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'blueprint', 'alt': 'grid', 'dark': 'velvet', 'darkpat': 'blueprint', 'glow': '#ffffff', 'op': '.10'}

@@ -72,7 +72,7 @@ G = dict(
   greeting("ごあいさつ", ["フランスの街角にあるような、", "気軽に寄れるビストロを目指しています。", "ワインに詳しくなくても大丈夫。", "好みを聞いて、一杯お選びします。"], "シェフ", "Mimosa", None, vertical=False),
   space("席のご案内", '<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1F3B2D" stroke-width="2"><rect x="8" y="8" width="324" height="180"/><path d="M30 30h150v30" stroke-width="8" stroke="#C9A06A"/><path d="M250 188v-14h50v14" stroke="#7A1F2B"/></g><path d="M40 76h130" stroke="#1F3B2D" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 26"/><path d="M40 76h130" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 26"/>'
         + "".join(f'<circle cx="{x}" cy="{y}" r="18" fill="#EFE6D4" stroke="#1F3B2D" stroke-width="2"/>' for x, y in [(230,50),(290,50),(230,110),(290,110),(60,140),(130,140)]) +
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1F3B2D"><text x="105" y="104" text-anchor="middle">カウンター 6席</text><text x="260" y="148" text-anchor="middle">テーブル 2名×4</text><text x="95" y="178" text-anchor="middle">テーブル 4名×2</text><text x="275" y="182" text-anchor="middle" fill="#7A1F2B">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1F3B2D"><text x="105" y="104" text-anchor="middle">カウンター 6席</text><text x="260" y="148" text-anchor="middle">テーブル 2名×4</text><text x="95" y="178" text-anchor="middle">テーブル 4名×2</text><text x="275" y="166" text-anchor="middle" fill="#7A1F2B">入口</text></g></svg>',
         [("カウンター", "6席。おひとりでもどうぞ。"), ("テーブル", "2名様×4卓、4名様×2卓。"), ("貸切", "20名様までご相談ください。")]),
   review(place, ["ワインを選んでくれる", "前菜がおいしい", "記念日にも"]),
   reserve("席のご予約", line_text="今週のおすすめワインや、季節のメニューをお知らせ。"),
@@ -101,6 +101,8 @@ h2{letter-spacing:.08em}
 .aisatsu{background:#1B2A22!important}
 .rep{background:#7A1F2B!important}
 @media(min-width:760px){.pg{grid-template-columns:1fr 1fr;align-items:center}}
+.s-sc em{background:var(--s-paper);color:#6b4a14!important;padding:3px 10px;border-radius:2px;font-weight:700;opacity:1!important}
+.dark .s-sc em{background:rgba(20,10,10,.78);color:#f3d99a!important}
 """,
  js="""(function(){const bs=[...document.querySelectorAll(".pbtn button")],w=document.getElementById("wine");bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));w.setAttribute("fill",b.dataset.c);document.getElementById("pw").textContent=b.dataset.w;document.getElementById("pd").textContent=b.dataset.d})})();""",
 )
@@ -108,3 +110,35 @@ h2{letter-spacing:.08em}
 
 from sora_conf import apply_sora
 apply_sora(globals(), "bistro")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "仕込みに時間をかけた、ビストロの定番です。",
+         "items": [("牛ほほ肉の赤ワイン煮", "2,900円", "赤ワインでじっくり煮込みます。じゃがいものピュレと一緒に。", PX(17749744, 900, 900), "料理のイメージ写真"),
+                   ("パテ・ド・カンパーニュ", "1,100円", "豚肉とレバーの田舎風パテ。ピクルスを添えて。", PX(590477, 900, 900), "料理のイメージ写真"),
+                   ("季節のパスタ", "1,600円", "いまは金沢の野菜とトマトで。季節で中身が変わります。", PX(5710181, 900, 900), "料理のイメージ写真")],
+         "more": ("#menu", "メニューをすべて見る")},
+ story={"title": "牛ほほ肉は、<br>四つの場面で味わいます。", "lead": "ひと皿の中で、赤ワインの味が少しずつ変わります。",
+        "src": PX(16167168, 900, 1100), "alt": "料理のイメージ写真",
+        "steps": [("起", "まずは香り。赤ワインと香味野菜の、深い香りが立ちます。"),
+                  ("承", "ほほ肉をひと口。ナイフがすっと入るほど、やわらかく煮えています。"),
+                  ("転", "じゃがいものピュレを添えて。やさしい甘みで、ワインのこくがまろやかに。"),
+                  ("結", "最後はソースを残らずパンで。一皿の味を、ゆっくり締めくくれます。")]},
+ anshin={"title": "ご来店の前に", "lead": "記念日の一皿から、ワインのご相談まで。",
+         "tags": ["当日予約OK", "カウンター席あり", "貸切（20名様まで）", "記念日の対応OK", "ワインのご相談OK", "カード可"],
+         "rows": [("席数", "カウンター6席・テーブル2名様×4卓、4名様×2卓"), ("個室・貸切", "個室はございません。貸切は20名様までご相談ください。"),
+                  ("お支払い", "現金・クレジットカード・電子マネー"), ("キャンセル規定", "当日のキャンセルは、お電話でご連絡ください。"),
+                  ("予約の締め切り", "前日の17時まで（当日は空きがあればお電話で承ります）")],
+         "notes": ["記念日のご予約は、お祝いの内容をお知らせください。", "ワインは、お好みを伝えていただければ一杯からお選びします。", "貸切のお料理は、人数に合わせてご相談ください。"]},
+ people={"title": "料理をつくるのは、<br>この人です。", "lead": "フランスの街角のような、気軽なビストロを目指して。",
+         "items": [{"ini": "I", "role": "シェフ", "name": "いしづか", "stats": [("18", "年", "料理の経験"), ("6", "時間", "牛ほほ肉を煮込む時間"), ("12", "年", "ワインを選ぶ仕事")],
+                    "quals": ["洋食店・ビストロでの修業", "ソムリエ資格（勉強中）"], "msg": "ワインに詳しくなくても大丈夫です。好みを聞いて、一杯お選びします。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "冬のパスタと、年末のコースのお知らせです。",
+          "items": [("12.01", "お知らせ", "年末のディナーコースの予約を承ります", PX(16167168, 600, 600), "料理のイメージ写真"),
+                    ("11.20", "季節の新メニュー", "冬のパスタは、金沢のかぶと白菜で仕立てました", PX(5710181, 600, 600), "料理のイメージ写真"),
+                    ("11.03", "今日の仕入れ", "朝、牛ほほ肉を仕入れて、赤ワイン煮の仕込みを始めました", PX(590477, 600, 600), "料理のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'linen', 'pat': 'gingham', 'alt': 'pinstripe', 'dark': 'velvet', 'darkpat': 'pinstripe', 'glow': '#fff2df', 'op': '.10'}

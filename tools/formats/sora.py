@@ -19,7 +19,9 @@ import html as _h
 
 LABELS = {"scene": "SCENE", "menu": "MENU", "toki": "MENU", "higawari": "DAY & NIGHT", "pair": "PAIRING", "parts": "PARTS MAP",
           "work": "CRAFT", "seats": "SEATS", "aisatsu": "MESSAGE", "reserve": "RESERVE", "takeout": "TAKEOUT",
-          "news": "NEWS", "hs": "HIGHLIGHTS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL"}
+          "news": "NEWS", "hs": "HIGHLIGHTS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "kinen": "ANNIVERSARY", "flow": "FLOW", "buy": "HOW TO BUY", "qa": "FIRST TIME", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL",
+          "k-anshin": "BEFORE YOU VISIT", "k-updates": "LATEST", "k-people": "PEOPLE", "k-kanban": "SIGNATURE", "k-story": "STORY", "k-campaign": "LIMITED",
+          "k-slider": "GALLERY", "k-fee": "PRICE NOTE", "k-arrivals": "NEW ARRIVALS", "k-brands": "BRANDS", "k-aki": "AVAILABILITY", "k-firstp": "FIRST PRICE"}
 
 CSS = """
 :root{--main:%(dark)s;--main2:%(main2)s;--paper:%(paper)s;--wood:%(wood)s;--acc:%(acc)s;--ink:%(ink)s;--gold:%(gold)s;--line:%(line)s;--sub:%(sub)s;--s-card:%(card)s;--s-dark:%(dark)s;--s-acc:%(acc)s;--s-gold:%(gold)s;--s-paper:%(paper)s;--s-ink:%(ink)s;--s-line:%(line)s;--s-sub:%(sub)s}
@@ -69,7 +71,9 @@ section .wrap{position:relative;z-index:1}
 .s-sc i::after{content:"";position:absolute;right:-1px;top:-4px;width:7px;height:7px;border-radius:50%%;background:var(--s-acc)}
 .s-sc em{font-style:normal;font-size:11px;letter-spacing:.36em;color:var(--s-sub);padding-left:2px;font-family:"Playfair Display","Shippori Mincho",serif}
 .dark .s-sc .n{color:var(--s-gold);border-color:var(--s-gold)}
-.dark .s-sc em{color:rgba(255,255,255,.7)}
+.dark .s-sc em{color:inherit;opacity:.85;font-weight:600}
+.s-sc{position:relative;z-index:1}
+.dark .s-wm{opacity:.045;top:64px}
 .s-wm{position:absolute;right:-.02em;top:30px;z-index:0;font-family:"Playfair Display",serif;font-style:italic;font-weight:500;font-size:clamp(96px,25vw,230px);line-height:1;white-space:nowrap;color:currentColor;opacity:.065;pointer-events:none;user-select:none}
 section h2{font-family:"Shippori Mincho",serif;font-size:clamp(30px,7.4vw,48px);line-height:1.55;letter-spacing:.1em;font-weight:700}
 section h2::after{content:"";display:block;width:58px;height:3px;background:var(--s-acc);margin-top:22px}
@@ -161,8 +165,7 @@ def apply(html, G, S):
         return (f'<section class="{cls}" id="{id_}">{mark}<div class="wrap"><div class="s-sc" aria-hidden="true"><span class="n">{n[0]:02d}</span><i></i><em>{lab}</em></div>')
     html = re.sub(r'<section class="([^"]*)" id="([^"]*)"><div class="wrap">', head, html)
 
-    # ギンガム帯（メニューの直後）
-    html = re.sub(r'(<section class="menu[^"]*" id="menu">.*?</section>)', r'\1<div class="s-band" aria-hidden="true"></div>', html, count=1, flags=re.S)
+    # ギンガム帯はやめた（項目の間に浮いて見えるため）
 
     # ハンバーガー
     nav = re.findall(r'<li><a href="(#[^"]+)"><svg[^>]*>.*?</svg>([^<]+)</a></li>', html, flags=re.S)

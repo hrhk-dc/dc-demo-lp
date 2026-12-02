@@ -27,7 +27,7 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 250" role="img" aria-label="リ�
         '<circle cx="290" cy="56" r="26" fill="#F6E7C8"/><path d="M296 40a20 20 0 1 0 8 30a16 16 0 1 1-8-30z" fill="#2F3E36"/>'
         '<use href="#recl" x="40" y="70" width="240" height="144"/><use href="#tarai" x="236" y="168" width="96" height="48"/><use href="#cup" x="26" y="168" width="40" height="40"/><path d="M0 214h360" stroke="#2F3E36" stroke-width="2"/></g></svg>')
 
-sim = sec("jikan", "time", h2("時間を決めると、<br>料金が出ます。", "全身もみほぐしは10分ごとに選べます。足つぼを足すこともできます。") +
+sim = sec("jikan", "time", h2("時間を決めると、<br>料金が出ます。", "全身もみほぐしは30分から、10分ごとに延ばせます。足つぼを足すこともできます。") +
   '<div class="tm"><div class="tmv"><b id="tmm">60</b><span>分</span><em id="tmp">5,280円</em></div>'
   '<input type="range" id="tmr" min="30" max="120" step="10" value="60" aria-label="時間（分）">'
   '<div class="tms"><span>30分</span><span>120分</span></div>'
@@ -57,7 +57,7 @@ G = dict(
        [("服のまま", "着替えなしで受けられます。"), ("強さ", "途中でも何度でも変えられます。"), ("無理に", "回数券や次回の予約はおすすめしません。")]),
   greeting("ごあいさつ", ["がんばった一日の終わりに、", "ちょっと寄って、ゆるんでいってください。", "スタッフ一同、お待ちしています。"], "店長", "村上 ゆうき", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2F3E36" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M110 8v170"/>' + "".join(f'<rect x="{130+i*64}" y="28" width="52" height="70" rx="8" fill="#F6E7C8"/>' for i in range(3)) + '<rect x="130" y="118" width="180" height="44" rx="8" fill="#E5ECE4"/><path d="M36 178v-12h50v12" stroke="#C98C4F"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#252F2A"><text x="59" y="60" text-anchor="middle">受付</text><text x="220" y="111" text-anchor="middle" font-size="11">リクライニング席</text><text x="220" y="144" text-anchor="middle">ベッド（カーテン）</text><text x="61" y="162" fill="#C98C4F" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#252F2A"><text x="59" y="60" text-anchor="middle">受付</text><text x="220" y="111" text-anchor="middle" font-size="11">リクライニング席</text><text x="220" y="144" text-anchor="middle">ベッド（カーテン）</text><text x="61" y="154" fill="#C98C4F" text-anchor="middle">入口</text></g></svg>',
         [("リクライニング席", "3席。足つぼやヘッドの時に。"), ("ベッド", "カーテンで仕切った2台。"), ("ふたりで", "並んだ席でご案内できます。")]),
   review(place, ["予約なしで入れる", "強さを聞いてくれる", "夜遅くまで"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["全身60分", "全身90分", "足つぼ", "ヘッド・首肩"], line_text="空いている時間をお知らせ。週末の混み具合もわかります。"),
@@ -73,7 +73,7 @@ G = dict(
 .fv .status{background:#fff;border-color:#e4e0d2}.fv .btn.line{color:#252F2A;border-color:#252F2A}.fv .cap{color:#606a64}
 .tile a{background:#E5ECE4;border:none}
 .jikan{background:#2F3E36;color:#FBF7EE}.jikan h2,.jikan .lead{color:#FBF7EE}
-.tm{background:#FBF7EE;color:#252F2A;border-radius:20px;padding:20px;margin-top:18px}
+div.tm{background:#FBF7EE;color:#252F2A;border-radius:20px;padding:20px;margin-top:18px}
 .tmv{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 .tmv b{font-family:"Kiwi Maru",serif;font-size:64px;line-height:1;color:#2F3E36}
 .tmv em{font-style:normal;margin-left:auto;font-size:28px;font-weight:700;color:#C98C4F}
@@ -96,3 +96,26 @@ r.oninput=u;f.onchange=u;u();})();""",
 
 from sora_conf import apply_sora
 apply_sora(globals(), "relax")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ aki={"title": "直近の空き状況", "lead": "○ 空きあり　△ 残りわずか　× 満席。夜の時間帯は混みやすいです。", "times": ["11:00", "13:00", "16:00", "19:00", "21:00", "22:00"]},
+ first={"title": "はじめての方の、<br>お試し料金", "lead": "初めての方だけの、お得な料金をご用意しました。服のまま受けられます。",
+        "rows": [("全身60分", "5,280円", "4,400円"), ("全身90分", "7,920円", "6,600円"), ("足つぼ（足湯つき）20分", "1,980円", "1,650円")],
+        "badges": ["予約なしでOK", "服のまま", "23時まで営業", "駐車場あり"]},
+ anshin={"title": "ご来店の前に", "lead": "仕事帰りにも、気軽に寄れるように。",
+         "tags": ["予約なしでもOK", "服のまま受けられます", "23時まで営業", "駐車場あり", "カード・電子マネー可", "お子様連れはご遠慮ください"],
+         "rows": [("営業時間", "毎日 11:00〜23:00（最終受付 22:00）"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "当日でも、お電話で承ります"), ("お飲み物", "お茶とお湯は、無料でご用意しています")],
+         "notes": ["施術中に痛みが強い時は、遠慮なくお伝えください。", "お酒を飲んだ後のご利用は、お控えください。"]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "お客様の好みを聞いて、力加減と時間を決めます。",
+         "items": [{"ini": "ム", "role": "店長", "name": "むらかみ", "stats": [("10", "年", "もみほぐしの経験"), ("5", "万人", "施術したお客様"), ("8", "割", "リピートのお客様")],
+                    "quals": ["もみほぐし技術の研修修了"], "msg": "強さは、途中でも遠慮なく教えてください。"}]},
+ updates={"title": "最近のこと。", "lead": "季節のお知らせや、お店の様子を載せています。",
+          "items": [("12.01", "お知らせ", "年末年始は12月31日〜1月2日がお休みです", PX(35884499, 600, 600), "リラクゼーションのイメージ写真"),
+                    ("11.20", "お店", "冬の足湯を、少し熱めにしました", PX(11774389, 600, 600), "足湯のイメージ写真"),
+                    ("11.01", "お知らせ", "平日の20時以降が空いています", PX(19695966, 600, 600), "施術室のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'linen', 'pat': 'leaves', 'alt': 'ripple', 'dark': 'velvet', 'glow': '#fff7ec', 'op': '.10'}

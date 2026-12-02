@@ -60,7 +60,7 @@ G = dict(
        [("清潔", "鍼は1回ごとの使い捨てです。"), ("国家資格", "はり師・きゅう師の資格をもつ者が担当します。"), ("相談", "病院の治療と並行している方も、まずご相談ください。")]),
   greeting("ごあいさつ", ["鍼灸院は、入りにくい場所かもしれません。", "灯という名前には、", "帰り道がすこし明るくなるように、という思いをこめました。", "まずはお話を聞かせてください。"], "鍼灸師", "高木 あかり", None, vertical=False),
   space("院内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="院内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#3B2F2A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="8"/><path d="M140 8v170"/><rect x="160" y="30" width="150" height="56" rx="6" fill="#F2E9DA"/><rect x="160" y="104" width="150" height="56" rx="6" fill="#F2E9DA"/><rect x="24" y="30" width="96" height="44" rx="6"/><path d="M50 178v-12h50v12" stroke="#B5583A"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2622"><text x="72" y="56" text-anchor="middle">受付・相談</text><text x="72" y="124" text-anchor="middle">更衣室</text><text x="235" y="62" text-anchor="middle">施術室1（個室）</text><text x="235" y="136" text-anchor="middle">施術室2（個室）</text><text x="75" y="162" fill="#B5583A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2622"><text x="72" y="56" text-anchor="middle">受付・相談</text><text x="72" y="124" text-anchor="middle">更衣室</text><text x="235" y="62" text-anchor="middle">施術室1（個室）</text><text x="235" y="136" text-anchor="middle">施術室2（個室）</text><text x="75" y="158" fill="#B5583A" text-anchor="middle">入口</text></g></svg>',
         [("施術室", "扉のある個室が2つ。"), ("更衣室", "施術着とタオルをご用意しています。"), ("担当", "女性の鍼灸師が担当します。")]),
   review(place, ["痛くなかった", "鍼を見せてくれる", "女性の鍼灸師"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["初回", "全身の鍼灸", "美容鍼", "美容鍼＋全身"], line_text="空き状況や、季節のお灸の話をときどきお届けします。"),
@@ -95,3 +95,23 @@ bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""" % (str([a for _, _, a, _ in 
 
 from sora_conf import apply_sora
 apply_sora(globals(), "shinkyu")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ aki={"title": "直近の空き状況", "lead": "○ 空きあり　△ 残りわずか　× 満席。初回は時間を長めにとります。", "times": ["10:00", "12:00", "14:00", "17:00", "19:00"]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "はり・きゅうの経験を、数字でお伝えします。",
+         "items": [{"ini": "タ", "role": "鍼灸師・院長", "name": "たかぎ", "stats": [("14", "年", "鍼灸の施術歴"), ("4", "万人", "施術した方"), ("75", "分", "初回のカウンセリング時間")],
+                    "quals": ["はり師・きゅう師（国家資格）"], "msg": "使い捨ての鍼を、お客様の目の前で開けてからお使いします。"}]},
+ anshin={"title": "ご来店の前に", "lead": "鍼が初めての方も、流れを先にご説明します。",
+         "tags": ["初回はカウンセリング込み", "使い捨ての鍼", "着替え貸出", "予約優先", "駐車場あり", "カード可"],
+         "rows": [("受付時間", "平日 10:00〜20:00（土曜は15:00まで）"), ("お支払い", "現金・クレジットカード・交通系IC・QR決済"), ("キャンセル", "前日までにお電話でご連絡ください"), ("予約の締め切り", "来院の1時間前まで")],
+         "notes": ["体調がすぐれない時や、妊娠中の方は、事前にお伝えください。", "鍼が苦手な方は、お灸のみのコースも承ります。"]},
+ updates={"title": "コラムと、<br>お知らせ。", "lead": "お灸や鍼の話、お知らせを載せています。",
+          "items": [("12.01", "コラム", "冬の手足の冷えと、お灸の取り入れ方", PX(8313243, 600, 600), "お灸のイメージ写真"),
+                    ("11.22", "コラム", "はじめての鍼で、よくいただく質問", PX(6193364, 600, 600), "鍼のイメージ写真"),
+                    ("11.01", "お知らせ", "土曜日は15時までの営業です", PX(7795827, 600, 600), "院内のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'fiber', 'pat': 'ripple', 'alt': 'asanoha', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.09'}

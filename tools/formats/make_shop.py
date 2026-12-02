@@ -57,7 +57,8 @@ def cmd_new(genre, date, slug):
 
 def cmd_build(path):
     m = load(path)
-    tpl = load(HERE / "genres" / f"{m.TEMPLATE}.py").place
+    tplm = load(HERE / "genres" / f"{m.TEMPLATE}.py")
+    tpl = tplm.place
     out = ROOT / m.OUT
     if not m.G.get("hero_img") and (out / "img" / "hero-wide.webp").exists():
         tall = (out / "img" / "hero-tall.webp").exists()
@@ -66,9 +67,12 @@ def cmd_build(path):
     if m.place.get("sns") and not m.G.get("sns"):
         m.G["sns"] = m.place["sns"]
     html = __import__("engine").page(m.G)
+    html = __import__("kata").inject(html, m.G)  # 人気店サイトから学んだ型（G["kata"] に書いたものだけ）
+    html, _ = __import__("sections").apply(html, getattr(tplm, "SLUG", ""))  # 項目を10〜12個に絞る（お知らせ・新着は外す）
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         html = __import__("sora").apply(html, m.G, m.SORA)
     html = __import__("engine").finalize(html, m.G)  # 共通UI：ハンバーガー・固定バーの出入り・横スクロール・マーキー
+    html = __import__("backdrop").apply(html, getattr(m, "BACKDROP", None) or getattr(tplm, "BACKDROP", None), m.G)  # ジャンルの背景デザイン
     left = [v for v in (tpl["name"], tpl["phone"], tpl["address"].split("（")[0], "テスト用の架空店舗", "お手本用の架空店舗") if v and v in html]
     if left:
         sys.exit("NG お手本の架空店舗の情報が残っています: " + " / ".join(left))

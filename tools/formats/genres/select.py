@@ -64,7 +64,7 @@ G = dict(
        [("選ぶ", "展示会に出かけて、手ざわりを確かめて仕入れます。"), ("しぼる", "1つの形を、たくさんは置きません。"), ("長く", "洗濯しやすく、何年も着られる服を中心に。")]),
   greeting("ごあいさつ", ["服屋さんは、入りにくいと言われます。", "うちは見るだけでも、試着だけでもかまいません。", "あなたに似合う一着を、", "一緒にさがせたらうれしいです。"], "店主", "鈴木 紬", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#3D3A36" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M24 30h180M24 70h180" stroke-width="5"/><rect x="230" y="24" width="86" height="70" fill="#EDE6DC"/><rect x="120" y="110" width="80" height="40" rx="20"/><path d="M40 178v-12h50v12" stroke="#B9786B"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2B28"><text x="114" y="52" text-anchor="middle">ハンガーラック</text><text x="273" y="64" text-anchor="middle">試着室</text><text x="160" y="135" text-anchor="middle">レジ</text><text x="65" y="162" fill="#B9786B" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2B28"><text x="114" y="52" text-anchor="middle">ハンガーラック</text><text x="273" y="64" text-anchor="middle">試着室</text><text x="160" y="135" text-anchor="middle">レジ</text><text x="65" y="158" fill="#B9786B" text-anchor="middle">入口</text></g></svg>',
         [("試着室", "広めの1室。ベビーカーのままでも入れます。"), ("ソファ", "お連れの方が座って待てます。"), ("駐車場", "提携の駐車場があります（1時間無料）。")]),
   review(place, ["声かけがちょうどいい", "年齢に合った服", "お直し"]),
   reserve("来店予約", "ゆっくり相談したい方は、日にちと時間をどうぞ。", mode="people", line_text="新しく入った服を、週に1回くらいお知らせ。取りおきもLINEでできます。"),
@@ -76,7 +76,7 @@ G = dict(
  css="""
 .fv{background:#F7F3EE;color:#2E2B28}
 .fv .area,.fv .catch{color:#2E2B28}
-.fv h1 .nm{font-size:clamp(50px,15vw,128px);line-height:.92;color:#3D3A36;font-weight:500;display:block;font-family:"Cormorant Garamond",serif}
+.fv h1 .nm{font-size:clamp(50px,15vw,128px);line-height:.92;color:#F6F1EA;text-shadow:0 2px 22px rgba(0,0,0,.4);font-weight:500;display:block;font-family:"Cormorant Garamond",serif}
 .fv h1 .nm i{color:#B9786B;display:inline-block;padding-bottom:.12em}
 .fv .status{background:#fff;border-color:#e3dbcf}.fv .btn.line{color:#2E2B28;border-color:#2E2B28}.fv .cap{color:#6b655e}
 .tile a{background:#fff;border:1px solid #e3dbcf}
@@ -98,3 +98,32 @@ document.getElementById("cdn").textContent=b.dataset.n;document.getElementById("
 
 from sora_conf import apply_sora
 apply_sora(globals(), "select")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ arrivals={"title": "今週の新着", "lead": "季節の服を、少しずつ入れ替えています。気になるものは取りおきできます。",
+           "items": [("ノア・スタジオ", "ウール混のロングカーディガン", "12,100円", PX(6460791, 600, 750), "ニットのカーディガンのイメージ写真"),
+                     ("ルミエール", "リネンのフレアスカート", "8,690円", PX(36192600, 600, 750), "スカートのイメージ写真"),
+                     ("コットンハウス白", "ハイネックのインナー", "4,840円", PX(11817096, 600, 750), "重ね着のイメージ写真"),
+                     ("ミントブルー", "ダブルのチェスターコート", "27,500円", PX(6068952, 600, 750), "コートのイメージ写真")],
+           "btn": "取り置きを相談する"},
+ brands={"title": "取り扱いブランド", "lead": "30代から60代の方に長く着ていただける、国内外の小さなブランドを選んでいます。",
+         "brands": ["ノア・スタジオ", "ルミエール", "コットンハウス白", "ミントブルー", "アトリエ・ふたば", "モモイロ・スタンダード", "ひだまり縫製"],
+         "concept": ["流行の形より、体になじむ形を選びます。素材が良くて、手入れがしやすい服です。",
+                     "試着をして、着姿を鏡で見てから決めてください。お直しも、このお店で相談できます。"],
+         "origin": "紬は、やわらかく、長く着られる布の名前です。毎日の服を、長く大切に着てほしいという思いを込めました。"},
+ updates={"title": "新しく入った服", "lead": "入荷の様子を、Instagramから並べています。",
+          "items": [("12.01", "新入荷", "冬のコートが、3色入りました", PX(17097093, 600, 600), "コートのイメージ写真"),
+                    ("11.24", "新入荷", "ウール混のニットを、サイズ違いで", PX(36192600, 600, 600), "ニットのイメージ写真"),
+                    ("11.15", "お知らせ", "年末は12月31日まで営業します", PX(6460791, 600, 600), "店内のイメージ写真")]},
+ anshin={"title": "ご来店の前に", "lead": "ゆっくり選べるように、こんなサービスがあります。",
+         "tags": ["試着できます", "取り置きOK", "お直し承ります", "駐車場あり", "カード・電子マネー可"],
+         "rows": [("試着", "何点でも、お気軽に"), ("取り置き", "3日間、お電話かLINEで承ります"), ("お直し", "裾上げ・ウエスト調整など。仕上がりは3日〜1週間ほど"), ("お支払い", "現金・クレジットカード・交通系IC・QR決済"), ("駐車場", "提携の駐車場（1時間無料）")]},
+ people={"title": "店主が、<br>一緒に選びます。", "lead": "服の選び方から、お直しの相談まで、お話を伺いながら一緒に考えます。",
+         "items": [{"ini": "ス", "role": "店主", "name": "すずき", "stats": [("20", "年", "服の仕事の経験"), ("3", "千人", "一緒に選んだお客様"), ("15", "年", "お直し相談の経験")],
+                    "quals": ["洋服お直し経験者"], "msg": "服屋さんは入りにくいと言われるので、見るだけでも大歓迎です。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'linen', 'pat': 'pinstripe', 'alt': 'none', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.07'}

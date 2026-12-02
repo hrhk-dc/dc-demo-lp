@@ -60,7 +60,7 @@ G = dict(
        [("見立てる", "木の形を見て、来年の伸び方まで考えて切ります。"), ("片付ける", "枝や葉は持ち帰り、掃除してから帰ります。"), ("伝える", "次の手入れの時期を、紙でお渡しします。")]),
   greeting("ごあいさつ", ["庭は、手をかけた分だけ応えてくれます。", "でも、手入れがたいへんでは続きません。", "暮らしに合った、ちょうどいい庭を", "一緒に考えさせてください。"], "親方・一級造園施工管理技士", "植松 茂", None, vertical=True),
   space("資材置き場", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と資材置き場の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1F3A24" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="24" y="24" width="100" height="60" fill="#EEF2E2"/><rect x="150" y="24" width="166" height="80"/>' + "".join(f'<circle cx="{x}" cy="140" r="16" fill="#9CBF6F"/>' for x in (170, 210, 250, 290)) + '<path d="M50 178v-12h50v12" stroke="#B5652D"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1c2a1e"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="68" text-anchor="middle">石・砂利・資材</text><text x="230" y="174" text-anchor="middle">植木の畑</text><text x="75" y="162" fill="#B5652D" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1c2a1e"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="68" text-anchor="middle">石・砂利・資材</text><text x="230" y="174" text-anchor="middle">植木の畑</text><text x="75" y="158" fill="#B5652D" text-anchor="middle">入口</text></g></svg>',
         [("植木の畑", "植える木を、実際に見て選べます。"), ("見本", "砂利や石の見本を、手にとって比べられます。"), ("駐車場", "資材置き場に停められます。")]),
   review(place, ["手入れが楽な提案", "片付けがきれい", "決まった時期に来る"]),
   reserve("現地調査の予約", "日にち・ご用件・時間を選ぶだけ。調査とお見積りは無料です。", mode="menu", menus=["外構工事", "剪定", "草取り・防草", "年間お手入れ"], line_text="庭の写真を送っていただければ、まずはLINEで相談できます。"),
@@ -94,3 +94,22 @@ document.getElementById("plt").textContent=s?Math.round(s/10000)+"万円〜":"�
 
 from sora_conf import apply_sora
 apply_sora(globals(), "gaikou")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ anshin={"title": "ご相談の前に", "lead": "庭のことは、現地を見てから一緒に考えます。",
+         "tags": ["現地調査は無料", "見積もりは無料", "留守の時も作業OK", "お片付けまで承ります", "駐車場あり", "分割払い相談OK"],
+         "rows": [("相談", "お電話かメールで、現地調査の日を決めます"), ("見積もり", "現地を見てから、2週間ほどでお出しします"), ("対応エリア", "岐阜市・各務原市・関市ほか岐阜県南部"), ("お支払い", "作業後の一括払い、または2回に分けてお支払い。現金・銀行振込"), ("お片付け", "切った枝や草は、その日のうちに持ち帰ります")],
+         "notes": ["木を切る時期は、鳥の巣や季節によって相談させてください。", "隣の敷地に枝が越えている時は、その場でお知らせします。"]},
+ updates={"title": "施工事例と、<br>お知らせ。", "lead": "手入れをした庭や、お知らせを載せています。",
+          "items": [("12.01", "施工事例", "冬の前に、生け垣の剪定をしました", PX(30278083, 600, 600), "生け垣のイメージ写真"),
+                    ("11.20", "施工事例", "玄関まわりに、飛び石とアプローチを作りました", PX(33565618, 600, 600), "飛び石のイメージ写真"),
+                    ("11.05", "お知らせ", "年内の現地調査は12月20日まで", PX(36688918, 600, 600), "庭の手入れのイメージ写真")]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "庭仕事の経験を、数字でお伝えします。",
+         "items": [{"ini": "ウ", "role": "親方・一級造園施工管理技士", "name": "うえまつ", "stats": [("28", "年", "造園の経験"), ("1200", "件", "剪定・外構の施工"), ("2", "種", "造園関係の資格")],
+                    "quals": ["一級造園施工管理技士"], "msg": "切ったあとの片付けまで、きちんと仕事として最後まで行います。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'canvas', 'pat': 'leaves', 'alt': 'none', 'dark': 'wood', 'darkpat': 'leaves', 'glow': '#fbfff0', 'op': '.10'}

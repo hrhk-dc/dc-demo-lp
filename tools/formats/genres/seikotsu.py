@@ -53,7 +53,7 @@ work_svg = ('<svg viewBox="0 0 340 200" role="img" aria-label="背骨の模型�
 plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="院内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1E3A5F" stroke-width="2"><rect x="8" y="8" width="324" height="190" rx="6"/>'
             + "".join(f'<rect x="{x}" y="30" width="34" height="70" rx="6" fill="#E8EEF4"/>' for x in (30, 76, 122, 168, 214)) +
             '<rect x="262" y="30" width="56" height="70" fill="#F7E3D6"/><path d="M262 30v70" stroke-dasharray="4 4"/><rect x="30" y="130" width="90" height="50" fill="#fff"/><rect x="140" y="130" width="70" height="50" fill="#FDF3EB"/><path d="M250 198v-14h50v14" stroke="#E07B39"/></g>'
-            '<g font-family="M PLUS Rounded 1c,sans-serif" font-size="12" fill="#1E3A5F"><text x="140" y="118" text-anchor="middle">施術ベッド 5台</text><text x="290" y="70" text-anchor="middle">個室</text><text x="75" y="160" text-anchor="middle">待合</text><text x="175" y="160" text-anchor="middle">キッズ</text><text x="275" y="178" text-anchor="middle" fill="#E07B39">入口</text></g></svg>')
+            '<g font-family="M PLUS Rounded 1c,sans-serif" font-size="12" fill="#1E3A5F"><text x="140" y="118" text-anchor="middle">施術ベッド 5台</text><text x="290" y="70" text-anchor="middle">個室</text><text x="75" y="160" text-anchor="middle">待合</text><text x="175" y="160" text-anchor="middle">キッズ</text><text x="275" y="176" text-anchor="middle" fill="#E07B39">入口</text></g></svg>')
 
 C = dict(main="#1E3A5F", main2="#26496F", paper="#F6F8FA", wood="#E8EEF4", acc="#E07B39", ink="#1B2A3A", gold="#F2B880", line="#d8e0e8", on="#F6F8FA", sub="#5a6878")
 G = dict(
@@ -117,3 +117,26 @@ o.innerHTML=`<b>${b.dataset.n}</b>　${b.dataset.s}<p>${b.dataset.d}</p><span cl
 
 from sora_conf import apply_sora
 apply_sora(globals(), "seikotsu")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ aki={"title": "直近の空き状況", "lead": "○ 空きあり　△ 残りわずか　× 満席。来院の目安にどうぞ。", "times": ["9:00", "10:00", "11:00", "16:00", "18:00", "19:00"]},
+ first={"title": "初めての方の、<br>自費メニュー", "lead": "保険の施術のほかに、自費のメニューもご案内しています。初回はお得な料金です。",
+        "rows": [("骨盤・姿勢の調整（30分）", "4,400円", "3,300円"), ("産後骨盤ケア（40分）", "5,500円", "4,400円"), ("ほぐし＋ストレッチ（40分）", "4,950円", "3,850円")],
+        "badges": ["予約優先", "着替え無料貸出", "当日予約OK", "駐車場あり"]},
+ anshin={"title": "ご来店の前に", "lead": "けがの後の受診も、ご相談いただけます。",
+         "tags": ["予約優先", "当日予約OK", "着替え無料貸出", "駐車場あり", "保険証でお受けできます", "カード可"],
+         "rows": [("受付時間", "平日 9:00〜12:00、15:00〜20:00（土曜は14:00まで）"), ("お支払い", "保険の施術は窓口負担。自費は現金・カード・QR決済"), ("キャンセル", "前日までにお電話でご連絡ください"), ("予約の締め切り", "来院の1時間前まで")],
+         "notes": ["受付の前に、保険証とお薬手帳をお持ちください。", "ケガの原因が交通事故や仕事中のものは、受付でお伝えください。"]},
+ people={"title": "担当するのは、<br>この人です。", "lead": "施術歴と、数字で見た経験をお伝えします。",
+         "items": [{"ini": "ナ", "role": "院長・柔道整復師", "name": "なかむら", "stats": [("22", "年", "施術歴"), ("3", "万人", "施術した方"), ("12", "年", "ケガの施術（急性期）")],
+                    "quals": ["柔道整復師（国家資格）"], "msg": "痛いところを、一緒に確かめるところから始めます。"}]},
+ updates={"title": "コラムと、<br>お知らせ。", "lead": "季節の体のことや、お知らせを載せています。",
+          "items": [("12.01", "コラム", "冬の朝、体がかたく感じる時のストレッチ", PX(6628700, 600, 600), "ストレッチのイメージ写真"),
+                    ("11.20", "コラム", "デスクワークの後の、首と肩のほぐし方", PX(19695966, 600, 600), "ほぐしのイメージ写真"),
+                    ("11.01", "お知らせ", "年末年始の休診日のご案内", PX(5240677, 600, 600), "院内のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'soft', 'pat': 'ripple', 'alt': 'dots', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.09'}

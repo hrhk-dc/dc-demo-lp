@@ -64,7 +64,7 @@ planner = sec("planner", "enkai", h2("宴会の、<br>見積もりをしてみ�
 plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#23332B" stroke-width="2"><rect x="8" y="8" width="160" height="200"/><rect x="176" y="8" width="156" height="200"/>'
             '<path d="M30 30h110v40" stroke-width="10" stroke="#C9A06A"/><rect x="28" y="110" width="50" height="40" fill="#efe6d4"/><rect x="96" y="110" width="50" height="40" fill="#efe6d4"/><path d="M60 208v-12h44v12" stroke="#D2462B"/>'
             '<rect x="194" y="30" width="120" height="70" fill="#e5dcc6"/><rect x="194" y="120" width="120" height="66" fill="#e5dcc6"/><path d="M254 30v70M254 120v66" stroke-dasharray="4 4"/></g>'
-            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="192" fill="#D2462B" text-anchor="middle">入口</text>'
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="188" fill="#D2462B" text-anchor="middle">入口</text>'
             '<text x="254" y="70" text-anchor="middle">座敷A（〜12名）</text><text x="254" y="158" text-anchor="middle">座敷B（〜12名）</text><text x="254" y="202" text-anchor="middle">2階・つなげて24名</text><text x="88" y="24" text-anchor="middle">1階</text></g></svg>')
 
 C = dict(main="#1F2F45", main2="#2A3F5C", paper="#E7E0CE", wood="#D6CBB0", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d0c3a3", on="#F3EEE4", sub="#575a63")
@@ -165,3 +165,35 @@ SORA["dark_sections"] = ['work', 'seats', 'faq']
 
 SORA["dark_sections"] = []
 SORA["css"] += ".work,.rv{background:#D9CDB0}"
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "壁の短冊の中から、お店の名物をご紹介します。",
+         "items": [("もつ煮込み", "418円", "開店のときから同じ鍋で炊く、名物の煮込みです。", U("photo-1496113811466-78d040e80004", 900, 900), "煮込み料理のイメージ写真"),
+                   ("唐揚げ", "528円", "外はカリッと、中はジューシーに。ビールにも合います。", U("photo-1788931285595-d54b16c88cf4", 900, 900), "かごに盛った唐揚げのイメージ写真"),
+                   ("刺身三点盛り", "880円", "その日に仕入れた、刺身の三点盛り合わせです。", U("photo-1758384075930-6e3835d22b1d", 900, 900), "刺身の盛り合わせのイメージ写真")],
+         "more": ("#menu", "品書きをすべて見る")},
+ story={"title": "もつ煮込みは、<br>四口で味が変わります。", "lead": "ひと鍋の味を、少しずつ楽しむ一品です。",
+        "src": U("photo-1496113811466-78d040e80004", 900, 1100), "alt": "煮込み料理のイメージ写真",
+        "steps": [("起", "まずは汁から。かつおと味噌の香りが、ふわりと立ちます。"),
+                  ("承", "もつを一口。やわらかく煮えた食感と、甘辛い味が合わさります。"),
+                  ("転", "ねぎをのせて、ひと口。ねぎの香りで、味がすっきり切り替わります。"),
+                  ("結", "最後は〆の焼きおにぎりで。汁を残さず、ご飯にからめて締めます。")]},
+ anshin={"title": "ご来店の前に", "lead": "一人飲みから、宴会まで。",
+         "tags": ["当日予約OK", "一人飲みOK", "個室あり（2階座敷）", "貸切OK（40名様まで）", "飲み放題あり", "カード可"],
+         "rows": [("席数", "1階カウンター9席・テーブル4名様×2卓・2階座敷12名様×2部屋"), ("個室・貸切", "2階座敷は、つなげて最大24名様。貸切は40名様までご相談ください。"),
+                  ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル規定", "宴会・貸切は前日までにお電話でご連絡ください。"),
+                  ("予約の締め切り", "18時まで（当日は空きがあればお電話で承ります）")],
+         "notes": ["宴会は、人数と飲み放題の有無を、ご予約の時にお知らせください。", "当日の遅刻や変更は、お電話でご連絡ください。", "黒板のおすすめは、その日の仕入れで変わります。"]},
+ people={"title": "煮込みを炊くのは、<br>この人です。", "lead": "開店からの鍋を、毎日ひとりで見ています。",
+         "items": [{"ini": "N", "role": "店主", "name": "ながの", "stats": [("30", "年", "居酒屋での経験"), ("3", "時間", "煮込みを炊く時間"), ("1", "鍋", "開店から使い続ける煮込みの鍋")],
+                    "quals": ["調理師", "食品衛生責任者"], "msg": "煮込みは、毎日少しずつ味を足して炊いています。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "宴会のご予約と、黒板の新しいおすすめです。",
+          "items": [("12.01", "お知らせ", "忘年会の予約を、2階座敷で承っています", "img/kanji.webp", "白い器に盛った宴会料理（焼き魚と玉子焼き）のイメージ写真"),
+                    ("11.20", "季節の新メニュー", "寒ぶりの刺身を、黒板の時価でお出ししています", U("photo-1758384075930-6e3835d22b1d", 600, 600), "刺身の盛り合わせのイメージ写真"),
+                    ("11.03", "今日の仕入れ", "朝、もつを下処理して、煮込みの鍋を仕込みました", U("photo-1496113811466-78d040e80004", 600, 600), "煮込み料理のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'washi', 'pat': 'asanoha', 'alt': 'kikko', 'dark': 'wood', 'darkpat': 'asanoha', 'glow': 'transparent', 'op': '.09'}

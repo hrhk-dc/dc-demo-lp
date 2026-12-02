@@ -59,7 +59,7 @@ G = dict(
        [("見る", "シミや傷みは、お預かりの時に一緒に確かめます。"), ("伝える", "とれにくいシミは、先に正直にお伝えします。"), ("書く", "仕上がり日は、紙に書いてお渡しします。")]),
   greeting("ごあいさつ", ["大事な服を、お預かりしています。", "シミがとれるかどうか、", "わからないことは正直にお伝えします。", "気軽に相談してください。"], "店主", "青葉 和夫", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24524A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><rect x="24" y="100" width="200" height="34" rx="6" fill="#DDF0EA"/><path d="M24 40h290" stroke-width="6"/><rect x="250" y="80" width="64" height="80" rx="6"/><path d="M80 178v-12h60v12" stroke="#E8833A"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="162" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="158" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
         [("駐車場", "店の前に2台。車からすぐ出せます。"), ("工場", "店の奥で、自分たちで洗っています。"), ("受け取り", "仕事帰りの19時まで。")]),
   review(place, ["仕上がり日を紙で", "シミの説明が正直", "朝8時から"]),
   reserve("集荷・お届けの予約", "布団など大きいものは、取りにうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣がえのセールをお届けします。"),
@@ -98,3 +98,24 @@ L.forEach((li,i)=>{const o=li.querySelector("output");o.value=i===0?3:0;const[b1
 
 from sora_conf import apply_sora
 apply_sora(globals(), "hanyou")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ anshin={"title": "お預かりの前に", "lead": "お見積もりは、お預かりの前にご確認いただけます。",
+         "tags": ["集荷・お届けOK", "シミ抜きのご相談OK", "お直しのご相談OK", "急ぎのご相談OK", "お一人でもOK", "カード可"],
+         "rows": [("相談・見積もり", "無料（見積もりは、お預かりの前にご確認いただけます）"), ("対応エリア", "山形市内（集荷・お届け）"),
+                  ("お支払い", "現金・クレジットカード・電子マネー"), ("受付時間", "平日8時〜19時、土曜9時〜17時（日曜日はお休み）"),
+                  ("キャンセル規定", "集荷のキャンセル・変更は、前日までにお電話でご連絡ください。")],
+         "notes": ["シミや素材によっては、仕上がりの確約はできません。事前にご相談ください。", "お預かりの際に、お品物の状態を一緒に確認します。", "お届けの時間は、ご希望に合わせてご相談ください。"]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "仕上がりの例と、年末年始のお知らせです。",
+          "items": [("12.01", "お知らせ", "年末年始の受付時間を、店頭に貼り出しました", PX(10565607, 600, 600), "洗濯物が干された明るい部屋のイメージ写真"),
+                    ("11.20", "仕上がりの例", "ダウンジャケットを、洗って乾かした仕上がりの例（表示例）", PX(4495704, 600, 600), "衣類のイメージ写真"),
+                    ("11.03", "季節のお知らせ", "衣替えの季節なので、毛布と布団のお預かりを始めました", PX(11899611, 600, 600), "洗濯物が干された明るい部屋のイメージ写真")]},
+ people={"title": "お預かりを担当するのは、<br>この人です。", "lead": "わからないことは、正直にお伝えします。",
+         "items": [{"ini": "M", "role": "仕上げ担当", "name": "まつむら", "stats": [("30", "年", "クリーニングの経験"), ("1", "つ", "資格（クリーニング師）"), ("8", "時", "毎朝、受付を開ける時刻")],
+                    "quals": ["クリーニング師", "シミ抜きの技能"], "msg": "シミがとれるかどうかも、正直にお伝えします。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'soft', 'pat': 'dots', 'alt': 'waves', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.10'}

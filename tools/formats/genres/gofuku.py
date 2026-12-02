@@ -32,7 +32,7 @@ SCN = [("成人式", "振袖", "未婚の女性の、いちばん華やかな装
        ("七五三", "四つ身・被布", "3歳は被布、7歳は帯を結ぶ着物が一般的です。", "レンタル一式 16,500円〜"),
        ("卒業式", "二尺袖と袴", "動きやすく、ブーツを合わせることもできます。", "レンタル一式 22,000円〜"),
        ("ふだん", "小紋・紬", "食事や観劇、お茶会などに。", "仕立て上がり 55,000円〜")]
-scn = sec("scene2", "scene", h2("どこに、<br>着ていきますか。", "場面を選ぶと、ふさわしい着物の種類と目安が出ます。") +
+scn = sec("scene2", "tpo", h2("どこに、<br>着ていきますか。", "場面を選ぶと、ふさわしい着物の種類と目安が出ます。") +
   '<div class="sn"><div class="snb">' + "".join(f'<button type="button" aria-pressed="{"true" if i==0 else "false"}" data-k="{k}" data-d="{d}" data-p="{p}">{s}</button>' for i, (s, k, d, p) in enumerate(SCN)) + '</div>'
   '<div class="snr" aria-live="polite"><small>おすすめの種類</small><b id="snk"></b><p id="snd"></p><p class="snp" id="snp"></p></div></div>'
   '<p class="note">種類と金額は一般的な例です。お店の実際の品ぞろえと料金に合わせて書き直します。</p>')
@@ -44,11 +44,11 @@ G = dict(
  font_head='"Shippori Mincho B1",serif', font_body='"Zen Kaku Gothic New",sans-serif', name_weight=800, colors=C, radius="2px", rv_menu=True,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
  defs=defs, area_line="金沢・尾張町　昭和二十八年から", name_small="呉服", name_big="かさね屋",
- catch="おばあさまの着物の相談から、<br>成人式のお支度まで。", hero=hero, btn2=("#scene", "場面でえらぶ"), fixed2=("#reserve", "来店予約"),
- nav=[("#scene", "場面", "first"), ("#menu", "料金", "bag"), ("#first", "お手入れ", "talk"), ("#access", "アクセス", "pin")],
+ catch="おばあさまの着物の相談から、<br>成人式のお支度まで。", hero=hero, btn2=("#tpo", "場面でえらぶ"), fixed2=("#reserve", "来店予約"),
+ nav=[("#tpo", "場面", "first"), ("#menu", "料金", "bag"), ("#first", "お手入れ", "talk"), ("#access", "アクセス", "pin")],
  share_title="呉服 かさね屋（金沢）", schema="ClothingStore",
  sections=[
-  scene("こんなご相談を、<br>よくいただきます。", "", [("レンタル", "成人式・<br>七五三など", "#scene", ICONS["cal"]), ("お手入れ", "染み抜き・<br>丸洗い", "#menu", ICONS["bag"]), ("仕立て直し", "母の着物を<br>自分の寸法に", "#first", ICONS["menu"]), ("着付け", "当日の着付け・<br>教室", "#menu", ICONS["seat"])], style="tile"),
+  scene("こんなご相談を、<br>よくいただきます。", "", [("レンタル", "成人式・<br>七五三など", "#tpo", ICONS["cal"]), ("お手入れ", "染み抜き・<br>丸洗い", "#menu", ICONS["bag"]), ("仕立て直し", "母の着物を<br>自分の寸法に", "#first", ICONS["menu"]), ("着付け", "当日の着付け・<br>教室", "#menu", ICONS["seat"])], style="tile"),
   scn,
   price_table("料金", "すべて税込です。お見積りは無料です。", [
     ("レンタル（着付け込み）", [("振袖一式", "", "98,000円〜"), ("訪問着一式", "", "33,000円〜"), ("七五三一式", "", "16,500円〜")]),
@@ -61,7 +61,7 @@ G = dict(
        [("ひろげる", "まず広げて、シミや傷みをたしかめます。"), ("はかる", "着る方の寸法に合うか、測ります。"), ("つなぐ", "京都の職人さんと、手入れを分担しています。")]),
   greeting("ごあいさつ", ["呉服屋は、敷居が高いと言われます。", "うちでは、見るだけ、相談だけでもかまいません。", "たんすに眠っている着物も、", "もう一度着られるようにお手伝いします。"], "三代目", "重田 千代", None, vertical=True),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2B2A33" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="24" y="24" width="150" height="40" fill="#E6D9C2"/><rect x="190" y="24" width="126" height="90" fill="#F3EBDD"/><path d="M190 69h126" stroke-dasharray="4 4"/><rect x="40" y="96" width="110" height="50"/><path d="M50 178v-12h60v12" stroke="#9E2E3A"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2B2A33"><text x="99" y="49" text-anchor="middle">反物の棚</text><text x="253" y="52" text-anchor="middle">畳の間</text><text x="253" y="96" text-anchor="middle">着付け室</text><text x="95" y="125" text-anchor="middle">相談テーブル</text><text x="80" y="162" fill="#9E2E3A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2B2A33"><text x="99" y="49" text-anchor="middle">反物の棚</text><text x="253" y="52" text-anchor="middle">畳の間</text><text x="253" y="96" text-anchor="middle">着付け室</text><text x="95" y="125" text-anchor="middle">相談テーブル</text><text x="80" y="158" fill="#9E2E3A" text-anchor="middle">入口</text></g></svg>',
         [("畳の間", "着物を広げて、ゆっくり見られます。"), ("着付け室", "鏡と姿見のある個室です。"), ("駐車場", "店の裏に3台。")]),
   review(place, ["無理にすすめない", "お手入れの相談", "レンタルと着付け"]),
   reserve("来店予約", "ゆっくりご相談いただけるよう、日にちと時間をどうぞ。", mode="menu", menus=["レンタルの相談", "お手入れの相談", "仕立て直し", "着付け"], line_text="着物でのお出かけ会や、季節の展示会のお知らせ。"),
@@ -95,3 +95,32 @@ bs.forEach(b=>b.onclick=()=>s(b));s(bs[0]);})();""",
 
 from sora_conf import apply_sora
 apply_sora(globals(), "gofuku")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ arrivals={"title": "今月の入荷", "lead": "反物、帯、小物を、季節に合わせて入れ替えています。",
+           "items": [("まどか友禅", "小紋の訪問着（反物）", "38,500円", PX(10285563, 600, 750), "着物の反物のイメージ写真"),
+                     ("うつぎ織物", "袋帯（金糸・秋の色）", "16,500円", PX(7300465, 600, 750), "帯のイメージ写真"),
+                     ("なつめ帯工房", "名古屋帯（紬地・単衣）", "22,000円", PX(3011702, 600, 750), "和装の帯のイメージ写真"),
+                     ("かさね染め工房", "博多織の帯揚げ・帯締めセット", "5,500円", PX(6460791, 600, 750), "和装小物のイメージ写真")],
+           "btn": "取り置きを相談する"},
+ brands={"title": "取り扱いの工房と、<br>コンセプト", "lead": "染めと織りの工房から、お客様に合う一枚を仕入れています。",
+         "brands": ["まどか友禅", "うつぎ織物", "なつめ帯工房", "かさね染め工房", "しらさぎ紬", "やまぶき織", "つつじ小物"],
+         "concept": ["着物は、着る場面と、着る人の体に合わせて選ぶものです。まずは、どんな場面で着たいかを教えてください。",
+                     "たんすに眠っている着物も、お手入れや仕立て直しで、また着られることがあります。"],
+         "origin": "かさねは、色を重ねて楽しむ和の装いのことです。何枚も重ねて、季節を楽しんでほしいという思いを込めました。"},
+ updates={"title": "最近のこと", "lead": "入荷や催しを、Instagramから並べています。",
+          "items": [("12.01", "入荷", "秋の色の小紋を、数点入荷しました", PX(10285563, 600, 600), "着物のイメージ写真"),
+                    ("11.24", "催し", "着物でお出かけ会を開きました", PX(7300465, 600, 600), "和装のイメージ写真"),
+                    ("11.10", "お知らせ", "七五三のレンタルは、まだ空きがあります", PX(3011702, 600, 600), "帯のイメージ写真")]},
+ anshin={"title": "ご来店の前に", "lead": "お着物は、ご予約いただくとゆっくりご相談できます。",
+         "tags": ["試着・着付けの相談OK", "取り置きOK", "お直し承ります", "レンタル・着付けあり", "駐車場あり", "カード可"],
+         "rows": [("ご相談", "お電話でご予約いただくと、ゆっくりお話できます"), ("取り置き", "1週間、お電話で承ります"), ("お直し", "染み抜き・仕立て直しは、見積もりを出してから"), ("お支払い", "現金・クレジットカード・QR決済")]},
+ people={"title": "お着物のことは、<br>店主にご相談ください。", "lead": "お着物の選び方から、お手入れの相談まで、ゆっくりお伺いします。",
+         "items": [{"ini": "シ", "role": "三代目・店主", "name": "しげた", "stats": [("28", "年", "呉服の仕事"), ("2", "千件", "お手入れのご相談"), ("500", "回", "七五三・成人式の着付け")],
+                    "quals": ["着付け師範"], "msg": "無理にすすめないことを、いちばん大切にしています。"}]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'fiber', 'pat': 'kikko', 'alt': 'seigaiha', 'dark': 'velvet', 'darkpat': 'asanoha', 'glow': '#fff8ee', 'op': '.10'}

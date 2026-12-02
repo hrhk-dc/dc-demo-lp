@@ -27,7 +27,7 @@ defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04
 )
 
 def gyo_plate(label, n=6):
-    u = "".join(f'<use href="#gyoza" x="{34+i*22}" y="{36+(i%2)*4}" width="60" height="30" transform="rotate(-20 {60+i*22} 50)"/>' for i in range(n))
+    u = "".join(f'<use href="#gyoza" x="{22+i*19}" y="{38+(i%2)*4}" width="54" height="27" transform="rotate(-20 {49+i*19} 51)"/>' for i in range(n))
     return f'<svg viewBox="0 0 200 100" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#sara"/>{u}</g></svg>'
 def dish(label, sym):
     return f'<svg viewBox="0 0 200 100" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#{sym}"/></g></svg>'
@@ -71,7 +71,7 @@ G = dict(
   space("お席のご案内", '<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1d1d1d" stroke-width="2"><rect x="8" y="8" width="324" height="180"/><rect x="24" y="24" width="160" height="34" fill="#F7E3C0"/><rect x="220" y="24" width="96" height="140" fill="#fbeedd"/><path d="M60 188v-14h50v14" stroke="#C8322B"/></g>'
         '<path d="M34 74h140" stroke="#1d1d1d" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 28"/><path d="M34 74h140" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 28"/>'
         + "".join(f'<rect x="{x}" y="110" width="56" height="40" fill="#C8322B" opacity=".25" stroke="#1d1d1d"/>' for x in (30, 110)) +
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="104" y="46" text-anchor="middle">厨房</text><text x="104" y="100" text-anchor="middle">カウンター 6席</text><text x="96" y="168" text-anchor="middle">テーブル 4名×2</text><text x="268" y="98" text-anchor="middle">小上がり（〜12名）</text><text x="85" y="182" fill="#C8322B" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="104" y="46" text-anchor="middle">厨房</text><text x="104" y="100" text-anchor="middle">カウンター 6席</text><text x="96" y="168" text-anchor="middle">テーブル 4名×2</text><text x="268" y="92" text-anchor="middle">小上がり</text><text x="268" y="108" text-anchor="middle">（〜12名）</text><text x="140" y="180" fill="#C8322B" text-anchor="middle">入口</text></g></svg>',
         [("カウンター", "6席。お一人でもどうぞ。"), ("テーブル", "4名様×2卓。"), ("小上がり", "最大12名様。お子様連れや宴会に。")]),
   review(place, ["餃子がもちもち", "定食のボリューム", "家族で入りやすい"]),
   reserve("小上がり・宴会のご予約", "日にち・人数・時間を選ぶだけ。お昼は予約なしでどうぞ。", line_text="今日の日替わりや、冷凍餃子の入荷をお知らせ。"),
@@ -119,3 +119,35 @@ document.querySelector(".gcf").addEventListener("change",upd);document.getElemen
 
 from sora_conf import apply_sora
 apply_sora(globals(), "chuka")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "毎朝包む餃子と、鍋をふる定番です。",
+         "items": [("焼き餃子（6個）", "420円", "毎朝、店で皮から包みます。野菜たっぷりの、名物の餃子です。", PX(1860195, 900, 900), "焼き餃子のイメージ写真"),
+                   ("五目チャーハン", "850円", "強火でぱらっと炒めた、スープつきの一皿です。", PX(8584426, 900, 900), "チャーハンのイメージ写真"),
+                   ("麻婆豆腐定食", "980円", "山椒は控えめ。辛さは、お好みで調整します。", PX(960856, 900, 900), "麻婆豆腐のイメージ写真")],
+         "more": ("#menu", "品書きをすべて見る")},
+ story={"title": "焼き餃子は、<br>四口で食べ分けます。", "lead": "焼き目のパリッとした香ばしさから、中のジューシーさまで。",
+        "src": PX(7287719, 900, 1100), "alt": "焼き餃子のイメージ写真",
+        "steps": [("起", "まずは焼き目から。ごま油の香ばしい香りが、先に広がります。"),
+                  ("承", "そのまま一口。野菜の甘みと、肉汁がじゅわっと出てきます。"),
+                  ("転", "酢醤油にくぐらせて。さっぱりとした酸味で、味がぐっと引き締まります。"),
+                  ("結", "ご飯と一緒に。最後の一個まで、お茶碗の味が続きます。")]},
+ anshin={"title": "ご来店の前に", "lead": "お昼のお一人様から、小上がりの宴会まで。",
+         "tags": ["予約なしでOK", "小上がりあり（12名様まで）", "宴会のご予約OK", "テイクアウトOK", "お子様連れOK", "現金・電子マネー可"],
+         "rows": [("席数", "カウンター6席・テーブル4名様×2卓・小上がり（最大12名様）"), ("個室・貸切", "個室はございません。小上がりは宴会の貸切もご相談ください。"),
+                  ("お支払い", "現金・クレジットカード・電子マネー"), ("キャンセル規定", "宴会・オードブルは前日までにお電話でご連絡ください。"),
+                  ("予約の締め切り", "前日の18時まで（当日の小上がりは、空きがあればお電話で承ります）")],
+         "notes": ["混み合うお昼は、お待ちいただく場合があります。", "餃子のお持ち帰りは、お電話でも承ります。", "お子様連れの方は、小上がりをご案内できます。"]},
+ people={"title": "鍋をふるのは、<br>この家族です。", "lead": "夫婦と息子の三人で、毎日の昼ごはんをつくっています。",
+         "items": [{"ini": "H", "role": "店主", "name": "ひらの", "stats": [("37", "年", "鍋をふってきた年数"), ("5", "時", "毎朝、餃子を包み始める時刻"), ("3", "人", "夫婦と息子で営むお店")],
+                    "quals": ["中華料理店での修業", "食品衛生責任者"], "msg": "毎朝、店で皮から包みます。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "年末の餃子と、冬の一杯のお知らせです。",
+          "items": [("12.01", "お知らせ", "年末の餃子・オードブルのご予約を承ります", PX(1860195, 600, 600), "焼き餃子のイメージ写真"),
+                    ("11.15", "お店", "店頭に、冷凍餃子の自販機を置きました", PX(8584426, 600, 600), "チャーハンのイメージ写真"),
+                    ("11.01", "季節の新メニュー", "冬限定の酸辣湯麺を始めました", PX(960856, 600, 600), "麻婆豆腐のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'fret', 'alt': 'waves', 'dark': 'velvet', 'darkpat': 'fret', 'glow': '#fff1d8', 'op': '.08'}

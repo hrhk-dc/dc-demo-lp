@@ -39,9 +39,9 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="お�
         '<g class="steam" fill="none" stroke="#fff" stroke-width="3"><path d="M70 182q-8-12 0-24t0-24"/><path d="M262 182q-8-12 0-24t0-24"/></g></svg>')
 
 WEEK = [("月", "生姜焼き"), ("火", "アジフライとコロッケ"), ("水", "鶏の唐揚げ"), ("木", "さばの味噌煮"), ("金", "ハンバーグ"), ("土", "カツ丼とミニそば")]
-board = sec("higawari", "higawari", h2("今週の、<br>日替わり定食。", "今日の分に印がつきます。ご飯・味噌汁・小鉢つき 850円。") +
+board = sec("higawari", "higawari", h2("曜日ごとの、<br>定番定食。", "今日の分に印がつきます。ご飯・味噌汁・小鉢つき 850円。") +
   '<ul class="week" id="week">' + "".join(f'<li data-w="{"月火水木金土".index(d)+1}"><span class="d">{d}</span><b>{m}</b><em></em></li>' for d, m in WEEK) + '</ul>'
-  '<p class="okawari">ご飯・キャベツ　<b>おかわり自由</b></p><p class="note">日替わりの内容は表示例です。毎週LINEで送っていただければ書き換えます。</p>')
+  '<p class="okawari">ご飯・キャベツ　<b>おかわり自由</b></p><p class="note">曜日ごとの定番は表示例です。ご契約時にお店の献立に合わせて決めます（毎週の書き換えは不要です）。</p>')
 
 C = dict(main="#3E6B48", main2="#4B7C55", paper="#FBF7EC", wood="#F6E7BE", acc="#C8442E", ink="#2a2118", gold="#F2C14E", line="#e6d8b4", on="#FBF7EC", sub="#62574a")
 G = dict(
@@ -51,7 +51,7 @@ G = dict(
  tex=dict(paper=dots("#3E6B48", .05, 20, 1.4), wood=stripes("#C8442E", .05, 10), main=noise(1,1,1,.05,".8",4), alt=dots("#3E6B48", .05, 20, 1.4)),
  defs=defs, ticker=["ご飯・キャベツはおかわり自由です", "今日の日替わりは店先の黒板で（表示例）"],
  area_line="高岡・末広町　昭和から続く町の食堂", name_small="お食事処", name_big="まるや食堂",
- catch="今日の日替わりは、なんだろう。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#higawari", "今週の日替わり"), fixed2=("#higawari", "日替わり"),
+ catch="今日の日替わりは、なんだろう。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#higawari", "曜日の日替わり"), fixed2=("#higawari", "日替わり"),
  nav=[("#higawari", "日替わり", "cal"), ("#menu", "定食", "menu"), ("#seats", "お席", "seat"), ("#access", "営業時間", "pin")],
  share_title="まるや食堂（高岡の定食屋）", schema="Restaurant",
  sections=[
@@ -67,7 +67,7 @@ G = dict(
   space("お席のご案内", '<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2a2118" stroke-width="2"><rect x="8" y="8" width="324" height="180"/><rect x="24" y="24" width="180" height="34" fill="#F6E7BE"/><rect x="230" y="24" width="86" height="80" fill="#eef3ea"/><path d="M60 188v-14h50v14" stroke="#C8442E"/></g>'
         '<path d="M34 74h160" stroke="#2a2118" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 26"/><path d="M34 74h160" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 26"/>'
         + "".join(f'<rect x="{x}" y="112" width="60" height="40" rx="4" fill="#fff" stroke="#2a2118"/>' for x in (24, 104, 184, 256)) +
-        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2a2118"><text x="114" y="46" text-anchor="middle">厨房</text><text x="114" y="100" text-anchor="middle">カウンター 7席</text><text x="273" y="68" text-anchor="middle">小上がり</text><text x="170" y="170" text-anchor="middle">テーブル 4名×4</text><text x="85" y="182" fill="#C8442E" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2a2118"><text x="114" y="46" text-anchor="middle">厨房</text><text x="114" y="100" text-anchor="middle">カウンター 7席</text><text x="273" y="68" text-anchor="middle">小上がり</text><text x="170" y="170" text-anchor="middle">テーブル 4名×4</text><text x="85" y="166" fill="#C8442E" text-anchor="middle">入口</text></g></svg>',
         [("カウンター", "7席。お一人でさっと。"), ("テーブル", "4名様×4卓。"), ("小上がり", "6名様まで。お子様連れに。")]),
   review(place, ["日替わりが手ごろ", "おかわり自由", "揚げたて"]),
   flow("takeout", "お弁当の持ち帰り", "定食のおかずを、お弁当にできます。", None, "", [("お電話で", "11時からお電話で受け付けます。前日のご予約も。"), ("受け取り", "時間を決めてお店で。容器代はかかりません。"), ("たくさんの時", "10個以上は前日までにご相談ください。")]),
@@ -103,3 +103,35 @@ h2{font-weight:400}
 
 from sora_conf import apply_sora
 apply_sora(globals(), "teishoku")
+
+# ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
+from sora_conf import PX
+G["kata"] = dict(
+ kanban={"title": "まずは、この3つを。", "lead": "注文を受けてから揚げる、食堂の看板です。",
+         "items": [("ロースかつ定食", "1,180円", "注文を受けてから揚げます。キャベツたっぷりで、おかわり自由です。", PX(884596, 900, 900), "ロースかつ定食のイメージ写真"),
+                   ("生姜焼き定食", "980円", "甘辛いたれで、ご飯がすすむ人気の定食です。", PX(6249398, 900, 900), "生姜焼き定食のイメージ写真"),
+                   ("アジフライ定食", "1,080円", "ふっくらしたアジを、揚げたてでお出しします。", PX(1310777, 900, 900), "アジフライ定食のイメージ写真")],
+         "more": ("#menu", "定食をすべて見る")},
+ story={"title": "ロースかつは、<br>四つの食べ方で。", "lead": "揚げたてのさくさくから、ご飯との組み合わせまで。",
+        "src": PX(835814, 900, 1100), "alt": "ロースかつ定食のイメージ写真",
+        "steps": [("起", "まずは衣のさくっとした音から。揚げたての香りが立ちます。"),
+                  ("承", "そのまま一口。肉のやわらかさと、衣の香ばしさが広がります。"),
+                  ("転", "キャベツにソースをからめて。さっぱりした口当たりで、次の一切れへ。"),
+                  ("結", "ご飯をひと口。味噌汁と小鉢で、最後まで整った一食になります。")]},
+ anshin={"title": "ご来店の前に", "lead": "お昼のお一人様から、お弁当のご予約まで。",
+         "tags": ["お一人でもOK", "カウンター席あり", "小上がりあり（お子様連れ）", "ご飯おかわり自由", "お弁当の持ち帰りOK", "現金・電子マネー可"],
+         "rows": [("席数", "カウンター7席・テーブル4名様×4卓・小上がり6名様まで"), ("個室・貸切", "個室はございません。小上がりは6名様までです。"),
+                  ("お支払い", "現金・電子マネー・クレジットカード"), ("キャンセル規定", "お弁当のご予約は、前日までにお電話でご連絡ください。"),
+                  ("予約の締め切り", "お弁当は前日まで（お席は、空きがあればお電話で承ります）")],
+         "notes": ["お昼どきは、お席が混み合います。少しお待ちいただく場合があります。", "お弁当は、11時からお電話で承ります。", "日替わりの内容は、店頭でご確認ください。"]},
+ people={"title": "厨房に立つのは、<br>この人です。", "lead": "祖母から続く食堂で、毎日のお昼をつくっています。",
+         "items": [{"ini": "S", "role": "三代目", "name": "さいき", "stats": [("3", "代目", "食堂を続けています"), ("20", "年", "厨房での経験"), ("6", "時", "毎朝、キャベツを切り始める時刻")],
+                    "quals": ["調理師", "食品衛生責任者"], "msg": "ご飯は、おかわり自由です。毎日、朝から炊いています。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "お弁当の予約と、冬の日替わりのお知らせです。",
+          "items": [("12.01", "お知らせ", "年末のお弁当は、前日までご予約を承ります", PX(884596, 600, 600), "ロースかつ定食のイメージ写真"),
+                    ("11.20", "季節の新メニュー", "寒い季節に、豚汁の日替わりを始めました", PX(6249398, 600, 600), "生姜焼き定食のイメージ写真"),
+                    ("11.03", "今日の仕入れ", "朝、とんかつ用のロース肉を仕入れて、筋を切りました", PX(1310777, 600, 600), "アジフライ定食のイメージ写真")]},
+)
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'washi', 'pat': 'ichimatsu', 'alt': 'none', 'dark': 'wood', 'glow': '#fff6e6', 'op': '.08'}
