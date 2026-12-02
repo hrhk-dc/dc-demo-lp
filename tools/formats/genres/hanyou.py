@@ -158,7 +158,21 @@ sections = [
 ]
 
 # ---------------------------------------------------------------- トップ（THEMEで差し替え）
+def _cal_to_access(html):
+    # お知らせ枠（#news）は作らない。店休日カレンダーだけアクセス欄の営業時間の下へ移す（セクション数を絞るため）
+    import re
+    m = re.search(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', html, re.S)
+    if not m:
+        return html
+    c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
+    html = html.replace(m.group(0), "", 1)
+    if c:
+        html = re.sub(r'(<section class="access[^"]*" id="access".*?</table>)', lambda x: x.group(1) + c.group(0), html, count=1, flags=re.S)
+    return html.replace("</style>", "#access .cal{margin-top:16px;color:#2B2A26}</style>", 1)
+
+
 def THEME(html, G):
+    html = _cal_to_access(html)
     P = G["place"]
     HI = G.get("hero_img") or {"wide": "img/hero-wide.webp", "tall": "img/hero-tall.webp"}
     chips = "".join(f'<button type="button" role="radio" aria-checked="{"true" if i == 0 else "false"}" data-d="{d}">{n}</button>' for i, (n, d) in enumerate(CONF["calc_items"]))
@@ -280,7 +294,7 @@ section h2::before{display:table;margin:0 auto 8px;padding:3px 12px 3px 28px;bor
 .dark h2::before,.stain h2::before{background-color:#E6F4FA}
 .price h2::before{content:"01  PRICE"}.finish h2::before{content:"02  FINISH"}.care h2::before{content:"03  CARE LABEL"}.stain h2::before{content:"04  STAIN"}
 .flow2 h2::before{content:"05  FLOW"}.svc h2::before{content:"06  SERVICE"}.rep h2::before{content:"07  VOICE"}.rv h2::before{content:"08  RESERVE"}
-.news h2::before{content:"09  NEWS"}.faq h2::before{content:"10  Q&A"}.access h2::before{content:"11  ACCESS"}
+.faq h2::before{content:"09  Q&A"}.access h2::before{content:"10  ACCESS"}
 .tabs{margin-top:10px}.cbs,.sl,.tl,.svg3,.cmp{margin-top:12px}.cmp-ph-w{margin:12px 0}.tl li{padding-bottom:12px}
 section.price{background:radial-gradient(circle at 90% 14%,rgba(42,157,184,.30) 0 48px,transparent 50px),radial-gradient(circle at 80% 30%,rgba(126,196,214,.45) 0 22px,transparent 24px),radial-gradient(circle at 8% 88%,rgba(42,157,184,.26) 0 64px,transparent 66px),radial-gradient(circle at 18% 70%,rgba(126,196,214,.4) 0 16px,transparent 18px),linear-gradient(180deg,#fff,#C9E8F3)}
 section.finish{background:repeating-linear-gradient(90deg,rgba(15,76,74,.12) 0 2px,transparent 2px 16px),linear-gradient(180deg,#DCF0F8,#EAF6FB)}
@@ -312,7 +326,7 @@ section h2::before{display:table;margin:0 auto 10px;padding:0 0 0 17px;backgroun
 .stain h2,.rep h2,.access h2{color:#fff}
 .price h2::before{content:"01 ／ PRICE"}.finish h2::before{content:"02 ／ FINISH"}.care h2::before{content:"03 ／ CARE LABEL"}.stain h2::before{content:"04 ／ STAIN"}
 .flow2 h2::before{content:"05 ／ FLOW"}.svc h2::before{content:"06 ／ SERVICE"}.rep h2::before{content:"07 ／ VOICE"}.rv h2::before{content:"08 ／ RESERVE"}
-.news h2::before{content:"09 ／ NEWS"}.faq h2::before{content:"10 ／ Q&A"}.access h2::before{content:"11 ／ ACCESS"}
+.faq h2::before{content:"09 ／ Q&A"}.access h2::before{content:"10 ／ ACCESS"}
 .tag,.tg{font-size:11px;font-weight:400;letter-spacing:.12em;padding:2px 12px;border-radius:99px;background:transparent;border:1px solid #9CC9D6;color:var(--g2)}
 .cmp .up .tg{background:transparent;color:#CFE8EF;border-color:rgba(207,232,239,.6)}
 /* 背景：同じ主張で彩度を下げる */

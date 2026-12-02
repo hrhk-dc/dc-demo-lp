@@ -93,7 +93,7 @@ G = dict(
  fonts_href="", font_head='"Zen Maru Gothic",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="14px", rv_menu=True,
  tex=dict(paper="none", wood="none", main="none", alt="none"), defs="", area_line="宇都宮駅から歩いて4分　小・中・高", name_small="個別指導塾", name_big="ことのは",
  catch="分かるまで、何度でも聞いていい教室。", hero="", btn2=("#reserve", "無料体験を予約"), fixed2=("#geppi", "月謝"),
- nav=[("#geppi", "月謝", "bag"), ("#menu", "コース", "menu"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
+ nav=[("#geppi", "月謝", "bag"), ("#menu", "コース", "menu"), ("#reserve", "体験予約", "first"), ("#access", "アクセス", "pin")],
  share_title="ことのは個別指導塾（宇都宮）", schema="EducationalOrganization",
  sections=[
   trouble, geppi, week,
@@ -103,8 +103,6 @@ G = dict(
     ("高校生", [("数学・英語の個別指導", "週1回〜", "14,300円〜"), ("大学受験の相談", "月1回", "無料")])],
     note="料金は月謝（税込）の表示例です。"),
   testprep, report, teachers,
-  flow("first", "はじめての方へ", "体験授業のあとに、無理に入塾をすすめることはありません。", None, "",
-       [("お問い合わせ", "電話か、このページの予約からどうぞ。"), ("学習相談", "保護者の方と一緒に、今の様子と目標を伺います（30分）。"), ("無料体験授業", "ふだんと同じ80分の授業を受けてみてください。"), ("お見積もり", "曜日・回数と月謝、教材費を紙に書いてお渡しします。")]),
   greeting("塾長からのごあいさつ", ["勉強が苦手なのは、", "どこで分からなくなったかが、見えていないだけのことが多いです。", "一緒にそこまで戻って、", "一歩ずつ進めていきましょう。"], "塾長", "言葉 はじめ", None, vertical=False),
   space("教室のご案内", f'<svg viewBox="0 0 340 200" role="img" aria-label="教室の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="{N}" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M180 8v170"/>'
         + "".join(f'<rect x="{x}" y="{y}" width="44" height="30" rx="4" fill="#EAF1F6"/>' for x in (24, 78, 130) for y in (28, 72)) +
@@ -112,7 +110,7 @@ G = dict(
         f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="162" fill="{ACC}" text-anchor="middle">入口</text></g></svg>',
         [("個別ブース", "となりを気にせず、先生とだけ話せる仕切りつきの席です。"), ("自習室", "塾生は開いている時間ならいつでも使えます。"), ("面談室", "保護者の方との面談や、進路の相談に使います。"), ("送り迎え", "入口の前に車を一時停車できます。")]),
   review(place, ["質問しやすい", "連絡がこまめ", "自習室が静か"]),
-  reserve("無料体験・学習相談の予約", "日にちとご用件を選ぶだけ。日曜日は選べないようになっています。", mode="menu", menus=["無料体験授業", "学習相談（保護者の方）", "自習室の見学"], line_text="時間割の変更や、季節講習のお知らせをお届けします。"),
+  reserve("無料体験・学習相談の予約", "日にちとご用件を選ぶだけ。体験授業のあとに、無理に入塾をすすめることはありません。日曜日は選べないようになっています。", mode="menu", menus=["無料体験授業", "学習相談（保護者の方）", "自習室の見学"], line_text="時間割の変更や、季節講習のお知らせをお届けします。"),
   news([("12月01日", "冬期講習の受付を始めました（希望した人だけ）。"), ("11月20日", "中学生の期末テスト対策の日程をお知らせします。"), ("11月01日", "高校受験の学習相談を受け付けています。")], "休み（日曜）"),
   faq([("体験授業のあと、入塾しないといけませんか？", "いいえ。体験のあとに一度ご家庭で話し合ってから決めてください。"), ("部活があって決まった曜日に通えません。", "月ごとに曜日を変えられます。休んだ授業の振りかえもご相談ください。"),
        ("途中でやめることはできますか？", "できます。2か月を超え5万円を超える契約は、特定商取引法でクーリング・オフと中途解約のきまりがあります。入塾の前に書面でご説明します。"),
@@ -402,8 +400,22 @@ section.aisatsu{{background:#233F63 {_ln(.07)}!important}}
 @media(max-width:480px){{h2{{font-size:clamp(21px,6vw,25px)}}.lead,.note{{line-height:1.9}}}}
 """
 
+def _cal_to_access(html):
+    # お知らせ枠（#news）は作らない。店休日カレンダーだけアクセス欄の営業時間の下へ移す（セクション数を絞るため）
+    import re
+    m = re.search(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', html, re.S)
+    if not m:
+        return html
+    c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
+    html = html.replace(m.group(0), "", 1)
+    if c:
+        html = re.sub(r'(<section class="access[^"]*" id="access".*?</table>)', lambda x: x.group(1) + c.group(0), html, count=1, flags=re.S)
+    return html.replace("</style>", "#access .cal{margin-top:16px;color:#2B2A26}</style>", 1)
+
+
 def THEME(html, G):
     import re
+    html = _cal_to_access(html)
     P = G["place"]
     hero = (f'<header class="fv jh" id="top"><div class="wrap"><div class="jpanel">{_hero_pic(G)}<div class="jin">'
       f'<p class="nmline">{P["name"]}　<span>{G["area_line"]}</span></p>'

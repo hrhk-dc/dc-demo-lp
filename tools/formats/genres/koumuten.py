@@ -143,7 +143,6 @@ G = dict(
   people,
   greeting("ごあいさつ", ["父が大工として始めた工務店を、二代目として継いでいます。", "建てたあとも、同じ町で顔を合わせる仕事です。", "大きな家でも、手すり一本でも、", "同じように話を聞くところから始めます。"], "代表", "森下工務店", None, vertical=False),
   B3,
-  space("対応エリア", area_svg, [("車で30分圏内", "つくば市・土浦市・牛久市・つくばみらい市・阿見町・石岡市"), ("それ以外", "新築はご相談ください。小さな工事は圏内のみです。")], id_="area"),
   review(place, ["打ち合わせが丁寧", "建てたあとも安心", "小さな修理も"]),
   reserve("無料相談・見学会の予約", "日にち・内容・時間を選ぶだけ。定休日は選べないようになっています。資料請求もこちらから。", mode="menu", menus=["家づくりの相談", "リフォームの相談", "完成見学会", "資料請求", "小さな工事の相談"], line_text="見学会の日程や、施工事例の更新をお知らせ。"),
   news([("11月23日", "牛久市で平屋の完成見学会を行います（表示例）。"), ("11月10日", "年末の小さな修理の受付をはじめました（表示例）。"), ("11月01日", "施工事例に「二世帯の家」を追加しました（表示例）。")], "定休日（毎週水曜）"),
@@ -399,7 +398,23 @@ const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick
 (function(){const els=[...document.querySelectorAll("section:not(.fv) .wrap>*,.band")];if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;els.forEach(e=>e.classList.add("rvl"));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{rootMargin:"0px 0px -6% 0px",threshold:.05});els.forEach(e=>io.observe(e));setTimeout(()=>els.forEach(e=>e.classList.add("in")),6000)})();""",
 )
 
+def _cal_to_access(html):
+    # お知らせ枠（#news）は作らない。店休日カレンダーだけアクセス欄の営業時間の下へ移す（セクション数を絞るため）
+    import re
+    m = re.search(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', html, re.S)
+    if not m:
+        return html
+    c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
+    html = html.replace(m.group(0), "", 1)
+    if c:
+        html = re.sub(r'(<section class="access[^"]*" id="access".*?</table>)', lambda x: x.group(1) + c.group(0), html, count=1, flags=re.S)
+    return html.replace("</style>", "#access .cal{margin-top:16px;color:#2B2A26}</style>", 1)
+
+
 def THEME(html, G):
+    html = _cal_to_access(html)
+    html = re.sub(r'(<section[^>]*id="work".*?)(</div></section>)', lambda x: x.group(1) + '<p class="cap">※イラストはイメージです。</p>' + x.group(2), html, count=1, flags=re.S)
+    html = html.replace('<p>つくばエクスプレス 研究学園駅から車で5分</p>', '<p>つくばエクスプレス 研究学園駅から車で5分</p><p>対応エリア：会社から車で30分圏内（つくば市・土浦市・牛久市・つくばみらい市・阿見町・石岡市）。圏外の新築はご相談ください。</p>', 1)
     # フォント：見出しは明朝（Shippori Mincho）、本文は Zen Kaku Gothic New
     html = html.replace("family=Noto+Serif+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap",
                         "family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap")
