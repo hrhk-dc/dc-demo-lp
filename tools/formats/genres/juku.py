@@ -322,6 +322,86 @@ section.rep h2,section.access h2,section.aisatsu h2,section.rep .lead{{color:#ff
 @media(min-width:760px){{.fv.jh{{padding:36px 0 28px}}.fv.jh .wrap{{padding-inline:48px}}.jh .jpanel{{min-height:440px;max-width:980px;justify-self:center;border-radius:26px}}.jh .jin{{padding:34px 36px 30px;gap:12px}}.jh .jin .lead2{{font-size:16px}}}}
 """
 
+THEME_CSS += f"""
+/* ===== 第5ラウンド：上質化（濃紺・白・山吹を少しだけ） ===== */
+:root{{--r:14px;--sh:0 14px 32px -24px rgba(31,58,90,.28);--hair:rgba(31,58,90,.14)}}
+body{{letter-spacing:.04em;line-height:1.95;color:#1f2a37}}
+h1,h2,h3,.nm,.pr,.tag,.jh h1,.fs summary,.gl,.steps b,.tcard h3,.rcard h3,.ini,.gk button,.gr b,.jh .nmline{{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif}}
+h2{{font-weight:700;letter-spacing:.06em;line-height:1.5;font-size:clamp(22px,5.8vw,30px);color:{N};text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}}
+h3{{font-weight:700;letter-spacing:.05em}}
+p,li,dd{{overflow-wrap:anywhere;line-break:strict}}
+.lead{{color:#4a5766;font-size:15px}}
+.note,.cap,.sub{{font-size:12.5px;color:#5a6672}}
+h2::after{{height:1px;left:0;right:auto;width:44px;bottom:0;background:{Y};border-radius:0}}
+.dark h2::after,.testprep h2::after,.rep h2::after,.access h2::after,.aisatsu h2::after{{background:{Y}}}
+h2{{padding-bottom:12px}}
+.tag{{background:transparent;color:#8a6d1f;letter-spacing:.2em;font-size:11.5px;font-weight:700;padding:0;border:0}}
+.week .tag,.report .tag{{outline:0}}
+section h2:first-of-type::before{{content:"No." counter(sec,decimal-leading-zero);transform:none;background:transparent;box-shadow:none;outline:0;padding:0;border-radius:0;color:#8a6d1f;font:600 12px "Shippori Mincho B1",serif;letter-spacing:.24em;margin-bottom:6px}}
+.rep h2:first-of-type::before,.access h2:first-of-type::before,.aisatsu h2:first-of-type::before,.testprep h2:first-of-type::before{{color:{Y}}}
+/* 背景：模様は残し、彩度と濃さを落とす */
+section.trouble{{background:#F7F5EE {grid(N,.07,24)}}}
+.trouble::after{{display:none}}
+section.geppi{{background:linear-gradient(170deg,#E9F0F7,#F6F9FC 70%)}}
+.geppi::before{{display:none}}
+section.week{{background:#fff {_ln(.08)}}}
+section.menu{{background:#fff {grid(N,.07,22)}}}
+section.testprep{{background:radial-gradient(circle at 20% 15%,rgba(255,255,255,.07),transparent 45%),#233F63;box-shadow:none}}
+.testprep::after{{display:none}}
+section.report{{background:#F7F5EE repeating-linear-gradient(135deg,transparent 0 14px,rgba(31,58,90,.035) 14px 28px)}}
+.report::before{{display:none}}
+section.teachers{{background:#EEF3F8 radial-gradient(rgba(31,58,90,.14) 1.2px,transparent 1.4px) 0 0/18px 18px}}
+section.demae{{background:#fff {_ln(.08)};background-image:linear-gradient(90deg,transparent 22px,rgba(138,109,31,.3) 22px 23px,transparent 23px),{_ln(.08)}}}
+section.seats{{background:#EEF3F8 {grid(N,.08,20)}}}
+section.rep{{background:linear-gradient(150deg,#1F3A5A,#2A4B73)!important}}
+section.rv{{background:#F7F5EE repeating-linear-gradient(135deg,transparent 0 16px,rgba(242,193,78,.12) 16px 32px)}}
+section.news{{background:#F2F6FA {_ln(.08)}}}
+section.faq{{background:#fff {grid(N,.06,26)}}}
+section.access{{background:#1F3A5A radial-gradient(rgba(242,193,78,.18) 1.2px,transparent 1.4px) 0 0/20px 20px!important}}
+section.aisatsu{{background:#233F63 {_ln(.07)}!important}}
+.rep{{background:#1F3A5A!important}}
+/* 付せん・カード：統一した角丸と極薄の罫線、柔らかい影 */
+.fs{{border-radius:var(--r);transform:none!important;box-shadow:var(--sh);border:1px solid var(--hair)}}
+.fs::before{{display:none}}
+.fs.y{{background:#FBF6E6}}.fs.b{{background:#EEF3F8}}.fs.p{{background:#F6F2EC}}
+.fs .q{{background:{N};font-family:"Shippori Mincho B1",serif}}
+.fs summary{{font-size:16px;font-weight:700}}
+.gp,.tcard,.steps li,.rcard,.tt{{border-radius:var(--r);box-shadow:var(--sh)}}
+.tt{{border:1px solid var(--hair)}}
+.steps li{{border-top:2px solid {Y}}}
+.steps .sn{{background:transparent;color:#8a6d1f;border:1px solid {Y};width:26px;height:26px;font-weight:700}}
+.ini{{background:#F6F2E4;border:1px solid {Y};color:{N};font-weight:700}}
+.gl i{{background:{Y};font-size:12px}}
+.gk button{{border:1px solid {N};border-radius:10px;font-weight:700;font-size:15px}}
+.gk button[aria-pressed="true"]{{box-shadow:none;background:{N}}}
+.gr p{{background:#F3F6FA;border-radius:10px}}
+.gr .big{{background:{N}}}
+.gr b{{font-weight:700}}
+.tc.on{{box-shadow:none;background:#F8E3A6}}
+.ph img,.jh .jpanel{{border-radius:var(--r)}}
+.ph img{{filter:saturate(.92) contrast(1.02)}}
+.jh .jpanel{{border-radius:18px;border:0;box-shadow:0 22px 40px -28px rgba(31,58,90,.55)}}
+.jh .jpanel::after{{background:linear-gradient(180deg,rgba(18,34,54,.12) 0%,rgba(22,40,66,.58) 40%,rgba(22,40,66,.9) 100%)}}
+.jh h1{{font-weight:700;letter-spacing:.06em;line-height:1.5}}
+.jh .jin h1{{text-shadow:0 1px 12px rgba(0,0,0,.3);font-size:clamp(25px,7vw,46px)}}
+.jh .jin h1 em{{color:#fff;background:linear-gradient(transparent 86%,rgba(242,193,78,.9) 86% 92%,transparent 92%)}}
+.jh .jin .chips3 li{{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);font-weight:500;letter-spacing:.08em}}
+.jh .jin .status{{background:rgba(255,255,255,.92);border:0}}
+.jh .jin .lead2{{letter-spacing:.06em}}
+.fv.jh{{background:linear-gradient(90deg,transparent 10px,rgba(138,109,31,.28) 10px 11px,transparent 11px),repeating-linear-gradient(180deg,transparent 0 27px,rgba(31,58,90,.13) 27px 28px),#FBFCFD}}
+/* ボタン：高さ48・角丸10・罫線1px に統一 */
+.btn{{border-radius:10px;min-height:48px;font-weight:700;letter-spacing:.1em;box-shadow:none!important;border-width:1px}}
+.jh .jin .btn.line{{border:1px solid rgba(255,255,255,.7)}}
+.jh .jin .btn.acc{{background:{Y};color:{N}}}
+.btn,.tile a,.gk button{{transition:background .25s,color .25s,opacity .25s}}
+.btn:hover{{opacity:.9}}
+/* スクロール表示（JSが動く時だけ隠す） */
+@media(prefers-reduced-motion:no-preference){{
+.js section:not(.fv) .wrap>*{{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}}
+.js section:not(.fv) .wrap>*.in{{opacity:1;transform:none}}}}
+@media(max-width:480px){{h2{{font-size:clamp(21px,6vw,25px)}}.lead,.note{{line-height:1.9}}}}
+"""
+
 def THEME(html, G):
     import re
     P = G["place"]
@@ -335,5 +415,10 @@ def THEME(html, G):
       '</div></div>'
       '<p class="cap">※写真はイメージです</p></div></header>')
     html = re.sub(r'<header class="fv.*?</header>', lambda m: hero, html, count=1, flags=re.S)
-    link = '<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">'
+    link = '<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">'
+    js = ('<script>(function(){var d=document.documentElement;try{if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion:reduce)").matches)return;d.classList.add("js");'
+      'var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});'
+      'document.querySelectorAll("section:not(.fv) .wrap>*").forEach(function(n){io.observe(n)});'
+      'setTimeout(function(){document.querySelectorAll("section .wrap>*").forEach(function(n){n.classList.add("in")})},4000)}catch(e){d.classList.remove("js")}})();</script>')
+    html = html.replace("</body>", js + "</body>", 1)
     return html.replace("</head>", link + "<style>" + THEME_CSS + "</style></head>", 1)

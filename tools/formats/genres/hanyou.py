@@ -31,9 +31,9 @@ RESEARCH = ["白洋舍 https://www.hakuyosha.co.jp/ ：品目ごとの具体的�
 SHOW_CARE = True    # 洗濯表示の早見（クリーニング向け）
 SHOW_STAIN = True   # シミ抜きのビフォーアフター（クリーニング向け）
 CONF = dict(
- headline="シャツ1枚から、<br>仕上がりの日を<wbr>約束します。",
- sub="出す時に、料金と仕上がり日を紙に書いてお渡しします。",
- calc_title="今日出すと、いつ仕上がる？",
+ headline="シャツ1枚から、<br>仕上がりの日を<wbr>お約束します。",
+ sub="お預かりの際に、料金と仕上がり日を<wbr>書面にしてお渡しします。",
+ calc_title="本日お預けの場合の仕上がり日",
  calc_items=[("ワイシャツ", 2), ("スーツ上下", 4), ("コート", 5), ("ダウン", 7), ("布団", 10)],
  cols=("標準仕上げ", "上質仕上げ"),
  price_tabs=[
@@ -41,18 +41,18 @@ CONF = dict(
   ("スーツ・パンツ", [("suit", "スーツ上下", "1,430円", "2,200円"), ("jacket", "ジャケット", "880円", "1,320円"), ("pants", "ズボン・スカート", "550円", "880円"), ("dress", "ワンピース", "1,100円", "1,650円")]),
   ("コート・ダウン", [("coat", "コート", "1,650円", "2,420円"), ("down", "ダウンジャケット", "2,750円", "3,630円"), ("coat", "ダウンコート", "3,300円", "4,400円"), ("knit", "ニット・セーター", "770円", "1,100円")]),
   ("布団・毛布", [("futon", "布団（1枚）", "4,400円", "5,500円"), ("blanket", "毛布", "1,650円", "2,200円"), ("futon", "羽毛布団", "5,500円", "6,600円"), ("blanket", "ベッドパッド", "1,320円", "1,760円")]),
-  ("その他", [("bag", "かばん（布製）", "2,200円", "3,300円"), ("hat", "帽子・マフラー", "440円", "660円"), ("stain", "シミぬき（1か所）", "330円〜", "550円〜"), ("water", "撥水加工", "550円〜", "880円〜")]),
+  ("その他", [("bag", "かばん（布製）", "2,200円", "3,300円"), ("hat", "帽子・マフラー", "440円", "660円"), ("stain", "シミ抜き（1か所）", "330円〜", "550円〜"), ("water", "撥水加工", "550円〜", "880円〜")]),
  ],
  price_note="料金と日数は表示例です（税込）。素材や汚れによって変わることがあります。",
  compare=[
-  ("標準仕上げ", "ふだんの服に", ["洗い・プレス・ハンガー仕上げ", "仕上がりは2〜3日が目安", "料金をおさえたい時に"], "仕事着・ふだん着・子どもの服"),
-  ("上質仕上げ", "大事な日の一着に", ["襟・袖口・ボタンまわりを手で整える", "仕上がりは4〜6日が目安", "しっかり検品して袋に入れてお渡し"], "礼服・ブランド品・思い出の服"),
+  ("標準仕上げ", "ふだんの服に", ["洗い・プレス・ハンガー仕上げ", "仕上がりは2〜3日が目安", "日々のお洗濯に"], "仕事着・ふだん着・子どもの服"),
+  ("上質仕上げ", "大切な日の一着に", ["襟・袖口・ボタンまわりを手で整える", "仕上がりは4〜6日が目安", "検品のうえ、袋に入れてお渡しします"], "礼服・ブランド品・思い出の服"),
  ],
- steps=[("受付・検品", "ポケットの中・シミ・傷みを、その場で一緒に見ます。"), ("洗い", "素材と洗濯表示を見て、洗い方を決めます。"), ("シミ抜き", "とれにくいシミは、あとで正直にお伝えします。"),
-        ("仕上げ", "プレスして、形を整えます。"), ("最終検品", "ボタン・ほつれ・残ったシミを確かめます。"), ("お渡し", "受け取る時に、中を一緒に確かめてください。")],
- services=[("保管", "季節の服を預かります", "冬物を春から秋まで、お店でお預かり。来シーズンにお渡しします。", "表示例"),
-           ("集配", "ご自宅までうかがいます", "布団など大きいものは、市内で取りにうかがいます。", "表示例"),
-           ("お直し", "ボタン付け・すそ上げ", "簡単なお直しは、お店で受け付けます。", "表示例")],
+ steps=[("受付・検品", "ポケットの中身、シミ、傷みを、その場で一緒に確認します。"), ("洗い", "素材と洗濯表示に合わせて、洗い方を決めます。"), ("シミ抜き", "落ちにくいシミは、結果を率直にお伝えします。"),
+        ("仕上げ", "プレスをかけ、形を整えます。"), ("最終検品", "ボタン、ほつれ、シミの残りを確かめます。"), ("お渡し", "お受け取りの際に、仕上がりを一緒にご確認ください。")],
+ services=[("保管", "季節のお洋服をお預かりします", "冬物を春から秋まで、お店でお預かりします。次の季節にお渡しします。", "表示例"),
+           ("集配", "ご自宅までうかがいます", "布団など大きなお品は、市内に限り集荷にうかがいます。", "表示例"),
+           ("お直し", "ボタン付け・すそ上げ", "簡単なお直しは、店頭で承ります。", "表示例")],
 )
 
 place = {
@@ -85,7 +85,7 @@ ICON = {
  "knit": "M8 3 3 7l2 4 2-1v11h10V10l2 1 2-4-5-4q-1 3-4 3T8 3zM9 14h6", "futon": "M3 8h18v9H3zM3 12h18M8 8v9M16 8v9", "blanket": "M4 6h16v12H4zM8 6v12M4 10h16",
  "bag": "M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2", "hat": "M4 16q0-8 8-8t8 8zM2 16h20", "stain": "M12 3q5 6 5 10a5 5 0 0 1-10 0q0-4 5-10z", "water": "M12 3q5 6 5 10a5 5 0 0 1-10 0q0-4 5-10zM10 14a2 2 0 0 0 2 2",
 }
-def ic(n, cls="ri"): return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON.get(n, ICON["shirt"])}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>'
+def ic(n, cls="ri"): return f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON.get(n, ICON["shirt"])}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>'
 
 # ---------------------------------------------------------------- 営業日の情報（計算カード用）
 _DAYS = "日月火水木金土"
@@ -106,12 +106,12 @@ def _tabs():
     for i, (n, rows) in enumerate(CONF["price_tabs"]):
         r = "".join(f'<li>{ic(k)}<span class="pn">{nm}</span><span class="pv"><small>{c1}</small>{a}</span><span class="pv up"><small>{c2}</small>{b}</span></li>' for k, nm, a, b in rows)
         panels += f'<ul class="pl" role="tabpanel" data-p="{i}"{"" if i == 0 else " hidden"}>{r}</ul>'
-    return sec("price", "price", h2("品目ごとの料金", "タブで品目を切りかえます。") + f'<div class="tabs" role="tablist">{tabs}</div>{panels}<p class="note">{CONF["price_note"]}</p>')
+    return sec("price", "price", h2("品目ごとの料金", "品目をお選びください。") + f'<div class="tabs" role="tablist">{tabs}</div>{panels}<p class="note">{CONF["price_note"]}</p>')
 
 def _compare():
     cards = "".join(f'<article class="{"up" if i else ""}"><span class="tg">{t}</span><h3>{s}</h3><ul>{"".join(f"<li>{x}</li>" for x in pts)}</ul><p class="fit"><b>向いている服</b>{fit}</p></article>' for i, (t, s, pts, fit) in enumerate(CONF["compare"]))
     ph = photo(IMG_SHIRT, "ハンガーにかかったシャツのイメージ写真", 900, 600, "cmp-ph")
-    return sec("finish", "finish", h2("仕上げの違い", "2つの仕上げを、見比べてください。") + f'<div class="cmp-ph-w">{ph}</div><div class="cmp">{cards}</div><p class="cap">※写真はイメージです。仕上がりの違いは表示例です。</p>')
+    return sec("finish", "finish", h2("仕上げの違い", "ご用途に合わせて、2つの仕上げをご用意しています。") + f'<div class="cmp-ph-w">{ph}</div><div class="cmp">{cards}</div><p class="cap">※写真はイメージです。仕上がりの違いは表示例です。</p>')
 
 CARE = [  # 記号名, SVG内側, 意味, 家で？
  ("洗濯機OK", '<path d="M3 8h18l-2 11H5z M3 8l3-2 3 2 3-2 3 2 3-2 3 2" /><text x="12" y="17" font-size="7" text-anchor="middle" stroke="none" fill="currentColor">40</text>', "洗濯機で洗えます（水温40℃までが目安）。", "家で洗えます。ネットに入れ、おしゃれ着用の洗剤を使うと安心です。"),
@@ -125,35 +125,35 @@ CARE = [  # 記号名, SVG内側, 意味, 家で？
 ]
 def _care():
     b = "".join(f'<button type="button" class="cb" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-c="{i}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">{s}</svg><span>{n}</span></button>' for i, (n, s, m, h) in enumerate(CARE))
-    return sec("care", "care", h2("洗濯表示の早見", "服のタグの記号を、タップしてみてください。") + f'<div class="cbs" role="tablist">{b}</div><div class="cres" aria-live="polite"><b id="cm">{CARE[0][2]}</b><p id="ch">{CARE[0][3]}</p></div><p class="note">目安です。迷ったら、タグごとお店に持ってきてください。</p>')
+    return sec("care", "care", h2("洗濯表示の早見", "お洋服のタグの記号を、選んでご確認いただけます。") + f'<div class="cbs" role="tablist">{b}</div><div class="cres" aria-live="polite"><b id="cm">{CARE[0][2]}</b><p id="ch">{CARE[0][3]}</p></div><p class="note">目安です。迷ったら、タグごとお店に持ってきてください。</p>')
 
 def _stain():
-    return sec("stain", "stain", h2("シミ抜きのイメージ", "つまみを動かすと、シミが薄くなります。") +
+    return sec("stain", "stain", h2("シミ抜きのイメージ", "つまみを動かすと、シミが薄くなる様子をご覧いただけます。") +
       '<div class="sl"><div class="cloth"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div><input type="range" id="sr" min="0" max="100" value="0" aria-label="シミの消え方（イメージ）"><div class="sl-l"><span>お預かりの時</span><span>シミ抜きのあと</span></div></div>'
       '<p class="cap">※イメージです。実際には、シミの種類や時間によって、とれない場合があります。</p>')
 
 def _steps():
     li = "".join(f'<li><span class="n">{i+1}</span><div><b>{a}</b><p>{b}</p></div></li>' for i, (a, b) in enumerate(CONF["steps"]))
-    return sec("flow2", "flow2", h2("受付からお渡しまで", "6つの段階で、ていねいに進めます。") + f'<ol class="tl">{li}</ol>')
+    return sec("flow2", "flow2", h2("受付からお渡しまで", "6つの工程を、ひとつずつ丁寧に進めます。") + f'<ol class="tl">{li}</ol>')
 
 def _services():
     cards = ""
     for i, (t, s, d, tag) in enumerate(CONF["services"]):
         top = photo(IMG_HANGER, "ハンガーの白い布のイメージ写真", 900, 600, "sv-ph") if i == 0 else f'<div class="sv-ic">{ic(["shirt","bag","tie"][i % 3], "sv-svg")}</div>'
         cards += f'<article>{top}<span class="tg">{tag}</span><h3>{t}</h3><b>{s}</b><p>{d}</p></article>'
-    return sec("svc", "menu", h2("そのほかのサービス", "お店によって、できることが変わります。") + f'<div class="svg3">{cards}</div><p class="cap">※写真はイメージです。</p>')
+    return sec("svc", "menu", h2("そのほかのサービス", "お客様のご都合に合わせた、お預かりのかたちです。") + f'<div class="svg3">{cards}</div><p class="cap">※写真はイメージです。</p>')
 
 sections = [
   _tabs(), _compare(),
   *( [_care()] if SHOW_CARE else [] ),
   *( [_stain()] if SHOW_STAIN else [] ),
   _steps(), _services(),
-  greeting("ごあいさつ", ["大事な服を、お預かりしています。", "シミがとれるかどうか、", "わからないことは正直にお伝えします。", "気軽に相談してください。"], "店主", "青葉 和夫", None, vertical=False),
+  greeting("ごあいさつ", ["大切なお洋服を、お預かりしています。", "シミが落ちるかどうかは、", "お預かりの際に率直にお伝えします。", "どうぞお気軽にご相談ください。"], "店主", "青葉 和夫", None, vertical=False),
   review(place, ["仕上がり日を紙で", "シミの説明が正直", "朝8時から"]),
-  reserve("集荷・お届けの予約", "布団など大きいものは、取りにうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣がえのセールをお届けします。"),
-  news([("12月01日", "年末は12月30日まで受け付けます。"), ("11月15日", "冬物の保管を受け付けています。"), ("11月01日", "布団の集荷を始めました。")], "定休日（日曜）"),
-  faq([("シミはとれますか？", "シミの種類と時間によります。お預かりの時に見て、お伝えします。"), ("急ぎでお願いできますか？", None), ("仕上がり品はいつまで預かってもらえますか？", "1か月までお取りおきします。"),
-       ("革やダウンも出せますか？", "出せます。品物を見てから料金をお伝えします。"), ("カードや電子マネーは使えますか？", None), ("駐車場はありますか？", "店の前に2台あります。")]),
+  reserve("集荷・お届けの予約", "布団など大きなお品は、集荷にうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣替えのご案内をお届けします。"),
+  news([("12月01日", "年末は12月30日まで承ります。"), ("11月15日", "冬物のお預かりを承っています。"), ("11月01日", "布団の集荷を始めました。")], "定休日（日曜）"),
+  faq([("シミはとれますか？", "シミの種類や経過時間によります。お預かりの際に拝見して、お伝えします。"), ("急ぎでお願いできますか？", None), ("仕上がり品はいつまで預かってもらえますか？", "1か月まで、お取りおきします。"),
+       ("革やダウンも出せますか？", "お出しいただけます。品物を拝見して、料金をお伝えします。"), ("カードや電子マネーは使えますか？", None), ("駐車場はありますか？", "店の前に2台あります。")]),
   access(place, "JR山形駅東口から歩いて5分", "%E5%B1%B1%E5%BD%A2%E9%A7%85", title="営業時間・アクセス"),
 ]
 
@@ -173,11 +173,11 @@ def THEME(html, G):
       '<p class="cap">※写真はイメージです。ご契約後、お店の写真に差し替えます。</p></div></header>')
     return re.sub(r'<header class="fv.*?</header>', lambda m: hero, html, count=1, flags=re.S)
 
-C = dict(main="#0F4C4A", main2="#176360", paper="#F7FBFD", wood="#E6F4FA", acc="#2A9DB8", ink="#14302F", gold="#7EC4D6", line="#D3E6EE", on="#F7FBFD", sub="#556B72")
+C = dict(main="#0F4C4A", main2="#176360", paper="#F7FBFD", wood="#E6F4FA", acc="#2F7F86", ink="#14302F", gold="#8FC3D1", line="#D3E6EE", on="#F7FBFD", sub="#556B72")
 G = dict(
  place=place, title_genre="クリーニング・シミぬき・布団", description="山形駅近くの「あおばクリーニング」。朝8時から。料金と仕上がり日を、その場で紙に書いてお渡しします。",
- fonts_href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&family=BIZ+UDPGothic:wght@400;700&display=swap",
- font_head='"Zen Kaku Gothic New",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="16px", rv_menu=False,
+ fonts_href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=BIZ+UDPGothic:wght@400;700&display=swap",
+ font_head='"Shippori Mincho B1",serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=700, colors=C, radius="14px", rv_menu=False,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
  defs="", area_line="山形駅から歩いて5分　朝8時から", name_small="クリーニング", name_big="あおば",
  catch="料金と仕上がり日を、<br>その場でお伝えします。", hero="", btn2=("#price", "料金を見る"), fixed2=("#price", "料金"),
@@ -188,7 +188,7 @@ body{background:#fff;color:#14302F}
 .fv.hx{background:linear-gradient(180deg,#fff 0%,#EAF6FB 100%);color:#14302F;overflow:hidden}
 .hx .hxw{max-width:1120px;margin:0 auto;padding:26px 16px 22px;display:grid;gap:16px}
 .hx .area{font-size:13px;letter-spacing:.12em;color:#556B72;opacity:1}
-.hx h1{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;letter-spacing:.02em;line-height:1.3;text-align:left}
+.hx h1{font-family:"Shippori Mincho B1",sans-serif;font-weight:700;letter-spacing:.02em;line-height:1.3;text-align:left}
 .hx h1 small{display:block;font-size:14px;letter-spacing:.2em;font-weight:700;color:#176360;margin-bottom:8px}
 .hx h1 .hl{display:block;font-size:clamp(30px,8.6vw,54px);color:#0F4C4A;word-break:keep-all;text-wrap:balance}
 .hx .catch{font-size:15px;color:#14302F;margin:0;text-align:left}
@@ -196,12 +196,12 @@ body{background:#fff;color:#14302F}
 .hx .hxph .fv-bg,.hx .hxph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hx .hxph img{width:100%;height:100%;object-fit:cover;display:block}
 .hx .calc{background:#fff;border:2px solid #BFE0EC;border-radius:22px;padding:16px;box-shadow:0 10px 28px rgba(15,76,74,.10)}
-.hx .calc h2{font:900 18px "Zen Kaku Gothic New",sans-serif;margin:0 0 10px;color:#0F4C4A}
+.hx .calc h2{font:700 18px "Shippori Mincho B1",sans-serif;margin:0 0 10px;color:#0F4C4A}
 .hx .cch{display:flex;flex-wrap:wrap;gap:8px}
 .hx .cch button{min-height:44px;padding:0 16px;border-radius:99px;border:2px solid #BFE0EC;background:#F7FBFD;font:700 15px "BIZ UDPGothic",sans-serif;color:#0F4C4A;cursor:pointer}
 .hx .cch button[aria-checked=true]{background:#0F4C4A;border-color:#0F4C4A;color:#fff}
 .hx .cout{margin:12px 0 0;background:#E6F4FA;border-radius:14px;padding:12px 14px;line-height:1.4}
-.hx .cout span{display:block;font:900 clamp(20px,6vw,26px) "Zen Kaku Gothic New",sans-serif;color:#0F4C4A}
+.hx .cout span{display:block;font:700 clamp(20px,6vw,26px) "Shippori Mincho B1",sans-serif;color:#0F4C4A}
 .hx .cout small{display:block;color:#556B72;font-size:13px}
 .hx .cn{font-size:12px;color:#556B72;margin:8px 0 0}
 .hx .status{background:#fff;border:1px solid #D3E6EE;color:#14302F;justify-self:start}
@@ -220,7 +220,7 @@ section{--ink:#14302F}
 .pl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.pl[hidden]{display:none}
 .pl li{display:grid;grid-template-columns:28px 1fr auto auto;gap:6px 10px;align-items:center;background:#F7FBFD;border:1px solid #D3E6EE;border-radius:14px;padding:10px 12px}
 .pl .ri{width:26px;height:26px;color:#176360}.pl .pn{font-weight:700;line-height:1.35}
-.pl .pv{text-align:right;font:900 16px "Zen Kaku Gothic New",sans-serif;color:#0F4C4A;white-space:nowrap}.pl .pv small{display:block;font:400 10px "BIZ UDPGothic",sans-serif;color:#556B72}
+.pl .pv{text-align:right;font:700 16px "Shippori Mincho B1",sans-serif;color:#0F4C4A;white-space:nowrap}.pl .pv small{display:block;font:400 10px "BIZ UDPGothic",sans-serif;color:#556B72}
 .pl .pv.up{color:#176360;border-left:1px solid #D3E6EE;padding-left:10px}
 @media(max-width:420px){.pl li{grid-template-columns:24px 1fr auto auto;padding:10px 8px;gap:4px 6px}.pl .pv{font-size:14px}}
 .note{font-size:13px;color:#556B72;margin-top:12px}
@@ -229,7 +229,7 @@ section{--ink:#14302F}
 .cmp article,.svg3 article{background:#fff;border:2px solid #D3E6EE;border-radius:22px;padding:20px 18px}
 .cmp article.up{background:#0F4C4A;color:#fff;border-color:#0F4C4A}
 .tg{display:inline-block;font-size:12px;font-weight:700;padding:3px 12px;border-radius:99px;background:#E6F4FA;color:#0F4C4A}.cmp .up .tg{background:#7EC4D6;color:#0F4C4A}
-.cmp h3,.svg3 h3{font:900 21px "Zen Kaku Gothic New",sans-serif;margin:10px 0 8px}
+.cmp h3,.svg3 h3{font:700 21px "Shippori Mincho B1",sans-serif;margin:10px 0 8px}
 .cmp ul{margin:0;padding-left:1.2em;line-height:1.9}.cmp .fit{margin:12px 0 0;padding-top:10px;border-top:1px dashed currentColor;font-size:14px}.cmp .fit b{display:block;font-size:12px;opacity:.75}
 .cbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
 .cb{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:84px;padding:8px 2px;border:2px solid #BFE0EC;border-radius:14px;background:#fff;color:#0F4C4A;font:700 11px "BIZ UDPGothic",sans-serif;cursor:pointer}
@@ -240,7 +240,7 @@ section{--ink:#14302F}
 .cloth .s1{width:90px;height:80px;left:18%;top:26%}.cloth .s2{width:56px;height:50px;left:56%;top:48%}.cloth .s3{width:34px;height:30px;left:72%;top:16%}
 #sr{width:100%;margin:14px 0 4px;accent-color:#0F4C4A;height:32px}.sl-l{display:flex;justify-content:space-between;font-size:13px;color:#556B72}
 .tl{list-style:none;margin:18px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:2px;background:#BFE0EC}
-.tl li{display:flex;gap:14px;padding:0 0 18px;position:relative}.tl .n{flex:none;width:40px;height:40px;border-radius:50%;background:#0F4C4A;color:#fff;display:grid;place-items:center;font:900 17px "Zen Kaku Gothic New",sans-serif;z-index:1}
+.tl li{display:flex;gap:14px;padding:0 0 18px;position:relative}.tl .n{flex:none;width:40px;height:40px;border-radius:50%;background:#0F4C4A;color:#fff;display:grid;place-items:center;font:700 17px "Shippori Mincho B1",sans-serif;z-index:1}
 .tl b{font-size:17px}.tl p{margin:2px 0 0;color:#556B72}
 .svg3{display:grid;gap:14px;margin-top:16px}@media(min-width:760px){.svg3{grid-template-columns:repeat(3,1fr)}}
 .sv-ph{width:100%;height:150px;object-fit:cover;border-radius:14px;display:block;margin-bottom:10px}
@@ -296,9 +296,79 @@ section.access{background:linear-gradient(rgba(255,255,255,.12) 1px,transparent 
 section::before,section::after{display:none}
 .hx h1,.hx .hxw{margin-top:0}
 .hx .hxw{padding-top:18px;padding-bottom:16px;gap:12px}
+
+/* 第5ラウンド：上質化（書体・配色・細部の統一） */
+:root{--hr:1px solid #D3E4EA;--rad:14px;--shd:0 10px 30px rgba(15,76,74,.07);--g:#0F4C4A;--g2:#176360;--bl:#E6F4FA;--mut:#5A6F75}
+body{font-family:"BIZ UDPGothic",sans-serif;line-height:1.9;letter-spacing:.03em;color:#1B3534;font-feature-settings:"palt" 0}
+h1,h2,h3{font-family:"Shippori Mincho B1",serif;font-weight:700;letter-spacing:.06em}
+section h2{font-size:clamp(22px,6vw,30px);line-height:1.5;text-align:center;color:var(--g);word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+section h2::after{content:"";display:block;width:36px;height:1px;background:#8FC3D1;margin:12px auto 0}
+section .lead{text-align:center;font-size:14px;color:var(--mut);line-height:1.9;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+section p,section li{text-wrap:pretty;overflow-wrap:anywhere}
+h3{font-size:19px;line-height:1.5}
+.cap,.note{font-size:12px;color:var(--mut);letter-spacing:.04em}
+section h2::before{display:table;margin:0 auto 10px;padding:0 0 0 17px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 20'%3E%3Cpath d='M8 1q6 7 6 11a6 6 0 0 1-12 0q0-4 6-11z' fill='%235FA8B8'/%3E%3C/svg%3E") 0 50%/9px 12px no-repeat!important;border:0!important;border-radius:0;font:500 11px "BIZ UDPGothic",sans-serif;letter-spacing:.28em;color:var(--g2)}
+.dark h2::before,.stain h2::before,.rep h2::before,.access h2::before{background-color:transparent!important;color:#BFE0EC}
+.stain h2,.rep h2,.access h2{color:#fff}
+.price h2::before{content:"01 ／ PRICE"}.finish h2::before{content:"02 ／ FINISH"}.care h2::before{content:"03 ／ CARE LABEL"}.stain h2::before{content:"04 ／ STAIN"}
+.flow2 h2::before{content:"05 ／ FLOW"}.svc h2::before{content:"06 ／ SERVICE"}.rep h2::before{content:"07 ／ VOICE"}.rv h2::before{content:"08 ／ RESERVE"}
+.news h2::before{content:"09 ／ NEWS"}.faq h2::before{content:"10 ／ Q&A"}.access h2::before{content:"11 ／ ACCESS"}
+.tag,.tg{font-size:11px;font-weight:400;letter-spacing:.12em;padding:2px 12px;border-radius:99px;background:transparent;border:1px solid #9CC9D6;color:var(--g2)}
+.cmp .up .tg{background:transparent;color:#CFE8EF;border-color:rgba(207,232,239,.6)}
+/* 背景：同じ主張で彩度を下げる */
+section.price{background:radial-gradient(circle at 92% 12%,rgba(95,168,184,.20) 0 52px,transparent 54px),radial-gradient(circle at 6% 90%,rgba(95,168,184,.16) 0 70px,transparent 72px),radial-gradient(circle at 80% 32%,rgba(143,195,209,.28) 0 18px,transparent 20px),linear-gradient(180deg,#fff,#DCEEF4)}
+section.finish{background:repeating-linear-gradient(90deg,rgba(15,76,74,.07) 0 1px,transparent 1px 18px),linear-gradient(180deg,#E3F1F6,#F0F8FA)}
+section.care{background:radial-gradient(rgba(15,76,74,.16) 1.6px,transparent 2px) 0 0/22px 22px,#F4FAFB}
+section.flow2{background:linear-gradient(rgba(15,76,74,.10) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(15,76,74,.10) 1px,transparent 1px) 0 0/28px 28px,#fff}
+section.rv{background:repeating-linear-gradient(135deg,rgba(15,76,74,.07) 0 1px,transparent 1px 14px),#E6F2F6}
+section.faq{background:linear-gradient(90deg,rgba(15,76,74,.07) 50%,transparent 50%) 0 0/36px 36px,linear-gradient(rgba(15,76,74,.07) 50%,transparent 50%) 0 0/36px 36px,#F8FBFC}
+section.stain,section.rep,section.access{color:#F2F9FB}
+/* 罫線・影・角丸を統一 */
+.pl li,.cmp article,.svg3 article,.cres,.hx .calc,.faq details,.rv-box,.line-box,.cal,.cb,.tabs button,.cch button{border-width:1px!important;border-color:#CFE3EA}
+.pl li{border-radius:var(--rad);background:#fff;box-shadow:none}
+.cmp article,.svg3 article,.hx .calc,.rv-box,.line-box,.cal{border-radius:var(--rad);box-shadow:var(--shd)}
+.cmp article.up{border-color:var(--g);background:linear-gradient(160deg,#0F4C4A,#165A57)}
+.cmp li{line-height:1.9}
+.cres{border-radius:var(--rad);background:#fff;border:1px solid #CFE3EA}
+.faq details{border-radius:var(--rad);box-shadow:none;background:#fff}
+.faq summary{line-height:1.7;font-weight:500}
+.faq summary::after{color:var(--g2);font-weight:400}
+.cmp-ph-w,.sv-ph,.sv-ic,.hx .hxph{border-radius:var(--rad)}
+.cmp-ph-w{max-height:none;aspect-ratio:3/2;max-height:280px}.cmp-ph,.sv-ph{aspect-ratio:3/2;height:auto;max-height:280px;filter:saturate(.85) contrast(.98) brightness(1.02)}
+.sv-ph,.sv-ic{height:auto;aspect-ratio:3/2}
+.hx .hxph{box-shadow:var(--shd);aspect-ratio:4/3}.hx .hxph img{filter:saturate(.9) brightness(1.02)}
+.hx .calc{border:1px solid #CFE3EA}
+.hx .calc h2{font-size:17px;text-align:left}.hx .calc h2::before,.hx .calc h2::after{display:none}
+.hx h1 .hl{font-weight:700;letter-spacing:.06em;line-height:1.5;font-size:clamp(27px,7.6vw,46px)}
+.hx h1 small{font-family:"BIZ UDPGothic",sans-serif;font-weight:400;letter-spacing:.3em;font-size:13px}
+.hx .area{letter-spacing:.14em;font-size:12px}
+.hx .cout span{font-weight:700;letter-spacing:.06em}
+.tabs button,.hx .cch button,.cb{border-radius:99px;font-weight:400;border:1px solid #BCD9E3;white-space:nowrap}
+.cb{border-radius:var(--rad);white-space:normal;font-size:12px}
+.tabs button[aria-selected=true],.hx .cch button[aria-checked=true],.cb[aria-selected=true]{background:var(--g);border-color:var(--g);color:#fff}
+.pl .pn{font-weight:400}.pl .pv{font-weight:700;letter-spacing:.04em}
+.tl::before{width:1px;background:#9CC9D6}.tl .n{width:38px;height:38px;font-weight:500;background:#fff;color:var(--g);border:1px solid var(--g)}
+.tl b{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:17px;letter-spacing:.06em}
+.btn,.hx .btn,.lbtn,#rv-go{border-radius:99px;min-height:52px;font-weight:500;letter-spacing:.08em;box-shadow:none}
+.hx .btn.acc{background:var(--g);box-shadow:none}.hx .btn.line{border-width:1px;border-color:var(--g)}
+@media(hover:hover){.btn,.hx .btn,.tabs button,.cb,.cch button{transition:background .25s,color .25s,border-color .25s}.hx .btn.acc:hover{background:#0B3B39}.tabs button:hover:not([aria-selected=true]),.cb:hover:not([aria-selected=true]){border-color:var(--g)}}
+.fixed{box-shadow:0 8px 28px rgba(15,76,74,.18)}
+.fixed a{font-weight:500;letter-spacing:.06em}
+.rep .score .n,.rep b{font-family:"Shippori Mincho B1",serif}
+.rep .points>div{border-color:rgba(255,255,255,.25)!important;box-shadow:none}
+footer{letter-spacing:.06em;line-height:1.9}
+/* 控えめな表示アニメーション（JSが動いた時だけ隠す） */
+.rvj section .wrap>*{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
+.rvj section .wrap>*.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rvj section .wrap>*{opacity:1;transform:none;transition:none}}
+@media(max-width:420px){section h2{font-size:22px}.hx h1 .hl{font-size:27px}.faq summary{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 """,
- js="""(function(){
+ js="""(function(){var m=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;if(m||!("IntersectionObserver" in window))return;
+var els=[].slice.call(document.querySelectorAll("section .wrap>*"));document.documentElement.classList.add("rvj");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -6%% 0px",threshold:.05});
+els.forEach(function(e){io.observe(e)});setTimeout(function(){els.forEach(function(e){e.classList.add("in")})},5000)})();
+(function(){
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],W="日月火水木金土";
 const c=$("#calc");if(c){const dow=JSON.parse(c.dataset.dow),bs=$$("#calc .cch button");
 function run(){const b=bs.find(x=>x.getAttribute("aria-checked")==="true");if(!b)return;const n=+b.dataset.d;

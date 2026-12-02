@@ -68,8 +68,8 @@ spec = sec("spec", "work", h2("見えないところを、<br>ていねいに。
   "".join(f'<div class="spanel" role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i==0 else " hidden"}><div class="sfig">{fig}</div><div class="stx"><h3>{ti}</h3><p>{tx}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul></div></div>' for i, (k, n, ti, tx, li, fig) in enumerate(SPEC)) +
   '<p class="cap">※図と写真はイメージです。内容は、会社の実際の工法・保証に合わせて書き直します。</p>')
 
-STEPS = [("ご相談", "1か月目", "土地や予算、今の暮らしの困りごとを伺います。無料です。"), ("プランとお見積もり", "2〜3か月目", "間取りと内訳つきの見積もりを出します。何度でも書き直します。"),
-         ("ご契約", "3〜4か月目", "内容と工程表を確認してご契約。仕様はこの時点で書面にします。"), ("着工", "4〜5か月目", "地鎮祭・基礎工事から。現場はいつでも見に来てください。"),
+STEPS = [("ご相談", "1か月目", "土地や予算、今の暮らしの困りごとを伺います。無料でお受けします。"), ("プランとお見積もり", "2〜3か月目", "間取りと内訳つきの見積もりを出します。納得いただけるまで書き直します。"),
+         ("ご契約", "3〜4か月目", "内容と工程表を確認してご契約。仕様はこの時点で書面にします。"), ("着工", "4〜5か月目", "地鎮祭・基礎工事から。現場はいつでもご覧いただけます。"),
          ("お引き渡し", "8か月目ごろ", "検査をして、鍵をお渡しします。"), ("点検", "1年・5年・10年", "引き渡し後も、点検にうかがいます。")]
 flowsec = sec("demae", "flow", h2("家づくりの流れ", "はじめてのご相談から、お引き渡しまで。おおよそ8か月〜1年です（目安）。", "FLOW") +
   '<ol class="tl">' + "".join(f'<li><span class="tm">{m}</span><div><b>{a}</b><p>{b}</p></div></li>' for a, m, b in STEPS) + '</ol>' +
@@ -90,7 +90,7 @@ SPECS = [("構造", '<path d="M4 22V8l9-5 9 5v14M4 13h18M13 3v19"/>', "柱・梁
 specs = sec("stdspec", "standard", h2("標準仕様", "家づくりの基本になる6つの項目です。選べる範囲は、ご相談の中でご説明します。", "STANDARD") +
   '<ul class="sgrid">' + "".join(f'<li><span class="sic">{_ic(d)}</span><b>{n}</b><p>{t}</p></li>' for n, d, t in SPECS) + '</ul>' +
   '<p class="note">内容は表示例です。性能の数値は載せていません。ご契約時に、会社の実際の標準仕様に書き直します。</p>')
-PEOPLE = [("森", "代表・大工", "木の仕事ひと筋", "現場の確認と、最初のご相談を担当します。", "手すり一本でも、同じようにうかがいます。"), ("下", "棟梁", "現場の責任者", "工事の進み方と、仕上がりを担当します。", "現場はいつでも見に来てください。"), ("田", "設計担当", "間取りとプラン", "間取りのご提案と、お見積もりを担当します。", "何度でも、納得いくまで描き直します。")]
+PEOPLE = [("森", "代表・大工", "木の仕事ひと筋", "現場の確認と、最初のご相談を担当します。", "手すり一本でも、同じようにお話を伺います。"), ("下", "棟梁", "現場の責任者", "工事の進み方と、仕上がりを担当します。", "現場はいつでもご覧いただけます。"), ("田", "設計担当", "間取りとプラン", "間取りのご提案と、お見積もりを担当します。", "納得いただけるまで、描き直します。")]
 people = sec("people", "people", h2("つくる人", "ご相談から引き渡しまで、顔の見えるメンバーでご案内します。", "MEMBERS") +
   '<ul class="pgrid">' + "".join(f'<li><span class="wood" aria-hidden="true">{c}</span><div><small>{r}</small><b>{t}</b><p>{d}</p><q>{q}</q></div></li>' for c, r, t, d, q in PEOPLE) + '</ul>' +
   '<p class="note">名前・役割・ひとことは表示例です。実際のメンバーに書き直します。</p>')
@@ -147,7 +147,7 @@ G = dict(
   review(place, ["打ち合わせが丁寧", "建てたあとも安心", "小さな修理も"]),
   reserve("無料相談・見学会の予約", "日にち・内容・時間を選ぶだけ。定休日は選べないようになっています。資料請求もこちらから。", mode="menu", menus=["家づくりの相談", "リフォームの相談", "完成見学会", "資料請求", "小さな工事の相談"], line_text="見学会の日程や、施工事例の更新をお知らせ。"),
   news([("11月23日", "牛久市で平屋の完成見学会を行います（表示例）。"), ("11月10日", "年末の小さな修理の受付をはじめました（表示例）。"), ("11月01日", "施工事例に「二世帯の家」を追加しました（表示例）。")], "定休日（毎週水曜）"),
-  faq([("見積もりは無料ですか？", "はい、現地調査とお見積もりは無料です。"), ("小さな工事だけでも頼めますか？", "はい、手すり一本からうかがいます。"), ("対応エリアはどこまでですか？", "会社から車で30分圏内です。"),
+  faq([("見積もりは無料ですか？", "はい、現地調査とお見積もりは無料でお受けします。"), ("小さな工事だけでも頼めますか？", "はい、手すり一本から承ります。"), ("対応エリアはどこまでですか？", "会社から車で30分圏内です。"),
        ("住宅ローンの相談もできますか？", None), ("土地探しから相談できますか？", None), ("保証やアフター点検の内容は？", None), ("工事中の近所へのあいさつはしてもらえますか？", None)]),
   access(place, "つくばエクスプレス 研究学園駅から車で5分", "%E7%A0%94%E7%A9%B6%E5%AD%A6%E5%9C%92%E9%A7%85", title="会社案内・アクセス"),
  ],
@@ -320,6 +320,68 @@ section .lead{margin-top:6px}
 .swhint{font-size:13px;color:var(--sub);margin-top:4px;text-align:center}
 @media(min-width:760px){.cases .case{flex-basis:calc((100% - 32px)/2.3)}.cnav{display:grid;place-items:center}.swhint{display:none}}
 @media(min-width:1000px){.cases{margin:0!important;padding:4px 0 14px;scroll-padding-inline:0}.cases .case{flex-basis:calc((100% - 32px)/3)}}
+
+/* 第5ラウンド：上質化（書体・配色・写真・細部・表示・改行） */
+:root{--brass:#A8854F;--hair:rgba(43,42,38,.16);--soft:0 18px 40px -26px rgba(43,32,20,.28)}
+body{font-size:15.5px;line-height:1.95;letter-spacing:.04em;color:var(--ink);font-feature-settings:"palt" 1}
+h1,h2,h3,p,li,dd,dt,.lead,.catch,.note,.cap,legend,summary{word-break:auto-phrase;overflow-wrap:anywhere;line-break:strict}
+h2{font-size:clamp(23px,6.2vw,30px);line-height:1.6;font-weight:600;letter-spacing:.1em;text-wrap:balance}
+h3{font-weight:600;letter-spacing:.06em;line-height:1.6}
+p,li,dd{text-wrap:pretty}
+.lead{font-size:14.5px;color:var(--sub);line-height:1.9;font-weight:400}
+.tag{font-size:10.5px;letter-spacing:.42em;font-weight:500;color:var(--brass)}
+.tag::after{background:var(--brass);width:40px}
+.cap,.note,.fcount,.swhint{font-size:12.5px;color:var(--sub);letter-spacing:.05em;line-height:1.85}
+b,.case dd,.tl .tm,.pgrid small{font-weight:600}
+section[id] h2::before{color:var(--brass);background-image:linear-gradient(var(--brass),var(--brass));font-weight:500;width:120px}
+.case h3,.stx h3,.tl b,.sgrid b,.pgrid b,.dgres b{font-size:19px;font-weight:600}
+/* 配色：墨・生成り・真鍮に絞る */
+.btn.acc,.dgres a,.fixed a.tel{background:var(--ink);color:#F3EEE4}
+.fixed a.tel{background:#7A5B34}
+.tl .tm,.pgrid small,.ptabs button[aria-selected=true]{color:#7A5B34}
+.tl li::before{border-color:var(--brass)}
+.stx li::before,.pgroup h3{border-color:var(--brass)}
+.pgroup h3{border-top:1px solid var(--brass)}
+.sic svg{color:var(--brass);width:28px;height:28px}
+.sgrid svg,.tile svg,.pnav svg{stroke-width:1.4}
+.wood{background:repeating-linear-gradient(8deg,#8e6a45 0 6px,#7f5c3a 6px 11px,#97754f 11px 15px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),0 0 0 3px var(--card),0 0 0 4px var(--brass)}
+.ck{background:rgba(243,238,228,.94);font-weight:500;letter-spacing:.22em;font-size:11px}
+/* 写真：比率・角丸・色味を統一 */
+.case figure,.sfig svg,.sfig img,.band,.plan{border-radius:2px}
+.case figure img,.sfig img,.band img{filter:saturate(.9) contrast(1.02) sepia(.05)}
+.case figure{box-shadow:var(--soft)}
+.case figure img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.case:hover figure img{transform:scale(1.025)}
+.band::after{background:linear-gradient(90deg,rgba(28,22,15,.5),rgba(28,22,15,.04) 72%)}
+.band span{font-weight:500;letter-spacing:.14em;border-left:1px solid rgba(255,255,255,.7);padding-left:14px;line-height:1.6}
+/* 細部：罫線1px・影は薄く・ボタン統一 */
+.btn,.alinks a,.alinks button,.lbtn,#rv-go,.dgres a,.opts span,.ftabs button{min-height:48px;border-radius:2px;letter-spacing:.12em;font-weight:500;transition:background-color .3s,color .3s,border-color .3s,opacity .3s}
+.btn:hover,.alinks a:hover,.lbtn:hover,.dgres a:hover{opacity:.88}
+.ftabs button{border-color:rgba(43,42,38,.5)}
+.ftabs button:hover{border-color:var(--ink)}
+.ftabs button[aria-pressed="true"]{background:var(--ink)}
+.opts span{border-color:rgba(43,42,38,.45)}
+.opts label:hover span{border-color:var(--ink)}
+.tile a,.sgrid li,.pgrid li,.dgres,.rv-box,.line-box,.cal{border:1px solid var(--hair);box-shadow:none;background:rgba(251,248,242,.9)}
+.tile a:hover,.sgrid li:hover,.pgrid li:hover{border-color:var(--brass)}
+.tile a,.sgrid li,.pgrid li{transition:border-color .3s}
+.cnav{box-shadow:0 8px 24px -14px rgba(43,32,20,.35);border-color:var(--hair);transition:background-color .3s}
+.cnav:hover:not(:disabled){background:var(--paper)}
+.case dl,.case dl div,.stx li,.stabs{border-color:var(--hair)}
+.stabs{border-bottom:1px solid var(--hair)}
+.stabs button{font-weight:500;letter-spacing:.24em;border-bottom-width:2px}
+.stabs button[aria-selected="true"]{border-bottom-color:var(--brass)}
+#menu .pgroup{border-color:rgba(168,133,79,.45)}
+.faq details,.faq summary{border-color:var(--hair)}
+.fv .catch{letter-spacing:.1em;font-weight:500}
+.status{border-radius:2px}
+/* 暗い面の金：やや落ち着いた真鍮 */
+#review h2::before,#access h2::before{color:#CDB07C;background-image:linear-gradient(#CDB07C,#CDB07C)}
+/* 控えめなスクロール表示（jsクラスがある時だけ隠す） */
+html.js .rvl{opacity:0;transform:translateY(12px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.js .rvl.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html.js .rvl{opacity:1;transform:none;transition:none}.case figure img{transition:none}}
+@media(max-width:380px){h2{font-size:22px}.ptabs button{font-size:15px}}
 """,
  js="""(function(){const dg=document.querySelector(".dg"),rs=document.getElementById("dgres");if(dg)dg.onchange=()=>{const v=[0,1,2].map(i=>dg.querySelector('input[name=q'+i+']:checked'));if(v.some(x=>!x))return;const [a,b,c]=v.map(x=>+x.value);
 let t,d;if(b===1&&a<2){t="リフォーム相談";d="いまの家を見せていただき、直す範囲を一緒に整理します。"}else if(a===0){t="家づくり相談";d="土地・予算・暮らし方を伺い、進め方の全体像をお伝えします。"}else if(c===1||c===0){t="完成見学会";d="実際の家を見ながら、素材や間取りの雰囲気を確かめられます。"}else{t="資料請求";d="まずは資料を見ながら、ゆっくり考えたい方におすすめです。"}
@@ -333,11 +395,13 @@ if(sc&&pv&&nx){pv.onclick=()=>mv(-1);nx.onclick=()=>mv(1);sc.addEventListener("s
 bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f));up();if(sc)sc.scrollLeft=0;st()});up();st();
 const pts=[...document.querySelectorAll(".ptabs [role=tab]")];function pick(t,f){pts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute("aria-controls")).hidden=!on});if(f)t.focus();t.scrollIntoView({block:"nearest",inline:"nearest"})}
 pts.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{const d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();pick(pts[(i+d+pts.length)%pts.length],1)}}});
-const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);document.getElementById(x.getAttribute("aria-controls")).hidden=!on})});})();""",
+const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);document.getElementById(x.getAttribute("aria-controls")).hidden=!on})});})();
+(function(){const els=[...document.querySelectorAll("section:not(.fv) .wrap>*,.band")];if(!("IntersectionObserver" in window)||matchMedia("(prefers-reduced-motion: reduce)").matches)return;els.forEach(e=>e.classList.add("rvl"));const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{rootMargin:"0px 0px -6% 0px",threshold:.05});els.forEach(e=>io.observe(e));setTimeout(()=>els.forEach(e=>e.classList.add("in")),6000)})();""",
 )
 
 def THEME(html, G):
     # フォント：見出しは明朝（Shippori Mincho）、本文は Zen Kaku Gothic New
     html = html.replace("family=Noto+Serif+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap",
                         "family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap")
+    html = html.replace("</head>", '<script>document.documentElement.classList.add("js")</script></head>', 1)
     return html
