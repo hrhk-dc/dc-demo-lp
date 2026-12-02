@@ -60,7 +60,7 @@ G = dict(
        [("聞く", "その日の体調と、気になることを伺います。"), ("ほぐす", "手のぬくもりで、ゆっくりていねいに。"), ("休む", "終わったあとも、少し横になっていてかまいません。")]),
   greeting("ごあいさつ", ["大きなサロンで働いていたころ、", "勧誘がにがてだという声をたくさん聞きました。", "ここでは、その日の施術だけ。", "ゆっくり休みに来てください。"], "オーナー", "和花", None, vertical=False),
   space("お部屋のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="サロンの見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#6D7F73" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="16"/><rect x="24" y="24" width="190" height="140" rx="12" fill="#E9EFE9"/><rect x="230" y="24" width="86" height="60" rx="10" fill="#FAF8F4"/><path d="M250 178v-12h50v12" stroke="#B07A62"/></g><use href="#ebed" x="40" y="60" width="160" height="64"/>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#3A3F3B"><text x="120" y="150" text-anchor="middle">施術室（完全個室）</text><text x="273" y="58" text-anchor="middle">パウダー</text><text x="275" y="162" fill="#B07A62" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#3A3F3B"><text x="120" y="150" text-anchor="middle">施術室（完全個室）</text><text x="273" y="58" text-anchor="middle">パウダー</text><text x="275" y="158" fill="#B07A62" text-anchor="middle">入口</text></g></svg>',
         [("施術室", "完全個室1室。ほかのお客様と会いません。"), ("パウダールーム", "お化粧直しにどうぞ。"), ("お子様", "ご相談ください。")]),
   review(place, ["勧誘がない", "完全個室", "料金が明確"]),
   reserve("ネット予約", "日にち・コース・時間を選ぶだけ。", mode="menu", menus=["保湿フェイシャル", "毛穴ケア", "リンパボディ", "光脱毛"], line_text="空いている日や、季節のコースをお知らせ。勧誘のメッセージは送りません。"),

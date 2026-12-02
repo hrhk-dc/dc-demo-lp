@@ -60,7 +60,7 @@ G = dict(
        [("見る", "まず状態を見て、直せるかをお伝えします。"), ("見積り", "料金とかかる日数を、先にお伝えします。"), ("直す", "店の奥の作業場で直しています。")]),
   greeting("ごあいさつ", ["足に合わない靴は、つらいものです。", "測って、履いて、歩いてみて、", "納得のいく一足を一緒にさがしましょう。", "古くなった靴も、まずは見せてください。"], "二代目", "石田 誠", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2F2620" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M24 24h180M24 24v120" stroke-width="6"/><rect x="60" y="80" width="90" height="30" rx="15"/><rect x="236" y="24" width="80" height="80" fill="#E9DFCF"/><rect x="236" y="116" width="80" height="44"/><path d="M110 178v-12h60v12" stroke="#B4532A"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2F2620"><text x="114" y="44" text-anchor="middle">靴の棚</text><text x="105" y="100" text-anchor="middle">ベンチ</text><text x="276" y="68" text-anchor="middle">修理の作業場</text><text x="276" y="142" text-anchor="middle">レジ</text><text x="140" y="162" fill="#B4532A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2F2620"><text x="114" y="44" text-anchor="middle">靴の棚</text><text x="105" y="100" text-anchor="middle">ベンチ</text><text x="276" y="68" text-anchor="middle">修理の作業場</text><text x="276" y="142" text-anchor="middle">レジ</text><text x="140" y="158" fill="#B4532A" text-anchor="middle">入口</text></g></svg>',
         [("ベンチ", "座って、ゆっくり履いてみられます。"), ("作業場", "修理は店の奥でしています。"), ("駐車場", "近くの提携駐車場（30分無料）。")]),
   review(place, ["足を測ってくれる", "修理の料金が分かる", "親子二代"]),
   reserve("修理・計測の予約", "待たずにご案内できるよう、日にちと時間をどうぞ。", mode="people", line_text="修理の仕上がりのお知らせや、新しく入った靴をお届けします。"),

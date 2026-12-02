@@ -62,7 +62,7 @@ plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取�
             '<path d="M20 20h300" stroke="#9fc6cc" stroke-width="8"/><rect x="230" y="120" width="90" height="66" fill="#efe6d4"/><path d="M40 198v-14h50v14" stroke="#D8A23A"/></g>'
             '<path d="M40 44h170" stroke="#2F4A3A" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 34"/><path d="M40 44h170" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 34"/>'
             + "".join(f'<circle cx="{x}" cy="{y}" r="16" fill="#efe6d4" stroke="#2F4A3A" stroke-width="2"/>' for x, y in [(60,110),(130,110),(200,110),(60,160),(130,160)]) +
-            '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="182" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
+            '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2F4A3A"><text x="125" y="72" text-anchor="middle">窓ぎわカウンター 6席</text><text x="275" y="158" text-anchor="middle">焼き菓子の棚</text><text x="65" y="176" text-anchor="middle" fill="#B07A1E">入口</text><text x="275" y="40" text-anchor="middle">大きな窓</text></g></svg>')
 
 C = dict(main="#2F4A3A", main2="#3C5C49", paper="#EEF0E0", wood="#DDE3C6", acc="#B5761C", ink="#22302A", gold="#D8A23A", line="#d6cfb4", on="#F7F3EA", sub="#5f6b62")
 # 写真（2026-11-22 方針：トップは写真、ほかもフリー写真。Gemini画像ができたら img/hero-*.webp を差し替える）
@@ -137,7 +137,7 @@ document.getElementById(b.getAttribute("aria-controls")).style.background=b.data
 tabs.forEach(t=>t.onclick=()=>sel(t));const {m}=nowJST();sel(m<11*60?tabs[0]:m<14*60?tabs[1]:tabs[2]);})();""",
 )
 
-SORA = dict(eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#22382C", card="#FEFCF4")
+SORA = dict(labels={"toki": "BY THE HOUR"}, eyebrow="KOMOREBI — KISSATEN & BAKED SWEETS", tate="窓ぎわの席で、一杯。", marquee=["焼きたて", "窓ぎわのカウンター席", "季節のタルト", "取り置きできます（表示例）", "自家焙煎ブレンド"], wm={"scene": "Morning", "toki": "Shinagaki", "menu": "Menu", "takeout": "Takeout", "access": "Welcome"}, dark="#22382C", card="#FEFCF4")
 
 
 # --- 参考デモ（Cafe Sora）と同じ並びにする ---

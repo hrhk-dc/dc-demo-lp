@@ -64,7 +64,7 @@ G = dict(
        [("選ぶ", "展示会に出かけて、手ざわりを確かめて仕入れます。"), ("しぼる", "1つの形を、たくさんは置きません。"), ("長く", "洗濯しやすく、何年も着られる服を中心に。")]),
   greeting("ごあいさつ", ["服屋さんは、入りにくいと言われます。", "うちは見るだけでも、試着だけでもかまいません。", "あなたに似合う一着を、", "一緒にさがせたらうれしいです。"], "店主", "鈴木 紬", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#3D3A36" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M24 30h180M24 70h180" stroke-width="5"/><rect x="230" y="24" width="86" height="70" fill="#EDE6DC"/><rect x="120" y="110" width="80" height="40" rx="20"/><path d="M40 178v-12h50v12" stroke="#B9786B"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2B28"><text x="114" y="52" text-anchor="middle">ハンガーラック</text><text x="273" y="64" text-anchor="middle">試着室</text><text x="160" y="135" text-anchor="middle">レジ</text><text x="65" y="162" fill="#B9786B" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2E2B28"><text x="114" y="52" text-anchor="middle">ハンガーラック</text><text x="273" y="64" text-anchor="middle">試着室</text><text x="160" y="135" text-anchor="middle">レジ</text><text x="65" y="158" fill="#B9786B" text-anchor="middle">入口</text></g></svg>',
         [("試着室", "広めの1室。ベビーカーのままでも入れます。"), ("ソファ", "お連れの方が座って待てます。"), ("駐車場", "提携の駐車場があります（1時間無料）。")]),
   review(place, ["声かけがちょうどいい", "年齢に合った服", "お直し"]),
   reserve("来店予約", "ゆっくり相談したい方は、日にちと時間をどうぞ。", mode="people", line_text="新しく入った服を、週に1回くらいお知らせ。取りおきもLINEでできます。"),

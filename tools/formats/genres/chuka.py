@@ -27,7 +27,7 @@ defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04
 )
 
 def gyo_plate(label, n=6):
-    u = "".join(f'<use href="#gyoza" x="{34+i*22}" y="{36+(i%2)*4}" width="60" height="30" transform="rotate(-20 {60+i*22} 50)"/>' for i in range(n))
+    u = "".join(f'<use href="#gyoza" x="{22+i*19}" y="{38+(i%2)*4}" width="54" height="27" transform="rotate(-20 {49+i*19} 51)"/>' for i in range(n))
     return f'<svg viewBox="0 0 200 100" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#sara"/>{u}</g></svg>'
 def dish(label, sym):
     return f'<svg viewBox="0 0 200 100" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#{sym}"/></g></svg>'
@@ -71,7 +71,7 @@ G = dict(
   space("お席のご案内", '<svg viewBox="0 0 340 210" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1d1d1d" stroke-width="2"><rect x="8" y="8" width="324" height="180"/><rect x="24" y="24" width="160" height="34" fill="#F7E3C0"/><rect x="220" y="24" width="96" height="140" fill="#fbeedd"/><path d="M60 188v-14h50v14" stroke="#C8322B"/></g>'
         '<path d="M34 74h140" stroke="#1d1d1d" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 28"/><path d="M34 74h140" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 28"/>'
         + "".join(f'<rect x="{x}" y="110" width="56" height="40" fill="#C8322B" opacity=".25" stroke="#1d1d1d"/>' for x in (30, 110)) +
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="104" y="46" text-anchor="middle">厨房</text><text x="104" y="100" text-anchor="middle">カウンター 6席</text><text x="96" y="168" text-anchor="middle">テーブル 4名×2</text><text x="268" y="98" text-anchor="middle">小上がり（〜12名）</text><text x="85" y="182" fill="#C8322B" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1d1d1d"><text x="104" y="46" text-anchor="middle">厨房</text><text x="104" y="100" text-anchor="middle">カウンター 6席</text><text x="96" y="168" text-anchor="middle">テーブル 4名×2</text><text x="268" y="92" text-anchor="middle">小上がり</text><text x="268" y="108" text-anchor="middle">（〜12名）</text><text x="140" y="180" fill="#C8322B" text-anchor="middle">入口</text></g></svg>',
         [("カウンター", "6席。お一人でもどうぞ。"), ("テーブル", "4名様×2卓。"), ("小上がり", "最大12名様。お子様連れや宴会に。")]),
   review(place, ["餃子がもちもち", "定食のボリューム", "家族で入りやすい"]),
   reserve("小上がり・宴会のご予約", "日にち・人数・時間を選ぶだけ。お昼は予約なしでどうぞ。", line_text="今日の日替わりや、冷凍餃子の入荷をお知らせ。"),

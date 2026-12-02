@@ -56,7 +56,7 @@ sig = sec("buimap", "parts", h2("牛の、<br>どこを焼きますか。", "牛
 plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1A1514" stroke-width="2"><rect x="8" y="8" width="324" height="190"/>'
             + "".join(f'<rect x="{x}" y="{y}" width="70" height="56" fill="#efe6d4"/><circle cx="{x+35}" cy="{y+28}" r="10" fill="#E2541F" opacity=".5"/>' for x, y in [(24,24),(104,24),(24,100)]) +
             '<rect x="190" y="24" width="126" height="70" fill="#f3e1d6"/><path d="M253 24v70" stroke-dasharray="4 4"/><rect x="190" y="110" width="126" height="70" fill="#f3e1d6"/><path d="M110 198v-14h50v14" stroke="#B8302F"/></g>'
-            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1A1514"><text x="90" y="176" text-anchor="middle">テーブル 4名×3</text><text x="253" y="64" text-anchor="middle">個室 4名×2</text><text x="253" y="150" text-anchor="middle">個室（〜12名）</text><text x="135" y="182" text-anchor="middle" fill="#B8302F">入口</text></g></svg>')
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1A1514"><text x="90" y="176" text-anchor="middle">テーブル 4名×3</text><text x="253" y="64" text-anchor="middle">個室 4名×2</text><text x="253" y="150" text-anchor="middle">個室（〜12名）</text><text x="142" y="176" text-anchor="middle" fill="#B8302F">入口</text></g></svg>')
 
 C = dict(main="#1A1514", main2="#2A2321", paper="#F4EFE8", wood="#E7DCCB", acc="#B8302F", ink="#1A1514", gold="#C9A24A", line="#d9cdb9", on="#F4EFE8", sub="#62574e")
 G = dict(

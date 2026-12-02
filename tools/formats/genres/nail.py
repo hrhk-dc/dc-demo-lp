@@ -64,7 +64,7 @@ G = dict(
   greeting("ごあいさつ", ["一人でやっている小さなサロンです。", "人と話すのがにがてな方も、ゆっくり座っていてください。", "爪がうすい方、短い方のご相談も歓迎です。"], "オーナー", "Lumi", None, vertical=False),
   space("サロンのなか", '<svg viewBox="0 0 340 200" role="img" aria-label="サロンの見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#5B4A44" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="16"/><rect x="24" y="24" width="140" height="100" rx="12" fill="#F6E3E1"/><rect x="180" y="24" width="136" height="100" rx="12" fill="#FBF7F4"/><path d="M60 178v-12h50v12" stroke="#B5606C"/></g>'
         '<rect x="60" y="54" width="70" height="40" rx="8" fill="#fff" stroke="#5B4A44"/><rect x="210" y="40" width="40" height="70" rx="16" fill="#E8C07A" opacity=".6"/><rect x="260" y="40" width="40" height="70" rx="16" fill="#E8C07A" opacity=".6"/>'
-        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#5B4A44"><text x="94" y="112" text-anchor="middle">ネイル（個室）</text><text x="248" y="118" text-anchor="middle">まつげ（2席）</text><text x="85" y="162" fill="#B5606C" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#5B4A44"><text x="94" y="112" text-anchor="middle">ネイル（個室）</text><text x="248" y="118" text-anchor="middle">まつげ（2席）</text><text x="85" y="158" fill="#B5606C" text-anchor="middle">入口</text></g></svg>',
         [("ネイル", "個室1席。"), ("まつげ", "リクライニングチェア2席。"), ("同時施術", "ネイルとまつげパーマを同じ時間に受けられます。")]),
   review(place, ["もちがいい", "定額で迷わない", "同時施術が便利"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["ワンカラー", "定額アート", "まつげパーマ", "ネイル＋まつげ同時"], line_text="今月の定額デザインや、空いている時間をお知らせ。"),

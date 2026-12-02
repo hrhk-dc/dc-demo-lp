@@ -60,7 +60,7 @@ G = dict(
        [("見立てる", "木の形を見て、来年の伸び方まで考えて切ります。"), ("片付ける", "枝や葉は持ち帰り、掃除してから帰ります。"), ("伝える", "次の手入れの時期を、紙でお渡しします。")]),
   greeting("ごあいさつ", ["庭は、手をかけた分だけ応えてくれます。", "でも、手入れがたいへんでは続きません。", "暮らしに合った、ちょうどいい庭を", "一緒に考えさせてください。"], "親方・一級造園施工管理技士", "植松 茂", None, vertical=True),
   space("資材置き場", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と資材置き場の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1F3A24" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="24" y="24" width="100" height="60" fill="#EEF2E2"/><rect x="150" y="24" width="166" height="80"/>' + "".join(f'<circle cx="{x}" cy="140" r="16" fill="#9CBF6F"/>' for x in (170, 210, 250, 290)) + '<path d="M50 178v-12h50v12" stroke="#B5652D"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1c2a1e"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="68" text-anchor="middle">石・砂利・資材</text><text x="230" y="174" text-anchor="middle">植木の畑</text><text x="75" y="162" fill="#B5652D" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1c2a1e"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="68" text-anchor="middle">石・砂利・資材</text><text x="230" y="174" text-anchor="middle">植木の畑</text><text x="75" y="158" fill="#B5652D" text-anchor="middle">入口</text></g></svg>',
         [("植木の畑", "植える木を、実際に見て選べます。"), ("見本", "砂利や石の見本を、手にとって比べられます。"), ("駐車場", "資材置き場に停められます。")]),
   review(place, ["手入れが楽な提案", "片付けがきれい", "決まった時期に来る"]),
   reserve("現地調査の予約", "日にち・ご用件・時間を選ぶだけ。調査とお見積りは無料です。", mode="menu", menus=["外構工事", "剪定", "草取り・防草", "年間お手入れ"], line_text="庭の写真を送っていただければ、まずはLINEで相談できます。"),

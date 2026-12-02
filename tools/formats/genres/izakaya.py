@@ -64,7 +64,7 @@ planner = sec("planner", "enkai", h2("宴会の、<br>見積もりをしてみ�
 plan_svg = ('<svg viewBox="0 0 340 230" role="img" aria-label="1階と2階の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#23332B" stroke-width="2"><rect x="8" y="8" width="160" height="200"/><rect x="176" y="8" width="156" height="200"/>'
             '<path d="M30 30h110v40" stroke-width="10" stroke="#C9A06A"/><rect x="28" y="110" width="50" height="40" fill="#efe6d4"/><rect x="96" y="110" width="50" height="40" fill="#efe6d4"/><path d="M60 208v-12h44v12" stroke="#D2462B"/>'
             '<rect x="194" y="30" width="120" height="70" fill="#e5dcc6"/><rect x="194" y="120" width="120" height="66" fill="#e5dcc6"/><path d="M254 30v70M254 120v66" stroke-dasharray="4 4"/></g>'
-            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="192" fill="#D2462B" text-anchor="middle">入口</text>'
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#23332B"><text x="86" y="92" text-anchor="middle">カウンター 9席</text><text x="86" y="170" text-anchor="middle">テーブル 4名×2</text><text x="82" y="188" fill="#D2462B" text-anchor="middle">入口</text>'
             '<text x="254" y="70" text-anchor="middle">座敷A（〜12名）</text><text x="254" y="158" text-anchor="middle">座敷B（〜12名）</text><text x="254" y="202" text-anchor="middle">2階・つなげて24名</text><text x="88" y="24" text-anchor="middle">1階</text></g></svg>')
 
 C = dict(main="#1F2F45", main2="#2A3F5C", paper="#E7E0CE", wood="#D6CBB0", acc="#D2462B", ink="#1A1A18", gold="#E0A526", line="#d0c3a3", on="#F3EEE4", sub="#575a63")
@@ -196,4 +196,4 @@ G["kata"] = dict(
 )
 
 # 背景デザイン（質感・模様・光）。backdrop.py が使う
-BACKDROP = {'tex': 'washi', 'pat': 'asanoha', 'alt': 'kikko', 'dark': 'wood', 'darkpat': 'asanoha', 'glow': '#ffeccc', 'op': '.09'}
+BACKDROP = {'tex': 'washi', 'pat': 'asanoha', 'alt': 'kikko', 'dark': 'wood', 'darkpat': 'asanoha', 'glow': 'transparent', 'op': '.09'}

@@ -77,7 +77,7 @@ G = dict(
   space("教室のご案内", f'<svg viewBox="0 0 340 200" role="img" aria-label="教室の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="{N}" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M180 8v170"/>'
         + "".join(f'<rect x="{x}" y="{y}" width="44" height="30" rx="4" fill="#EAF1F6"/>' for x in (24, 78, 130) for y in (28, 72)) +
         f'<rect x="200" y="28" width="112" height="70" rx="6" fill="#FDF3D6"/><rect x="200" y="114" width="60" height="50" rx="6"/><path d="M60 178v-12h60v12" stroke="{C["acc"]}"/></g>'
-        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="162" fill="{C["acc"]}" text-anchor="middle">入口</text></g></svg>',
+        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="158" fill="{C["acc"]}" text-anchor="middle">入口</text></g></svg>',
         [("個別ブース", "となりを気にせず、先生とだけ話せる仕切りつきの席です。"), ("自習室", "塾生は開いている時間ならいつでも使えます。"), ("面談室", "保護者の方との面談や、進路の相談に使います。"), ("送り迎え", "入口の前に車を一時停車できます。")]),
   review(place, ["質問しやすい", "連絡がこまめ", "自習室が静か"]),
   reserve("無料体験・学習相談の予約", "日にちとご用件を選ぶだけ。日曜日は選べないようになっています。", mode="menu", menus=["無料体験授業", "学習相談（保護者の方）", "自習室の見学"], line_text="時間割の変更や、季節講習のお知らせをお届けします。"),
@@ -91,7 +91,7 @@ G = dict(
 .fv{{background:#FAFAF6 {grid(N, .06, 22)};color:#1b2633}}
 .fv .area,.fv .catch{{color:#1b2633}}
 .fv h1 small{{color:{G2}}}
-.fv h1 .nm{{font-size:clamp(68px,20.5vw,140px);color:{N};white-space:nowrap;display:inline-block;width:fit-content;padding:0 .04em;background:linear-gradient(transparent 72%,rgba(242,193,78,.75) 72%,rgba(242,193,78,.75) 94%,transparent 94%)}}
+.fv h1 .nm{{font-size:clamp(68px,20.5vw,140px);color:{N};white-space:nowrap;display:inline-block;width:fit-content;line-height:1.1;letter-spacing:0;padding:0 .06em;background:linear-gradient(transparent 66%,rgba(242,193,78,.75) 66%,rgba(242,193,78,.75) 90%,transparent 90%)}}
 .fv .status{{background:#fff;border-color:#dbe3ea}}.fv .btn.line{{color:#1b2633;border-color:#1b2633}}.fv .cap{{color:#5a6672}}
 .tile a{{background:#fff;border:2px solid #EAF1F6}}
 .geppi{{background:#fff}}

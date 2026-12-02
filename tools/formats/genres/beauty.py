@@ -66,7 +66,7 @@ plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取�
             '<path d="M30 30h170" stroke-width="6" stroke="#B9CDC9"/><rect x="220" y="24" width="96" height="70" fill="#E4EEEC"/><rect x="220" y="110" width="96" height="70" fill="#f1ede6"/><path d="M40 198v-14h50v14" stroke="#3F7D74"/></g>'
             + "".join(f'<rect x="{x}" y="44" width="30" height="30" rx="8" fill="#1F2A2E"/>' for x in (36, 82, 128, 174)) +
             '<circle cx="250" cy="60" r="12" fill="#fff" stroke="#1F2A2E"/><circle cx="286" cy="60" r="12" fill="#fff" stroke="#1F2A2E"/>'
-            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1F2A2E"><text x="115" y="96" text-anchor="middle">セット面 4席</text><text x="268" y="86" text-anchor="middle">シャンプー台</text><text x="268" y="150" text-anchor="middle">個室（1席）</text><text x="70" y="140">キッズスペース</text><text x="65" y="182" fill="#3F7D74" text-anchor="middle">入口</text></g></svg>')
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1F2A2E"><text x="115" y="96" text-anchor="middle">セット面 4席</text><text x="268" y="86" text-anchor="middle">シャンプー台</text><text x="268" y="150" text-anchor="middle">個室（1席）</text><text x="70" y="140">キッズスペース</text><text x="65" y="176" fill="#3F7D74" text-anchor="middle">入口</text></g></svg>')
 
 C = dict(main="#1F2A2E", main2="#2B3A3F", paper="#FAF9F7", wood="#EEF2F0", acc="#3F7D74", ink="#1F2A2E", gold="#B9CDC9", line="#dfe3e1", on="#FAF9F7", sub="#5e6a6d")
 G = dict(

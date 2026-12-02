@@ -53,7 +53,7 @@ work_svg = ('<svg viewBox="0 0 340 200" role="img" aria-label="背骨の模型�
 plan_svg = ('<svg viewBox="0 0 340 220" role="img" aria-label="院内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1E3A5F" stroke-width="2"><rect x="8" y="8" width="324" height="190" rx="6"/>'
             + "".join(f'<rect x="{x}" y="30" width="34" height="70" rx="6" fill="#E8EEF4"/>' for x in (30, 76, 122, 168, 214)) +
             '<rect x="262" y="30" width="56" height="70" fill="#F7E3D6"/><path d="M262 30v70" stroke-dasharray="4 4"/><rect x="30" y="130" width="90" height="50" fill="#fff"/><rect x="140" y="130" width="70" height="50" fill="#FDF3EB"/><path d="M250 198v-14h50v14" stroke="#E07B39"/></g>'
-            '<g font-family="M PLUS Rounded 1c,sans-serif" font-size="12" fill="#1E3A5F"><text x="140" y="118" text-anchor="middle">施術ベッド 5台</text><text x="290" y="70" text-anchor="middle">個室</text><text x="75" y="160" text-anchor="middle">待合</text><text x="175" y="160" text-anchor="middle">キッズ</text><text x="275" y="178" text-anchor="middle" fill="#E07B39">入口</text></g></svg>')
+            '<g font-family="M PLUS Rounded 1c,sans-serif" font-size="12" fill="#1E3A5F"><text x="140" y="118" text-anchor="middle">施術ベッド 5台</text><text x="290" y="70" text-anchor="middle">個室</text><text x="75" y="160" text-anchor="middle">待合</text><text x="175" y="160" text-anchor="middle">キッズ</text><text x="275" y="176" text-anchor="middle" fill="#E07B39">入口</text></g></svg>')
 
 C = dict(main="#1E3A5F", main2="#26496F", paper="#F6F8FA", wood="#E8EEF4", acc="#E07B39", ink="#1B2A3A", gold="#F2B880", line="#d8e0e8", on="#F6F8FA", sub="#5a6878")
 G = dict(

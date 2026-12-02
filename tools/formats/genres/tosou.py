@@ -61,7 +61,7 @@ G = dict(
        [("下塗り", "壁と塗料をくっつける、大事な最初の1回。"), ("中塗り", "色と厚みをつけます。"), ("上塗り", "仕上げの1回。ムラがないか、明るい時間に確かめます。")]),
   greeting("ごあいさつ", ["「近くで工事をしていて」と突然来られて、", "不安になったという話をよく聞きます。", "うちは、呼ばれてからうかがいます。", "見積りだけでも、遠慮なくどうぞ。"], "代表・一級塗装技能士", "山内 剛", None, vertical=False),
   space("事務所と倉庫", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と倉庫の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#22262B" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><path d="M150 8v170"/><rect x="24" y="30" width="110" height="60" fill="#DDE8EE"/><rect x="166" y="30" width="150" height="130" fill="#F4F1EA"/><path d="M40 178v-12h60v12" stroke="#D2552D"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1e2226"><text x="79" y="64" text-anchor="middle">打ち合わせ</text><text x="241" y="98" text-anchor="middle">塗料・足場の倉庫</text><text x="70" y="162" fill="#D2552D" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1e2226"><text x="79" y="64" text-anchor="middle">打ち合わせ</text><text x="241" y="98" text-anchor="middle">塗料・足場の倉庫</text><text x="70" y="158" fill="#D2552D" text-anchor="middle">入口</text></g></svg>',
         [("打ち合わせ", "色見本を見ながら相談できます。"), ("色見本", "実際の塗り板を、お家に持っていけます。"), ("駐車場", "事務所の前に3台。")]),
   review(place, ["見積書の説明", "毎日の写真", "ご近所へのあいさつ"]),
   reserve("現地調査の予約", "日にちと時間を選ぶだけ。調査とお見積りは無料です。", mode="menu", menus=["外壁の調査", "屋根の調査", "外壁と屋根", "相談だけ"], line_text="壁の写真を送っていただければ、まずはLINEで相談できます。"),
@@ -93,7 +93,7 @@ G = dict(
 .gaisan .note{color:#c7ccd2}
 .note{font-size:13px;color:var(--sub);margin-top:10px}
 .menu{background:#DDE8EE}
-.job{border-top-color:#D2552D}.job b{color:#D2552D}
+.job{border-top-color:#D2552D}.job b{color:#D2552D}footer .sns-t{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px}footer .sns-t .tag{margin:0}
 """,
  js="""(function(){const r=document.getElementById("gsr");function u(){const t=+r.value,c=document.querySelector(".gst input:checked"),m=t*3.3*1.2,
 base=m*(+c.value)+m*3000+250000,lo=Math.round(base*1.1/10000),hi=Math.round(base*1.1*1.15/10000);

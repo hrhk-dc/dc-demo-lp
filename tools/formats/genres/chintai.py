@@ -59,7 +59,7 @@ G = dict(
        [("確かめる", "載せる前に、空いているかを確かめます。"), ("歩く", "駅やスーパーまで、実際に歩いた時間をお伝えします。"), ("伝える", "日当たりや音など、気になるところも正直に。")]),
   greeting("ごあいさつ", ["ネットで見つけた部屋が、", "もう埋まっていた。そんな話をよく聞きます。", "うちでは、空いている部屋だけをご紹介します。", "気軽に相談に来てください。"], "代表・宅地建物取引士", "日向 大輔", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24405A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/>' + "".join(f'<rect x="{x}" y="40" width="80" height="44" rx="6" fill="#FCE9B8"/>' for x in (30, 130)) + '<rect x="240" y="30" width="76" height="70" rx="6"/><rect x="30" y="112" width="180" height="40" rx="6"/><path d="M250 178v-12h50v12" stroke="#E0782F"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1f2f3c"><text x="70" y="66" text-anchor="middle">相談席</text><text x="170" y="66" text-anchor="middle">相談席</text><text x="278" y="70" text-anchor="middle">キッズ</text><text x="120" y="137" text-anchor="middle">物件資料の棚</text><text x="275" y="162" fill="#E0782F" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1f2f3c"><text x="70" y="66" text-anchor="middle">相談席</text><text x="170" y="66" text-anchor="middle">相談席</text><text x="278" y="70" text-anchor="middle">キッズ</text><text x="120" y="137" text-anchor="middle">物件資料の棚</text><text x="275" y="158" fill="#E0782F" text-anchor="middle">入口</text></g></svg>',
         [("相談席", "2席。ゆっくりご相談いただけます。"), ("キッズスペース", "お子さま連れでもどうぞ。"), ("駐車場", "店の前に3台。")]),
   review(place, ["初期費用の説明", "周りの環境まで", "空いている部屋だけ"]),
   reserve("来店・内見の予約", "日にち・ご用件・時間を選ぶだけ。", mode="menu", menus=["来店して相談", "内見", "オンライン相談", "契約"], line_text="ご希望に合うお部屋が出たら、LINEでお知らせします。"),

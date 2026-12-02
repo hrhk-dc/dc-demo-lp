@@ -60,7 +60,7 @@ G = dict(
        [("おおう", "防音・防じんのシートで、まわりをおおいます。"), ("水をまく", "ほこりが立たないよう、水をまきながら進めます。"), ("掃除", "毎日の終わりに、道路を掃除します。")]),
   greeting("ごあいさつ", ["家をこわすのは、さびしいものです。", "思い出のある家だからこそ、", "最後までていねいに片付けます。", "補助金のことも、気軽に聞いてください。"], "代表", "大森 剛志", None, vertical=False),
   space("事務所と重機置き場", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と重機置き場の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2A2A2A" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="24" y="24" width="100" height="60" fill="#E9E4D8"/><rect x="150" y="24" width="166" height="136" fill="#F6F3EC"/><path d="M50 178v-12h50v12" stroke="#E4572E"/></g>'
-        '<use href="#juki" x="170" y="50" width="130" height="90"/><g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#222"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="152" text-anchor="middle">重機置き場</text><text x="75" y="162" fill="#E4572E" text-anchor="middle">入口</text></g></svg>',
+        '<use href="#juki" x="170" y="50" width="130" height="90"/><g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#222"><text x="74" y="58" text-anchor="middle">事務所</text><text x="233" y="152" text-anchor="middle">重機置き場</text><text x="75" y="158" fill="#E4572E" text-anchor="middle">入口</text></g></svg>',
         [("重機", "せまい道でも入れる、小さい重機もあります。"), ("事務所", "打ち合わせは事務所でも、ご自宅でも。"), ("駐車場", "事務所の前に停められます。")]),
   review(place, ["追加費用の説明", "ご近所への気くばり", "補助金の相談"]),
   reserve("現地調査の予約", "日にち・ご用件・時間を選ぶだけ。調査とお見積りは無料です。", mode="menu", menus=["家の解体", "ブロック塀", "物置・車庫", "整地"], line_text="建物の写真を送っていただければ、まずはLINEで目安をお伝えします。"),

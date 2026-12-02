@@ -55,7 +55,7 @@ G = dict(
        [("調べる", "近くで実際に売れた値段を調べてお伝えします。"), ("比べる", "仲介と買取を、同じ紙に並べてお見せします。"), ("急かさない", "決めるのは、ご家族で話し合ってからで大丈夫です。")]),
   greeting("ごあいさつ", ["家を売るのは、一生に何度もないことです。", "わからなくて当たり前です。", "相続のことも、片付けのことも、", "順番に一緒に考えていきましょう。"], "代表・宅地建物取引士", "立花 修", None, vertical=True),
   space("事務所のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1E3328" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="30" y="30" width="130" height="70" fill="#E3EADF"/><rect x="190" y="30" width="120" height="70"/><rect x="30" y="120" width="130" height="40"/><path d="M220 178v-12h60v12" stroke="#8C3B2E"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2a22"><text x="95" y="70" text-anchor="middle">相談室（個室）</text><text x="250" y="70" text-anchor="middle">事務スペース</text><text x="95" y="145" text-anchor="middle">受付</text><text x="250" y="162" fill="#8C3B2E" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2a22"><text x="95" y="70" text-anchor="middle">相談室（個室）</text><text x="250" y="70" text-anchor="middle">事務スペース</text><text x="95" y="145" text-anchor="middle">受付</text><text x="250" y="158" fill="#8C3B2E" text-anchor="middle">入口</text></g></svg>',
         [("相談室", "扉のある個室です。ほかの人に話を聞かれません。"), ("出張相談", "ご自宅や施設にうかがうこともできます。"), ("駐車場", "事務所の横に4台。")]),
   review(place, ["説明が分かりやすい", "相続の相談", "急かされない"]),
   reserve("査定・相談の予約", "日にち・ご用件・時間を選ぶだけ。", mode="menu", menus=["売却の相談", "訪問査定", "買取の相談", "相続の相談"], line_text="ご家族とのやりとりにも。書類の写真を送っていただくこともできます。"),

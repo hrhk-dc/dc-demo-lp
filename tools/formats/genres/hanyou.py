@@ -59,7 +59,7 @@ G = dict(
        [("見る", "シミや傷みは、お預かりの時に一緒に確かめます。"), ("伝える", "とれにくいシミは、先に正直にお伝えします。"), ("書く", "仕上がり日は、紙に書いてお渡しします。")]),
   greeting("ごあいさつ", ["大事な服を、お預かりしています。", "シミがとれるかどうか、", "わからないことは正直にお伝えします。", "気軽に相談してください。"], "店主", "青葉 和夫", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24524A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><rect x="24" y="100" width="200" height="34" rx="6" fill="#DDF0EA"/><path d="M24 40h290" stroke-width="6"/><rect x="250" y="80" width="64" height="80" rx="6"/><path d="M80 178v-12h60v12" stroke="#E8833A"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="162" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="158" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
         [("駐車場", "店の前に2台。車からすぐ出せます。"), ("工場", "店の奥で、自分たちで洗っています。"), ("受け取り", "仕事帰りの19時まで。")]),
   review(place, ["仕上がり日を紙で", "シミの説明が正直", "朝8時から"]),
   reserve("集荷・お届けの予約", "布団など大きいものは、取りにうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣がえのセールをお届けします。"),

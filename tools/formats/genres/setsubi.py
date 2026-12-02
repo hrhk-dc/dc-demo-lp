@@ -60,7 +60,7 @@ G = dict(
        [("原因", "何が原因かを、見せながらお話しします。"), ("選べる", "直す・取りかえる、の両方の金額をお出しします。"), ("片付け", "作業のあとは、床まで拭いて帰ります。")]),
   greeting("ごあいさつ", ["水や電気のトラブルは、あわてるものです。", "電話では、まず止め方をお伝えします。", "うかがったら、作業の前に金額をお伝えします。", "町の修理屋として、気軽に呼んでください。"], "代表", "丸山 浩二", None, vertical=False),
   space("事務所と車", '<svg viewBox="0 0 340 200" role="img" aria-label="事務所と作業車の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1D3557" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/><rect x="24" y="24" width="140" height="70" fill="#DCEAF3"/><rect x="190" y="24" width="56" height="130" rx="8"/><rect x="260" y="24" width="56" height="130" rx="8"/><path d="M60 178v-12h60v12" stroke="#E63946"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#152639"><text x="94" y="64" text-anchor="middle">事務所・部品庫</text><text x="218" y="94" text-anchor="middle">作業車</text><text x="288" y="94" text-anchor="middle">作業車</text><text x="90" y="162" fill="#E63946" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#152639"><text x="94" y="64" text-anchor="middle">事務所・部品庫</text><text x="218" y="94" text-anchor="middle">作業車</text><text x="288" y="94" text-anchor="middle">作業車</text><text x="90" y="158" fill="#E63946" text-anchor="middle">入口</text></g></svg>',
         [("作業車", "2台。よく使う部品は積んでいます。"), ("部品庫", "パッキンなどは、その日に交換できます。"), ("来店", "部品だけのご相談も、事務所でどうぞ。")]),
   review(place, ["先に金額", "夜も電話に出る", "直し方の説明"]),
   reserve("点検・お見積りの予約", "急ぎでない工事は、日にちと時間を選んでください。急ぎの時はお電話を。", mode="menu", menus=["水まわりの点検", "給湯器", "電気", "入れかえ工事"], line_text="こわれたところの写真を送っていただければ、目安の金額をお返事します。"),

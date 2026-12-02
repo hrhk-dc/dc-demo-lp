@@ -61,7 +61,7 @@ G = dict(
        [("ひろげる", "まず広げて、シミや傷みをたしかめます。"), ("はかる", "着る方の寸法に合うか、測ります。"), ("つなぐ", "京都の職人さんと、手入れを分担しています。")]),
   greeting("ごあいさつ", ["呉服屋は、敷居が高いと言われます。", "うちでは、見るだけ、相談だけでもかまいません。", "たんすに眠っている着物も、", "もう一度着られるようにお手伝いします。"], "三代目", "重田 千代", None, vertical=True),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2B2A33" stroke-width="2"><rect x="8" y="8" width="324" height="170"/><rect x="24" y="24" width="150" height="40" fill="#E6D9C2"/><rect x="190" y="24" width="126" height="90" fill="#F3EBDD"/><path d="M190 69h126" stroke-dasharray="4 4"/><rect x="40" y="96" width="110" height="50"/><path d="M50 178v-12h60v12" stroke="#9E2E3A"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2B2A33"><text x="99" y="49" text-anchor="middle">反物の棚</text><text x="253" y="52" text-anchor="middle">畳の間</text><text x="253" y="96" text-anchor="middle">着付け室</text><text x="95" y="125" text-anchor="middle">相談テーブル</text><text x="80" y="162" fill="#9E2E3A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#2B2A33"><text x="99" y="49" text-anchor="middle">反物の棚</text><text x="253" y="52" text-anchor="middle">畳の間</text><text x="253" y="96" text-anchor="middle">着付け室</text><text x="95" y="125" text-anchor="middle">相談テーブル</text><text x="80" y="158" fill="#9E2E3A" text-anchor="middle">入口</text></g></svg>',
         [("畳の間", "着物を広げて、ゆっくり見られます。"), ("着付け室", "鏡と姿見のある個室です。"), ("駐車場", "店の裏に3台。")]),
   review(place, ["無理にすすめない", "お手入れの相談", "レンタルと着付け"]),
   reserve("来店予約", "ゆっくりご相談いただけるよう、日にちと時間をどうぞ。", mode="menu", menus=["レンタルの相談", "お手入れの相談", "仕立て直し", "着付け"], line_text="着物でのお出かけ会や、季節の展示会のお知らせ。"),

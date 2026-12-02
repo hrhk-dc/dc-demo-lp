@@ -61,7 +61,7 @@ G = dict(
        [("みる", "立ち方・座り方のくせを見ます。"), ("つたえる", "どこがどうなっているかを、図でお話しします。"), ("ほぐす", "ボキボキ鳴らす施術はしていません。")]),
   greeting("院長あいさつ", ["整体院に行くのが、こわいという方がいます。", "何をされるか分からないからだと思います。", "ここでは、施術の前にかならず説明します。", "気軽に相談に来てください。"], "院長", "大島 健", None, vertical=False),
   space("院内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="院内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2E4A5A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/><path d="M130 8v170M130 100h202"/><rect x="150" y="30" width="160" height="50" rx="6" fill="#DCE6E8"/><rect x="150" y="116" width="160" height="50" rx="6" fill="#DCE6E8"/><rect x="24" y="30" width="90" height="40" rx="6"/><path d="M50 178v-12h50v12" stroke="#D97B4A"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#22313A"><text x="69" y="54" text-anchor="middle">受付</text><text x="69" y="120" text-anchor="middle">待合</text><text x="230" y="60" text-anchor="middle">施術室1（個室）</text><text x="230" y="146" text-anchor="middle">施術室2（個室）</text><text x="75" y="162" fill="#D97B4A" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#22313A"><text x="69" y="54" text-anchor="middle">受付</text><text x="69" y="120" text-anchor="middle">待合</text><text x="230" y="60" text-anchor="middle">施術室1（個室）</text><text x="230" y="146" text-anchor="middle">施術室2（個室）</text><text x="75" y="158" fill="#D97B4A" text-anchor="middle">入口</text></g></svg>',
         [("施術室", "カーテンではなく、扉のある個室が2つ。"), ("着替え", "動きやすい服をお貸しします。"), ("駐車場", "院の前に2台。")]),
   review(place, ["図で説明", "回数を押しつけない", "20時まで"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["初回", "整体", "整体＋骨盤", "産後の骨盤ケア"], line_text="空き状況や、おうちでできる体操をときどきお届けします。"),

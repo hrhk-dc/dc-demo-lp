@@ -60,7 +60,7 @@ G = dict(
   greeting("ごあいさつ", ["この町でお店を始めて十五年。", "仕事帰りにほっとひと息つける、", "ひだまりみたいな場所でありたいと思っています。", "はじめての方も、どうぞ気軽に。"], "ママ", "ひだまり", None, vertical=False),
   space("お店のなか", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24141F" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="10"/><path d="M30 40h200q20 0 20 20v20" stroke-width="10" stroke="#C9A06A"/><rect x="250" y="110" width="70" height="56" rx="8" fill="#F3E3D8"/><path d="M40 178v-12h50v12" stroke="#C2416E"/></g>'
         '<path d="M40 92h190" stroke="#24141F" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 27"/><path d="M40 92h190" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 27"/>'
-        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#24141F"><text x="130" y="122" text-anchor="middle">カウンター 8席</text><text x="285" y="142" text-anchor="middle">ボックス</text><text x="290" y="40" text-anchor="middle">カラオケ</text><text x="65" y="160" fill="#C2416E" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#24141F"><text x="130" y="122" text-anchor="middle">カウンター 8席</text><text x="285" y="142" text-anchor="middle">ボックス</text><text x="290" y="40" text-anchor="middle">カラオケ</text><text x="65" y="158" fill="#C2416E" text-anchor="middle">入口</text></g></svg>',
         [("カウンター", "8席。ママの目の前です。"), ("ボックス席", "6名様まで。"), ("貸切", "15名様までご相談ください。")]),
   review(place, ["料金が分かりやすい", "手料理がおいしい", "ひとりでも楽しい"]),
   reserve("ご予約・貸切", "人数と時間を選ぶだけ。貸切は15名様までご相談ください。", line_text="今日の手料理や、貸切でお休みの日をお知らせ。"),
