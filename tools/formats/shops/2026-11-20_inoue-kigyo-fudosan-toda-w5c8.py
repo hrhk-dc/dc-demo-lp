@@ -77,7 +77,8 @@ if(p<=2e6)f=p*.05;else if(p<=4e6)f=p*.04+2e4;else f=p*.03+6e4;f=Math.floor(f*1.1
 document.getElementById("tsr").textContent=f.toLocaleString()+"円";document.getElementById("tsf").textContent=`${(p/10000).toLocaleString()}万円で売れた場合の上限です。`}
 i.oninput=u;u();})();""",
 )
-G["css"] += '.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
+G["css"] += '.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.22) 0%,rgba(20,24,30,.38) 45%,rgba(20,24,30,.82) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
+G["css"] += ".fv-photo .wrap{text-shadow:0 2px 14px rgba(0,0,0,.55)}"
 G["mq"] = ["戸田市本町の不動産会社", "売買・賃貸・管理のご相談（表示例）", "水曜は定休日", "火曜・木曜は10:00〜18:00", "電話 048-442-2500", "取り扱い物件・料金は、お店に確認して記入します（表示例）"]
 G["mq_style"] = {"bg": "#1E3328", "fg": "#F6EDD6", "sep": "◆", "sepc": "#C9A55C", "font": "serif", "border": "border-top:2px solid #C9A55C;border-bottom:2px solid #C9A55C"}
 G["gallery"] = {"title": "住まいのイメージ", "items": [{"src": "img/g1.webp", "cap": "住宅街の町並み（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "戸建て住宅（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "鍵のお渡し（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "住まいのある通り（イメージ）", "w": 800, "h": 600}]}
