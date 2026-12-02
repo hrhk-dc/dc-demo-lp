@@ -184,8 +184,23 @@ def mark_dark(html):
     return re.sub(r'<section class="([^"]*)" id="([^"]*)"', sub, html)
 
 
+def hero_name(html):
+    """写真のトップで、店名の色が暗いと写真に沈む。色味を残したまま明るくする"""
+    if "fv-photo" not in html:
+        return ""
+    cols = re.findall(r"\.fv h1 \.nm\{[^}]*?[;{]color:(#[0-9A-Fa-f]{3,6})", html)
+    if not cols:
+        return ""
+    r, g, b = _hex(cols[-1])
+    if (r * 299 + g * 587 + b * 114) / 1000 >= 150:
+        return ""
+    lt = "#%02X%02X%02X" % tuple(int(c + (w - c) * .9) for c, w in zip((r, g, b), (252, 246, 234)))
+    return (f".fv-photo h1 .nm,.fv-photo h1 .nm2{{color:{lt}!important;"
+            "text-shadow:0 2px 6px rgba(0,0,0,.35),0 4px 26px rgba(0,0,0,.45)!important}")
+
+
 def apply(html, spec, G):
     if not spec:
         return html
     html = mark_dark(html)
-    return html.replace("</head>", f'<style id="backdrop">{css(spec, G.get("colors", {}))}</style></head>', 1)
+    return html.replace("</head>", f'<style id="backdrop">{css(spec, G.get("colors", {}))}{hero_name(html)}</style></head>', 1)

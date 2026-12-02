@@ -509,6 +509,11 @@ section .wrap>h2+.tag,section .wrap>.tag{display:table;margin-inline:auto}
 .btns,.fv .btns{justify-content:center}
 .wrap>p.cap,.wrap>p.note{margin-inline:auto}
 footer .tag{background:rgba(255,255,255,.92)!important;color:#222!important;border-color:transparent!important}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)!important;gap:6px!important;padding:16px 18px!important}.job b{writing-mode:horizontal-tb!important;font-size:19px!important;letter-spacing:.12em!important;display:flex;align-items:center;gap:10px}.job b::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--acc) 45%,transparent)}}
+@media(max-width:640px){.ptable tr{display:grid!important;grid-template-columns:minmax(0,1fr) auto;column-gap:14px;align-items:baseline}.ptable th{grid-column:1;grid-row:1}.ptable .pp{grid-column:2;grid-row:1;text-align:right!important;white-space:nowrap!important}.ptable .tm{grid-column:1;grid-row:2;font-size:12px}.ptable .tm:empty{display:none}}
+.sns-t .tag{display:table;margin:8px auto 0}
+.kari{display:table!important;margin-inline:auto!important;max-width:100%}
+.fv-photo .area,.fv-photo .kana,.fv-photo h1 small{text-shadow:0 1px 3px rgba(0,0,0,.65),0 2px 16px rgba(0,0,0,.5)!important}
 html{overflow-x:hidden}/* スクロール演出（右からスライド）で、表示前に横にはみ出さないように */
 .mq{overflow:hidden;white-space:nowrap;background:var(--acc);color:#fff;padding:13px 0;font-weight:700;letter-spacing:.12em;font-size:14px;position:relative;z-index:2}
 .mq-t{display:inline-block;animation:mqscroll 36s linear infinite;will-change:transform}
