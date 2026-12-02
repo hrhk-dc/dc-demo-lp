@@ -31,8 +31,8 @@ def convert(html):
     res = []
     for kind, s in out:
         if kind == "k": res.append(s); continue
-        # <span class="n">01</span> の章番号は位取りにせず1字ずつ
-        s = re.sub(r'(<span class="n">)(\d+)(</span>)', lambda m: m.group(1) + _pos(m.group(2)) + m.group(3), s)
+        # <span class="n">01</span> の章番号は9までは〇一〜〇九、10からは十・十一・十二（「一一」が「ーー」に見えるため）
+        s = re.sub(r'(<span class="n">)(\d+)(</span>)', lambda m: m.group(1) + (_pos(m.group(2)) if int(m.group(2)) < 10 else _val(int(m.group(2)))) + m.group(3), s)
         s = re.sub(r'>([^<>]*\d[^<>]*)<', lambda m: ">" + _text(m.group(1)) + "<", s)
         res.append(s)
     return "".join(res)

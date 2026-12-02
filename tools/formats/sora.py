@@ -19,7 +19,7 @@ import html as _h
 
 LABELS = {"scene": "SCENE", "menu": "MENU", "toki": "MENU", "higawari": "DAY & NIGHT", "pair": "PAIRING", "parts": "PARTS MAP",
           "work": "CRAFT", "seats": "SEATS", "aisatsu": "MESSAGE", "reserve": "RESERVE", "takeout": "TAKEOUT",
-          "news": "NEWS", "hs": "HIGHLIGHTS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL",
+          "news": "NEWS", "hs": "HIGHLIGHTS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "kinen": "ANNIVERSARY", "flow": "FLOW", "buy": "HOW TO BUY", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL",
           "k-anshin": "BEFORE YOU VISIT", "k-updates": "LATEST", "k-people": "PEOPLE", "k-kanban": "SIGNATURE", "k-story": "STORY", "k-campaign": "LIMITED",
           "k-slider": "GALLERY", "k-fee": "PRICE NOTE", "k-arrivals": "NEW ARRIVALS", "k-brands": "BRANDS", "k-aki": "AVAILABILITY", "k-firstp": "FIRST PRICE"}
 
@@ -163,8 +163,7 @@ def apply(html, G, S):
         return (f'<section class="{cls}" id="{id_}">{mark}<div class="wrap"><div class="s-sc" aria-hidden="true"><span class="n">{n[0]:02d}</span><i></i><em>{lab}</em></div>')
     html = re.sub(r'<section class="([^"]*)" id="([^"]*)"><div class="wrap">', head, html)
 
-    # ギンガム帯（メニューの直後）
-    html = re.sub(r'(<section class="menu[^"]*" id="menu">.*?</section>)', r'\1<div class="s-band" aria-hidden="true"></div>', html, count=1, flags=re.S)
+    # ギンガム帯はやめた（項目の間に浮いて見えるため）
 
     # ハンバーガー
     nav = re.findall(r'<li><a href="(#[^"]+)"><svg[^>]*>.*?</svg>([^<]+)</a></li>', html, flags=re.S)

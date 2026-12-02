@@ -144,6 +144,8 @@ def css(spec, C):
         # 暗い項目・フッター：上質な暗い質感
         f"section.dark:not(.menu),section.bd-dk,footer{{background-image:radial-gradient(90% 60% at 50% 0%,rgba(255,255,255,.07),transparent 70%),{dp},{dk}!important;"
         f"background-size:auto,{dps},{dks}!important;background-repeat:no-repeat,repeat,repeat!important}}",
+        # 暗い項目の説明文は明るく（暗い地に暗い字で読めなくなるのを防ぐ）
+        "section.bd-dk .lead,section.dark:not(.menu) .lead{color:rgba(255,255,255,.82)!important}",
         # 本文の下地：項目の間に見える body にも質感
         f"body{{background-image:{tx};background-size:{txs}}}",
         # 項目のつなぎ目に細い飾り線

@@ -27,7 +27,7 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 250" role="img" aria-label="リ�
         '<circle cx="290" cy="56" r="26" fill="#F6E7C8"/><path d="M296 40a20 20 0 1 0 8 30a16 16 0 1 1-8-30z" fill="#2F3E36"/>'
         '<use href="#recl" x="40" y="70" width="240" height="144"/><use href="#tarai" x="236" y="168" width="96" height="48"/><use href="#cup" x="26" y="168" width="40" height="40"/><path d="M0 214h360" stroke="#2F3E36" stroke-width="2"/></g></svg>')
 
-sim = sec("jikan", "time", h2("時間を決めると、<br>料金が出ます。", "全身もみほぐしは10分ごとに選べます。足つぼを足すこともできます。") +
+sim = sec("jikan", "time", h2("時間を決めると、<br>料金が出ます。", "全身もみほぐしは30分から、10分ごとに延ばせます。足つぼを足すこともできます。") +
   '<div class="tm"><div class="tmv"><b id="tmm">60</b><span>分</span><em id="tmp">5,280円</em></div>'
   '<input type="range" id="tmr" min="30" max="120" step="10" value="60" aria-label="時間（分）">'
   '<div class="tms"><span>30分</span><span>120分</span></div>'

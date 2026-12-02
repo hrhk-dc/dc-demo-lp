@@ -39,9 +39,9 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="お�
         '<g class="steam" fill="none" stroke="#fff" stroke-width="3"><path d="M70 182q-8-12 0-24t0-24"/><path d="M262 182q-8-12 0-24t0-24"/></g></svg>')
 
 WEEK = [("月", "生姜焼き"), ("火", "アジフライとコロッケ"), ("水", "鶏の唐揚げ"), ("木", "さばの味噌煮"), ("金", "ハンバーグ"), ("土", "カツ丼とミニそば")]
-board = sec("higawari", "higawari", h2("今週の、<br>日替わり定食。", "今日の分に印がつきます。ご飯・味噌汁・小鉢つき 850円。") +
+board = sec("higawari", "higawari", h2("曜日ごとの、<br>定番定食。", "今日の分に印がつきます。ご飯・味噌汁・小鉢つき 850円。") +
   '<ul class="week" id="week">' + "".join(f'<li data-w="{"月火水木金土".index(d)+1}"><span class="d">{d}</span><b>{m}</b><em></em></li>' for d, m in WEEK) + '</ul>'
-  '<p class="okawari">ご飯・キャベツ　<b>おかわり自由</b></p><p class="note">日替わりの内容は表示例です。毎週LINEで送っていただければ書き換えます。</p>')
+  '<p class="okawari">ご飯・キャベツ　<b>おかわり自由</b></p><p class="note">曜日ごとの定番は表示例です。ご契約時にお店の献立に合わせて決めます（毎週の書き換えは不要です）。</p>')
 
 C = dict(main="#3E6B48", main2="#4B7C55", paper="#FBF7EC", wood="#F6E7BE", acc="#C8442E", ink="#2a2118", gold="#F2C14E", line="#e6d8b4", on="#FBF7EC", sub="#62574a")
 G = dict(
@@ -51,7 +51,7 @@ G = dict(
  tex=dict(paper=dots("#3E6B48", .05, 20, 1.4), wood=stripes("#C8442E", .05, 10), main=noise(1,1,1,.05,".8",4), alt=dots("#3E6B48", .05, 20, 1.4)),
  defs=defs, ticker=["ご飯・キャベツはおかわり自由です", "今日の日替わりは店先の黒板で（表示例）"],
  area_line="高岡・末広町　昭和から続く町の食堂", name_small="お食事処", name_big="まるや食堂",
- catch="今日の日替わりは、なんだろう。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#higawari", "今週の日替わり"), fixed2=("#higawari", "日替わり"),
+ catch="今日の日替わりは、なんだろう。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#higawari", "曜日の日替わり"), fixed2=("#higawari", "日替わり"),
  nav=[("#higawari", "日替わり", "cal"), ("#menu", "定食", "menu"), ("#seats", "お席", "seat"), ("#access", "営業時間", "pin")],
  share_title="まるや食堂（高岡の定食屋）", schema="Restaurant",
  sections=[
