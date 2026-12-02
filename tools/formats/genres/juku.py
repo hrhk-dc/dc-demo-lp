@@ -286,19 +286,39 @@ section.faq{{background:#fff {grid(N,.16,26)}}}
 section.access{{background:#1F3A5A radial-gradient(rgba(242,193,78,.28) 1.6px,transparent 1.8px) 0 0/18px 18px!important;color:#fff}}
 section.aisatsu{{background:#2F5D50 {_ln(.16)}!important}}
 section.rep h2,section.access h2,section.aisatsu h2,section.rep .lead{{color:#fff}}
+/* トップ：少し小さめの角丸写真パネルを背景にして、その上に文字を重ねる（外側のノート罫線はそのまま） */
+.fv.jh{{padding:14px 0 18px}}
+.fv.jh .wrap{{padding-inline:14px;gap:8px}}
+.jh .jpanel{{position:relative;width:100%;justify-self:stretch;border-radius:22px;overflow:hidden;min-height:min(80vh,620px);display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 18px 36px -22px rgba(31,58,90,.7);border:4px solid #fff;background:#1F3A5A}}
+.jh .jpanel>.fv-bg,.jh .jpanel>img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}}
+.jh .jpanel>.fv-bg img{{width:100%;height:100%;object-fit:cover;display:block}}
+.jh .jpanel::after{{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,34,54,.15) 0%,rgba(18,34,54,.55) 38%,rgba(18,34,54,.88) 100%);pointer-events:none}}
+.jh .jin{{position:relative;z-index:1;display:grid;gap:12px;justify-items:center;text-align:center;padding:28px 16px 22px;color:#fff}}
+.jh .jin .nmline{{color:#fff;opacity:.92}}
+.jh .jin h1{{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35);margin:0}}
+.jh .jin h1 em{{color:#FFD45C;background:linear-gradient(transparent 84%,rgba(242,193,78,.75) 84% 96%,transparent 96%)}}
+.jh .jin .lead2{{color:rgba(255,255,255,.92);margin-inline:auto}}
+.jh .jin .chips3{{justify-content:center}}
+.jh .jin .chips3 li{{background:rgba(255,255,255,.95);border-color:#fff}}
+.jh .jin .status{{background:rgba(255,255,255,.95);margin-inline:auto}}
+.jh .jin .btns{{justify-content:center;margin-top:2px}}
+.jh .jin .btn.acc{{background:{Y};color:{N}}}
+.jh .jin .btn.line{{border:2px solid #fff;color:#fff;background:rgba(255,255,255,.08)}}
+.jh .cap{{margin-top:2px}}
+@media(min-width:760px){{.fv.jh{{padding:22px 0 24px}}.fv.jh .wrap{{padding-inline:20px}}.jh .jpanel{{min-height:560px;border-radius:28px}}.jh .jin{{padding:44px 40px 36px}}}}
 """
 
 def THEME(html, G):
     import re
     P = G["place"]
-    hero = (f'<header class="fv jh" id="top"><div class="wrap">'
+    hero = (f'<header class="fv jh" id="top"><div class="wrap"><div class="jpanel">{_hero_pic(G)}<div class="jin">'
       f'<p class="nmline">{P["name"]}　<span>{G["area_line"]}</span></p>'
       '<h1><em>分かるまで</em>、<em>何度でも</em><br>聞いていい教室。</h1>'
       '<p class="lead2">小学生から高校生まで。先生が横に座って、つまずいた所から一緒に進めます。</p>'
       '<ul class="chips3"><li>先生1人に生徒2人まで</li><li>月謝の目安がその場で分かる</li><li>無料体験授業</li></ul>'
       '<p class="status" id="status" role="status"><span class="dot"></span><span id="status-text">営業時間を確認しています</span></p>'
       f'<div class="btns"><a class="btn acc" href="tel:{P["phone_digits"]}">電話する　{P["phone"]}</a><a class="btn line" href="#reserve">無料体験を予約</a></div>'
-      f'<figure class="pcard">{_hero_pic(G)}</figure>'
+      '</div></div>'
       '<p class="cap">※写真はイメージです</p></div></header>')
     html = re.sub(r'<header class="fv.*?</header>', lambda m: hero, html, count=1, flags=re.S)
     link = '<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">'
