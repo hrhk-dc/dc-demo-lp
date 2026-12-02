@@ -703,6 +703,68 @@ html{overflow-x:hidden}/* スクロール演出（右からスライド）で、
 .hs-fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;color:#fff;font-size:13px;line-height:1.5;background:linear-gradient(transparent,rgba(0,0,0,.72))}
 nav.fixed{transition:transform .7s cubic-bezier(.22,.7,.2,1),opacity .6s ease}
 nav.fixed.is-hidden{transform:translateY(170%);opacity:0;pointer-events:none}
+/* ==== 2026-12 polish：余白・角丸・影・写真・ボタン・動き ==== */
+:root{--rd:20px;--rs:14px;--sh2:0 1px 2px rgba(30,20,10,.05),0 22px 44px -28px rgba(30,20,10,.38);--ease:cubic-bezier(.22,.7,.2,1)}
+body{line-height:1.95;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+section{padding:clamp(64px,15vw,108px) 0}
+.hs{padding:clamp(48px,11vw,80px) 0 clamp(40px,9vw,64px)}
+.wrap{max-width:1040px;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+section h2{line-height:1.5;letter-spacing:.09em;text-wrap:balance}
+section h2::after{width:44px!important;height:2px!important;border-radius:2px;margin-top:20px!important}
+.s-sc{margin-bottom:clamp(20px,5vw,32px)}
+.s-sc .n{border-radius:999px;padding:7px 14px}
+.s-sc em{letter-spacing:.32em;font-size:11px}
+section .lead,.lead{line-height:2.1;font-size:15px;max-width:32em;margin-top:16px}
+.tag{border-radius:999px}
+/* カード系の角丸・影を統一 */
+.scene .cards a,.tile a,.fuda a{border-radius:var(--rd)!important;box-shadow:var(--sh2)}
+.job,.flow li,.cal,.rv-box,.line-box,.plan,.mcard,.tier,.hs-c,.faq details{border-radius:var(--rd);box-shadow:var(--sh2)}
+.faq details{box-shadow:none;border-radius:var(--rs)}
+.sizes div,.k-st,.k-origin,.k-aki-w,.k-fee-t{border-radius:var(--rs)}
+.menu .mcards,.menu .tiers,.str3,.menu .ala{border-radius:calc(var(--rd) + 4px)}
+.str3{padding:10px;gap:12px}
+.str-c{border-radius:var(--rd);box-shadow:none}
+.str-c::after{background:linear-gradient(180deg,rgba(20,12,6,.05) 0%,rgba(20,12,6,.5) 50%,rgba(20,12,6,.9) 100%)}
+.str-c img,.hs-fig img,.k-kb-ph img,.k-sl-f img,.k-ar-ph img{transition:transform 1.1s var(--ease)}
+@media(hover:hover){.str-c:hover img,.hs-fig:hover img,.k-kb:hover .k-kb-ph img,.k-sl-f:hover img,.k-ar:hover .k-ar-ph img{transform:scale(1.045)}}
+img.ph,.menu .mill img.ph,.menu .mill img,.menu .tier img,.dishes img{border-radius:var(--rs);border:0!important;box-shadow:0 1px 2px rgba(30,20,10,.06)}
+img.ph{aspect-ratio:3/2}
+.hs-fig,.k-sl-f,.k-ar-ph,.k-kb,.k-pp,.k-cp-box,.k-box,.k-up{border-radius:var(--rd)}
+.k-box,.k-pp,.k-kb,.k-cp-box,.k-up,.k-aki-w{box-shadow:var(--sh2)}
+.k-st{background:color-mix(in srgb,var(--acc) 8%,var(--paper))}
+.k-new{border-radius:999px;padding:3px 10px}
+.k-up img.k-up-ph,.k-cp img.k-cp-ph{border-radius:var(--rs)}
+.k-tags li{padding:9px 16px 9px 12px;min-height:40px}
+.k-btn,.k-nomi{min-height:52px}
+.k-onegai{border-radius:4px var(--rs) var(--rs) 4px}
+.s-wm{opacity:.05}
+/* ヒーロー：店名が読める暗幕＋ボタン */
+.fv-photo::after{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.16) 26%,rgba(0,0,0,.34) 52%,rgba(0,0,0,.84) 100%)!important}
+.fv-photo .wrap{padding-bottom:max(56px,9vh)}
+.fv h1{text-shadow:0 2px 26px rgba(0,0,0,.45)}
+.fv .catch{line-height:1.8;letter-spacing:.12em}
+.fv .btns{gap:12px;margin-top:22px}
+.fv .btn,.btn{min-height:56px;padding:0 30px;letter-spacing:.1em;box-shadow:0 12px 28px -12px rgba(0,0,0,.55);transition:transform .25s var(--ease),box-shadow .25s,filter .25s}
+.fv .btn:active,.btn:active{transform:scale(.97)}
+@media(hover:hover){.btn:hover,.k-btn:hover{transform:translateY(-2px)}}
+.fv .btn.line{background:rgba(255,255,255,.1);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:none}
+.fv .status{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.s-frame{border-radius:22px}.s-frame::after{border-radius:18px}
+.s-demo{border-radius:999px!important;padding:9px 16px!important}
+.s-burger{border-radius:50%!important}
+.s-menu{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.mq{padding:14px 0}
+/* 固定バー：電話を主役に */
+nav.fixed{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);grid-template-columns:minmax(0,2.3fr) minmax(0,1fr) minmax(0,1fr)!important;box-shadow:0 18px 40px -14px rgba(0,0,0,.65)}
+nav.fixed a{min-height:52px!important;font-size:14px}
+nav.fixed a.tel{font-size:17px!important;letter-spacing:.06em;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.alinks a,.alinks button,.chips button{min-height:48px}
+.lbtn,.cnt button{min-height:48px}
+footer{padding-top:56px}
+/* スクロール表示（JSが html に jx-on を付けた時だけ隠す） */
+.jx-on .jx{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.jx-on .jx.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.jx-on .jx{opacity:1;transform:none}.str-c img,.hs-fig img,.k-kb-ph img,.k-sl-f img,.k-ar-ph img{transition:none}}
 """
 _UX_JS = """(function(){
 var f=document.querySelector("nav.fixed"),last=window.pageYOffset||0,tk=false;
@@ -714,6 +776,13 @@ if(r){var down=false,sx=0,sl=0,moved=false;
  window.addEventListener("pointermove",function(e){if(!down)return;var dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;r.classList.add("drag")}r.scrollLeft=sl-dx});
  window.addEventListener("pointerup",function(){down=false;r.classList.remove("drag")});
  r.addEventListener("click",function(e){if(moved){e.preventDefault();moved=false}},true)}
+try{if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)&&"IntersectionObserver" in window){
+ var els=document.querySelectorAll("section .wrap>*:not(.s-sc):not(.s-wm)");
+ document.documentElement.classList.add("jx-on");
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:.06});
+ els.forEach(function(e,i){e.classList.add("jx");io.observe(e)});
+ setTimeout(function(){document.querySelectorAll(".jx:not(.in)").forEach(function(e){var r=e.getBoundingClientRect();if(r.top<innerHeight)e.classList.add("in")})},1500);
+}}catch(x){document.documentElement.classList.remove("jx-on")}
 })();"""
 
 
