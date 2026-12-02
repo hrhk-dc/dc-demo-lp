@@ -1,0 +1,98 @@
+{
+ "name": "成美衣料",
+ "name_kana": null,
+ "category": "衣料品店",
+ "types": [
+  "clothing_store",
+  "store"
+ ],
+ "address": "埼玉県川口市芝4丁目8-2 皆川ビル",
+ "postal_code": "333-0866",
+ "area": "川口市・芝",
+ "phone": "048-265-8411",
+ "phone_digits": "0482658411",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A067)"
+ ],
+ "notes": "案件番号 A067、訪問 2026-12-02。確認できたのは店名・衣料品店・住所・電話・火曜の営業時間(10:00〜18:00)の表示のみ。評価・取扱商品・価格・定休日・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/uWeBsBWwaGkXB9qg9?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1769981281734-4d8cf9fe7b75",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（ハンガーに並ぶシャツ）",
+   "url": "img/g1.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（ニット）",
+   "url": "img/g2.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（ラックに並ぶ服）",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e7",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（ハンガーに掛けた服）",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d",
+   "license": "Unsplash License（商用利用可）"
+  }
+ ]
+}

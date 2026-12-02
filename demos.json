@@ -1,5 +1,5 @@
 {
- "count": 33,
+ "count": 34,
  "demos": [
   {
    "date": "2026-12-03",
@@ -54,6 +54,15 @@
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/unajin-toda-k3v7/",
    "google_maps_url": "https://maps.app.goo.gl/a2PSyKySt45VqE5k8?g_st=ic"
+  },
+  {
+   "date": "2026-12-02",
+   "slug": "seimi-ichou-kawaguchi-p3n6",
+   "name": "成美衣料",
+   "category": "衣料品店",
+   "area": "川口市・芝",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-02/seimi-ichou-kawaguchi-p3n6/",
+   "google_maps_url": "https://maps.app.goo.gl/uWeBsBWwaGkXB9qg9?g_st=ic"
   },
   {
    "date": "2026-12-02",
