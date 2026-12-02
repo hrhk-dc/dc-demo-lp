@@ -66,6 +66,7 @@ def cmd_build(path):
     if m.place.get("sns") and not m.G.get("sns"):
         m.G["sns"] = m.place["sns"]
     html = __import__("engine").page(m.G)
+    html = __import__("kata").inject(html, m.G)  # 人気店サイトから学んだ型（G["kata"] に書いたものだけ）
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         html = __import__("sora").apply(html, m.G, m.SORA)
     html = __import__("engine").finalize(html, m.G)  # 共通UI：ハンバーガー・固定バーの出入り・横スクロール・マーキー

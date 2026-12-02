@@ -20,6 +20,8 @@ def build(name):
                            "tall": "img/hero-tall.webp" if (out / "img" / "hero-tall.webp").exists() else None,
                            "alt": m.G.get("hero_alt") or f'{m.G["place"]["name"]}のイメージ写真'}
     html = engine.page(m.G)
+    import kata
+    html = kata.inject(html, m.G)  # 人気店サイトから学んだ型（G["kata"] に書いたものだけ）
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         import sora
         html = sora.apply(html, m.G, m.SORA)
@@ -39,6 +41,7 @@ def build(name):
     (out / "index.html").write_text(html, encoding="utf-8")
     meta = dict(m.G["place"])
     if getattr(m, "IMAGES", None): meta["images"] = m.IMAGES  # 写真の出典
+    if m.G.get("kata"): meta["images"] = list(meta.get("images") or []) + kata.credits(m.G, meta.get("images") or [])
     meta["template"] = {"genre": m.LABEL, "group": m.GROUP, "order": m.ORDER, "research": getattr(m, "RESEARCH", [])}
     (out / "place.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"built {m.SLUG} ({len(html)//1024}KB)")
