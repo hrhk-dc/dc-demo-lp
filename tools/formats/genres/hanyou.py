@@ -192,7 +192,8 @@ body{background:#fff;color:#14302F}
 .hx h1 small{display:block;font-size:14px;letter-spacing:.2em;font-weight:700;color:#176360;margin-bottom:8px}
 .hx h1 .hl{display:block;font-size:clamp(30px,8.6vw,54px);color:#0F4C4A;word-break:keep-all;text-wrap:balance}
 .hx .catch{font-size:15px;color:#14302F;margin:0;text-align:left}
-.hx .hxph{border-radius:28px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 18px 40px rgba(15,76,74,.16)}
+.hx .hxph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 18px 40px rgba(15,76,74,.16)}
+.hx .hxph .fv-bg,.hx .hxph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hx .hxph img{width:100%;height:100%;object-fit:cover;display:block}
 .hx .calc{background:#fff;border:2px solid #BFE0EC;border-radius:22px;padding:16px;box-shadow:0 10px 28px rgba(15,76,74,.10)}
 .hx .calc h2{font:900 18px "Zen Kaku Gothic New",sans-serif;margin:0 0 10px;color:#0F4C4A}

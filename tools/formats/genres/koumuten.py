@@ -49,7 +49,7 @@ CASES = [("shin", "新築", "光の入る平屋の家", "つくば市", "延床 
          ("small", "小さな工事", "天窓の取り付け", "つくば市", "築15年", "3日", "58万円", UP("1632164661434-505c7a17b228"), "木の天井と天窓のイメージ写真")]
 jirei = sec("jirei", "works", h2("施工事例", "工事の種類で絞り込めます。地域・広さ・工期・費用の目安も一緒に。", "WORKS") +
   '<div class="ftabs" role="group" aria-label="工事の種類で絞り込む">' + "".join(f'<button type="button" aria-pressed="{"true" if k=="all" else "false"}" data-f="{k}">{n}</button>' for k, n in [("all", "すべて"), ("shin", "新築"), ("reform", "リフォーム"), ("small", "小さな工事")]) + '</div><p class="fcount" id="fcount" role="status"></p>'
-  '<div class="cases">' + "".join(f'<article class="case" data-k="{k}"><figure>{_img(src, alt)}<span class="ck">{kn}</span></figure><div class="cb"><h3>{t}</h3><dl><div><dt>地域</dt><dd>{a}</dd></div><div><dt>規模</dt><dd>{s}</dd></div><div><dt>工期</dt><dd>{w}</dd></div><div><dt>費用</dt><dd>{p}</dd></div></dl></div></article>' for k, kn, t, a, s, w, p, src, alt in CASES) + '</div>' +
+  '<div class="cwrap"><button type="button" class="cnav prev" aria-label="前の事例へ">‹</button><div class="cases" tabindex="0" role="region" aria-label="施工事例（横にスライドできます）">' + "".join(f'<article class="case" data-k="{k}"><figure>{_img(src, alt)}<span class="ck">{kn}</span></figure><div class="cb"><h3>{t}</h3><dl><div><dt>地域</dt><dd>{a}</dd></div><div><dt>規模</dt><dd>{s}</dd></div><div><dt>工期</dt><dd>{w}</dd></div><div><dt>費用</dt><dd>{p}</dd></div></dl></div></article>' for k, kn, t, a, s, w, p, src, alt in CASES) + '</div><button type="button" class="cnav next" aria-label="次の事例へ">›</button></div><p class="swhint" aria-hidden="true">← 横にスワイプして事例を見られます →</p>' +
   '<p class="cap">※写真はイメージです。</p><p class="note">事例と金額は表示例です。ご契約後、実際の写真と内容に差し替えます。「地域・広さ・工期・費用」をそろえて載せると、お客様が自分の条件に近い例を探しやすくなります。</p>')
 
 # 性能・素材のタブ
@@ -293,13 +293,26 @@ section .lead{margin-top:6px}
 #review .score .n,#review h2,#access h2{color:#F3EEE4}
 #review h2::before,#access h2::before{color:#E2C48F;background-image:linear-gradient(#E2C48F,#E2C48F)}
 @media(max-width:380px){.case dl{grid-template-columns:1fr}}
+.cwrap{position:relative;margin-top:16px}
+.cases{display:flex!important;grid-template-columns:none!important;gap:16px!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding:4px 20px 14px;margin:0 -20px!important;scrollbar-width:thin;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.cases .case{flex:0 0 84%;min-width:0;scroll-snap-align:start;grid-column:auto!important}
+.cases .case figure img{aspect-ratio:4/3!important}
+.cnav{display:none;position:absolute;top:28%;z-index:2;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+.cnav.prev{left:-10px}.cnav.next{right:-10px}.cnav:disabled{opacity:.3;cursor:default}
+.swhint{font-size:13px;color:var(--sub);margin-top:4px;text-align:center}
+@media(min-width:760px){.cases .case{flex-basis:calc((100% - 32px)/2.3)}.cnav{display:grid;place-items:center}.swhint{display:none}}
+@media(min-width:1000px){.cases{margin:0!important;padding:4px 0 14px;scroll-padding-inline:0}.cases .case{flex-basis:calc((100% - 32px)/3)}}
 """,
  js="""(function(){const dg=document.querySelector(".dg"),rs=document.getElementById("dgres");if(dg)dg.onchange=()=>{const v=[0,1,2].map(i=>dg.querySelector('input[name=q'+i+']:checked'));if(v.some(x=>!x))return;const [a,b,c]=v.map(x=>+x.value);
 let t,d;if(b===1&&a<2){t="リフォーム相談";d="いまの家を見せていただき、直す範囲を一緒に整理します。"}else if(a===0){t="家づくり相談";d="土地・予算・暮らし方を伺い、進め方の全体像をお伝えします。"}else if(c===1||c===0){t="完成見学会";d="実際の家を見ながら、素材や間取りの雰囲気を確かめられます。"}else{t="資料請求";d="まずは資料を見ながら、ゆっくり考えたい方におすすめです。"}
 rs.innerHTML='<b>おすすめ：'+t+'</b>'+d+'<br><a href="#reserve">この内容で予約へ進む</a>'};
 const bs=[...document.querySelectorAll(".ftabs button")],cs=[...document.querySelectorAll(".case")],ct=document.getElementById("fcount");
 function up(){const n=cs.filter(c=>!c.hidden).length;ct&&(ct.textContent=n+"件の事例");}
-bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f));up()});up();
+const sc=document.querySelector(".cases"),pv=document.querySelector(".cnav.prev"),nx=document.querySelector(".cnav.next");
+function st(){if(!sc||!pv||!nx)return;pv.disabled=sc.scrollLeft<=4;nx.disabled=sc.scrollLeft+sc.clientWidth>=sc.scrollWidth-4}
+function mv(d){const c=cs.find(x=>!x.hidden),w=c?c.getBoundingClientRect().width+16:sc.clientWidth;sc.scrollBy({left:d*w,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}
+if(sc&&pv&&nx){pv.onclick=()=>mv(-1);nx.onclick=()=>mv(1);sc.addEventListener("scroll",st,{passive:true});addEventListener("resize",st);}
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f));up();if(sc)sc.scrollLeft=0;st()});up();st();
 const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);document.getElementById(x.getAttribute("aria-controls")).hidden=!on})});})();""",
 )
 
