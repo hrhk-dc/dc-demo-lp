@@ -110,3 +110,6 @@ G["kata"] = dict(
          "items": [{"ini": "ウ", "role": "親方・一級造園施工管理技士", "name": "うえまつ", "stats": [("28", "年", "造園の経験"), ("1200", "件", "剪定・外構の施工"), ("2", "種", "造園関係の資格")],
                     "quals": ["一級造園施工管理技士"], "msg": "切ったあとの片付けまで、きちんと仕事として最後まで行います。"}]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'canvas', 'pat': 'leaves', 'alt': 'none', 'dark': 'wood', 'darkpat': 'leaves', 'glow': '#fbfff0', 'op': '.10'}

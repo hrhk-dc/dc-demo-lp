@@ -118,3 +118,6 @@ G["kata"] = dict(
          "items": [{"ini": "T", "role": "担当・宅地建物取引士", "name": "たかさき", "stats": [("12", "年", "賃貸仲介の経験"), ("800", "件", "ご案内した物件の数"), ("2", "つ", "資格（宅地建物取引士ほか）")],
                     "quals": ["宅地建物取引士", "賃貸不動産経営管理士"], "msg": "空いている部屋だけを、ご紹介します。"}]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'blueprint', 'alt': 'dots', 'dark': 'velvet', 'darkpat': 'grid', 'glow': '#ffffff', 'op': '.10'}

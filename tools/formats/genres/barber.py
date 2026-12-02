@@ -118,3 +118,6 @@ G["kata"] = dict(
          "items": [{"ini": "Y", "role": "二代目・理容師", "name": "みよし", "stats": [("35", "年", "理容師歴"), ("8", "千人", "担当したお客様"), ("50", "年", "お店の歴史")],
                     "quals": ["理容師免許"], "msg": "顔そりは、蒸しタオルで温めてから丁寧に行います。"}]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'concrete', 'pat': 'diag', 'alt': 'none', 'dark': 'leather', 'darkpat': 'pinstripe', 'glow': '#ffffff', 'op': '.05'}

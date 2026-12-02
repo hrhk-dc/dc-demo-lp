@@ -121,3 +121,6 @@ G["kata"] = dict(
          "items": [{"ini": "シ", "role": "三代目・店主", "name": "しげた", "stats": [("28", "年", "呉服の仕事"), ("2", "千件", "お手入れのご相談"), ("500", "回", "七五三・成人式の着付け")],
                     "quals": ["着付け師範"], "msg": "無理にすすめないことを、いちばん大切にしています。"}]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'fiber', 'pat': 'kikko', 'alt': 'seigaiha', 'dark': 'velvet', 'darkpat': 'asanoha', 'glow': '#fff8ee', 'op': '.10'}

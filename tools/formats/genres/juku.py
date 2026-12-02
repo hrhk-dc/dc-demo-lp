@@ -140,3 +140,6 @@ G["kata"] = dict(
                    {"ini": "M", "role": "数学担当の講師", "name": "まつもと", "stats": [("8", "年", "数学の指導経験"), ("120", "人", "高校受験の生徒の数"), ("1", "つ", "資格（数学の検定）")],
                     "quals": ["数学検定 準1級"], "msg": "計算の途中で止まったところから、一緒に見直します。"}]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'paper', 'pat': 'grid', 'alt': 'dots', 'dark': 'velvet', 'darkpat': 'grid', 'glow': '#ffffff', 'op': '.10'}

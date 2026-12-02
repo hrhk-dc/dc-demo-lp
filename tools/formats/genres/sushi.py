@@ -287,3 +287,6 @@ G["kata"] = dict(
                     ("11.15", "季節のネタ", "寒ぶりなど、冬のネタが入り始めました", U("photo-1724115890005-a610449d9ab7", 600, 600), "上にぎりのイメージ写真"),
                     ("11.01", "今日の仕入れ", "朝は市場で、まぐろの柵を一本ずつ選んでいます", "img/work.webp", "まな板の上でまぐろの柵を包丁で切り分けるイメージ写真")]},
 )
+
+# 背景デザイン（質感・模様・光）。backdrop.py が使う
+BACKDROP = {'tex': 'fiber', 'pat': 'seigaiha', 'alt': 'ichimatsu', 'dark': 'velvet', 'darkpat': 'seigaiha', 'glow': '#ffffff', 'op': '.09'}

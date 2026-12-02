@@ -40,6 +40,8 @@ def build(name):
         P = m.G["place"]; cp = __re.sub(r"<[^>]+>", "", (m.G.get("catch") or "").replace("<br>", "")).strip()
         m.G["mq"] = [x for x in (__re.sub(r"[　 ]+", "　", m.G.get("area_line", "")), cp, __cd(P.get("closed_days") or "")) if x]
     html = engine.finalize(html, m.G)  # 共通UI：ハンバーガー・固定バーの出入り・スクロール連動・マーキー・横スワイプ
+    import backdrop
+    html = backdrop.apply(html, getattr(m, "BACKDROP", None), m.G)  # ジャンルごとの背景デザイン（質感・模様・光）
     if m.G.get("kanji_num"):  # 時間・電話番号以外の数字を漢数字にする
         import kanji_num
         html = kanji_num.convert(html)
