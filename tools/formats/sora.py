@@ -21,7 +21,7 @@ LABELS = {"scene": "SCENE", "menu": "MENU", "toki": "MENU", "higawari": "DAY & N
           "work": "CRAFT", "seats": "SEATS", "aisatsu": "MESSAGE", "reserve": "RESERVE", "takeout": "TAKEOUT",
           "news": "NEWS", "hs": "HIGHLIGHTS", "strengths": "STRENGTHS", "neta": "TODAY'S NETA", "parts": "PARTS MAP", "konomi": "YOUR BOWL", "enkai": "BANQUET", "demae": "TAKEOUT", "first": "FIRST VISIT", "kanji": "FOR ORGANIZERS", "faq": "Q & A", "access": "ACCESS", "review": "VOICE", "sig": "SPECIAL",
           "k-anshin": "BEFORE YOU VISIT", "k-updates": "LATEST", "k-people": "PEOPLE", "k-kanban": "SIGNATURE", "k-story": "STORY", "k-campaign": "LIMITED",
-          "k-slider": "GALLERY", "k-fee": "PRICE NOTE", "k-arrivals": "NEW ARRIVALS", "k-brands": "BRANDS", "k-aki": "AVAILABILITY", "k-firstp": "FIRST VISIT"}
+          "k-slider": "GALLERY", "k-fee": "PRICE NOTE", "k-arrivals": "NEW ARRIVALS", "k-brands": "BRANDS", "k-aki": "AVAILABILITY", "k-firstp": "FIRST PRICE"}
 
 CSS = """
 :root{--main:%(dark)s;--main2:%(main2)s;--paper:%(paper)s;--wood:%(wood)s;--acc:%(acc)s;--ink:%(ink)s;--gold:%(gold)s;--line:%(line)s;--sub:%(sub)s;--s-card:%(card)s;--s-dark:%(dark)s;--s-acc:%(acc)s;--s-gold:%(gold)s;--s-paper:%(paper)s;--s-ink:%(ink)s;--s-line:%(line)s;--s-sub:%(sub)s}
