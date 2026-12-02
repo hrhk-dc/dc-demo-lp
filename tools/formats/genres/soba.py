@@ -64,7 +64,7 @@ G = dict(
   menu_cards("お品書き", "そばは十割と二八から選べます。大盛りは＋200円。", [
     ("もりそば", "900円", None, "まずはそのまま。そばの香りがいちばん分かります", ill("もりそば", "seiro")),
     ("天ざる", "1,650円", "人気", "海老と季節の野菜の天ぷら。注文を受けてから揚げます", ill("天ざる", "seiro", extra='<use href="#ten" x="120" y="0" width="80" height="47"/>')),
-    ("鴨せいろ", "1,700円", "看板", "温かい鴨のつけ汁で。冬はこれを目当ての方も", ill("鴨せいろ", "kamo", "0 0 120 90"))],
+    ("鴨せいろ", "1,700円", "看板", "温かい鴨のつけ汁で。冬の定番です", ill("鴨せいろ", "kamo", "0 0 120 90"))],
     [("かけそば", "900円"), ("天ぷら盛り合わせ", "800円"), ("そばがき", "700円"), ("日本酒（一合）", "700円〜")]),
   wari,
   work("挽く、打つ、<br>切る。", ill("石臼と麺台", "mendai", "0 0 300 120", '<use href="#ishiusu" x="0" y="0" width="120" height="90"/>'),
@@ -72,7 +72,7 @@ G = dict(
   greeting("ごあいさつ", ["父が始めたそば屋を継いで", "二十年になります。", "そばは、挽きたて・打ちたて・", "ゆでたてがいちばん。", "打った分がなくなったら、", "その日はおしまいです。"], "二代目", "石臼庵", "石<br>臼"),
   space("席のご案内", '<svg viewBox="0 0 340 220" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#1E1B18" stroke-width="2"><rect x="8" y="8" width="324" height="190"/><rect x="24" y="24" width="120" height="56" fill="#E9E1CF"/><rect x="160" y="24" width="156" height="150" fill="#efe9d8"/><path d="M160 98h156" stroke-dasharray="4 4"/><path d="M200 198v-14h50v14" stroke="#2E4A6B"/></g>'
         + "".join(f'<rect x="{x}" y="110" width="40" height="40" fill="#fff" stroke="#1E1B18"/>' for x in (24, 84)) +
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1E1B18"><text x="84" y="56" text-anchor="middle">打ち場（ガラス越し）</text><text x="70" y="166" text-anchor="middle">テーブル 4名×2</text><text x="238" y="64" text-anchor="middle">小上がり</text><text x="238" y="140" text-anchor="middle">座敷（〜16名）</text><text x="225" y="182" text-anchor="middle" fill="#2E4A6B">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#1E1B18"><text x="84" y="50" text-anchor="middle">打ち場</text><text x="84" y="68" text-anchor="middle" font-size="10">（ガラス越し）</text><text x="70" y="166" text-anchor="middle">テーブル 4名×2</text><text x="238" y="64" text-anchor="middle">小上がり</text><text x="238" y="140" text-anchor="middle">座敷（〜16名）</text><text x="225" y="195" text-anchor="middle" fill="#2E4A6B" font-size="11">入口</text></g></svg>',
         [("テーブル", "4名様×2卓。"), ("小上がり", "6名様まで。お子様連れに。"), ("座敷", "最大16名様。法事やそば会席のご相談も。"), ("打ち場", "入口横のガラス越しに、そばを打つところが見られます。")]),
   review(place, ["香りがいい", "天ぷらが揚げたて", "そば湯もおいしい"]),
   reserve("座敷・そば会席のご予約", "日にち・人数・時間を選ぶだけ。お昼のテーブル席は予約なしでどうぞ。", line_text="新そばの入荷や、売り切れによる早じまいをお知らせ。"),
@@ -112,7 +112,7 @@ apply_sora(globals(), "soba")
 from sora_conf import PX
 G["kata"] = dict(
  kanban={"title": "まずは、この3つを。", "lead": "石臼で挽いたそばを、温かいつけ汁と天ぷらで。",
-         "items": [("鴨せいろ", "1,700円", "温かい鴨のつけ汁で。冬はこれを目当ての方も多い一杯です。", PX(31318769, 900, 900), "そばのイメージ写真"),
+         "items": [("鴨せいろ", "1,700円", "温かい鴨のつけ汁で。冬の定番です多い一杯です。", PX(31318769, 900, 900), "そばのイメージ写真"),
                    ("天ざる", "1,650円", "海老と季節の野菜の天ぷら。注文を受けてから揚げます。", PX(34239739, 900, 900), "天ぷらと一緒に盛ったそばのイメージ写真"),
                    ("もりそば", "900円", "まずはそのまま。そばの香りがいちばん分かります。", PX(36617968, 900, 900), "せいろに盛ったそばのイメージ写真")],
          "more": ("#menu", "お品書きをすべて見る")},

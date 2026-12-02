@@ -57,7 +57,7 @@ G = dict(
        [("服のまま", "着替えなしで受けられます。"), ("強さ", "途中でも何度でも変えられます。"), ("無理に", "回数券や次回の予約はおすすめしません。")]),
   greeting("ごあいさつ", ["がんばった一日の終わりに、", "ちょっと寄って、ゆるんでいってください。", "スタッフ一同、お待ちしています。"], "店長", "村上 ゆうき", None, vertical=False),
   space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#2F3E36" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M110 8v170"/>' + "".join(f'<rect x="{130+i*64}" y="28" width="52" height="70" rx="8" fill="#F6E7C8"/>' for i in range(3)) + '<rect x="130" y="118" width="180" height="44" rx="8" fill="#E5ECE4"/><path d="M36 178v-12h50v12" stroke="#C98C4F"/></g>'
-        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#252F2A"><text x="59" y="60" text-anchor="middle">受付</text><text x="220" y="111" text-anchor="middle" font-size="11">リクライニング席</text><text x="220" y="144" text-anchor="middle">ベッド（カーテン）</text><text x="61" y="162" fill="#C98C4F" text-anchor="middle">入口</text></g></svg>',
+        '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="12" fill="#252F2A"><text x="59" y="60" text-anchor="middle">受付</text><text x="220" y="111" text-anchor="middle" font-size="11">リクライニング席</text><text x="220" y="144" text-anchor="middle">ベッド（カーテン）</text><text x="61" y="154" fill="#C98C4F" text-anchor="middle">入口</text></g></svg>',
         [("リクライニング席", "3席。足つぼやヘッドの時に。"), ("ベッド", "カーテンで仕切った2台。"), ("ふたりで", "並んだ席でご案内できます。")]),
   review(place, ["予約なしで入れる", "強さを聞いてくれる", "夜遅くまで"]),
   reserve("ネット予約", "日にち・メニュー・時間を選ぶだけ。", mode="menu", menus=["全身60分", "全身90分", "足つぼ", "ヘッド・首肩"], line_text="空いている時間をお知らせ。週末の混み具合もわかります。"),
