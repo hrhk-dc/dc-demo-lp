@@ -48,7 +48,7 @@ G = dict(
        [("聞く", "ご希望や、お困りごとを伺います。"), ("調べる", "ご希望に合う物件や、進め方を調べます。"), ("伝える", "わかりやすくご説明します。")], "内容は、お店の実際のやり方に合わせて書き直します。"),
   reserve("ご相談のご予約", "日にち・ご用件・時間を選ぶだけのイメージです。実際のご予約方法は、お店のご方針に合わせます。", mode="menu", menus=["売買の相談", "賃貸の相談", "その他"], line_text="新しい物件や、お知らせをお届け。"),
   news([("12月01日", "年末年始の営業日をお知らせします。"), ("11月20日", "新しい物件情報をお知らせします。"), ("11月01日", "営業時間の変更は、ここでお知らせします。")], "定休日（水曜）"),
-  faq([("定休日はいつですか？", "Googleマップでは、水曜日が定休日と表示されています。"), ("営業時間を教えてください", "Googleマップでは、木曜は18:00までと表示されています。開始時刻やほかの曜日は、お店にご確認ください。"), ("どんな相談ができますか？", None),
+  faq([("定休日はいつですか？", "Googleマップでは、水曜日が定休日と表示されています。"), ("営業時間を教えてください", "Googleマップでは、火曜と木曜は10:00〜18:00と表示されています。ほかの曜日は、お店にご確認ください。"), ("どんな相談ができますか？", None),
        ("査定は無料ですか？", None), ("駐車場はありますか？", None), ("遠方からでも相談できますか？", None)]),
   access(place, "最寄り駅・道順は、お店に確認して記入します", "%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%88%B8%E7%94%B0%E5%B8%82%E6%9C%AC%E7%94%BA4-12-20", title="営業時間・アクセス"),
  ],
@@ -77,3 +77,7 @@ if(p<=2e6)f=p*.05;else if(p<=4e6)f=p*.04+2e4;else f=p*.03+6e4;f=Math.floor(f*1.1
 document.getElementById("tsr").textContent=f.toLocaleString()+"円";document.getElementById("tsf").textContent=`${(p/10000).toLocaleString()}万円で売れた場合の上限です。`}
 i.oninput=u;u();})();""",
 )
+G["css"] += '.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
+G["mq"] = ["戸田市本町の不動産会社", "売買・賃貸・管理のご相談（表示例）", "水曜は定休日", "火曜・木曜は10:00〜18:00", "電話 048-442-2500", "取り扱い物件・料金は、お店に確認して記入します（表示例）"]
+G["mq_style"] = {"bg": "#1E3328", "fg": "#F6EDD6", "sep": "◆", "sepc": "#C9A55C", "font": "serif", "border": "border-top:2px solid #C9A55C;border-bottom:2px solid #C9A55C"}
+G["gallery"] = {"title": "住まいのイメージ", "items": [{"src": "img/g1.webp", "cap": "住宅街の町並み（イメージ）", "w": 800, "h": 600}, {"src": "img/g2.webp", "cap": "戸建て住宅（イメージ）", "w": 800, "h": 600}, {"src": "img/g3.webp", "cap": "鍵のお渡し（イメージ）", "w": 800, "h": 600}, {"src": "img/g4.webp", "cap": "住まいのある通り（イメージ）", "w": 800, "h": 600}]}
