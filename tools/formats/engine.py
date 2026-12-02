@@ -805,7 +805,9 @@ def finalize(html, G):
     else:
         js_burger = ""
     # マーキー：店ごとの特徴（G["mq"]）と見た目（G["mq_style"]：色・区切り記号・書体・模様）
-    mq = G.get("mq") or [f'{P.get("area", "")}の{P.get("category", "お店")}', P.get("closed_days") and f'{P["closed_days"]}は定休日']
+    cd = P.get("closed_days") or ""
+    cd_txt = ("定休日なし" + cd[2:]) if cd.startswith("なし") else (cd if "不定休" in cd else (cd and f'{cd}は定休日'))
+    mq = G.get("mq") or [f'{P.get("area", "")}の{P.get("category", "お店")}', cd_txt]
     mq = [x for x in mq if x]
     st = G.get("mq_style") or {}
     sep = E(st.get("sep", "◆"))
