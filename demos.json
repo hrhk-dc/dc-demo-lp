@@ -1,6 +1,15 @@
 {
- "count": 30,
+ "count": 32,
  "demos": [
+  {
+   "date": "2026-12-03",
+   "slug": "sushiwa-toda-h6n2",
+   "name": "寿司和",
+   "category": "寿司店",
+   "area": "戸田市・上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/sushiwa-toda-h6n2/",
+   "google_maps_url": "https://maps.app.goo.gl/8sabqRjXPJVrL97o8?g_st=ic"
+  },
   {
    "date": "2026-12-03",
    "slug": "sushiwa-toda-r5k3",
@@ -26,6 +35,15 @@
    "category": "うなぎ料理店",
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/unajin-toda-h8p2/",
+   "google_maps_url": "https://maps.app.goo.gl/a2PSyKySt45VqE5k8?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "unajin-toda-k3v7",
+   "name": "うな仁",
+   "category": "うなぎ料理",
+   "area": "戸田市・上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/unajin-toda-k3v7/",
    "google_maps_url": "https://maps.app.goo.gl/a2PSyKySt45VqE5k8?g_st=ic"
   },
   {
