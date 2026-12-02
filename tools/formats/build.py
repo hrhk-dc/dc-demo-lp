@@ -23,6 +23,8 @@ def build(name):
     if getattr(m, "SORA", None):  # 参考デモ（Cafe Sora）のデザイン層
         import sora
         html = sora.apply(html, m.G, m.SORA)
+    if callable(getattr(m, "THEME", None)):  # ジャンル独自のデザイン層（ヒーロー差し替えなど）
+        html = m.THEME(html, m.G)
     if not m.G.get("mq"):  # マーキー（お店の特徴）：エリア・キャッチ・定休日から作る
         import re as __re
         P = m.G["place"]; cp = __re.sub(r"<[^>]+>", "", (m.G.get("catch") or "").replace("<br>", "")).strip()

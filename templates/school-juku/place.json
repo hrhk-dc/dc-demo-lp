@@ -55,46 +55,32 @@
  "notes": "お手本用の架空の塾。塾名・住所・電話・料金はすべて架空",
  "images": [
   {
-   "use": "トップ",
+   "use": "トップ（OGP用・ローカル）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/5905443/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真1",
-   "url": "https://images.pexels.com/photos/7054755/pexels-photo-7054755.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/7054755/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "トップの写真カード（日本の教室）",
+   "url": "https://images.unsplash.com/photo-1727109369808-fbab005cca4b?auto=format&fit=crop&w=900&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/an-empty-classroom-with-desks-and-a-chalkboard-nkgAw4SFsWM",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真2",
-   "url": "https://images.pexels.com/photos/5905452/pexels-photo-5905452.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/5905452/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "定期テスト対策（ノートと鉛筆）",
+   "url": "https://images.unsplash.com/photo-1511871893393-82e9c16b81e3?auto=format&fit=crop&w=900&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/pencil-on-opened-notebook-9n1USijYJZ4",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真3",
-   "url": "https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/5905439/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真4",
-   "url": "https://images.pexels.com/photos/6958531/pexels-photo-6958531.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/6958531/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真5",
-   "url": "https://images.pexels.com/photos/5905435/pexels-photo-5905435.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/5905435/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "学習報告（ノートと蛍光ペン）",
+   "url": "https://images.unsplash.com/photo-1599081595921-238c45c87bda?auto=format&fit=crop&w=900&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/black-and-white-book-beside-brown-pencil-OFJ4iDE2VuE",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
  ],
  "template": {

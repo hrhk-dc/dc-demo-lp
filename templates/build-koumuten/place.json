@@ -62,31 +62,59 @@
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真1",
-   "url": "https://images.pexels.com/photos/8829896/pexels-photo-8829896.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "use": "事例：平屋の家",
+   "url": "https://images.unsplash.com/photo-1704902949428-65e05241291a?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-room-with-a-table-chairs-and-a-large-window-4CEj-n9CLdc",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "事例：二世帯の家",
+   "url": "https://images.unsplash.com/photo-1591825505254-45cf88639e38?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/brown-wooden-staircase-near-white-sofa-7Wg_9Dq17_U",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "事例：キッチン",
+   "url": "https://images.unsplash.com/photo-1607582544956-a874e6740135?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/white-and-brown-wooden-kitchen-cabinet-U74CPDcq5OY",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "事例：梁をいかした改装",
+   "url": "https://images.unsplash.com/photo-1715760374522-a609a0c2f65e?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/an-empty-room-with-wooden-walls-and-beams-TtTOzMj75kE",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "事例：天窓",
+   "url": "https://images.unsplash.com/photo-1632164661434-505c7a17b228?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-close-up-of-a-wooden-ceiling-with-a-skylight-MKXJ9kGDg-E",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "素材：木の骨組み",
+   "url": "https://images.unsplash.com/photo-1630825568715-1a4f9405aeeb?auto=format&fit=crop&w=900&h=675&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/brown-wooden-frame-on-brown-wooden-floor-bODg35n0vLU",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "こだわり：骨組み",
+   "url": "https://images.pexels.com/photos/8829896/pexels-photo-8829896.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=675",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/8829896/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真2",
-   "url": "https://images.pexels.com/photos/17410734/pexels-photo-17410734.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "use": "こだわり：職人",
+   "url": "https://images.pexels.com/photos/17410734/pexels-photo-17410734.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=675",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/17410734/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真3",
-   "url": "https://images.pexels.com/photos/8820187/pexels-photo-8820187.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/8820187/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真4",
-   "url": "https://images.pexels.com/photos/8830259/pexels-photo-8830259.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/8830259/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
@@ -103,21 +131,10 @@
    "晃栄建設",
    "四季工房",
    "ひだまりほーむ",
-   "善光建設",
-   "タマホーム",
-   "新進建設",
-   "ウィル",
-   "リガード",
-   "黒澤工務店",
-   "サンプロ（Before/After）",
-   "アットホーム",
-   "小川建美",
-   "大共建設",
-   "さくら",
-   "安成工務店",
-   "あすなろ",
-   "サラダホーム",
-   "工務店サイトの必須9ページ（解説記事）"
+   "コーミル（工務店HP解説）",
+   "leapy（工務店・設計事務所HP事例30選）",
+   "デジマケの教科書（注文住宅HP事例）",
+   "Acsport construction（工務店HP参考デザイン40選）"
   ]
  }
 }

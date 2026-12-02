@@ -1,10 +1,27 @@
-"""建築・土木／工務店・注文住宅のお手本。架空の会社「森下工務店」"""
+"""建築・土木／工務店・注文住宅のお手本。架空の会社「森下工務店」
+木と和紙の落ち着いた建築系デザイン。施工事例を大きな写真で見せ、性能の説明をタブで、家づくりの流れを時間の線で見せる。"""
 from engine import *
 
 SLUG, LABEL, GROUP, ORDER = "build-koumuten", "工務店・注文住宅・リフォーム", "建築・土木", 10
-RESEARCH = ["平成建設", "無垢スタイル建築設計", "のぞみ工作所", "木族の家", "アイム・コラボレーション", "晃栄建設", "四季工房", "ひだまりほーむ", "善光建設", "タマホーム",
-            "新進建設", "ウィル", "リガード", "黒澤工務店", "サンプロ（Before/After）", "アットホーム", "小川建美", "大共建設", "さくら", "安成工務店", "あすなろ", "サラダホーム",
-            "工務店サイトの必須9ページ（解説記事）"]
+RESEARCH = ["平成建設", "無垢スタイル建築設計", "のぞみ工作所", "木族の家", "アイム・コラボレーション", "晃栄建設", "四季工房", "ひだまりほーむ",
+            "コーミル（工務店HP解説）", "leapy（工務店・設計事務所HP事例30選）", "デジマケの教科書（注文住宅HP事例）", "Acsport construction（工務店HP参考デザイン40選）"]
+
+def UP(pid, w=900, h=675, q=70):
+    return f"https://images.unsplash.com/photo-{pid}?auto=format&fit=crop&w={w}&h={h}&q={q}"
+def PXI(i, w=900, h=675):
+    return f"https://images.pexels.com/photos/{i}/pexels-photo-{i}.jpeg?auto=compress&cs=tinysrgb&fit=crop&w={w}&h={h}"
+_U = lambda use, pid, page: {"use": use, "url": UP(pid), "source": "Unsplash", "page": page, "license": "Unsplash License（商用利用可）"}
+_P = lambda use, i: {"use": use, "url": PXI(i), "source": "Pexels", "page": f"https://www.pexels.com/photo/{i}/", "license": "Pexels License（商用利用可・クレジット不要）"}
+IMAGES = [
+ {"use": "トップ", "url": "img/hero-wide.webp, img/hero-tall.webp", "source": "Pexels", "page": "https://www.pexels.com/photo/8830259/", "license": "Pexels License（商用利用可・クレジット不要）"},
+ _U("事例：平屋の家", "1704902949428-65e05241291a", "https://unsplash.com/photos/a-room-with-a-table-chairs-and-a-large-window-4CEj-n9CLdc"),
+ _U("事例：二世帯の家", "1591825505254-45cf88639e38", "https://unsplash.com/photos/brown-wooden-staircase-near-white-sofa-7Wg_9Dq17_U"),
+ _U("事例：キッチン", "1607582544956-a874e6740135", "https://unsplash.com/photos/white-and-brown-wooden-kitchen-cabinet-U74CPDcq5OY"),
+ _U("事例：梁をいかした改装", "1715760374522-a609a0c2f65e", "https://unsplash.com/photos/an-empty-room-with-wooden-walls-and-beams-TtTOzMj75kE"),
+ _U("事例：天窓", "1632164661434-505c7a17b228", "https://unsplash.com/photos/a-close-up-of-a-wooden-ceiling-with-a-skylight-MKXJ9kGDg-E"),
+ _U("素材：木の骨組み", "1630825568715-1a4f9405aeeb", "https://unsplash.com/photos/brown-wooden-frame-on-brown-wooden-floor-bODg35n0vLU"),
+ _P("こだわり：骨組み", 8829896), _P("こだわり：職人", 17410734),
+]
 
 place = {
  "name": "森下工務店", "name_kana": "もりしたこうむてん", "category": "工務店", "genre": "建築・土木/工務店",
@@ -18,120 +35,222 @@ place = {
  "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空の会社。社名・住所・電話・事例・金額はすべて架空",
 }
 
-defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter>'
- '<pattern id="hogan" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0V16H0" fill="none" stroke="#2F6FB0" stroke-opacity=".18"/></pattern>'
- '<marker id="arw" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#2F6FB0"/></marker>'
- '<symbol id="house" viewBox="0 0 240 180"><path d="M20 80L120 14l100 66" fill="none" stroke="#23303A" stroke-width="4" stroke-linejoin="round"/><path d="M36 76v94h168V76" fill="#fff" stroke="#23303A" stroke-width="3"/>'
- '<path d="M20 80L120 14l100 66z" fill="#5B6B74"/>' + "".join(f'<path d="M{30+i*10} {80-i*6.6:.0f}L120 {14+0}" stroke="#4a5960" stroke-width="1"/>' for i in range(0)) +
- '<rect x="56" y="98" width="40" height="34" fill="#CFE0EE" stroke="#23303A" stroke-width="2"/><path d="M76 98v34M56 115h40" stroke="#23303A" stroke-width="1.5"/>'
- '<rect x="140" y="110" width="36" height="60" fill="#D8C3A0" stroke="#23303A" stroke-width="2"/><circle cx="168" cy="142" r="2.5" fill="#23303A"/>'
- '<rect x="150" y="30" width="18" height="30" fill="#8a6b4a" stroke="#23303A" stroke-width="2"/>' + "".join(f'<path d="M36 {90+i*8}h168" stroke="#D8C3A0" stroke-opacity=".5"/>' for i in range(10)) + '</symbol>'
- '<symbol id="hiraya" viewBox="0 0 240 180"><path d="M8 92L120 50l112 42z" fill="#5B6B74" stroke="#23303A" stroke-width="3" stroke-linejoin="round"/><path d="M20 90v80h200V90" fill="#fff" stroke="#23303A" stroke-width="3"/>'
- '<rect x="36" y="108" width="70" height="34" fill="#CFE0EE" stroke="#23303A" stroke-width="2"/><path d="M71 108v34" stroke="#23303A"/><rect x="150" y="112" width="34" height="58" fill="#D8C3A0" stroke="#23303A" stroke-width="2"/><path d="M20 170h200" stroke="#8a6b4a" stroke-width="6"/></symbol>'
- '<symbol id="nikai" viewBox="0 0 240 180"><path d="M40 60L120 10l80 50z" fill="#5B6B74" stroke="#23303A" stroke-width="3" stroke-linejoin="round"/><path d="M52 58v112h136V58" fill="#fff" stroke="#23303A" stroke-width="3"/><path d="M52 112h136" stroke="#23303A" stroke-width="2"/>'
- '<rect x="66" y="72" width="30" height="26" fill="#CFE0EE" stroke="#23303A" stroke-width="2"/><rect x="144" y="72" width="30" height="26" fill="#CFE0EE" stroke="#23303A" stroke-width="2"/><rect x="66" y="126" width="30" height="26" fill="#CFE0EE" stroke="#23303A" stroke-width="2"/><rect x="136" y="122" width="30" height="48" fill="#D8C3A0" stroke="#23303A" stroke-width="2"/><path d="M188 112h30v58h-30" fill="#E9E2D3" stroke="#23303A" stroke-width="2"/></symbol>'
- '<symbol id="tree" viewBox="0 0 60 120"><rect x="27" y="70" width="6" height="48" fill="#8a6b4a"/><circle cx="30" cy="50" r="26" fill="#7FA36A" stroke="#23303A" stroke-width="2"/><circle cx="20" cy="40" r="10" fill="#9BBE84"/></symbol>'
- '<symbol id="kanna" viewBox="0 0 120 50"><rect x="4" y="16" width="112" height="26" rx="4" fill="#D8C3A0" stroke="#23303A" stroke-width="2"/><path d="M50 16l14-14h8l-8 14" fill="#9aa5aa" stroke="#23303A" stroke-width="2"/><path d="M20 30q40-8 80 0" stroke="#b39a74" fill="none"/></symbol>'
- '<symbol id="sashigane" viewBox="0 0 120 120"><path d="M6 6h14v94h94v14H6z" fill="#C9D1D6" stroke="#23303A" stroke-width="2"/>' + "".join(f'<path d="M{20+i*10} 100v8M6 {20+i*10}h8" stroke="#23303A" stroke-width="1"/>' for i in range(9)) + '</symbol>'
-)
 
-hero = ('<svg class="hero-ill" viewBox="0 0 360 280" role="img" aria-label="方眼紙に描いた家の立面図と寸法線、さしがねとかんなのイメージイラスト"><rect width="360" height="280" fill="#fff"/><rect width="360" height="280" fill="url(#hogan)"/><g filter="url(#rough)">'
-        '<use href="#house" x="50" y="40" width="240" height="180"/><use href="#tree" x="282" y="114" width="56" height="112"/><use href="#tree" x="10" y="130" width="46" height="92"/>'
-        '<path d="M70 236h200" stroke="#2F6FB0" stroke-width="1.6" marker-start="url(#arw)" marker-end="url(#arw)"/><path d="M70 226v20M270 226v20M308 60v150" stroke="#2F6FB0" stroke-width="1.2"/>'
-        '<use href="#sashigane" x="4" y="4" width="74" height="74"/><use href="#kanna" x="230" y="6" width="120" height="50"/></g>'
-        '<text x="170" y="256" text-anchor="middle" font-size="12" font-family="Zen Kaku Gothic Antique,sans-serif" fill="#2F6FB0">9,100</text></svg>')
+def _img(src, alt, w=900, h=675):
+    return f'<img src="{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async">'
 
-def mini(label, sym, extra=""):
-    return f'<svg viewBox="0 0 240 180" role="img" aria-label="{label}のイメージイラスト"><rect width="240" height="180" fill="url(#hogan)"/><g filter="url(#rough)"><use href="#{sym}"/>{extra}</g></svg>'
-CASES = [("shin", "新築", "平屋の家", "つくば市", "延床 28坪", "5か月", "2,800万円台", mini("平屋の家", "hiraya")),
-         ("shin", "新築", "二世帯の家", "土浦市", "延床 42坪", "6か月", "3,900万円台", mini("二世帯の家", "nikai", '<use href="#tree" x="190" y="80" width="40" height="90"/>')),
-         ("reform", "リフォーム", "キッチンと浴室", "つくば市", "築28年", "3週間", "320万円", mini("キッチンと浴室のリフォーム", "house", '<rect x="56" y="98" width="40" height="34" fill="#F2B880"/>')),
-         ("reform", "リフォーム", "外壁の張り替え", "牛久市", "築22年", "4週間", "260万円", mini("外壁の張り替え", "nikai", '<rect x="52" y="58" width="136" height="112" fill="#2F6FB0" opacity=".25"/>')),
-         ("small", "小さな工事", "手すりと段差", "つくば市", "築35年", "1日", "8万円", mini("手すりの取り付け", "hiraya", '<path d="M110 150h36" stroke="#C2672D" stroke-width="6" stroke-linecap="round"/>'))]
-jirei = sec("jirei", "works", h2("施工事例", "工事の種類で絞り込めます。地域・広さ・工期・費用の目安も一緒に。") +
-  '<div class="ftabs" role="group" aria-label="工事の種類で絞り込む">' + "".join(f'<button type="button" aria-pressed="{"true" if k=="all" else "false"}" data-f="{k}">{n}</button>' for k, n in [("all", "すべて"), ("shin", "新築"), ("reform", "リフォーム"), ("small", "小さな工事")]) + '</div>'
-  '<div class="cases">' + "".join(f'<article class="case" data-k="{k}"><div class="cill">{svg}</div><span class="ck">{kn}</span><h3>{t}</h3><dl><dt>地域</dt><dd>{a}</dd><dt>規模</dt><dd>{s}</dd><dt>工期</dt><dd>{w}</dd><dt>費用</dt><dd>{p}</dd></dl></article>' for k, kn, t, a, s, w, p, svg in CASES) + '</div>' + CAP +
-  '<p class="note">事例と金額は表示例です。ご契約後、実際の写真と内容に差し替えます。事例は「地域・広さ・工期・費用」をそろえて載せると、お客様が自分の条件に近い例を探しやすくなります。</p>')
+defs = ('<symbol id="x" viewBox="0 0 1 1"/>')
+hero = ""
 
-work_svg = ('<svg viewBox="0 0 340 200" role="img" aria-label="家の断面と断熱材のイメージイラスト"><rect width="340" height="200" fill="#fff"/><rect width="340" height="200" fill="url(#hogan)"/><g filter="url(#rough)">'
-            '<path d="M40 90L170 20l130 70" fill="none" stroke="#23303A" stroke-width="4"/><path d="M60 86v100h220V86" fill="none" stroke="#23303A" stroke-width="3"/>'
-            '<path d="M66 92v88M274 92v88" stroke="#F2B880" stroke-width="10"/><path d="M60 186h220" stroke="#5B6B74" stroke-width="10"/><path d="M110 130h120M170 92v94" stroke="#D8C3A0" stroke-width="8"/>'
-            '<path d="M300 60q20 20 0 40" fill="none" stroke="#2F6FB0" stroke-width="3" marker-end="url(#arw)"/><text x="306" y="120" font-size="12" fill="#2F6FB0" font-family="sans-serif">断熱</text></g></svg>')
+CASES = [("shin", "新築", "光の入る平屋の家", "つくば市", "延床 28坪", "5か月", "2,800万円台", UP("1704902949428-65e05241291a"), "大きな窓のあるダイニングのイメージ写真"),
+         ("shin", "新築", "階段のある二世帯の家", "土浦市", "延床 42坪", "6か月", "3,900万円台", UP("1591825505254-45cf88639e38"), "木の階段のあるリビングのイメージ写真"),
+         ("reform", "リフォーム", "キッチンの入れ替え", "つくば市", "築28年", "2週間", "180万円", UP("1607582544956-a874e6740135"), "木目のキッチンのイメージ写真"),
+         ("reform", "リフォーム", "梁をいかした改装", "牛久市", "築40年", "2か月", "650万円", UP("1715760374522-a609a0c2f65e"), "木の壁と梁のある部屋のイメージ写真"),
+         ("small", "小さな工事", "天窓の取り付け", "つくば市", "築15年", "3日", "58万円", UP("1632164661434-505c7a17b228"), "木の天井と天窓のイメージ写真")]
+jirei = sec("jirei", "works", h2("施工事例", "工事の種類で絞り込めます。地域・広さ・工期・費用の目安も一緒に。", "WORKS") +
+  '<div class="ftabs" role="group" aria-label="工事の種類で絞り込む">' + "".join(f'<button type="button" aria-pressed="{"true" if k=="all" else "false"}" data-f="{k}">{n}</button>' for k, n in [("all", "すべて"), ("shin", "新築"), ("reform", "リフォーム"), ("small", "小さな工事")]) + '</div><p class="fcount" id="fcount" role="status"></p>'
+  '<div class="cases">' + "".join(f'<article class="case" data-k="{k}"><figure>{_img(src, alt)}<span class="ck">{kn}</span></figure><div class="cb"><h3>{t}</h3><dl><div><dt>地域</dt><dd>{a}</dd></div><div><dt>規模</dt><dd>{s}</dd></div><div><dt>工期</dt><dd>{w}</dd></div><div><dt>費用</dt><dd>{p}</dd></div></dl></div></article>' for k, kn, t, a, s, w, p, src, alt in CASES) + '</div>' +
+  '<p class="cap">※写真はイメージです。</p><p class="note">事例と金額は表示例です。ご契約後、実際の写真と内容に差し替えます。「地域・広さ・工期・費用」をそろえて載せると、お客様が自分の条件に近い例を探しやすくなります。</p>')
 
-area_svg = ('<svg viewBox="0 0 340 240" role="img" aria-label="会社を中心にした対応エリアの地図のイメージイラスト" class="plan"><rect width="340" height="240" fill="#F5F3EE"/>'
-            '<circle cx="170" cy="120" r="104" fill="#2F6FB0" opacity=".08" stroke="#2F6FB0" stroke-dasharray="6 6"/><circle cx="170" cy="120" r="56" fill="#2F6FB0" opacity=".12"/>'
-            '<path d="M20 60q80 30 150 20t150 40M60 220q40-60 110-100t120-90" stroke="#9aa5aa" stroke-width="4" fill="none"/>'
-            '<g font-family="Zen Kaku Gothic Antique,sans-serif" font-size="13" fill="#23303A"><circle cx="170" cy="120" r="8" fill="#C2672D"/><text x="170" y="146" text-anchor="middle" font-weight="700">森下工務店</text>'
+# 性能・素材のタブ
+_wall = ('<svg viewBox="0 0 320 190" role="img" aria-label="壁の断面（外壁材・通気層・断熱材・柱・内装）のイメージ図"><rect width="320" height="190" fill="#F3EEE4"/>'
+  '<rect x="30" y="30" width="34" height="130" fill="#8A7A66"/><rect x="64" y="30" width="22" height="130" fill="#C9D3C4"/><rect x="86" y="30" width="96" height="130" fill="#E9D9A8"/><rect x="86" y="30" width="96" height="130" fill="none" stroke="#B8996B" stroke-dasharray="3 5"/><rect x="182" y="30" width="14" height="130" fill="#D8C9AC"/><rect x="196" y="30" width="26" height="130" fill="#EFE7D6" stroke="#B8996B"/>'
+  '<g font-size="11" fill="#2A2520" font-family="Zen Kaku Gothic New,sans-serif"><text x="47" y="22" text-anchor="middle">外壁材</text><text x="75" y="178" text-anchor="middle">通気層</text><text x="134" y="22" text-anchor="middle">断熱材（柱の間）</text><text x="189" y="178" text-anchor="middle">合板</text><text x="209" y="22" text-anchor="middle">内装</text></g>'
+  '<path d="M250 95h-26" stroke="#8A5A33" stroke-width="2"/><text x="254" y="92" font-size="11" fill="#8A5A33" font-family="Zen Kaku Gothic New,sans-serif">室内</text><text x="254" y="106" font-size="11" fill="#8A5A33" font-family="Zen Kaku Gothic New,sans-serif">あたたかい</text></svg>')
+_frame = ('<svg viewBox="0 0 320 190" role="img" aria-label="柱・梁・筋かいで組んだ骨組みのイメージ図"><rect width="320" height="190" fill="#F3EEE4"/>'
+  '<g stroke="#8A5A33" stroke-width="9" fill="none" stroke-linecap="square"><path d="M50 160V40h220v120M50 100h220M160 40v120"/></g><g stroke="#B8996B" stroke-width="6"><path d="M54 156L156 104M164 96L266 44"/></g>'
+  '<path d="M30 168h260" stroke="#2A2520" stroke-width="3"/><text x="160" y="186" text-anchor="middle" font-size="11" fill="#2A2520" font-family="Zen Kaku Gothic New,sans-serif">土台と基礎</text></svg>')
+SPEC = [("dan", "断熱", "冬のあたたかさと、夏の涼しさ", "壁・床・天井をすき間なく包みます。断熱材の種類と厚みは、地域の気候とご予算に合わせて一緒に決めます。", ["UA値（家の断熱性能を表す数値）は、プランごとに計算してお渡しします", "施工中の断熱材は、写真に残してお見せします"], _wall),
+        ("tai", "耐震", "地震に備える骨組み", "柱・梁・筋かい・基礎を、建物の形に合わせて計画します。耐震等級や構造計算の方法は、お選びの工法に合わせて説明します。", ["耐震等級の目安は、計画の段階で書面にしてご説明します", "リフォームでは、先に現状を調べてから補強をご提案します"], _frame),
+        ("so", "素材", "地元の木と、長く使える仕上げ", "柱や梁は、できるだけ地元の製材所から仕入れた木を使います。床や壁は、手ざわりと手入れのしやすさで一緒に選びます。", ["無垢材と集成材は、場所に合わせて使い分けます", "サンプルを手に取って選べます"], '<img src="' + UP("1630825568715-1a4f9405aeeb", 640, 400) + '" alt="木の骨組みと床のイメージ写真" width="640" height="400" loading="lazy" decoding="async">')]
+spec = sec("spec", "work", h2("見えないところを、<br>ていねいに。", "性能と素材のこだわりを、3つに分けてご説明します。", "QUALITY") +
+  '<div class="stabs" role="tablist" aria-label="こだわりの種類">' + "".join(f'<button type="button" role="tab" id="t-{k}" aria-controls="p-{k}" aria-selected="{"true" if i==0 else "false"}">{n}</button>' for i, (k, n, *_r) in enumerate(SPEC)) + '</div>' +
+  "".join(f'<div class="spanel" role="tabpanel" id="p-{k}" aria-labelledby="t-{k}"{"" if i==0 else " hidden"}><div class="sfig">{fig}</div><div class="stx"><h3>{ti}</h3><p>{tx}</p><ul>{"".join(f"<li>{x}</li>" for x in li)}</ul></div></div>' for i, (k, n, ti, tx, li, fig) in enumerate(SPEC)) +
+  '<p class="cap">※図と写真はイメージです。内容は、会社の実際の工法・保証に合わせて書き直します。</p>')
+
+STEPS = [("ご相談", "1か月目", "土地や予算、今の暮らしの困りごとを伺います。無料です。"), ("プランとお見積もり", "2〜3か月目", "間取りと内訳つきの見積もりを出します。何度でも書き直します。"),
+         ("ご契約", "3〜4か月目", "内容と工程表を確認してご契約。仕様はこの時点で書面にします。"), ("着工", "4〜5か月目", "地鎮祭・基礎工事から。現場はいつでも見に来てください。"),
+         ("お引き渡し", "8か月目ごろ", "検査をして、鍵をお渡しします。"), ("点検", "1年・5年・10年", "引き渡し後も、点検にうかがいます。")]
+flowsec = sec("demae", "flow", h2("家づくりの流れ", "はじめてのご相談から、お引き渡しまで。おおよそ8か月〜1年です（目安）。", "FLOW") +
+  '<ol class="tl">' + "".join(f'<li><span class="tm">{m}</span><div><b>{a}</b><p>{b}</p></div></li>' for a, m, b in STEPS) + '</ol>' +
+  '<p class="cap">期間は目安です。土地の状況や工法で変わります。</p>')
+
+area_svg = ('<svg viewBox="0 0 340 240" role="img" aria-label="会社を中心にした対応エリアの地図のイメージ図" class="plan"><rect width="340" height="240" fill="#F3EEE4"/>'
+            '<circle cx="170" cy="120" r="104" fill="#8A5A33" opacity=".07" stroke="#8A5A33" stroke-dasharray="6 6"/><circle cx="170" cy="120" r="56" fill="#8A5A33" opacity=".1"/>'
+            '<path d="M20 60q80 30 150 20t150 40M60 220q40-60 110-100t120-90" stroke="#B8996B" stroke-width="3" fill="none"/>'
+            '<g font-family="Zen Kaku Gothic New,sans-serif" font-size="13" fill="#2A2520"><circle cx="170" cy="120" r="8" fill="#8A5A33"/><text x="170" y="146" text-anchor="middle" font-weight="700">森下工務店</text>'
             '<text x="110" y="70">土浦市</text><text x="230" y="90">牛久市</text><text x="80" y="180">つくばみらい市</text><text x="232" y="190">阿見町</text><text x="150" y="40">石岡市</text></g>'
-            '<text x="330" y="232" text-anchor="end" font-size="11" fill="#2F6FB0" font-family="sans-serif">会社から車で30分圏内</text></svg>')
+            '<text x="330" y="232" text-anchor="end" font-size="11" fill="#8A5A33" font-family="Zen Kaku Gothic New,sans-serif">会社から車で30分圏内</text></svg>')
 
-C = dict(main="#23303A", main2="#2E3E4A", paper="#F5F3EE", wood="#E9E2D3", acc="#2F6FB0", ink="#1D262E", gold="#D8C3A0", line="#d6d1c4", on="#F5F3EE", sub="#5a636a")
+# ---- 第2ラウンド：簡易診断・標準仕様・つくる人 ----
+_ic = lambda d: f'<svg viewBox="0 0 26 26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">{d}</svg>'
+SPECS = [("構造", '<path d="M4 22V8l9-5 9 5v14M4 13h18M13 3v19"/>', "柱・梁は、地元の木を中心に計画します。"), ("断熱", '<path d="M4 4h18v18H4zM9 4v18M15 4v18"/>', "壁・床・天井を、すき間なく包む考え方です。"),
+         ("窓", '<path d="M4 3h18v20H4zM13 3v20M4 13h18"/>', "方角と暮らし方に合わせて、大きさと位置を決めます。"), ("内装", '<path d="M3 22h20M6 22V9l7-5 7 5v13M10 22v-7h6v7"/>', "床・壁・建具の素材を、サンプルを見て選べます。"),
+         ("水まわり", '<path d="M13 3C9 9 6 12 6 16a7 7 0 0 0 14 0c0-4-3-7-7-13z"/>', "キッチン・浴室は、使い方を伺ってから提案します。"), ("保証", '<path d="M13 3l9 4v6c0 5-4 8-9 10-5-2-9-5-9-10V7z"/>', "引き渡し後は、点検にうかがう想定です。")]
+specs = sec("stdspec", "standard", h2("標準仕様", "家づくりの基本になる6つの項目です。選べる範囲は、ご相談の中でご説明します。", "STANDARD") +
+  '<ul class="sgrid">' + "".join(f'<li><span class="sic">{_ic(d)}</span><b>{n}</b><p>{t}</p></li>' for n, d, t in SPECS) + '</ul>' +
+  '<p class="note">内容は表示例です。性能の数値は載せていません。ご契約時に、会社の実際の標準仕様に書き直します。</p>')
+PEOPLE = [("森", "代表・大工", "木の仕事ひと筋", "現場の確認と、最初のご相談を担当します。", "手すり一本でも、同じようにうかがいます。"), ("下", "棟梁", "現場の責任者", "工事の進み方と、仕上がりを担当します。", "現場はいつでも見に来てください。"), ("田", "設計担当", "間取りとプラン", "間取りのご提案と、お見積もりを担当します。", "何度でも、納得いくまで描き直します。")]
+people = sec("people", "people", h2("つくる人", "ご相談から引き渡しまで、顔の見えるメンバーでご案内します。", "MEMBERS") +
+  '<ul class="pgrid">' + "".join(f'<li><span class="wood" aria-hidden="true">{c}</span><div><small>{r}</small><b>{t}</b><p>{d}</p><q>{q}</q></div></li>' for c, r, t, d, q in PEOPLE) + '</ul>' +
+  '<p class="note">名前・役割・ひとことは表示例です。実際のメンバーに書き直します。</p>')
+_Q = [("いつごろ建てたい（直したい）ですか？", ["1年以内", "2〜3年のうち", "まだ決めていない"]), ("いまの家の悩みは？", ["寒い・暑い", "古くなってきた", "狭い・使いにくい"]), ("気になることは？", ["間取りと暮らしやすさ", "素材・木の家", "進め方・費用の考え方"])]
+diag = sec("diag", "diag", h2("家づくり相談の簡易診断", "3つの質問に答えると、おすすめの相談の入り口をお知らせします。", "CHECK") +
+  '<form class="dg" onsubmit="return false">' + "".join(f'<fieldset><legend>Q{i+1}　{q}</legend><div class="opts">' + "".join(f'<label><input type="radio" name="q{i}" value="{j}"><span>{o}</span></label>' for j, o in enumerate(opts)) + '</div></fieldset>' for i, (q, opts) in enumerate(_Q)) +
+  '<div class="dgres" id="dgres" role="status" aria-live="polite">3つ選ぶと、結果が表示されます。</div></form>' +
+  '<p class="note">簡単な目安です。診断で金額や性能は決まりません。</p>')
+
+C = dict(main="#2B2A26", main2="#38352F", paper="#F3EEE4", wood="#E9E0CF", acc="#8A5A33", ink="#2A2520", gold="#B8996B", line="#D9CEB9", on="#F3EEE4", sub="#6B6254")
 G = dict(
  place=place, title_genre="工務店・注文住宅・リフォーム", description="つくば市の工務店「森下工務店」。地元の木で建てる注文住宅から、水まわりのリフォーム、手すり一本の小さな工事まで。",
- fonts_href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap",
- font_head='"Zen Kaku Gothic Antique",sans-serif', font_body='"Zen Kaku Gothic New",sans-serif', name_weight=900, colors=C, radius="4px", rv_menu=True,
- tex=dict(paper="none", wood=grid("#2F6FB0", .08, 16), main=grid("#fff", .05, 24), alt=grid("#2F6FB0", .06, 16)),
- defs=defs, ticker=["11月23日（日）完成見学会　牛久市・平屋の家（表示例）", "年末の小さな修理、受付中です（表示例）"],
- area_line="つくば・土浦・牛久の工務店", name_small="創業1978年", name_big="森下工務店",
- catch="地元の木で建てる注文住宅から、<br>手すり一本の小さな工事まで。", hero=hero, btn2=("#reserve", "無料相談を予約"), fixed2=("#reserve", "無料相談"),
+ fonts_href="", font_head='"Shippori Mincho",serif', font_body='"Zen Kaku Gothic New",sans-serif', name_weight=700, colors=C, radius="2px", rv_menu=True,
+ tex=dict(paper="none", wood="none", main="none", alt="none"), defs=defs,
+ area_line="つくば・土浦・牛久の工務店", name_small="地元の木で建てる家", name_big="森下工務店", hero=hero, hero_alt="木造住宅の骨組みのイメージ写真",
+ hero_cap="※写真はイメージです。", est="Since 1978（表示例）",
+ catch="地元の木で建てる注文住宅から、<br>手すり一本の小さな工事まで。", btn2=("#reserve", "無料相談・見学会"), fixed2=("#reserve", "相談予約"),
  nav=[("#works", "施工事例", "house"), ("#flow", "流れ", "first"), ("#reserve", "相談・見学会", "cal"), ("#access", "会社案内", "pin")],
  share_title="森下工務店（つくばの工務店）", schema="HomeAndConstructionBusiness",
  sections=[
-  scene("どんなことを<br>お考えですか。", "大きな工事も、小さな修理も、まずはご相談ください。", [("家を建てる", "注文住宅<br>平屋・二世帯", "#works", ICONS["house"]), ("直したい", "キッチン<br>浴室・外壁", "#works", ICONS["menu"]), ("小さな工事", "手すり・段差<br>網戸・建具", "#works", ICONS["seat"]), ("まず話を聞きたい", "無料相談<br>見学会", "#reserve", ICONS["talk"])], style="tile"),
+  scene("どんなことを<br>お考えですか。", "大きな工事も、小さな修理も、まずはご相談ください。", [("家を建てる", "注文住宅<br>平屋・二世帯", "#works", ICONS["house"]), ("直したい", "キッチン<br>浴室・外壁", "#works", ICONS["menu"]), ("小さな工事", "手すり・段差<br>網戸・建具", "#works", ICONS["seat"]), ("まず話を聞きたい", "無料相談<br>見学会・資料請求", "#reserve", ICONS["talk"])], style="tile"),
   jirei,
   price_table("工事の種類と費用の目安", "建物の状態で変わります。現地を見てから、内訳つきのお見積もりを出します。", [
     ("新築", [("注文住宅（木造2階建て）", "5〜6か月", "お問い合わせ"), ("平屋", "4〜5か月", "お問い合わせ")]),
     ("リフォーム", [("キッチンの入れ替え", "1〜2週間", "80万円〜"), ("浴室（ユニットバス）", "1週間", "100万円〜"), ("外壁の塗り替え", "2〜3週間", "120万円〜")]),
     ("小さな工事", [("手すりの取り付け", "半日", "2万円〜"), ("網戸・障子の張り替え", "1日", "3,000円〜")])],
-    note="金額は表示例です（税込）。ご契約時に、会社の実際の目安を確認して記入します。"),
-  work("見えないところを、<br>ていねいに。", work_svg, [("組む", "柱や梁は、地元の製材所から仕入れた木を使います。"), ("包む", "壁と屋根の断熱は、図面と写真で記録してお渡しします。"), ("守る", "引き渡し後も、1年・5年・10年に点検にうかがいます。")], "内容は、会社の実際の工法・保証に合わせて書き直します。"),
-  flow("flow", "家づくりの流れ", "はじめてのご相談から、お引き渡しまで。おおよそ8か月〜1年です。", None, "",
-       [("ご相談", "土地や予算、今の暮らしの困りごとを伺います。"), ("プランとお見積もり", "間取りと内訳つきの見積もりを出します。何度でも書き直します。"), ("ご契約", "内容と工程表を確認して、ご契約。"), ("着工", "地鎮祭・基礎工事から。現場はいつでも見に来てください。"), ("お引き渡し", "検査をして鍵をお渡しします。"), ("点検", "1年・5年・10年に点検にうかがいます。")]),
+    note="金額は表示例です（税込）。ご契約時に、会社の実際の目安を確認して記入します。", tag="PRICE"),
+  spec,
+  specs,
+  diag,
+  flowsec,
+  people,
   greeting("ごあいさつ", ["父が大工として始めた工務店を、二代目として継いでいます。", "建てたあとも、同じ町で顔を合わせる仕事です。", "大きな家でも、手すり一本でも、", "同じように話を聞くところから始めます。"], "代表", "森下工務店", None, vertical=False),
   space("対応エリア", area_svg, [("車で30分圏内", "つくば市・土浦市・牛久市・つくばみらい市・阿見町・石岡市"), ("それ以外", "新築はご相談ください。小さな工事は圏内のみです。")], id_="area"),
   review(place, ["打ち合わせが丁寧", "建てたあとも安心", "小さな修理も"]),
-  reserve("無料相談・見学会の予約", "日にち・内容・時間を選ぶだけ。定休日は選べないようになっています。", mode="menu", menus=["家づくりの相談", "リフォームの相談", "完成見学会", "小さな工事の相談"], line_text="見学会の日程や、施工事例の更新をお知らせ。"),
-  news([("11月23日", "牛久市で平屋の完成見学会を行います。"), ("11月10日", "年末の小さな修理の受付をはじめました。"), ("11月01日", "施工事例に「二世帯の家」を追加しました。")], "定休日（毎週水曜）"),
+  reserve("無料相談・見学会の予約", "日にち・内容・時間を選ぶだけ。定休日は選べないようになっています。資料請求もこちらから。", mode="menu", menus=["家づくりの相談", "リフォームの相談", "完成見学会", "資料請求", "小さな工事の相談"], line_text="見学会の日程や、施工事例の更新をお知らせ。"),
+  news([("11月23日", "牛久市で平屋の完成見学会を行います（表示例）。"), ("11月10日", "年末の小さな修理の受付をはじめました（表示例）。"), ("11月01日", "施工事例に「二世帯の家」を追加しました（表示例）。")], "定休日（毎週水曜）"),
   faq([("見積もりは無料ですか？", "はい、現地調査とお見積もりは無料です。"), ("小さな工事だけでも頼めますか？", "はい、手すり一本からうかがいます。"), ("対応エリアはどこまでですか？", "会社から車で30分圏内です。"),
        ("住宅ローンの相談もできますか？", None), ("土地探しから相談できますか？", None), ("保証やアフター点検の内容は？", None), ("工事中の近所へのあいさつはしてもらえますか？", None)]),
   access(place, "つくばエクスプレス 研究学園駅から車で5分", "%E7%A0%94%E7%A9%B6%E5%AD%A6%E5%9C%92%E9%A7%85", title="会社案内・アクセス"),
  ],
  css="""
-.fv{background:#F5F3EE;color:#1D262E}
-.fv .catch,.fv .area{color:#1D262E}
-.fv h1 small{font-size:14px;letter-spacing:.3em;color:#2F6FB0}
-.fv h1 .nm{font-size:clamp(52px,15vw,108px);letter-spacing:.04em}
-.fv .status{background:#fff;border-color:#d6d1c4}
-.fv .btn.line{color:#1D262E;border-color:#1D262E}
-.fv .cap{color:#5a636a}
-.est{display:none}
-.hero-ill{border:2px solid #23303A}
-h2{font-weight:900;letter-spacing:.04em}
-.pnav{background:#fff}
-.tile a{border:2px solid #23303A;border-radius:4px;box-shadow:none}
-.jirei{background:#fff}
-.ftabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.ftabs button{min-height:44px;padding:0 16px;border:2px solid #23303A;background:#fff;font:inherit;font-weight:700;cursor:pointer}
-.ftabs button[aria-pressed="true"]{background:#23303A;color:#fff}
-.cases{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
-.case h3{font-size:16px!important}.case dl{font-size:12px!important;grid-template-columns:2.6em 1fr!important}
-.case{border:1px solid #d6d1c4;background:#F5F3EE;padding:12px}
+:root{--main:#2B2A26;--main2:#38352F;--paper:#F3EEE4;--wood:#E9E0CF;--acc:#8A5A33;--ink:#2A2520;--gold:#B8996B;--line:#D9CEB9;--on:#F3EEE4;--sub:#6B6254;--r:2px;--card:#FBF8F2;--sh:none}
+body{font-family:"Zen Kaku Gothic New",sans-serif;line-height:1.95;letter-spacing:.05em;background:var(--paper)}
+h1,h2,h3,.fv .catch,.nm,.pr,.tile b,.info .tel,footer b,.aisatsu .yoko,.score .n{font-family:"Shippori Mincho",serif}
+section{padding:96px 0}
+h2{font-weight:700;letter-spacing:.08em}
+.tag{border:0;border-radius:0;padding:0;font-family:"Zen Kaku Gothic New",sans-serif;letter-spacing:.4em;font-size:11px;display:flex;align-items:center;gap:12px;color:var(--acc)}
+.tag::after{content:"";width:48px;height:1px;background:var(--acc)}
+.btn,.alinks a,.alinks button,.lbtn,#rv-go{border-radius:2px}
+.fv-photo{min-height:min(94svh,820px)}
+.fv-photo::after{background:linear-gradient(180deg,rgba(30,24,16,.1) 0%,rgba(30,24,16,.15) 35%,rgba(30,24,16,.78) 100%)}
+.fv-photo .wrap{padding-bottom:36px;text-shadow:0 1px 16px rgba(20,14,8,.5)}
+.fv h1 small{font-family:"Zen Kaku Gothic New",sans-serif;font-size:13px;font-weight:500;letter-spacing:.5em}
+.fv .area{letter-spacing:.4em}
+.fv h1 .nm{font-weight:700;letter-spacing:.1em}
+.fv .catch{font-size:clamp(17px,4.6vw,22px);line-height:1.9;font-weight:500}
+.fv-photo .est{border:0;border-top:1px solid rgba(255,255,255,.6);border-radius:0;background:none;color:#fff;padding:8px 0 0;letter-spacing:.3em;font-size:11px;margin:0 0 4px}
+.status{border-radius:2px;background:rgba(20,14,8,.35);backdrop-filter:blur(4px);border-color:rgba(255,255,255,.35)}
+.btn.acc{background:#F3EEE4;color:#2B2A26}
+.pnav{background:var(--card);border-bottom:1px solid var(--line)}
+.pnav svg{color:var(--acc)}
+.tile a{border:1px solid var(--line);border-radius:2px;box-shadow:none;background:var(--card)}
+.tile svg{color:var(--acc)}
+.works{background:var(--paper)}
+.ftabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.ftabs button{min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:2px;background:none;font:inherit;font-weight:500;cursor:pointer;color:var(--ink);letter-spacing:.1em}
+.ftabs button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.fcount{font-size:13px;color:var(--sub);margin-top:12px}
+.cases{display:grid;grid-template-columns:1fr;gap:36px 24px;margin-top:20px}
+.case{border:0;background:none;padding:0}
 .case[hidden]{display:none}
-.cill svg{width:100%;display:block;background:#fff}
-.ck{display:inline-block;background:#2F6FB0;color:#fff;font-size:12px;font-weight:700;padding:1px 8px;margin-top:8px}
-.case h3{font-size:19px;margin-top:4px}
-.case dl{display:grid;grid-template-columns:3em 1fr;gap:2px 8px;font-size:14px;margin-top:6px}
-.case dt{color:#5a636a}
+.case figure{position:relative;overflow:hidden;background:var(--wood)}
+.case figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.case:hover figure img{transform:scale(1.04)}
+.ck{position:absolute;left:0;top:16px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.2em;padding:3px 14px 3px 12px}
+.cb{padding-top:14px}
+.case h3{font-size:21px;font-weight:700;letter-spacing:.06em;line-height:1.5}
+.case dl{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-top:10px;border-top:1px solid var(--line)}
+.case dl div{display:flex;gap:10px;border-bottom:1px solid var(--line);padding:6px 0;font-size:14px}
+.case dt{color:var(--sub);flex:0 0 2.8em}
 .case dd{font-weight:700}
-.note{font-size:13px;color:var(--sub);margin-top:12px}
+.note{font-size:13px;color:var(--sub);margin-top:14px;max-width:40em}
 .menu{background:var(--wood)}
-.job{border-top-color:#2F6FB0}.job b{color:#23303A}
-.aisatsu{background:#23303A!important}
-.seats{background:#fff}
-@media(min-width:760px){.cases{grid-template-columns:repeat(3,1fr)}}
+.pgroup h3{border-left:0;border-top:2px solid var(--acc);padding:10px 0 0}
+.spec{background:var(--wood)}
+.stabs{display:flex;gap:0;margin-top:28px;border-bottom:1px solid var(--ink)}
+.stabs button{flex:1;min-height:52px;border:0;background:none;font:inherit;font-weight:700;letter-spacing:.3em;cursor:pointer;color:var(--sub);border-bottom:3px solid transparent;margin-bottom:-1px}
+.stabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--acc)}
+.spanel{display:grid;gap:20px;margin-top:28px}
+.spanel[hidden]{display:none}
+.sfig svg,.sfig img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:var(--paper)}
+.stx h3{font-size:22px;letter-spacing:.06em}
+.stx p{margin-top:8px}
+.stx ul{list-style:none;margin-top:14px}
+.stx li{position:relative;padding:8px 0 8px 22px;border-top:1px solid var(--line);font-size:14px}
+.stx li::before{content:"";position:absolute;left:2px;top:18px;width:10px;height:1px;background:var(--acc)}
+.demae{background:var(--paper)}
+.tl{list-style:none;margin-top:36px;position:relative;padding-left:0}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--gold)}
+.tl li{position:relative;padding:0 0 30px 34px;display:grid;gap:2px}
+.tl li::before{content:"";position:absolute;left:0;top:9px;width:13px;height:13px;border:1px solid var(--acc);background:var(--paper);transform:rotate(45deg);border-radius:0}
+.tl li:last-child{padding-bottom:0}
+.tl .tm{font-size:12px;letter-spacing:.25em;color:var(--acc);font-weight:700}
+.tl b{font-family:"Shippori Mincho",serif;font-size:20px;letter-spacing:.06em}
+.tl p{font-size:14px;color:var(--sub)}
+.aisatsu{background:var(--main)!important}
+.seats{background:var(--paper)}
+.plan{border-radius:2px}
+.rep{background:var(--main2)!important}
+.rv{background:var(--wood)}
+.rv-box,.line-box,.cal{border-radius:2px;box-shadow:none}
+.chips button{border-radius:2px}
+.cnt button{border-radius:2px}
+.faq details{border-radius:2px}
+.job,.flow li{border-radius:2px;box-shadow:none}
+.map{border-radius:2px}
+.fixed{background:var(--main)}
+.fixed a.tel{background:var(--acc)}
+@media(min-width:760px){.cases{grid-template-columns:repeat(2,1fr)}.spanel{grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}.tl{max-width:640px}.fv-photo .wrap{padding-bottom:64px}}
+@media(min-width:1000px){.cases{grid-template-columns:repeat(3,1fr)}.cases .case:nth-child(1){grid-column:span 2}.cases .case:nth-child(1) figure img{aspect-ratio:16/10}}
+.sgrid,.pgrid{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.sgrid li{background:var(--card);border:1px solid var(--line);padding:16px 14px}
+.sic svg{width:30px;height:30px;color:var(--acc)}
+.sgrid b{display:block;font-family:"Shippori Mincho",serif;font-size:18px;margin-top:6px}
+.sgrid p{font-size:13px;line-height:1.7;color:var(--sub);margin-top:4px}
+.stdspec{background:var(--paper)}.people{background:var(--wood)}
+.pgrid{grid-template-columns:1fr}
+.pgrid li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;background:var(--card);border:1px solid var(--line);padding:16px;align-items:start}
+.wood{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-family:"Shippori Mincho",serif;font-size:30px;font-weight:700;color:#F3EEE4;background:repeating-linear-gradient(8deg,#9a6a3f 0 6px,#8a5a33 6px 11px,#a47548 11px 15px)}
+.pgrid small{font-size:12px;letter-spacing:.2em;color:var(--acc);font-weight:700}
+.pgrid b{display:block;font-family:"Shippori Mincho",serif;font-size:18px}
+.pgrid p{font-size:14px;color:var(--sub)}.pgrid q{display:block;font-size:14px;margin-top:6px;quotes:"「" "」"}
+.diag{background:var(--wood)}
+.dg{margin-top:24px;display:grid;gap:18px;max-width:640px}
+.dg fieldset{border:0;min-width:0}
+.dg legend{font-weight:700;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{cursor:pointer}.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:inline-flex;align-items:center;min-height:48px;padding:0 16px;border:1px solid var(--ink);background:var(--card)}
+.opts input:checked+span{background:var(--ink);color:var(--paper)}
+.opts input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.dgres{background:var(--card);border:1px solid var(--line);padding:18px;color:var(--sub)}
+.dgres b{display:block;font-family:"Shippori Mincho",serif;font-size:20px;color:var(--ink)}
+.dgres a{display:inline-flex;min-height:48px;align-items:center;margin-top:10px;padding:0 20px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700}
+@media(min-width:760px){.sgrid{grid-template-columns:repeat(3,1fr)}.pgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:380px){.sgrid{grid-template-columns:1fr}}
+@media(max-width:380px){.case dl{grid-template-columns:1fr}}
 """,
- js="""(function(){const bs=[...document.querySelectorAll(".ftabs button")],cs=[...document.querySelectorAll(".case")];bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f))})})();""",
+ js="""(function(){const dg=document.querySelector(".dg"),rs=document.getElementById("dgres");if(dg)dg.onchange=()=>{const v=[0,1,2].map(i=>dg.querySelector('input[name=q'+i+']:checked'));if(v.some(x=>!x))return;const [a,b,c]=v.map(x=>+x.value);
+let t,d;if(b===1&&a<2){t="リフォーム相談";d="いまの家を見せていただき、直す範囲を一緒に整理します。"}else if(a===0){t="家づくり相談";d="土地・予算・暮らし方を伺い、進め方の全体像をお伝えします。"}else if(c===1||c===0){t="完成見学会";d="実際の家を見ながら、素材や間取りの雰囲気を確かめられます。"}else{t="資料請求";d="まずは資料を見ながら、ゆっくり考えたい方におすすめです。"}
+rs.innerHTML='<b>おすすめ：'+t+'</b>'+d+'<br><a href="#reserve">この内容で予約へ進む</a>'};
+const bs=[...document.querySelectorAll(".ftabs button")],cs=[...document.querySelectorAll(".case")],ct=document.getElementById("fcount");
+function up(){const n=cs.filter(c=>!c.hidden).length;ct&&(ct.textContent=n+"件の事例");}
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute("aria-pressed",x===b));cs.forEach(c=>c.hidden=!(b.dataset.f==="all"||c.dataset.k===b.dataset.f));up()});up();
+const ts=[...document.querySelectorAll(".stabs button")];ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);document.getElementById(x.getAttribute("aria-controls")).hidden=!on})});})();""",
 )
 
-from sora_conf import apply_sora
-apply_sora(globals(), "koumuten")
+def THEME(html, G):
+    # フォント：見出しは明朝（Shippori Mincho）、本文は Zen Kaku Gothic New
+    html = html.replace("family=Noto+Serif+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700;800&display=swap",
+                        "family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap")
+    return html

@@ -62,39 +62,18 @@
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真1",
-   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/10565607/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "仕上げの比較",
+   "url": "https://images.unsplash.com/photo-1584747144270-fd1549a9f6e8?auto=format&fit=crop&w=900&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/white-and-brown-clothes-hanger-prm2twhXhF8",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "写真2",
-   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/4495704/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真3",
-   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/11899611/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真4",
-   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/31734675/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真5",
-   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/10565603/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "サービス（保管）",
+   "url": "https://images.unsplash.com/photo-1501677110325-0b08be6ad95c?auto=format&fit=crop&w=900&q=70",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/white-textile-on-gray-wire-clothes-hanger-kh_yr3map2o",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
  ],
  "template": {
@@ -102,11 +81,13 @@
   "group": "その他",
   "order": 10,
   "research": [
-   "全国クリーニング生活衛生同業組合連合会：クリーニングの上手な利用（仕上がり日・事故賠償基準）",
-   "消費者庁：クリーニングのトラブル（受け取り時の確認）",
-   "ホットペッパー・エキテンなど、業種をまたいだ口コミの傾向（料金が分かる・待たない）",
-   "これまでの全ジャンルの共通点（料金を先に見せる・はじめての流れ・よくある質問）",
-   "Googleビジネスプロフィール：営業時間・定休日の正確さ"
+   "白洋舍 https://www.hakuyosha.co.jp/ ：品目ごとの具体的な料金・シミ抜きの見せ方",
+   "リネット https://www.lenet.jp/ ：集配の流れ・仕上げコース・保管サービスの説明",
+   "ホワイト急便 https://www.white-kyubin.co.jp/ ：受付から仕上げまでの流れ・スマホで常に出る予約導線",
+   "ポニークリーニング https://www.pony-cleaning.co.jp/ ：品目別の料金表・店舗情報",
+   "せんたく倉庫 https://news.mynavi.jp/home-delivery-cleaning/sentaku-souko/ ：保管サービスの紹介",
+   "my-best 宅配クリーニング比較 https://my-best.com/4952 ：利用者が比べる観点（料金・日数・保管）",
+   "消費者庁・業界団体：洗濯表示（JIS L 0001）の記号の意味"
   ]
  }
 }

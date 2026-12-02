@@ -19,65 +19,97 @@ place = {
  "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空の塾。塾名・住所・電話・料金はすべて架空",
 }
 
-N, G2, Y = "#1F3A5A", "#2F5D50", "#F2C14E"
-defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="1.2"/></filter>'
- f'<symbol id="board" viewBox="0 0 220 130"><rect x="4" y="4" width="212" height="112" rx="6" fill="{G2}" stroke="#8a6a44" stroke-width="7"/>'
- '<g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".9"><path d="M24 34h10M29 29v10M44 34q6-8 12 0t12 0"/><path d="M24 64l14 18 26-34"/><path d="M90 30h40M90 44h70M90 58h54"/><circle cx="170" cy="86" r="16"/><path d="M154 86h32M170 70v32"/></g>'
- f'<path d="M30 116h40v6H30z" fill="#fff" opacity=".8"/><rect x="150" y="113" width="22" height="7" rx="2" fill="{Y}"/></symbol>'
- f'<symbol id="desk" viewBox="0 0 160 90"><rect x="6" y="30" width="148" height="12" rx="3" fill="#C9A46A" stroke="{N}" stroke-width="2.4"/><path d="M20 42v44M140 42v44" stroke="{N}" stroke-width="5"/>'
- f'<path d="M30 28l40-6 40 6v-4l-40-6-40 6z" fill="#fff" stroke="{N}" stroke-width="2"/><path d="M70 18v10" stroke="{N}" stroke-width="2"/><path d="M118 26l26-16" stroke="{Y}" stroke-width="5" stroke-linecap="round"/><path d="M144 10l4-3" stroke="{N}" stroke-width="3"/></symbol>'
- f'<symbol id="clock" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="#fff" stroke="{N}" stroke-width="2.6"/><path d="M20 9v11l7 5" fill="none" stroke="{N}" stroke-width="2.6" stroke-linecap="round"/></symbol>'
- f'<symbol id="kid" viewBox="0 0 60 80"><circle cx="30" cy="20" r="14" fill="#F6D7BE" stroke="{N}" stroke-width="2.4"/><path d="M16 18q2-14 14-14t14 14q-6-6-14-6t-14 6z" fill="{N}"/><path d="M8 80q0-34 22-34t22 34z" fill="{Y}" stroke="{N}" stroke-width="2.4"/></symbol>'
- f'<symbol id="teacher" viewBox="0 0 60 80"><circle cx="30" cy="20" r="14" fill="#F6D7BE" stroke="{N}" stroke-width="2.4"/><path d="M16 20q0-16 14-16t14 16l-4-8q-10 4-20 0z" fill="#5a4636"/><path d="M8 80q0-34 22-34t22 34z" fill="#fff" stroke="{N}" stroke-width="2.4"/><path d="M30 46v34" stroke="{N}" stroke-width="2"/></symbol>'
-)
+N, Y, ACC = "#1F3A5A", "#F2C14E", "#C9501F"
+UN = lambda i, w=900: f"https://images.unsplash.com/{i}?auto=format&fit=crop&w={w}&q=70"
+PH_CLASS, PH_NOTE, PH_PEN = "photo-1727109369808-fbab005cca4b", "photo-1511871893393-82e9c16b81e3", "photo-1599081595921-238c45c87bda"
+_L = "Unsplash License（商用利用可・クレジット不要）"
+IMAGES = [
+ {"use": "トップ（OGP用・ローカル）", "url": "img/hero-wide.webp, img/hero-tall.webp", "source": "Pexels", "page": "https://www.pexels.com/photo/5905443/", "license": "Pexels License（商用利用可・クレジット不要）"},
+ {"use": "トップの写真カード（日本の教室）", "url": UN(PH_CLASS), "source": "Unsplash", "page": "https://unsplash.com/photos/an-empty-classroom-with-desks-and-a-chalkboard-nkgAw4SFsWM", "license": _L},
+ {"use": "定期テスト対策（ノートと鉛筆）", "url": UN(PH_NOTE), "source": "Unsplash", "page": "https://unsplash.com/photos/pencil-on-opened-notebook-9n1USijYJZ4", "license": _L},
+ {"use": "学習報告（ノートと蛍光ペン）", "url": UN(PH_PEN), "source": "Unsplash", "page": "https://unsplash.com/photos/black-and-white-book-beside-brown-pencil-OFJ4iDE2VuE", "license": _L},
+]
+IMG = lambda i, alt, cls="": f'<img class="{cls}" src="{UN(i)}" alt="{alt}" width="900" height="600" loading="lazy" decoding="async">'
 
-hero = (f'<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="黒板と机、ノートと鉛筆、時計のある教室のイメージイラスト"><rect width="360" height="260" rx="22" fill="#EAF1F6"/><g filter="url(#rough)">'
-        '<use href="#board" x="30" y="22" width="220" height="130"/><use href="#clock" x="282" y="30" width="48" height="48"/>'
-        '<use href="#teacher" x="262" y="98" width="70" height="94"/><use href="#kid" x="80" y="116" width="64" height="86"/><use href="#desk" x="40" y="168" width="170" height="90"/>'
-        f'<path d="M0 240h360" stroke="{N}" stroke-width="3"/></g></svg>')
+# ---- 悩み→答え（付せん）
+_tr = [("授業についていけない", "どこで分からなくなったか、小テストで一緒に探します。つまずいた所まで戻って、1枚ずつ進めます。", "y"),
+       ("家だと勉強しない", "教室で宿題を始める「自習の時間」をつくれます。やる場所とやる時間を先に決めます。", "b"),
+       ("テスト前だけ頑張る", "テスト3週間前から計画表をつくり、ふだんの週にも少しずつ復習を入れます。", "p")]
+trouble = sec("trouble", "trouble", h2("こんなお悩み、<br>ありませんか。", "付せんをタップすると、教室での答え方が開きます。") +
+  '<div class="fusens">' + "".join(f'<details class="fs {c}"><summary><span class="q">Q</span>{q}</summary><p>{a}</p></details>' for q, a, c in _tr) + '</div>')
 
-# 学年ごとの週1・2・3回の月謝（1対2の個別指導・80分・税込の表示例）
-GR = [("小学生", [8800, 15400, 20900]), ("中学1・2年", [11000, 19800, 27500]), ("中学3年", [13200, 24200, 33000]), ("高校生", [14300, 26400, 36300])]
-chips = lambda name, opts: '<div class="gk" role="group" aria-label="' + name + '">' + "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-v="{i}">{o}</button>' for i, o in enumerate(opts)) + "</div>"
-geppi = sec("geppi", "geppi", h2("学年と回数を選ぶと、<br>月謝の目安が出ます。", "体験授業の前に、だいたいの金額を知っておけます。") +
+# ---- 月謝シミュレーター
+GR = [("小学生", [8800, 15400, 20900]), ("中1・2", [11000, 19800, 27500]), ("中3", [13200, 24200, 33000]), ("高校生", [14300, 26400, 36300])]
+def chips(name, opts):
+    return f'<div class="gk" role="group" aria-label="{name}">' + "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-v="{i}">{o}</button>' for i, o in enumerate(opts)) + '</div>'
+geppi = sec("geppi", "geppi", h2("月謝の目安を、<br>その場で。", "3つ選ぶだけ。体験授業の前に、だいたいの金額が分かります。", "月謝シミュレーター") +
   '<div class="gp" data-t=\'' + str([p for _, p in GR]).replace(" ", "") + '\'>'
-  '<p class="gl">学年</p>' + chips("学年", [g for g, _ in GR]) +
-  '<p class="gl">週の回数（1回80分）</p>' + chips("週の回数", ["週1回", "週2回", "週3回"]) +
-  '<p class="gl">授業のかたち</p>' + chips("授業のかたち", ["先生1人に生徒2人", "先生1人に生徒1人"]) +
-  '<div class="gr" aria-live="polite"><p>月謝の目安<b id="gp-m">—</b></p><p>1か月の授業<b id="gp-h">—</b></p></div>'
-  '<ul class="gx"><li><span>入塾金</span><span></span><span>11,000円</span></li><li><span>教材費</span><span></span><span>学年・教科で変わります</span></li><li><span>季節講習（夏・冬・春）</span><span></span><span>希望した人だけ</span></li></ul></div>'
-  '<p class="note">金額は表示例です（税込）。実際の料金は塾が決めます。教材費・季節講習は、面談で見積もりを書いてお渡しします。</p>')
+  '<p class="gl"><i>1</i>学年</p>' + chips("学年", [g for g, _ in GR]) +
+  '<p class="gl"><i>2</i>週の回数（1回80分）</p>' + chips("週の回数", ["週1回", "週2回", "週3回"]) +
+  '<p class="gl"><i>3</i>授業のかたち</p>' + chips("授業のかたち", ["先生1人に生徒2人", "先生1人に生徒1人"]) +
+  '<div class="gr" aria-live="polite"><p class="big">月謝の目安<b><span id="gp-m">—</span><small>円／月</small></b></p>'
+  '<p>1か月の授業<b id="gp-h">—</b></p><p>初月の合計の目安<b><span id="gp-f">—</span><small>円</small></b></p></div>'
+  '<ul class="gx"><li><span>月謝</span><span></span><span id="gp-a">—</span></li><li><span>入塾金（初月のみ）</span><span></span><span>11,000円</span></li><li><span>教材費・季節講習</span><span></span><span>別途（面談で見積もり）</span></li></ul></div>'
+  '<p class="note">金額はすべて表示例です（税込）。実際の料金は塾が決めます。</p>')
 
-C = dict(main=N, main2="#284a6e", paper="#FAFAF6", wood="#EAF1F6", acc="#E2683C", ink="#1b2633", gold=Y, line="#dbe3ea", on="#FAFAF6", sub="#5a6672")
+# ---- 時間割
+_days = "月火水木金土日"
+_slots = ["16:30", "18:00", "19:40"]
+_fit = {"s": [(0, 1, 2, 3, 4, 5), (0, 1, 2, 3, 4, 5), ()], "m": [(), (0, 1, 2, 3, 4, 5), (0, 1, 2, 3, 4)], "k": [(), (), (0, 1, 2, 3, 4)]}  # 小・中・高×時間ごとの曜日
+def _cell(si, d):
+    if d == 6: return '<span class="tc off">休</span>'
+    if d == 5 and si == 2: return '<span class="tc off">–</span>'
+    cl = "".join(k for k in "smk" if d in _fit[k][si])
+    return f'<span class="tc" data-g="{cl}">{"●" if cl else "–"}</span>'
+_tt = ('<div class="tt" id="tt" role="table" aria-label="1週間の時間割の例（表示例）"><div class="ttr th"><span></span>' + "".join(f'<span class="{"off" if i == 6 else ""}">{d}</span>' for i, d in enumerate(_days)) + '</div>' +
+  "".join(f'<div class="ttr"><span class="tl">{t}</span>' + "".join(_cell(si, d) for d in range(7)) + '</div>' for si, t in enumerate(_slots)) + '</div>')
+week = sec("week", "week", h2("通いやすい曜日と時間を、<br>見つけてください。", "学年を選ぶと、通いやすいコマが光ります。", "1週間の時間割") +
+  '<div class="gk wk" id="wk" role="group" aria-label="学年">' + "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}" data-g="{c}">{n}</button>' for i, (n, c) in enumerate([("小学生", "s"), ("中学生", "m"), ("高校生", "k")])) + '</div>' + _tt +
+  '<p class="note">時間割は表示例です。土曜は13:00〜20:00、日曜は休みです。部活や習い事に合わせて組みます。</p>')
+
+# ---- 定期テスト対策
+_st = [("3週間前", "学校の範囲とテスト日を確認し、計画表をつくる"), ("2週間前", "苦手な単元を先生と解き直す"), ("1週間前", "学校のワークを回して、答え合わせをする"), ("前日", "間違えやすい所だけ見直して、早めに休む"), ("テスト後", "答案を見て、次の目標を決める")]
+testprep = sec("testprep", "testprep", h2("定期テスト対策の流れ。", "横にスワイプして、5つの段階を見られます。", "テスト対策") +
+  '<ol class="steps" tabindex="0" aria-label="定期テスト対策の流れ">' + "".join(f'<li><span class="sn">{i+1}</span><b>{a}</b><p>{b}</p></li>' for i, (a, b) in enumerate(_st)) + '</ol>' +
+  f'<figure class="ph">{IMG(PH_NOTE, "開いたノートと鉛筆のイメージ写真")}</figure>')
+
+# ---- 学習報告
+report = sec("report", "report", h2("授業のあと、<br>報告が届きます。", "保護者の方へ、その日の様子をお送りします。", "学習報告のイメージ") +
+  '<div class="rp-wrap"><div class="phone"><div class="noti"><span class="ap">ことのは個別指導塾</span><span class="tm">いま</span><b>本日の学習報告が届きました</b></div>'
+  '<article class="rcard"><h3>学習報告<small>12月2日（火）</small></h3><dl>'
+  '<dt>単元</dt><dd>中2 数学：一次関数のグラフ</dd><dt>できたこと</dt><dd>式からグラフをかく手順を、自分で説明できました。</dd>'
+  '<dt>次回までの宿題</dt><dd>ワーク p.42〜43（10分ほど）</dd><dt>先生のひとこと</dt><dd>途中式を丁寧に書けていました。次回は文章題に進みます。</dd></dl></article></div>'
+  f'<figure class="ph">{IMG(PH_PEN, "ノートと蛍光ペンのイメージ写真")}</figure></div>'
+  '<p class="note">報告の見本です（表示例）。実際の形式は塾が決めます。</p>')
+
+# ---- 先生紹介
+_tc = [("K", "国語・社会", "言葉", "「どうして？」を大切に、答えまでの道すじを一緒に言葉にします。"), ("M", "数学・理科", "道", "計算ミスの原因を探して、同じ間違いを減らしていきます。"), ("S", "英語", "声", "声に出して読むところから、少しずつ自信をつけます。")]
+teachers = sec("teachers", "teachers", h2("先生の紹介。", "担当教科とひとこと。紹介は表示例です。", "講師") +
+  '<div class="tcs">' + "".join(f'<article class="tcard"><span class="ini" aria-hidden="true">{i}</span><div><h3>{n}の先生</h3><p class="sub">担当：{n}</p><p>{c}</p></div></article>' for (i, n, _, c) in [(a, b, _x, d) for a, b, _x, d in _tc]) + '</div>')
+
+C = dict(main=N, main2="#284a6e", paper="#FBFCFD", wood="#EEF3F8", acc=ACC, ink="#1b2633", gold=Y, line="#dbe3ea", on="#FFFFFF", sub="#4f5d6b")
 G = dict(
  place=place, title_genre="個別指導・小中高・定期テスト対策", description="宇都宮駅前の「ことのは個別指導塾」。小学生から高校生まで、先生1人に生徒1〜2人。月謝の目安をその場で出せます。無料体験授業あり。",
- fonts_href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;900&family=BIZ+UDPGothic:wght@400;700&display=swap",
- font_head='"Zen Maru Gothic",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="12px", rv_menu=True,
- tex=dict(paper=grid(N, .05, 22), wood="none", main="none", alt="none"),
- defs=defs, area_line="宇都宮駅から歩いて4分　小・中・高", name_small="個別指導塾", name_big="ことのは",
- catch="分かるまで、<br>何度でも聞いていい教室です。", hero=hero, btn2=("#reserve", "無料体験を予約"), fixed2=("#geppi", "月謝"),
+ fonts_href="", font_head='"Zen Maru Gothic",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="14px", rv_menu=True,
+ tex=dict(paper="none", wood="none", main="none", alt="none"), defs="", area_line="宇都宮駅から歩いて4分　小・中・高", name_small="個別指導塾", name_big="ことのは",
+ catch="分かるまで、何度でも聞いていい教室。", hero="", btn2=("#reserve", "無料体験を予約"), fixed2=("#geppi", "月謝"),
  nav=[("#geppi", "月謝", "bag"), ("#menu", "コース", "menu"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
  share_title="ことのは個別指導塾（宇都宮）", schema="EducationalOrganization",
  sections=[
-  scene("こんな時に、<br>相談してください。", "", [("テスト前", "定期テストの<br>2週間前から", "#menu", ICONS["cal"]), ("苦手教科", "1教科だけ<br>でもOK", "#geppi", ICONS["talk"]), ("受験", "志望校の<br>相談から", "#first", ICONS["first"]), ("自習", "自習室は<br>何度でも", "#seats", ICONS["house"])], style="tile"),
-  geppi,
-  price_table("コースと時間割", "授業は1回80分。曜日と時間は、部活や習い事に合わせて選べます。", [
+  trouble, geppi, week,
+  price_table("コースと料金の表示例", "授業は1回80分。曜日と時間は、部活や習い事に合わせて選べます。", [
     ("小学生", [("算数・国語の個別指導", "週1回〜", "8,800円〜"), ("中学準備（6年生の冬から）", "週1回〜", "8,800円〜")]),
-    ("中学生", [("5教科から選ぶ個別指導", "週1回〜", "11,000円〜"), ("定期テスト対策（テスト前2週間）", "授業のある人", "無料"), ("高校受験コース（中3）", "週2回〜", "24,200円〜")]),
-    ("高校生", [("数学・英語の個別指導", "週1回〜", "14,300円〜"), ("大学受験の相談", "月1回", "無料")]),
-    ("時間割", [("1時間目", "", "15:30〜16:50"), ("2時間目", "", "17:00〜18:20"), ("3時間目", "", "18:40〜20:00"), ("4時間目（中高生）", "", "20:20〜21:40")])],
-    note="料金は月謝（税込）の表示例です。土曜は13:00からの時間割になります。"),
+    ("中学生", [("5教科から選ぶ個別指導", "週1回〜", "11,000円〜"), ("定期テスト対策（テスト前）", "授業のある人", "無料"), ("高校受験コース（中3）", "週2回〜", "24,200円〜")]),
+    ("高校生", [("数学・英語の個別指導", "週1回〜", "14,300円〜"), ("大学受験の相談", "月1回", "無料")])],
+    note="料金は月謝（税込）の表示例です。"),
+  testprep, report, teachers,
   flow("first", "はじめての方へ", "体験授業のあとに、無理に入塾をすすめることはありません。", None, "",
        [("お問い合わせ", "電話か、このページの予約からどうぞ。"), ("学習相談", "保護者の方と一緒に、今の様子と目標を伺います（30分）。"), ("無料体験授業", "ふだんと同じ80分の授業を受けてみてください。"), ("お見積もり", "曜日・回数と月謝、教材費を紙に書いてお渡しします。")]),
-  work("3つの<br>約束ごと。", '<svg viewBox="0 0 340 200" role="img" aria-label="先生が生徒の横に座って、ノートを一緒に見ているイメージイラスト"><rect width="340" height="200" fill="#EAF1F6"/><g filter="url(#rough)">'
-       '<use href="#teacher" x="190" y="50" width="90" height="120"/><use href="#kid" x="80" y="60" width="86" height="114"/><use href="#desk" x="40" y="120" width="260" height="96"/>'
-       f'<rect x="230" y="18" width="84" height="40" rx="10" fill="#fff" stroke="{N}" stroke-width="2"/><path d="M244 32h56M244 44h36" stroke="{N}" stroke-width="2"/><path d="M60 24l8 8 16-18" fill="none" stroke="{C["acc"]}" stroke-width="4" stroke-linecap="round"/></g></svg>',
-       [("聞く", "「分からない」と言いやすいよう、先生は生徒の横に座ります。"), ("備える", "定期テストの2週間前から、学校の範囲に合わせて対策します。"), ("伝える", "毎回の授業の様子を、保護者の方へ連絡帳でお伝えします。")]),
   greeting("塾長からのごあいさつ", ["勉強が苦手なのは、", "どこで分からなくなったかが、見えていないだけのことが多いです。", "一緒にそこまで戻って、", "一歩ずつ進めていきましょう。"], "塾長", "言葉 はじめ", None, vertical=False),
   space("教室のご案内", f'<svg viewBox="0 0 340 200" role="img" aria-label="教室の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="{N}" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><path d="M180 8v170"/>'
         + "".join(f'<rect x="{x}" y="{y}" width="44" height="30" rx="4" fill="#EAF1F6"/>' for x in (24, 78, 130) for y in (28, 72)) +
-        f'<rect x="200" y="28" width="112" height="70" rx="6" fill="#FDF3D6"/><rect x="200" y="114" width="60" height="50" rx="6"/><path d="M60 178v-12h60v12" stroke="{C["acc"]}"/></g>'
-        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="162" fill="{C["acc"]}" text-anchor="middle">入口</text></g></svg>',
+        f'<rect x="200" y="28" width="112" height="70" rx="6" fill="#FDF3D6"/><rect x="200" y="114" width="60" height="50" rx="6"/><path d="M60 178v-12h60v12" stroke="{ACC}"/></g>'
+        f'<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1b2633"><text x="96" y="126" text-anchor="middle">個別ブース</text><text x="256" y="68" text-anchor="middle">自習室</text><text x="230" y="144" text-anchor="middle">面談室</text><text x="90" y="162" fill="{ACC}" text-anchor="middle">入口</text></g></svg>',
         [("個別ブース", "となりを気にせず、先生とだけ話せる仕切りつきの席です。"), ("自習室", "塾生は開いている時間ならいつでも使えます。"), ("面談室", "保護者の方との面談や、進路の相談に使います。"), ("送り迎え", "入口の前に車を一時停車できます。")]),
   review(place, ["質問しやすい", "連絡がこまめ", "自習室が静か"]),
   reserve("無料体験・学習相談の予約", "日にちとご用件を選ぶだけ。日曜日は選べないようになっています。", mode="menu", menus=["無料体験授業", "学習相談（保護者の方）", "自習室の見学"], line_text="時間割の変更や、季節講習のお知らせをお届けします。"),
@@ -87,36 +119,120 @@ G = dict(
        ("合格実績はありますか？", None), ("兄弟で通うと割引はありますか？", None), ("送り迎えの車はとめられますか？", "入口の前に一時停車できます。")]),
   access(place, "JR宇都宮駅西口から歩いて4分", "%E5%AE%87%E9%83%BD%E5%AE%AE%E9%A7%85", title="開いている時間・アクセス"),
  ],
- css=f"""
-.fv{{background:#FAFAF6 {grid(N, .06, 22)};color:#1b2633}}
-.fv .area,.fv .catch{{color:#1b2633}}
-.fv h1 small{{color:{G2}}}
-.fv h1 .nm{{font-size:clamp(68px,20.5vw,140px);color:{N};white-space:nowrap;display:inline-block;width:fit-content;padding:0 .04em;background:linear-gradient(transparent 72%,rgba(242,193,78,.75) 72%,rgba(242,193,78,.75) 94%,transparent 94%)}}
-.fv .status{{background:#fff;border-color:#dbe3ea}}.fv .btn.line{{color:#1b2633;border-color:#1b2633}}.fv .cap{{color:#5a6672}}
-.tile a{{background:#fff;border:2px solid #EAF1F6}}
-.geppi{{background:#fff}}
-.gp{{background:#EAF1F6;border-radius:16px;padding:16px;margin-top:18px;max-width:640px}}
-.gl{{font-weight:700;font-size:14px;margin:10px 0 6px}}.gl:first-child{{margin-top:0}}
-.gk{{display:flex;flex-wrap:wrap;gap:8px}}
-.gk button{{min-height:48px;padding:0 14px;border:2px solid {N};background:#fff;color:{N};border-radius:24px;font:700 15px "BIZ UDPGothic",sans-serif;cursor:pointer}}
-.gk button[aria-pressed="true"]{{background:{N};color:#fff}}
-.gr{{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}}
-.gr p{{margin:0;background:{N};color:#fff;border-radius:12px;padding:10px 12px;font-size:13px}}
-.gr b{{display:block;font:900 24px "Zen Maru Gothic",sans-serif;color:{Y}}}.gr b small{{font-size:14px;margin-left:6px;color:#fff}}
-.gx{{margin-top:14px;display:grid;gap:4px}}
-.gx li{{list-style:none;display:flex;gap:8px;align-items:baseline;font-size:14px}}
-.gx li span:nth-child(2){{flex:1;border-bottom:1px dotted #8896a3}}
-.note{{font-size:13px;color:var(--sub);margin-top:10px}}
-.menu{{background:#EAF1F6}}
-.job{{border-top-color:{Y}}}.job b{{color:{N}}}
-.aisatsu{{background:{G2}!important}}
-""",
- js="""(function(){const g=document.querySelector(".gp");if(!g)return;const T=JSON.parse(g.dataset.t),S=[0,0,0];
-const gs=[...g.querySelectorAll(".gk")];
+ css="",
+ js="""(function(){const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const g=document.querySelector(".gp");
+if(g){const T=JSON.parse(g.dataset.t),S=[0,0,0],F=11000,gs=[...g.querySelectorAll(".gk")],cur={m:0,f:0};
+const set=(id,v)=>document.getElementById(id).textContent=v.toLocaleString();
+function anim(k,id,to){if(RM){cur[k]=to;set(id,to);return}const a=cur[k],t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/450),e=1-Math.pow(1-p,3);set(id,Math.round(a+(to-a)*e));if(p<1)requestAnimationFrame(f);else cur[k]=to})(t0)}
 function u(){let m=T[S[0]][S[1]];if(S[2]===1)m=Math.round(m*1.6/100)*100;const n=(S[1]+1)*4;
-document.getElementById("gp-m").textContent=m.toLocaleString()+"円";document.getElementById("gp-h").innerHTML=`${n}回<small>約${Math.round(n*80/60)}時間</small>`}
-gs.forEach((k,i)=>k.onclick=e=>{const b=e.target.closest("button");if(!b)return;k.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");S[i]=+b.dataset.v;u()});u();})();""",
+anim("m","gp-m",m);anim("f","gp-f",m+F);document.getElementById("gp-a").textContent=m.toLocaleString()+"円";
+document.getElementById("gp-h").innerHTML=n+"回<small>約"+Math.round(n*80/60)+"時間</small>"}
+gs.forEach((k,i)=>k.onclick=e=>{const b=e.target.closest("button");if(!b)return;k.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");S[i]=+b.dataset.v;u()});u();}
+const wk=document.getElementById("wk"),tt=document.getElementById("tt");
+if(wk&&tt){function w(c){tt.querySelectorAll(".tc[data-g]").forEach(x=>x.classList.toggle("on",x.dataset.g.includes(c)))}
+wk.onclick=e=>{const b=e.target.closest("button");if(!b)return;wk.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");w(b.dataset.g)};w("s");}
+})();""",
 )
 
-from sora_conf import apply_sora
-apply_sora(globals(), "juku")
+THEME_CSS = f"""
+:root{{--main:{N};--main2:#284a6e;--paper:#FBFCFD;--wood:#EEF3F8;--acc:{ACC};--ink:#1b2633;--gold:{Y};--line:#dbe3ea;--on:#fff;--sub:#4f5d6b;--r:16px;--card:#fff;--sh:0 10px 28px -18px rgba(31,58,90,.4)}}
+body{{font-family:"BIZ UDPGothic",sans-serif;letter-spacing:.02em;line-height:1.85}}
+h2,h3,.nm,.pr,.tag{{font-family:"Zen Maru Gothic",sans-serif}}
+h2{{font-weight:900;letter-spacing:.03em;color:{N};font-size:clamp(25px,6.4vw,34px)}}
+.dark h2,.dark h3{{color:#fff}}
+section{{padding:64px 0}}
+.tag{{background:#FDF3D6;border:0;color:{N};letter-spacing:.08em;white-space:normal}}
+.fv.jh{{background:#FBFCFD repeating-linear-gradient(180deg,transparent 0 31px,rgba(31,58,90,.09) 31px 32px);color:{N};padding:26px 0 30px}}
+.fv.jh .wrap{{display:grid;gap:18px}}
+.jh .nmline{{font:700 14px "Zen Maru Gothic",sans-serif;color:{N};letter-spacing:.12em}}
+.jh h1{{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:clamp(34px,10.4vw,60px);line-height:1.35;color:{N};letter-spacing:.02em;word-break:keep-all;text-wrap:balance}}
+.jh h1 em{{font-style:normal;background:linear-gradient(transparent 55%,rgba(242,193,78,.9) 55% 92%,transparent 92%);padding:0 .06em}}
+.jh .lead2{{color:{"#4f5d6b"};max-width:30em}}
+.chips3{{display:flex;flex-wrap:wrap;gap:8px;list-style:none}}
+.chips3 li{{background:#fff;border:2px solid {N};border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;color:{N}}}
+.jh .status{{background:#fff;border:1px solid var(--line);color:{N}}}
+.jh .btn.acc{{background:{N};color:#fff}}.jh .btn.line{{border-color:{N};color:{N}}}
+.jh .pcard{{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 18px 36px -22px rgba(31,58,90,.6);border:6px solid #fff;transform:rotate(1.2deg)}}
+.jh .pcard img{{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}}
+.jh .cap{{color:#4f5d6b;text-align:left;padding:0}}
+@media(min-width:860px){{.fv.jh .wrap{{grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding-top:30px}}.jh .pcard{{grid-column:2;grid-row:1/8}}.fv.jh .wrap>*{{grid-column:1}}.fv.jh .wrap>.pcard{{grid-column:2}}}}
+.fusens{{display:grid;gap:14px;margin-top:24px}}
+@media(min-width:760px){{.fusens{{grid-template-columns:repeat(3,1fr);align-items:start}}}}
+.fs{{border-radius:4px 4px 18px 4px;padding:16px 16px;box-shadow:0 8px 14px -8px rgba(31,58,90,.35);transform:rotate(-.8deg)}}
+.fs:nth-child(2){{transform:rotate(.9deg)}}.fs.y{{background:#FDEFB4}}.fs.b{{background:#DCEBF7}}.fs.p{{background:#FBE0DA}}
+.fs summary{{cursor:pointer;font:900 17px "Zen Maru Gothic",sans-serif;color:{N};list-style:none;display:flex;gap:10px;align-items:center;min-height:48px}}
+.fs summary::-webkit-details-marker{{display:none}}.fs .q{{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:{N};color:#fff;display:grid;place-items:center;font-size:15px}}
+.fs p{{margin-top:8px;font-size:15px}}
+.geppi{{background:var(--wood)}}
+.gp{{background:#fff;border-radius:22px;padding:18px;margin-top:20px;max-width:680px;box-shadow:var(--sh)}}
+.gl{{display:flex;gap:8px;align-items:center;font:900 15px "Zen Maru Gothic",sans-serif;color:{N};margin:16px 0 8px}}.gl:first-child{{margin-top:0}}
+.gl i{{font-style:normal;width:24px;height:24px;border-radius:50%;background:{Y};display:grid;place-items:center;font-size:13px}}
+.gk{{display:flex;flex-wrap:wrap;gap:8px}}
+.gk button{{flex:1 1 calc(50% - 8px);min-height:56px;padding:0 12px;border:2px solid {N};background:#fff;color:{N};border-radius:14px;font:900 16px "Zen Maru Gothic",sans-serif;cursor:pointer}}
+.gk button[aria-pressed="true"]{{background:{N};color:#fff;box-shadow:0 4px 0 {Y}}}
+.gr{{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}}
+.gr p{{margin:0;background:#EEF3F8;color:{N};border-radius:14px;padding:10px 12px;font-size:13px}}
+.gr .big{{grid-column:1/-1;background:{N};color:#fff;padding:14px 16px}}
+.gr b{{display:block;font:900 24px "Zen Maru Gothic",sans-serif}}.gr .big b{{color:{Y};font-size:clamp(40px,12vw,56px);line-height:1.2;font-variant-numeric:tabular-nums}}
+.gr b small{{font-size:13px;margin-left:6px;color:inherit;font-weight:700}}
+.gx{{margin-top:14px;display:grid;gap:4px}}.gx li{{list-style:none;display:flex;gap:8px;align-items:baseline;font-size:14px}}.gx li span:nth-child(2){{flex:1;border-bottom:1px dotted #8896a3}}
+.note{{font-size:13px;color:var(--sub);margin-top:12px}}
+.week{{background:#fff}}.wk{{margin-top:18px;max-width:520px}}.wk button{{flex:1 1 0}}
+.tt{{margin-top:14px;border:2px solid {N};border-radius:14px;overflow:hidden;background:#fff}}
+.ttr{{display:grid;grid-template-columns:52px repeat(7,1fr)}}.ttr span{{padding:12px 0;text-align:center;font-size:14px;border-top:1px solid var(--line);border-left:1px solid var(--line)}}
+.ttr.th span{{background:{N};color:#fff;font-weight:700;border-color:{N};padding:8px 0}}.ttr.th span.off,.tc.off{{background:#e3e6ea;color:#8a949e}}
+.tl{{background:#EEF3F8;font-weight:700;font-size:11px!important}}.tc{{color:#b9c3cd}}
+.tc.on{{background:{Y};color:{N};font-weight:900;box-shadow:inset 0 0 0 2px {N}}}
+@media(prefers-reduced-motion:no-preference){{.tc{{transition:background .25s}}.tc.on{{animation:glow 1.6s ease-in-out infinite alternate}}.gk button{{transition:background .2s,color .2s}}}}
+@keyframes glow{{to{{background:#f8d98a}}}}
+.testprep{{background:var(--wood)}}
+.steps{{list-style:none;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin:20px -20px 0;padding-inline:20px;scroll-padding-inline:20px;-webkit-overflow-scrolling:touch}}
+.steps li{{flex:0 0 72%;max-width:260px;scroll-snap-align:start;background:#fff;border-radius:16px;padding:16px;box-shadow:var(--sh);border-top:6px solid {Y}}}
+.steps .sn{{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:{N};color:#fff;font-weight:900;margin-right:8px}}
+.steps b{{font:900 20px "Zen Maru Gothic",sans-serif;color:{N}}}.steps p{{font-size:14px;margin-top:8px}}
+@media(min-width:900px){{.steps li{{flex:1 1 0;max-width:none}}.steps{{margin-inline:0;padding-inline:0}}}}
+.ph{{margin:20px 0 0}}.ph img{{width:100%;height:auto;border-radius:18px;display:block;aspect-ratio:3/2;object-fit:cover}}
+.report{{background:#fff}}
+.rp-wrap{{display:grid;gap:22px;margin-top:20px;align-items:center}}.rp-wrap .ph{{margin:0}}
+@media(min-width:860px){{.rp-wrap{{grid-template-columns:1fr 1fr}}}}
+.phone{{background:#1b2633;border-radius:30px;padding:16px 12px 18px;max-width:380px;box-shadow:0 20px 36px -22px rgba(31,58,90,.7)}}
+.noti{{background:rgba(255,255,255,.94);border-radius:16px;padding:10px 12px;font-size:13px;display:grid;grid-template-columns:1fr auto;gap:2px 8px}}
+.noti .ap{{font-size:11px;color:#5a6672}}.noti .tm{{font-size:11px;color:#5a6672}}.noti b{{grid-column:1/-1;color:{N}}}
+.rcard{{background:#fff;border-radius:16px;padding:14px;margin-top:10px}}
+.rcard h3{{color:{N};font-size:17px;display:flex;justify-content:space-between;align-items:baseline}}.rcard h3 small{{font-size:12px;color:#5a6672;font-weight:400}}
+.rcard dt{{font-size:12px;font-weight:700;color:{ACC};margin-top:8px}}.rcard dd{{font-size:14px;margin:0}}
+.teachers{{background:var(--wood)}}
+.tcs{{display:grid;gap:12px;margin-top:20px}}@media(min-width:760px){{.tcs{{grid-template-columns:repeat(3,1fr)}}}}
+.tcard{{display:flex;gap:14px;background:#fff;border-radius:16px;padding:16px;box-shadow:var(--sh)}}
+.ini{{flex:0 0 auto;width:56px;height:56px;border-radius:50%;background:{Y};color:{N};font:900 26px "Zen Maru Gothic",sans-serif;display:grid;place-items:center;border:3px solid {N}}}
+.tcard h3{{font-size:17px;color:{N}}}.tcard .sub{{font-size:12px;color:var(--sub)}}.tcard p{{font-size:14px;margin-top:4px}}
+.menu{{background:#fff}}.demae,.seats{{background:var(--paper)}}
+.job,.pgroup h3{{border-color:{Y}}}
+.aisatsu{{background:{N}!important}}
+.tile a{{background:#fff}}
+"""
+
+def _hero_pic(G):
+    """トップ写真：img/hero-*.webp（ローカル）があればそれ、無ければ Unsplash の教室写真"""
+    hi = G.get("hero_img")
+    if hi:
+        return (f'<picture class="fv-bg"><source media="(max-width:700px)" srcset="{hi.get("tall") or hi["wide"]}"><img src="{hi["wide"]}" '
+                f'alt="{hi.get("alt") or G["place"]["name"] + "のイメージ写真"}" width="1600" height="900" fetchpriority="high" decoding="async"></picture>')
+    return f'<img src="{UN(PH_CLASS)}" alt="日本の教室の机と黒板のイメージ写真" width="900" height="675" fetchpriority="high" decoding="async">'
+
+def THEME(html, G):
+    import re
+    P = G["place"]
+    hero = (f'<header class="fv jh" id="top"><div class="wrap">'
+      f'<p class="nmline">{P["name"]}　<span>{G["area_line"]}</span></p>'
+      '<h1><em>分かるまで</em>、<em>何度でも</em><br>聞いていい教室。</h1>'
+      '<p class="lead2">小学生から高校生まで。先生が横に座って、つまずいた所から一緒に進めます。</p>'
+      '<ul class="chips3"><li>先生1人に生徒2人まで</li><li>月謝の目安がその場で分かる</li><li>無料体験授業</li></ul>'
+      '<p class="status" id="status" role="status"><span class="dot"></span><span id="status-text">営業時間を確認しています</span></p>'
+      f'<div class="btns"><a class="btn acc" href="tel:{P["phone_digits"]}">電話する　{P["phone"]}</a><a class="btn line" href="#reserve">無料体験を予約</a></div>'
+      f'<figure class="pcard">{_hero_pic(G)}</figure>'
+      '<p class="cap">※写真はイメージです</p></div></header>')
+    html = re.sub(r'<header class="fv.*?</header>', lambda m: hero, html, count=1, flags=re.S)
+    link = '<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=BIZ+UDPGothic:wght@400;700&display=swap" rel="stylesheet">'
+    return html.replace("</head>", link + "<style>" + THEME_CSS + "</style></head>", 1)
