@@ -76,7 +76,7 @@ G = dict(
  css="""
 .fv{background:#F7F3EE;color:#2E2B28}
 .fv .area,.fv .catch{color:#2E2B28}
-.fv h1 .nm{font-size:clamp(50px,15vw,128px);line-height:.92;color:#3D3A36;font-weight:500;display:block;font-family:"Cormorant Garamond",serif}
+.fv h1 .nm{font-size:clamp(50px,15vw,128px);line-height:.92;color:#F6F1EA;text-shadow:0 2px 22px rgba(0,0,0,.4);font-weight:500;display:block;font-family:"Cormorant Garamond",serif}
 .fv h1 .nm i{color:#B9786B;display:inline-block;padding-bottom:.12em}
 .fv .status{background:#fff;border-color:#e3dbcf}.fv .btn.line{color:#2E2B28;border-color:#2E2B28}.fv .cap{color:#6b655e}
 .tile a{background:#fff;border:1px solid #e3dbcf}

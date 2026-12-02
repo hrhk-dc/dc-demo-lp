@@ -12,6 +12,7 @@
 - ink  : 模様の色（なければアクセント色）
 模様はどれも薄く（文字の読みやすさを落とさない）、SVGを小さく繰り返すだけなので軽い。
 """
+import re
 import urllib.parse
 
 
@@ -135,24 +136,56 @@ def css(spec, C):
     dp, dps = PAT(spec.get("darkpat", "none"), spec.get("darkink", C.get("gold", "#c9a65a")), spec.get("darkop", ".08"))
     g1 = f"radial-gradient(120% 70% at 0% 0%,color-mix(in srgb,{glow} 55%,transparent),transparent 60%)"
     g2 = f"radial-gradient(110% 70% at 100% 100%,color-mix(in srgb,{glow} 50%,transparent),transparent 62%)"
-    light = "section:not(.dark),section.menu"
+    light = "section:not(.dark):not(.bd-dk),section.menu:not(.bd-dk)"
     out = [
         # 明るい項目：質感＋模様＋角の光（奇数・偶数で模様と光の位置を切り替える）
         f"{light}{{background-image:{g1},{p1},{tx}!important;background-size:auto,{p1s},{txs}!important;background-repeat:no-repeat,repeat,repeat!important;background-attachment:scroll!important}}",
-        f"section:not(.dark):nth-of-type(even){{background-image:{g2},{p2},{tx}!important;background-size:auto,{p2s},{txs}!important}}",
+        f"section:not(.dark):not(.bd-dk):nth-of-type(even){{background-image:{g2},{p2},{tx}!important;background-size:auto,{p2s},{txs}!important}}",
         # 暗い項目・フッター：上質な暗い質感
-        f"section.dark:not(.menu),footer{{background-image:radial-gradient(90% 60% at 50% 0%,rgba(255,255,255,.07),transparent 70%),{dp},{dk}!important;"
+        f"section.dark:not(.menu),section.bd-dk,footer{{background-image:radial-gradient(90% 60% at 50% 0%,rgba(255,255,255,.07),transparent 70%),{dp},{dk}!important;"
         f"background-size:auto,{dps},{dks}!important;background-repeat:no-repeat,repeat,repeat!important}}",
         # 本文の下地：項目の間に見える body にも質感
         f"body{{background-image:{tx};background-size:{txs}}}",
         # 項目のつなぎ目に細い飾り線
-        f"section:not(.dark)+section:not(.dark)::before{{content:'';position:absolute;left:50%;top:0;width:min(220px,46%);height:1px;transform:translateX(-50%);"
+        f"section:not(.dark):not(.bd-dk)+section:not(.dark):not(.bd-dk)::before{{content:'';position:absolute;left:50%;top:0;width:min(220px,46%);height:1px;transform:translateX(-50%);"
         f"background:linear-gradient(90deg,transparent,color-mix(in srgb,{acc} 45%,transparent),transparent);pointer-events:none}}",
     ]
     return "".join(out)
 
 
+_DARKVAR = ("var(--main)", "var(--main2)", "var(--s-dark)", "var(--ink)")
+
+
+def _is_dark(v):
+    v = v.strip().lower()
+    if any(v.startswith(d) for d in _DARKVAR):
+        return True
+    m = re.match(r"#([0-9a-f]{3}|[0-9a-f]{6})\b", v)
+    if not m:
+        return False
+    r, g, b = _hex(m.group(1))
+    return (r * 299 + g * 587 + b * 114) / 1000 < 90
+
+
+def mark_dark(html):
+    """ジャンルのCSSで暗い背景にしている項目（.dark が付いていないもの）に bd-dk を付ける"""
+    css = "".join(re.findall(r"<style[^>]*>(.*?)</style>", html, re.S))
+    def sub(m):
+        cls, id_ = m.group(1), m.group(2)
+        if "dark" in cls.split():
+            return m.group(0)
+        sels = [re.escape("." + cls.split()[0]), re.escape("#" + id_)] if cls else [re.escape("#" + id_)]
+        for sel in sels:
+            for r in re.finditer(r"(?:^|[},])\s*(?:section)?" + sel + r"\s*\{([^}]*)\}", css):
+                for v in re.findall(r"background(?:-color)?\s*:\s*([^;!}]+)", r.group(1)):
+                    if _is_dark(v):
+                        return f'<section class="{cls} bd-dk" id="{id_}"'
+        return m.group(0)
+    return re.sub(r'<section class="([^"]*)" id="([^"]*)"', sub, html)
+
+
 def apply(html, spec, G):
     if not spec:
         return html
+    html = mark_dark(html)
     return html.replace("</head>", f'<style id="backdrop">{css(spec, G.get("colors", {}))}</style></head>', 1)

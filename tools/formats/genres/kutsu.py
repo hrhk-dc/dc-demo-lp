@@ -72,7 +72,7 @@ G = dict(
  css="""
 .fv{background:#F5EEE2;color:#2F2620}
 .fv .area,.fv .catch{color:#2F2620}
-.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#2F2620;letter-spacing:.06em;white-space:nowrap}
+.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#F4EADB;text-shadow:0 2px 22px rgba(0,0,0,.45);letter-spacing:.06em;white-space:nowrap}
 .fv .status{background:#fff;border-color:#ddd0bb}.fv .btn.line{color:#2F2620;border-color:#2F2620}.fv .cap{color:#6a5e52}
 .tile a{background:#fff;border:1px solid #ddd0bb}
 .repair{background:#2F2620;color:#F5EEE2}.repair h2,.repair .lead{color:#F5EEE2}

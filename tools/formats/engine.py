@@ -417,7 +417,7 @@ b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .tile b{{font-family:{head};font-size:17px;line-height:1.4}}
 .tile small{{font-size:12px;line-height:1.5;margin-top:6px;color:var(--sub)}}
 .menu.dark h2,.menu.dark .lead{{color:var(--on)}}
-.tiers{{display:grid;gap:18px;margin-top:30px}}
+.tiers{{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}}
 .tier{{background:rgba(255,255,255,.045);border:1px solid color-mix(in srgb,var(--on) 22%,transparent);padding:20px;border-radius:var(--r)}}
 .tier .head{{display:flex;gap:14px;align-items:center}}
 .tier .rank{{flex:0 0 auto;min-width:56px;height:56px;display:grid;place-items:center;padding:0 8px;font-family:{head};font-size:28px;font-weight:700;background:var(--on);color:var(--main);border-radius:14px}}
@@ -429,14 +429,14 @@ b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .tier p,.mcard p{{font-size:14px;opacity:.85;margin-top:6px}}
 .tier svg{{width:100%;max-width:340px;margin-top:6px}}
 .badge{{display:inline-block;font-size:11px;font-weight:700;background:var(--acc);color:#fff;padding:1px 9px;border-radius:999px;margin-left:6px;vertical-align:3px;font-family:{body}}}
-.mcards{{display:grid;gap:18px;margin-top:30px}}
+.mcards{{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}}
 .mcard{{background:rgba(255,255,255,.05);border:1px solid color-mix(in srgb,currentColor 20%,transparent);padding:16px;border-radius:var(--r)}}
 .menu:not(.dark) .mcard{{background:var(--card);border-color:var(--line);box-shadow:var(--sh)}}
 .mill svg{{width:100%;display:block}}
 .ala{{margin-top:30px;display:grid;gap:4px;max-width:560px}}
 .ala li{{list-style:none;display:flex;gap:8px;align-items:baseline}}
 .ala li span:nth-child(2){{flex:1;border-bottom:1px dotted color-mix(in srgb,currentColor 45%,transparent)}}
-.pgroups{{display:grid;gap:22px;margin-top:26px}}
+.pgroups{{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:26px}}
 .pgroup h3{{font-size:19px;border-left:4px solid var(--acc);padding-left:10px;margin-bottom:6px}}
 .ptable{{width:100%;border-collapse:collapse}}
 .ptable th,.ptable td{{padding:12px 4px;border-bottom:1px solid var(--line);text-align:left;font-weight:500;vertical-align:top}}
@@ -448,7 +448,7 @@ b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .work .grid,.seats .grid,.demae .grid,.news .grid,.access .grid{{display:grid;gap:24px;margin-top:26px}}
 .jobs{{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}}
 .job{{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:16px 12px;display:grid;grid-template-columns:auto 1fr;gap:10px}}
-.job b{{writing-mode:vertical-rl;font-family:{head};font-size:22px;font-weight:700;color:var(--acc);letter-spacing:.15em}}
+.job b{{writing-mode:vertical-rl;white-space:nowrap;font-family:{head};font-size:22px;font-weight:700;color:var(--acc);letter-spacing:.15em}}
 .job p{{font-size:14px;line-height:1.7}}
 .aisatsu{{background:var(--main)!important;color:var(--on)}}
 .aisatsu .box{{display:grid;justify-items:end;gap:18px;margin-top:22px}}
@@ -468,7 +468,7 @@ b,.nm{{word-break:auto-phrase;overflow-wrap:break-word;line-break:strict}}
 .score .n{{font-family:{head};font-size:58px;font-weight:700;line-height:1}}
 .stars{{position:relative;font-size:22px;letter-spacing:2px;color:rgba(255,255,255,.25)}}
 .stars i{{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#e6c06a;font-style:normal}}
-.points{{display:grid;gap:12px;margin-top:22px}}
+.points{{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-top:22px}}
 .points div{{border-left:3px solid var(--acc);padding:4px 0 4px 14px}}
 .points b{{display:block;font-family:{head};font-size:17px}}
 .demae{{background:var(--wood)}}
@@ -565,7 +565,7 @@ footer b{{display:block;font-family:{head};font-size:22px;color:var(--on);margin
  footer{{padding-bottom:40px}}
 }}
 @media(min-width:900px){{.tiers,.mcards.c3{{grid-template-columns:repeat(3,minmax(0,1fr))}}}}
-@media(max-width:600px){{.jobs{{grid-template-columns:1fr}}.cards{{grid-template-columns:repeat(2,minmax(0,1fr))}}.fuda b{{min-height:6.4em}}}}
+@media(max-width:600px){{.jobs{{grid-template-columns:1fr}}.cards{{grid-template-columns:repeat(2,minmax(0,1fr))}}.cards>:last-child:nth-child(odd){{grid-column:1/-1}}.fuda b{{min-height:6.4em}}}}
 @media(prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important;scroll-behavior:auto!important}}}}
 """
 
@@ -665,7 +665,7 @@ section .wrap>h2+.tag,section .wrap>.tag{display:table;margin-inline:auto}
 .s-sc i{flex:0 1 140px!important}
 .s-wm{left:0!important;right:0!important;text-align:center;display:flex;justify-content:center}
 .pgroup>h3,.cal h3,.cal .legend{text-align:center}
-.pgroup>h3{display:table;margin-inline:auto}
+.pgroup>h3{display:table;margin-inline:auto;border-left:0!important;padding-left:0!important;border-bottom:2px solid var(--acc);padding-bottom:4px}
 .cal,.line-box,.rv-box,.sns{margin-inline:auto}
 .cal{max-width:560px}
 .rv-box .chips,.rv-box label,.rv-box button,.cal .legend,.sns{justify-content:center;text-align:center}
@@ -673,6 +673,7 @@ section .wrap>h2+.tag,section .wrap>.tag{display:table;margin-inline:auto}
 .mcards,.tiers,.pgroups,.cards,.points,.jobs{justify-content:center}
 .btns,.fv .btns{justify-content:center}
 .wrap>p.cap,.wrap>p.note{margin-inline:auto}
+footer .tag{background:rgba(255,255,255,.92)!important;color:#222!important;border-color:transparent!important}
 html{overflow-x:hidden}/* スクロール演出（右からスライド）で、表示前に横にはみ出さないように */
 .mq{overflow:hidden;white-space:nowrap;background:var(--acc);color:#fff;padding:13px 0;font-weight:700;letter-spacing:.12em;font-size:14px;position:relative;z-index:2}
 .mq-t{display:inline-block;animation:mqscroll 36s linear infinite;will-change:transform}

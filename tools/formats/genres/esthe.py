@@ -72,7 +72,7 @@ G = dict(
  css="""
 .fv{background:#FAF8F4;color:#3A3F3B}
 .fv .area,.fv .catch{color:#3A3F3B}
-.fv h1 .nm{font-size:clamp(90px,28vw,180px);color:#6D7F73;letter-spacing:.1em}
+.fv h1 .nm{font-size:clamp(90px,28vw,180px);color:#EEF3EE;text-shadow:0 2px 22px rgba(0,0,0,.4);letter-spacing:.1em}
 .fv h1 small{font-size:16px;letter-spacing:.3em}
 .fv .status{background:#fff;border-color:#e2e4dc}.fv .btn.line{color:#3A3F3B;border-color:#3A3F3B}.fv .cap{color:#6a706b}
 .pnav{background:#fff}
@@ -112,7 +112,7 @@ G["kata"] = dict(
            "btn": ("#reserve", "このコースで予約する")},
  anshin={"title": "ご来店の前に", "lead": "完全個室で、ほかのお客様と会うことはありません。",
          "tags": ["完全個室", "当日予約OK", "はじめての方に説明あり", "2回目以降の特典あり", "駐車場あり", "カード・電子マネー可"],
-         "rows": [("お部屋", "完全個室・3部屋"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "前日までにお電話で"), ("予約の締め切り", "来店の1時間前まで")]},
+         "rows": [("お部屋", "完全個室・1部屋"), ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル", "前日までにお電話で"), ("予約の締め切り", "来店の1時間前まで")]},
  updates={"title": "最近の、<br>お店のこと。", "lead": "施術の様子やお知らせを、Instagramから並べています。",
           "items": [("12.01", "お知らせ", "年末は12月27日まで営業します", PX(1926811, 600, 600), "エステサロンの店内のイメージ写真"),
                     ("11.24", "施術", "冬の乾燥ケアに、保湿フェイシャルのご案内", PX(35884499, 600, 600), "フェイシャルエステのイメージ写真"),
