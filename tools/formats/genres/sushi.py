@@ -186,6 +186,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:3;grid-row:au
 .seatlist b,.seatlist span{direction:ltr;writing-mode:vertical-rl;max-height:16em;line-height:1.8;font-size:14px}
 /* 出前・お持ち帰り */
 .sizes div{writing-mode:vertical-rl;padding:12px 8px!important;line-height:1.7}
+.sizes{direction:rtl}.sizes>*{direction:ltr}
 .flow{display:flex!important;direction:rtl;gap:10px}
 .flow li{flex:1;min-width:0;display:flex!important;flex-direction:column;align-items:center;gap:10px!important;direction:ltr}
 .flow li::before{content:counter(f,cjk-decimal)!important;width:34px!important;height:34px!important;font-style:normal!important}
@@ -239,7 +240,7 @@ section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1;margin-t
 .yomi b{font-family:"Shippori Mincho B1",serif;font-size:22px;margin-right:6px}
 .note{font-size:13px;color:var(--sub);margin-top:10px;text-align:center}
 @media(min-width:901px) and (max-width:1100px){.str-t{padding-left:2px!important;padding-right:2px!important;gap:8px!important}}
-@media(max-width:1000px){section .wrap{grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr)!important}section .wrap>h2{grid-column:2!important}section .wrap>.lead{grid-column:3!important}.yuno .big{opacity:.06!important;right:auto!important;left:-40px!important;top:40px!important;z-index:0}section .wrap>h2,section .wrap>.lead{grid-row:2!important}section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1!important;grid-row:auto!important;margin-top:22px}}
+@media(max-width:1000px){section .wrap{grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr)!important}section .wrap>h2{grid-column:2!important;max-height:9.5em}section .wrap>.lead{grid-column:3!important;max-height:13em}.yuno .big{opacity:.06!important;right:auto!important;left:-40px!important;top:40px!important;z-index:0}section .wrap>h2,section .wrap>.lead{grid-row:2!important}section .wrap>:not(.s-sc):not(h2):not(.lead):not(.big){grid-column:1/-1!important;grid-row:auto!important;margin-top:22px}}
 """,
  js="""(function(){const box=document.getElementById("kanji"),out=document.getElementById("yomi");box.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.innerHTML=`<b>${b.textContent}</b>${b.dataset.y}　旬の目安：${b.dataset.s}`})})();""",
 )
@@ -289,4 +290,4 @@ G["kata"] = dict(
 )
 
 # 背景デザイン（質感・模様・光）。backdrop.py が使う
-BACKDROP = {'tex': 'fiber', 'pat': 'seigaiha', 'alt': 'ichimatsu', 'dark': 'velvet', 'darkpat': 'seigaiha', 'glow': '#ffffff', 'op': '.09'}
+BACKDROP = {'tex': 'fiber', 'pat': 'seigaiha', 'alt': 'asanoha', 'dark': 'velvet', 'darkpat': 'seigaiha', 'glow': '#ffffff', 'op': '.09'}
