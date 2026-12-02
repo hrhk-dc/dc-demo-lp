@@ -382,10 +382,10 @@ section .lead{margin-top:6px}
 #review .score .n,#review h2,#access h2{color:#F3EEE4}
 #review h2::before,#access h2::before{color:#E2C48F;background-image:linear-gradient(#E2C48F,#E2C48F)}
 @media(max-width:380px){.case dl{grid-template-columns:1fr}}
-.ptabs{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding:2px 2px 8px;scroll-snap-type:x proximity;scrollbar-width:none}
+.ptabs{display:flex;gap:4px 22px;overflow-x:auto;margin-top:14px;padding:2px 2px 6px;scroll-snap-type:x proximity;scrollbar-width:none}
 .ptabs::-webkit-scrollbar{display:none}
-.ptabs button{flex:0 0 auto;scroll-snap-align:start;min-height:48px;padding:0 20px;border:1px solid var(--acc);background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);color:var(--acc);font:inherit;font-weight:700;font-size:15px;letter-spacing:.06em;cursor:pointer;border-radius:2px}
-.ptabs button[aria-selected=true]{background:var(--acc);color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.ptabs button{flex:0 0 auto;scroll-snap-align:start;min-height:44px;padding:0 4px;border:0;border-radius:0;background:none;color:rgba(43,36,30,.55);font:inherit;font-weight:700;font-size:16px;letter-spacing:.06em;cursor:pointer;box-shadow:none}
+.ptabs button[aria-selected=true]{color:var(--acc);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:8px}
 .ptabs button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 #menu .pgroups{margin-top:6px!important;display:block}
 #menu .pgroup[hidden]{display:none}
