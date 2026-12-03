@@ -18,7 +18,7 @@ def _page(G):
     h = h.replace('<a class="btn acc" href="tel:None">電話する　None</a>', '<a class="btn acc" href="https://maps.app.goo.gl/Lap2wVDv84cwaSZq5?g_st=ic" target="_blank" rel="noopener">Googleマップで開く</a>')
     h = h.replace('<a class="tel" href="tel:None">電話する</a>', '<a class="tel" href="#access">営業時間</a>')
     h = h.replace('<p><a class="tel" href="tel:None">None</a></p>', '<p>電話番号：お店に確認して記入します</p>')
-    h = re.sub(r'<span class="tag">[35]万円プランの<wbr>機能イメージ</span>','',h)
+    h = re.sub(r'<span class="tag">[0-9]+万円プランの<wbr>機能イメージ</span>','',h)
     h = h.replace('"telephone": null, ', '').replace('"telephone": null,', '')
     return h
 _e.page = _page
@@ -38,7 +38,7 @@ G = dict(
     note="掲載内容はサンプルです。実際の内容・料金は、お店でご確認ください。"),
   flow("first", "ご来店の流れ（表示例）", "ご来店からの流れは、お店に確認して記入します。下はイメージです。", None, "",
        [("ご来店前（表示例）", "予約の要否は、お店に確認して記入します。"), ("ご来店（表示例）", "お店に確認して記入します。"), ("ご案内（表示例）", "内容は、お店に確認して記入します。")]),
-  reserve("ご予約（表示例）", "日にちと時間を選ぶだけのイメージです。実際のご予約方法は、お店のご方針に合わせます。", mode="menu", menus=["カット（表示例）"], line_text="営業日や臨時休業をお知らせ（表示例）。"),
+  reserve("ご予約（表示例）", "日にちと時間は表示例です（営業日・時間は未確認のため仮の表示）。実際のご予約方法は、お店のご方針に合わせます。", mode="menu", menus=["カット（表示例）"], line_text="営業日や臨時休業をお知らせ（表示例）。"),
   news([("12月01日", "営業日・営業時間のお知らせは、ここに載せます（表示例）。")], "定休日はお店に確認して記入します"),
   faq([("営業時間を教えてください", None), ("定休日はいつですか？", None), ("料金を教えてください", None), ("予約は必要ですか？", None), ("駐車場はありますか？", None), ("支払い方法は？", None)]),
   access(place, "最寄り駅からの徒歩時間は、お店に確認して記入します", "%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%95%A8%E5%B8%82%E5%8D%97%E7%94%BA2%E4%B8%81%E7%9B%AE16-11%20%E7%90%86%E5%AE%B9%20%E3%82%AB%E3%83%AF%E3%82%B5%E3%82%AD", title="営業時間・アクセス"),
@@ -46,7 +46,7 @@ G = dict(
  css="""
 .fv h1 .nm{font-size:clamp(40px,12vw,100px);white-space:normal;line-height:1.1}
 .note{font-size:13px;color:var(--sub);margin-top:10px}
-.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}
+.fv-photo .status{color:#fff;background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.5)}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}
 .fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}
 .fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}
 """,
