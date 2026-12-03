@@ -1,5 +1,5 @@
 {
- "count": 36,
+ "count": 37,
  "demos": [
   {
    "date": "2026-12-04",
@@ -9,6 +9,15 @@
    "area": "埼玉県戸田市",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tsunan-k7m2/",
    "google_maps_url": "https://www.google.com/maps/search/%E3%81%A4%E3%81%AA%E3%82%93/@35.8087201,139.6776699,19z"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "hood-kawaguchi-r5c9",
+   "name": "hood",
+   "category": "飲食店",
+   "area": "埼玉県川口市付近",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/hood-kawaguchi-r5c9/",
+   "google_maps_url": "https://www.google.com/maps/search/hood/@35.803281999999996,139.75022479999998,19z"
   },
   {
    "date": "2026-12-04",

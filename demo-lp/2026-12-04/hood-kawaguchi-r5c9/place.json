@@ -1,0 +1,90 @@
+{
+ "name": "hood",
+ "name_kana": null,
+ "category": "飲食店",
+ "types": [
+  "restaurant"
+ ],
+ "address": "住所は要確認（Googleマップの位置：埼玉県川口市付近）",
+ "postal_code": null,
+ "area": "埼玉県川口市付近",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A071)"
+ ],
+ "notes": "案件番号 A071、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "google_maps_url": "https://www.google.com/maps/search/hood/@35.803281999999996,139.75022479999998,19z",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（コーヒーのイメージ）",
+   "url": "img/g1.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1484157239365-80e635261db7",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（お料理のイメージ）",
+   "url": "img/g2.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（パンのイメージ）",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1608100743854-decfbbea206e",
+   "license": "Unsplash License（商用利用可）"
+  }
+ ]
+}
