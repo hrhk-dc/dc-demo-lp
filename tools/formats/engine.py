@@ -210,7 +210,7 @@ def access(place, station, maps_q, title="営業時間・アクセス"):
     rows = "".join(f'<tr data-d="{DNUM[h["day"]]}"><th>{h["day"]}曜</th><td>{h["text"].replace(", ", ",<br>")}</td></tr>' for h in place["hours"])
     return sec("access", "access", h2(title) +
                f'<div class="grid"><div><table class="hours">{rows}</table></div><div class="info"><p>{place.get("address") or "住所は、お店に確認して記入します"}</p><p>{station}</p>'
-               + (f'<p><a class="tel" href="tel:{place["phone_digits"]}">{place["phone"]}</a></p>' if place.get("phone") else '<p>電話番号は、お店に確認して記入します</p>') +
+               + (f'<p><a class="tel" href="tel:{place["phone_digits"]}">{place["phone"]}</a></p>' if place.get("phone") else '') +
                f'<iframe class="map" loading="lazy" title="地図" src="https://www.google.com/maps?q={maps_q}&z=16&output=embed"></iframe>'
                f'<div class="alinks"><a href="{place["google_maps_url"]}" target="_blank" rel="noopener">Googleマップで開く</a><button type="button" id="share">このお店を友だちに送る</button></div></div></div>', dark=True)
 

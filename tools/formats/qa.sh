@@ -2,10 +2,11 @@
 # 使い方: sh tools/formats/qa.sh <slug>          → お手本 templates/<slug> をチェック
 #        sh tools/formats/qa.sh demo-lp/<日付>/<slug> → 実店舗デモをチェック
 # 機械チェック＋スクショ（/tmp/qa/<最後の名前>/ に sheet.png など）
-case "$1" in */*) D=/home/claude/dc-demo-lp/$1;; *) D=/home/claude/dc-demo-lp/templates/$1;; esac
+R="$(cd "$(dirname "$0")/../.." && pwd)"   # リポジトリのルート（場所に依存しない）
+case "$1" in */*) D=$R/$1;; *) D=$R/templates/$1;; esac
 set -- "$(basename $1)"
-python3 /home/claude/dc-demo-lp/tools/formats/check_demo.py $D | grep -E "NG|OK$|/"
-python3 /home/claude/dc-demo-lp/tools/formats/screenshot.py $D >/dev/null 2>&1
+python3 $R/tools/formats/check_demo.py $D | grep -E "NG|OK$|/"
+python3 $R/tools/formats/screenshot.py $D >/dev/null 2>&1
 mkdir -p /tmp/qa/$1 && rm -f /tmp/qa/$1/*
 python3 - "$D" "$1" <<'PY'
 import sys

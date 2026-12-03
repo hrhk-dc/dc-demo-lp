@@ -3,7 +3,7 @@
 import json, io, zipfile, hashlib, base64, html, shutil
 from pathlib import Path
 
-ROOT = Path("/home/claude/dc-demo-lp")
+ROOT = Path(__file__).resolve().parent.parent
 
 CSS = """<style>
 :root{--ink:#2B211A;--paper:#F7F2E8;--red:#B85A1E;--line:#E3D9C6}

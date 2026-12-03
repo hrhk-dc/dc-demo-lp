@@ -16,6 +16,12 @@ description: "完了報告アプリの訪問リストに保存されたGoogleマ
 5. `/api/demo-url` にURLを登録する → 訪問リストと完了報告に「デモサイトを開く」が出る（アプリは5分ごとに確認）。依頼は自動で消える
 6. EmDash（my-emdash-site.hrhk.workers.dev）の「デモLP」ページは日付フォルダの一覧 https://dc-demo-sites.pages.dev/ にリンクしているので、毎回の編集は不要
 
+## 品質の大原則（必読）
+
+- **デモは必ずジャンル別テンプレート（/templates/ のお手本）を土台にする。** `make_shop.py new` で作ったお手本の全コピーから始め、セクション・写真・機能を削らない。ゼロから簡易版を作らない。詳細・ジャンル対応表は `dc-demo-site` スキルの「制作方式の原則」。
+- **情報が薄い店（電話・営業時間・メニュー不明）でも、テンプレートの具体性で作る。** 差し替えるのは店名・地域・ジャンル語・座標だけ。品書き・価格・営業時間・店主紹介・強みはお手本のサンプルを「表示例」と注記して残す。「お店に確認して記入します」だけの空欄ページは禁止。
+- 公開前に `sh tools/formats/qa.sh demo-lp/<訪問日>/<slug>` を通す。品質ゲート（お手本比のセクション・画像・本文量）が不合格なら作り直す。簡易フォールバックでは公開しない。
+
 ## 準備（毎回）
 
 - `add_repo(owner: "hrhk-dc", repo: "dc-demo-lp", access: "push")` で接続し、`/home/claude/dc-demo-lp` にクローン（既にあれば `git pull`）。リポジトリの `CLAUDE.md` も読む。
@@ -29,9 +35,9 @@ description: "完了報告アプリの訪問リストに保存されたGoogleマ
    - `dc-demo-site` スキルの手順1〜5に従う（提案シートは作らない／公開の手順6は下の3でまとめて行う）。
    - **ジャンル別お手本（32種類）を土台に作る**：`python3 tools/formats/make_shop.py list` でジャンルを選び、`make_shop.py new <ジャンル> <visitDate> <slug>` → 設定ファイルの文章・料金をお店の情報に書き換え → `make_shop.py build ...` → `sh tools/formats/qa.sh demo-lp/<visitDate>/<slug>`。お手本一覧 https://dc-demo-sites.pages.dev/templates/
    - 70点の制限はなし。品質はお手本と同じかそれ以上を目指す。
-   - 店舗情報は依頼の `info` を土台にし、足りない分は `mapsUrl` を WebFetch やブラウザで読んで補う。分からない情報は載せない。
+   - 土台のお手本から削らない（原則は上の「品質の大原則」）。店舗情報は依頼の `info` を土台にし、足りない分は `mapsUrl` を WebFetch やブラウザで読んで補う。分からない情報は載せない。
    - 置き場所：`demo-lp/<visitDate>/<店名ローマ字-ランダム4文字>/index.html` と `place.json`
-   - 機械チェック30項目が全部OKになるまで直す。見た目チェック（sheet.png を見る）は最大3周。お手本の架空店舗の文章・値段を残さない。
+   - 機械チェック（品質ゲート含む）が全部OKになるまで直す。見た目チェック（sheet.png を見る）は最大3周。品質ゲートを含む全項目OKにする。お手本の架空店舗の名前・地域・電話・住所は残さない（中身のサンプルは「表示例」として残す）。
    - 閉業・休業の店は作らず `python3 tools/queue.py skip <caseNo>`。既存のホームページがある店は作ったうえで報告に「既存サイトあり」と書く。
 3. **公開する**
    - `python3 tools/build_index.py` で一覧ページ（トップと日付ごと）を作り直す。

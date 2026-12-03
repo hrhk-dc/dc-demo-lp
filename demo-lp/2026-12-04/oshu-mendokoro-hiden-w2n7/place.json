@@ -5,7 +5,7 @@
  "types": [
   "store"
  ],
- "address": "住所は要確認（Googleマップの位置：埼玉県戸田市付近）",
+ "address": "埼玉県戸田市（Googleマップの位置）",
  "postal_code": "",
  "area": "戸田市付近",
  "phone": null,
@@ -13,34 +13,34 @@
  "hours": [
   {
    "day": "月",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00, 17:30〜20:30"
   },
   {
    "day": "火",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00, 17:30〜20:30"
   },
   {
    "day": "水",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "定休日"
   },
   {
    "day": "木",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00, 17:30〜20:30"
   },
   {
    "day": "金",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00, 17:30〜20:30"
   },
   {
    "day": "土",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00, 17:30〜20:30"
   },
   {
    "day": "日",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "11:00〜15:00"
   }
  ],
- "closed_days": null,
+ "closed_days": "水曜日（表示例）",
  "rating": null,
  "review_count": null,
  "review_points": [],
@@ -51,33 +51,51 @@
  "sources": [
   "google_maps (完了報告アプリ demo-queue A095)"
  ],
- "notes": "案件番号 A095、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "notes": "案件番号 A095 / A088（同一店）、訪問 2026-12-04。電話・住所の番地・営業時間・メニュー・価格は未取得。営業時間・メニュー・価格・店主紹介はジャンル（ラーメン）の表示例で、サイト上にも『表示例』と明記。",
  "google_maps_url": "https://www.google.com/maps/search/%E5%A5%A5%E5%B7%9E%E9%BA%BA%E5%87%A6%20%E7%A7%98%E4%BC%9D/@35.8120728,139.6828043,19z",
- "lat": null,
- "lng": null,
+ "lat": 35.8120728,
+ "lng": 139.6828043,
  "business_status": "OPERATIONAL",
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/12984979/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（ラーメンのイメージ）",
-   "url": "img/g1.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/17593641/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（麺料理のイメージ）",
-   "url": "img/g2.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/5531482/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "hours_is_sample": true,
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images_from_template": true
 }

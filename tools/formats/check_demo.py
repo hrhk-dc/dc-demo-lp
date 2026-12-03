@@ -74,7 +74,8 @@ def main():
         check(f'href="tel:{digits}"' in html, "電話のタップ発信リンク", f"tel:{digits}")
         check(place.get("phone") and norm(place["phone"]) in text, "電話番号の表示", place.get("phone") or "")
     else:
-        check(False, "電話番号（place.json に無い）", "取れない場合は営業報告の『未確認』へ")
+        # 電話が未掲載の店は、電話ボタンを出さずGoogleマップへ誘導する（架空の番号は載せない）
+        check("tel:None" not in html and "tel:null" not in html, "電話番号が未掲載の店：壊れた tel: リンクがない")
 
     # 地図・営業時間・住所
     check(re.search(r'href="https://(www\.)?(maps\.google\.|google\.[a-z.]+/maps|maps\.app\.goo\.gl)', html), "Googleマップへのリンク")
@@ -112,7 +113,7 @@ def main():
     check(not hit, "禁止表現なし（index）", "、".join(hit))
     fonts = [f for f in AI_FONTS if re.search(rf"family={f.replace(' ', '[+ ]')}\b|font-family:[^;]*\b{f}\b", html)]
     check(not fonts, "AIっぽい定番フォントを使っていない", "、".join(fonts))
-    check("position:fixed" in html.replace(" ", "") and "tel:" in html, "固定の電話ボタン")
+    check("position:fixed" in html.replace(" ", "") and ("tel:" in html or not digits), "固定の電話ボタン（電話未掲載の店は固定バーのみ）")
     check("prefers-reduced-motion" in html, "reduced-motion への配慮")
     check("application/ld+json" in html, "構造化データ(JSON-LD)")
 
@@ -123,8 +124,11 @@ def main():
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
-    check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
-    check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
+    if is_shop:  # 実店舗デモは、プラン名のタグを出さない（2026-12 方針）
+        check("万円プラン" not in text, "実店舗デモにプラン名のタグがない")
+    else:
+        check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
+        check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
     check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")
     check("navigator.share" in html, "友だちに送るボタン")
     sns = re.findall(r'class="sns-i"[^>]*aria-label="([^"（]+)', html)
@@ -134,7 +138,50 @@ def main():
     big = [m for m in re.findall(r'<svg[^>]*role="img"[^>]*>[\s\S]*?</svg>', html) if "イメージ" in m and len(m) > 1500]
     check(not big, "残したSVGイラストがシンプル（1枚1500文字以内）", f"{len(big)}枚が大きい")
 
+
+    # ---- 品質ゲート：土台にしたお手本（templates/<slug>/）と比べて骨組みになっていないか ----
+    if is_shop:
+        template_gate(d, html, text, place, check)
+
     report(results)
+
+
+def metrics(html: str) -> dict:
+    """ページの『中身の量』。セクション・画像・本文・仕掛けのJS・質問数など"""
+    scripts = "".join(re.findall(r"<script\b[^>]*>([\s\S]*?)</script>", html))
+    return {
+        "section_ids": re.findall(r'<section\b[^>]*\bid="([^"]+)"', html),
+        "imgs": len(re.findall(r"<img\b", html)),
+        "text": len(visible_text(html)),
+        "faq": html.count("<details"),
+        "js": len(scripts),
+        "unfilled": visible_text(html).count("確認して記入"),
+    }
+
+
+# 土台より下回ってはいけない割合（これ未満は不合格＝作り直し）
+GATE_RATIO = {"imgs": 0.8, "text": 0.8, "js": 0.7, "faq": 0.8}
+
+
+def template_gate(d, html, text, place, check):
+    tslug = place.get("template_slug")
+    tdir = Path(__file__).resolve().parents[2] / "templates" / str(tslug)
+    check(tslug and (tdir / "index.html").exists(), "品質ゲート：土台のお手本が place.json の template_slug で特定できる",
+          str(tslug) + "（make_shop.py で作ること。ゼロから作った簡易版は公開しない）")
+    if not (tslug and (tdir / "index.html").exists()):
+        return
+    base = metrics((tdir / "index.html").read_text(encoding="utf-8"))
+    cur = metrics(html)
+    missing = [i for i in base["section_ids"] if i not in cur["section_ids"]]
+    check(not missing, f"品質ゲート：お手本の全セクションがある（{len(cur['section_ids'])}/{len(base['section_ids'])}）", "足りない: " + "、".join(missing))
+    for k, label in (("imgs", "画像枚数"), ("text", "本文量"), ("js", "機能のJS量"), ("faq", "よくある質問の数")):
+        need = int(base[k] * GATE_RATIO[k])
+        check(cur[k] >= need, f"品質ゲート：{label}がお手本の{int(GATE_RATIO[k]*100)}%以上（{cur[k]}／お手本{base[k]}）",
+              f"{need}以上必要。写真・文章をお手本と同じ量まで入れて作り直す")
+    allow = base["unfilled"] + 2
+    check(cur["unfilled"] <= allow, f"品質ゲート：『お店に確認して記入します』が多すぎない（{cur['unfilled']}箇所／お手本{base['unfilled']}）",
+          "空欄で済ませず、ジャンルに合うサンプル内容を『表示例』として入れる")
+    check("表示例" in text, "品質ゲート：サンプル内容に『表示例』の注記がある")
 
 
 def report(results):
