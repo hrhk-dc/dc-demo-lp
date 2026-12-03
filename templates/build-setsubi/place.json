@@ -77,9 +77,16 @@
   },
   {
    "use": "型の写真",
-   "url": "https://images.pexels.com/photos/7532498/pexels-photo-7532498.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=600",
+   "url": "https://images.pexels.com/photos/7532498/pexels-photo-7532498.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1000",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/7532498/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "型の写真",
+   "url": "https://images.pexels.com/photos/36688918/pexels-photo-36688918.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1000",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/36688918/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
