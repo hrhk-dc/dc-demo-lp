@@ -827,7 +827,7 @@ def finalize(html, G):
     gal = G.get("gallery")
     if gal:
         figs = "".join(f'<figure class="hs-fig"><img src="{E(g["src"])}" alt="{E(g["cap"])}" width="{g.get("w", 800)}" height="{g.get("h", 600)}" loading="lazy"><figcaption>{E(g["cap"])}</figcaption></figure>' for g in gal["items"])
-        hs = (f'<section class="hs" id="hs"><div class="wrap"><h2>{E(gal["title"])}</h2><p class="lead">横にスワイプして見られます。※写真はイメージです。</p>'
+        hs = (f'<section class="hs" id="hs"><div class="wrap"><h2>{E(gal["title"])}</h2><p class="lead">横にスワイプして見られます。<br>※写真はイメージです。ご契約後、お店の写真に差し替えます。</p>'
               f'<div class="hs-row" tabindex="0" aria-label="{E(gal["title"])}（横にスクロール）">{figs}</div><p class="hs-hint">← 左右にスクロール →</p></div></section>')
         html = re.sub(r'(<nav class="pnav".*?</nav>)', lambda m: m.group(1) + hs, html, count=1, flags=re.S)  # いったんタブの直後に置く（下でタブを消す）
     # マーキーの下にタブ（ページ内ナビ）は置かない：要素ごと削除する。ナビの項目はハンバーガーメニューに入っている
