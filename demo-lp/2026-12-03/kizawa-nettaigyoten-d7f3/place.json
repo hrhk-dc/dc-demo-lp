@@ -13,31 +13,31 @@
  "hours": [
   {
    "day": "月",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "火",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "水",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "木",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "金",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "土",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   },
   {
    "day": "日",
-   "text": "要確認（お店に確認して記入します）"
+   "text": "Googleマップでご確認ください"
   }
  ],
  "closed_days": null,
@@ -59,25 +59,49 @@
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/18420726/",
+   "page": "https://www.pexels.com/photo/10565603/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（熱帯魚のイメージ）",
-   "url": "img/g1.webp",
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/39214052/",
+   "page": "https://www.pexels.com/photo/10565607/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（小さな魚のイメージ）",
-   "url": "img/g2.webp",
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/29848110/",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images_from_template": true
 }

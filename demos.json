@@ -1,5 +1,5 @@
 {
- "count": 61,
+ "count": 65,
  "demos": [
   {
    "date": "2026-12-04",
@@ -18,6 +18,15 @@
    "area": "川口市・小谷場",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/akahoshi-shoten-x3b7/",
    "google_maps_url": "https://maps.app.goo.gl/u5B7Xs6Ww2di6VeS7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "akimoto-seikotsu-m5d2",
+   "name": "秋元整骨院",
+   "category": "整骨院",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/akimoto-seikotsu-m5d2/",
+   "google_maps_url": "https://maps.app.goo.gl/dxBEQcZm288gmKon9?g_st=ic"
   },
   {
    "date": "2026-12-04",
@@ -48,6 +57,15 @@
   },
   {
    "date": "2026-12-04",
+   "slug": "enjo-jitensha-p6c9",
+   "name": "円浄自転車店",
+   "category": "自転車店",
+   "area": "蕨市・中央",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/enjo-jitensha-p6c9/",
+   "google_maps_url": "https://maps.app.goo.gl/pwvXkiqfCDXCFA1j9?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
    "slug": "nihachi-soba-shoeian-r4k8",
    "name": "二八そば 松栄庵",
    "category": "そば店",
@@ -63,6 +81,15 @@
    "area": "戸田市付近",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kamei-sushi-h9t5/",
    "google_maps_url": "https://www.google.com/maps/search/%E4%BA%80%E4%BA%95%E9%AE%A8/@35.8159655,139.6729998,19z"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "pied-de-tronche-w3h8",
+   "name": "ピエ・デ・トロンシェ トロンシェ",
+   "category": "お店",
+   "area": "蕨市・中央",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/pied-de-tronche-w3h8/",
+   "google_maps_url": "https://maps.app.goo.gl/LGSHZrtfbHnMCP587?g_st=ic"
   },
   {
    "date": "2026-12-04",
@@ -99,6 +126,15 @@
    "area": "蕨市・中央",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/hitorikko-t7v4/",
    "google_maps_url": "https://maps.app.goo.gl/jmYvXEZqMrV9jYjj7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "nemare-toda-k4w7",
+   "name": "ねまーれ",
+   "category": "整体院",
+   "area": "戸田市・新曽",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/nemare-toda-k4w7/",
+   "google_maps_url": "https://maps.app.goo.gl/qd8i3FKCgsYc5xRU8?g_st=ic"
   },
   {
    "date": "2026-12-04",
