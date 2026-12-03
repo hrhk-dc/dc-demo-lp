@@ -4,7 +4,7 @@
 ほかの写真：photo("https://images.unsplash.com/…", "説明") を svg の代わりに渡す（出典は place.json の images）。
 SNS：お店の実アカウントが分かれば place.json の sns に {"Instagram": "URL"} を入れる。"""
 from engine import *
-import json, pathlib
+import json, pathlib, re
 SLUG, LABEL, GROUP, ORDER = "shop-kizawa-nettaigyoten-d7f3", "熱帯魚店", "実店舗", 900
 RESEARCH = []
 OUT = "demo-lp/2026-12-03/kizawa-nettaigyoten-d7f3"
@@ -18,6 +18,7 @@ def _page(G):
     h = h.replace('<a class="btn acc" href="tel:None">電話する　None</a>', '<a class="btn acc" href="https://maps.app.goo.gl/m3pC3JPqZUVSpcNm7?g_st=ic" target="_blank" rel="noopener">Googleマップで開く</a>')
     h = h.replace('<a class="tel" href="tel:None">電話する</a>', '<a class="tel" href="#access">営業時間</a>')
     h = h.replace('<p><a class="tel" href="tel:None">None</a></p>', '<p>電話番号：お店に確認して記入します</p>')
+    h = re.sub(r'<span class="tag">[0-9]+万円プランの<wbr>機能イメージ</span>','',h)
     h = h.replace('"telephone": null, ', '').replace('"telephone": null,', '')
     return h
 _e.page = _page
@@ -44,7 +45,7 @@ G = dict(
  css="""
 .fv h1 .nm{font-size:clamp(40px,12vw,100px);white-space:normal;line-height:1.1}
 .note{font-size:13px;color:var(--sub);margin-top:10px}
-.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}
+.fv-photo .status{color:#fff;background:rgba(0,0,0,.55);border-color:rgba(255,255,255,.5)}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}
 .fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}
 .fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}
 """,
