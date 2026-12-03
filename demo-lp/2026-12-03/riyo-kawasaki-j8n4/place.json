@@ -61,30 +61,37 @@
   {
    "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/27875190/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70",
+   "license": "Unsplash License（商用利用可）"
   },
   {
-   "use": "横スワイプ（理容室のイメージ）",
+   "use": "横スワイプ（理容の道具（）",
    "url": "img/g1.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/2262802/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1621605815971-fbc98d665033",
+   "license": "Unsplash License（商用利用可）"
   },
   {
-   "use": "横スワイプ（シェービングのイメージ）",
+   "use": "横スワイプ（理容椅子（）",
    "url": "img/g2.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/7697664/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1611313151697-d626e818dddf",
+   "license": "Unsplash License（商用利用可）"
   },
   {
-   "use": "横スワイプ（カットのイメージ）",
+   "use": "横スワイプ（理容室の店内（）",
    "url": "img/g3.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/7697670/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1781455793310-8427c96454c7",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（理容室の鏡と椅子（）",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1790009419892-f6f3fd516fb2",
+   "license": "Unsplash License（商用利用可）"
   }
  ]
 }
