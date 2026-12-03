@@ -209,8 +209,8 @@ def faq(qas):
 def access(place, station, maps_q, title="営業時間・アクセス"):
     rows = "".join(f'<tr data-d="{DNUM[h["day"]]}"><th>{h["day"]}曜</th><td>{h["text"].replace(", ", ",<br>")}</td></tr>' for h in place["hours"])
     return sec("access", "access", h2(title) +
-               f'<div class="grid"><div><table class="hours">{rows}</table></div><div class="info"><p>{place["address"]}</p><p>{station}</p>'
-               f'<p><a class="tel" href="tel:{place["phone_digits"]}">{place["phone"]}</a></p>'
+               f'<div class="grid"><div><table class="hours">{rows}</table></div><div class="info"><p>{place.get("address") or "住所は、お店に確認して記入します"}</p><p>{station}</p>'
+               + (f'<p><a class="tel" href="tel:{place["phone_digits"]}">{place["phone"]}</a></p>' if place.get("phone") else '<p>電話番号は、お店に確認して記入します</p>') +
                f'<iframe class="map" loading="lazy" title="地図" src="https://www.google.com/maps?q={maps_q}&z=16&output=embed"></iframe>'
                f'<div class="alinks"><a href="{place["google_maps_url"]}" target="_blank" rel="noopener">Googleマップで開く</a><button type="button" id="share">このお店を友だちに送る</button></div></div></div>', dark=True)
 
@@ -268,7 +268,7 @@ def page(G):
         ticker = f'<div class="ticker" aria-label="お知らせ"><div class="tk">{t}</div></div>'
     nav = "".join(f'<li><a href="{h}"><svg viewBox="0 0 26 26" aria-hidden="true">{ICONS[i]}</svg>{l}</a></li>' for h, l, i in G["nav"])
     est = f'<span class="est">{G["est"]}</span>' if G.get("est") else ""
-    ld = {"@context": "https://schema.org", "@type": G.get("schema", "LocalBusiness"), "name": P["name"], "telephone": P["phone"], "address": P["address"]}
+    ld = {"@context": "https://schema.org", "@type": G.get("schema", "LocalBusiness"), "name": P["name"], "telephone": P.get("phone"), "address": P.get("address")}
     if P.get("price_level"): ld["priceRange"] = P["price_level"]
     btn2 = G.get("btn2", ("#reserve", "予約する"))
     fixed2 = G.get("fixed2", ("#reserve", "予約"))
@@ -324,14 +324,14 @@ def page(G):
   {kana}
   <p class="catch">{G["catch"]}</p>
   <p class="status" id="status" role="status"><span class="dot"></span><span id="status-text">営業時間を確認しています</span></p>
-  <div class="btns"><a class="btn acc" href="tel:{P["phone_digits"]}">電話する　{P["phone"]}</a><a class="btn line" href="{btn2[0]}">{btn2[1]}</a></div>
+  <div class="btns">{(f'<a class="btn acc" href="tel:{P["phone_digits"]}">電話する　{P["phone"]}</a>' if P.get("phone") else '')}<a class="btn line" href="{btn2[0]}">{btn2[1]}</a></div>
   {hero_box}
  </div>
 </header>
 <nav class="pnav" aria-label="ページ内リンク"><ul>{nav}</ul></nav>
 {"".join(G["sections"])}
-<footer><b>{P["name"]}</b>{P["address"]}{sns_row(G.get("sns"))}このページは株式会社DCが制作したサンプルです。</footer>
-<nav class="fixed" aria-label="すぐに連絡"><a class="tel" href="tel:{P["phone_digits"]}">電話する</a><a href="{fixed2[0]}">{fixed2[1]}</a><a href="{P["google_maps_url"]}" target="_blank" rel="noopener">ルート</a></nav>
+<footer><b>{P["name"]}</b>{P.get("address") or ""}{sns_row(G.get("sns"))}このページは株式会社DCが制作したサンプルです。</footer>
+<nav class="fixed" aria-label="すぐに連絡">{(f'<a class="tel" href="tel:{P["phone_digits"]}">電話する</a>' if P.get("phone") else '')}<a href="{fixed2[0]}">{fixed2[1]}</a><a href="{P["google_maps_url"]}" target="_blank" rel="noopener">ルート</a></nav>
 <script>
 const HOURS={hours_js(P)};
 {"window.RV_UNIT='menu';" if G.get("rv_menu") else ""}
