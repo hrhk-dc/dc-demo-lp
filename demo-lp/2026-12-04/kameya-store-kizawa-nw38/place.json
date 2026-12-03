@@ -1,0 +1,98 @@
+{
+ "name": "かめやストアー",
+ "name_kana": null,
+ "category": "酒・食料品店",
+ "types": [
+  "liquor_store",
+  "grocery_or_supermarket",
+  "store"
+ ],
+ "address": "埼玉県戸田市喜沢2丁目15-9",
+ "postal_code": "335-0013",
+ "area": "戸田市・喜沢",
+ "phone": "048-442-3956",
+ "phone_digits": "0484423956",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜21:00"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜21:00"
+  }
+ ],
+ "closed_days": "第3水曜日（ほか臨時休業あり）",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  {
+   "name": "子ども向けのお菓子（10円から）",
+   "price": null
+  },
+  {
+   "name": "ジュース 1本",
+   "price": "100円"
+  },
+  {
+   "name": "缶ジュース 2本",
+   "price": "110円"
+  }
+ ],
+ "strengths": [
+  "10円から買える子ども向けのお菓子がそろう",
+  "100円ジュース・2本110円の缶ジュース",
+  "地域通貨「戸田オール」・戸田市共通商品券・戸田市発行買い物券が使える"
+ ],
+ "payments": [
+  "現金",
+  "地域通貨 戸田オール",
+  "戸田市共通商品券",
+  "戸田市発行買い物券"
+ ],
+ "access_note": "西川口駅西口から徒歩約15分（Yahoo!マップより）",
+ "website": null,
+ "sources": [
+  "完了報告アプリ demo-queue A079（店名・業種・訪問日）",
+  "Google マップ短縮リンク展開（住所 喜沢2丁目・店名）",
+  "地域通貨戸田オール 加盟店ページ toda-oar-net.jimdofree.com（業種 酒・食品、住所、電話、営業時間9:00〜21:00、定休日 第3水曜・臨時休あり、取り扱い・支払い方法）",
+  "Yahoo!マップ map.yahoo.co.jp/v3/place/7FJ8Zw3dd--（住所、西川口駅西口から徒歩約15分、座標、口コミなし）",
+  "戸田市共通商品券 加盟店一覧 marugoto-toda.com（更新日 2026/9/1、酒・食料品、電話）"
+ ],
+ "notes": "案件番号 A079、訪問 2026-12-04 17:00（内藤大顕）。Firestore visits/7hiZKerdHFJWjy1SUEdw。Google口コミ・評価は取得できず。営業時間は加盟店ページの掲載（時期不明）で、来店前に要確認。ウェブサイト未確認（見つからず）。",
+ "google_maps_url": "https://maps.app.goo.gl/pwe9xPmtncCMkgvD7?g_st=ic",
+ "lat": 35.80872878,
+ "lng": 139.69778465,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "license": "Apache-2.0（AI生成）"
+  }
+ ]
+}
