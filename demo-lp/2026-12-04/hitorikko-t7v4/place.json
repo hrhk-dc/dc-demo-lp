@@ -1,0 +1,83 @@
+{
+ "name": "ひとりっ子",
+ "name_kana": null,
+ "category": "飲食店",
+ "types": [
+  "store"
+ ],
+ "address": "埼玉県蕨市中央3丁目16-6",
+ "postal_code": "335-0004",
+ "area": "蕨市・中央",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A083)"
+ ],
+ "notes": "案件番号 A083、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/jmYvXEZqMrV9jYjj7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31735995/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（テーブルのイメージ）",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/29775270/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（店内のイメージ）",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17086327/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
