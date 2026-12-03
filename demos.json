@@ -1,5 +1,5 @@
 {
- "count": 39,
+ "count": 40,
  "demos": [
   {
    "date": "2026-12-04",
@@ -99,6 +99,15 @@
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/unajin-toda-k3v7/",
    "google_maps_url": "https://maps.app.goo.gl/a2PSyKySt45VqE5k8?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "hood-kawaguchi-q3v7",
+   "name": "hood",
+   "category": "カフェ・喫茶",
+   "area": "埼玉県川口市弥平",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/hood-kawaguchi-q3v7/",
+   "google_maps_url": "https://www.google.com/maps/search/hood/@35.803281999999996,139.75022479999998,19z"
   },
   {
    "date": "2026-12-02",

@@ -1,0 +1,86 @@
+{
+ "name": "hood",
+ "name_kana": "ふーど",
+ "category": "カフェ・喫茶",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県川口市弥平2丁目12-2",
+ "postal_code": "332-0002",
+ "area": "埼玉県川口市弥平",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": 5.0,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A071",
+  "Googleマップ（評価5.0、カフェ・喫茶、Uber Eats注文リンクあり。電話・営業時間は表示なし。2026-12-03）"
+ ],
+ "notes": "案件番号 A071、訪問 2026-12-03。リンクは「hood」の検索リンク（座標付近のカフェ・喫茶1件に特定）。電話・営業時間・定休日は未確認。ホームページなし（Uber Eatsのページあり）。写真は業態に似たフリー素材。",
+ "google_maps_url": "https://www.google.com/maps/search/hood/@35.803281999999996,139.75022479999998,19z",
+ "lat": 35.803282,
+ "lng": 139.7502248,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー（コーヒー）",
+   "url": "https://images.unsplash.com/photo-1484157239365-80e635261db7",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/cafe-coffee-cup",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー（タルト）",
+   "url": "https://images.unsplash.com/photo-1771556621626-353ce8ecb5e9",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/fruit-tart",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
+}
