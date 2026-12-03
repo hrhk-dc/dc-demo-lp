@@ -1,6 +1,42 @@
 {
- "count": 50,
+ "count": 57,
  "demos": [
+  {
+   "date": "2026-12-04",
+   "slug": "takasago3-baru-j4h8",
+   "name": "高砂3丁目バル",
+   "category": "バル",
+   "area": "さいたま市浦和区・高砂",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/takasago3-baru-j4h8/",
+   "google_maps_url": "https://maps.app.goo.gl/MXSArc1fVbyMuSJr9?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "akahoshi-shoten-x3b7",
+   "name": "赤星商店",
+   "category": "飲食店",
+   "area": "川口市・小谷場",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/akahoshi-shoten-x3b7/",
+   "google_maps_url": "https://maps.app.goo.gl/u5B7Xs6Ww2di6VeS7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "masuya-urawa-c2r6",
+   "name": "満寿屋",
+   "category": "飲食店",
+   "area": "さいたま市浦和区・岸町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/masuya-urawa-c2r6/",
+   "google_maps_url": "https://maps.app.goo.gl/KVofcu72arvRQMAu7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "yamashigeto-p8d3",
+   "name": "山茂登",
+   "category": "飲食店",
+   "area": "蕨市・北町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/yamashigeto-p8d3/",
+   "google_maps_url": "https://maps.app.goo.gl/QEdD2L5xcJkaJqLcA?g_st=ic"
+  },
   {
    "date": "2026-12-04",
    "slug": "tailor-maruyama-q6h2",
@@ -9,6 +45,33 @@
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tailor-maruyama-q6h2/",
    "google_maps_url": "https://maps.app.goo.gl/bD9HJzmfvbMgXC4Y7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "asian-restaurant-haruka-n9w5",
+   "name": "アジアンレストラン ハルカ",
+   "category": "飲食店",
+   "area": "さいたま市浦和区・高砂",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/asian-restaurant-haruka-n9w5/",
+   "google_maps_url": "https://maps.app.goo.gl/6M3sXhpNQ7EVatjX8?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "hitorikko-t7v4",
+   "name": "ひとりっ子",
+   "category": "飲食店",
+   "area": "蕨市・中央",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/hitorikko-t7v4/",
+   "google_maps_url": "https://maps.app.goo.gl/jmYvXEZqMrV9jYjj7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "tonkatsu-gyokusen-k5m2",
+   "name": "とんかつ・玉泉",
+   "category": "飲食店",
+   "area": "蕨市・北町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tonkatsu-gyokusen-k5m2/",
+   "google_maps_url": "https://maps.app.goo.gl/asPf5Rz6fpeSusQ47?g_st=ic"
   },
   {
    "date": "2026-12-04",
