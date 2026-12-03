@@ -29,3 +29,4 @@ Netlifyは使わない。使うのは Claude Code / GitHub / Cloudflare Pages / 
 
 ## GitHub Actions 上で動く場合
 GitHub Actions 上で動く場合は、add_repo は不要（リポジトリはチェックアウト済み）。DC_INTEGRATION_TOKEN、CF_API_TOKEN、CF_ACCOUNT_ID は環境変数で渡される。
+push で起動した場合は queue/ の依頼ファイルを処理し、終わったものは queue/done/ へ移動する。

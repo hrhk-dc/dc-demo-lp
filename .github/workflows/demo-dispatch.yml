@@ -1,6 +1,10 @@
 name: demo-dispatch
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'queue/**'
   workflow_dispatch:
     inputs:
       caseNo:
@@ -38,5 +42,4 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          prompt: |
-            リンクが来たから、オートスキルズデモを起動してデモ作って貼り付けて。リンク：${{ inputs.mapsUrl }}／貼り付け先：完了報告アプリの案件 ${{ inputs.caseNo }}（訪問日は ${{ inputs.visitDate }}）
+          prompt: ${{ github.event_name == 'workflow_dispatch' && format('リンクが来たから、オートスキルズデモを起動してデモ作って貼り付けて。リンク：{0}／貼り付け先：完了報告アプリの案件 {1}（訪問日は {2}）', inputs.mapsUrl, inputs.caseNo, inputs.visitDate) || 'queue フォルダに新しい依頼ファイル（JSON）が置かれた。古いものから順に最大5件まで、dc-demo-auto スキルでデモを作成し、完了報告アプリへ登録してほしい。各ファイルには caseNo・mapsUrl・visitDate・shopName・area・category が入っている。処理が終わったファイルは queue/done/ フォルダへ移動して push すること。' }}
