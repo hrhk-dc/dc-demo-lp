@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'queue/**'
+      - '!queue/done/**'
   workflow_dispatch:
     inputs:
       caseNo:
