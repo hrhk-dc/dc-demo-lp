@@ -1,5 +1,5 @@
 {
- "count": 49,
+ "count": 50,
  "demos": [
   {
    "date": "2026-12-04",
@@ -18,6 +18,15 @@
    "area": "埼玉県戸田市",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tsunan-k7m2/",
    "google_maps_url": "https://www.google.com/maps/search/%E3%81%A4%E3%81%AA%E3%82%93/@35.8087201,139.6776699,19z"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "kameya-store-kizawa-nw38",
+   "name": "かめやストアー",
+   "category": "酒・食料品店",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kameya-store-kizawa-nw38/",
+   "google_maps_url": "https://maps.app.goo.gl/pwe9xPmtncCMkgvD7?g_st=ic"
   },
   {
    "date": "2026-12-04",
