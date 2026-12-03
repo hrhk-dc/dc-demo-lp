@@ -1,0 +1,100 @@
+{
+ "name": "つなん",
+ "name_kana": "つなん",
+ "category": "居酒屋",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市本町4丁目14-12 田部井ビル1階",
+ "postal_code": "335-0023",
+ "area": "埼玉県戸田市本町",
+ "phone": "048-442-6301",
+ "phone_digits": "0484426301",
+ "hours": [
+  {
+   "day": "月",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "火",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "水",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "木",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "金",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "土",
+   "text": "16:00〜（閉店時刻は要確認）"
+  },
+  {
+   "day": "日",
+   "text": "16:00〜（閉店時刻は要確認）"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.0,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sns": {},
+ "sources": [
+  "完了報告アプリ demo-queue A069",
+  "Googleマップ（評価4.0、営業開始16:00の表示。2026-12-03）"
+ ],
+ "notes": "案件番号 A069、訪問 2026-12-03。リンクは店名「つなん」の検索リンク。ホームページなし。営業開始16:00のみ確認、閉店時刻・定休日は要確認。写真は業態に似たフリー素材。",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AA%E3%82%93",
+ "lat": 35.8087469,
+ "lng": 139.6777047,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（唐揚げの小鉢（イメージ））",
+   "url": "img/g1.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（お刺身（イメージ））",
+   "url": "img/g2.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（お肉料理とお酒（イメージ））",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（盛り合わせの一皿（イメージ））",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
+}
