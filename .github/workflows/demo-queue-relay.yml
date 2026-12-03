@@ -1,0 +1,24 @@
+name: demo-queue-relay
+
+# queue/ への push を中継して demo-dispatch を起動する。
+# claude-code-action は push イベントに対応しないため、push では直接動かさず workflow_dispatch を呼ぶ。
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'queue/**'
+      - '!queue/done/**'
+      - '!queue/abandoned/**'
+
+permissions:
+  actions: write
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: demo-dispatch を起動
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run demo-dispatch.yml --ref main
