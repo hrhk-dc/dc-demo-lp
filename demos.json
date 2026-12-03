@@ -1,5 +1,5 @@
 {
- "count": 40,
+ "count": 41,
  "demos": [
   {
    "date": "2026-12-04",
@@ -63,6 +63,15 @@
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/marusan-toso-toda-w8r4/",
    "google_maps_url": "https://maps.app.goo.gl/swT7BEeU2BSNMcadA?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "tailor-maruyama-p7xl",
+   "name": "テーラーマルヤマ",
+   "category": "洋服仕立て直し業",
+   "area": "埼玉県戸田市上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/tailor-maruyama-p7xl/",
+   "google_maps_url": "https://maps.app.goo.gl/buJyEsxWv7AyQ4Mu8"
   },
   {
    "date": "2026-12-03",

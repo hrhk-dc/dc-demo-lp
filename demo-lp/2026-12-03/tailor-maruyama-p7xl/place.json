@@ -1,0 +1,100 @@
+{
+ "name": "テーラーマルヤマ",
+ "name_kana": null,
+ "category": "洋服仕立て直し業",
+ "types": [],
+ "address": "埼玉県戸田市上戸田2丁目14-20",
+ "postal_code": "335-0022",
+ "area": "埼玉県戸田市上戸田",
+ "phone": "048-441-5136",
+ "phone_digits": "0484415136",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": 3.7,
+ "review_count": 3,
+ "review_points": [
+  "手作りのマスクの肌ざわりや着け心地を評価する声",
+  "地元の高校の制服を購入できて助かったという声",
+  "夜遅くまで営業していて仕事帰りに寄れるという声"
+ ],
+ "price_level": null,
+ "menu": [],
+ "strengths": [
+  "遅い時間まで営業（マップ表示：営業終了19:30）",
+  "制服の取り扱い（口コミより）"
+ ],
+ "website": null,
+ "sources": [
+  "google_maps（Chromeで取得 2026-12-03）"
+ ],
+ "notes": "営業時間の曜日別・定休日はマップで未確認。メニュー・料金は不明のため載せない。ウェブサイトなし。",
+ "google_maps_url": "https://maps.app.goo.gl/buJyEsxWv7AyQ4Mu8",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ",
+   "source": "Gemini（画像生成AI）",
+   "license": "AI生成（DCが作成）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/3342364/pexels-photo-3342364.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3342364/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/39548/pexels-photo-39548.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/39548/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/2564604/pexels-photo-2564604.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2564604/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/5452905/pexels-photo-5452905.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5452905/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
