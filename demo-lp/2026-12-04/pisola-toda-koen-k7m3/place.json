@@ -1,0 +1,86 @@
+{
+ "name": "PISOLA 戸田公園店",
+ "name_kana": "ぴそら とだこうえんてん",
+ "category": "イタリアンレストラン（窯焼きピッツァ・生パスタ）",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市新曽南3丁目12-17",
+ "postal_code": "335-0026",
+ "area": "埼玉県戸田市新曽南",
+ "phone": "048-229-9811",
+ "phone_digits": "0482299811",
+ "hours": [
+  {
+   "day": "月",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "火",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "水",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "木",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "金",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "土",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  },
+  {
+   "day": "日",
+   "text": "〜23:00（営業終了時刻のみ確認）"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.4,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": "https://pisola.jp/",
+ "sources": [
+  "google_maps_page (2026-12-03, 制限付き表示。評価・営業終了時刻・電話・住所のみ)",
+  "公式サイト pisola.jp（トップページの紹介文）",
+  "完了報告アプリ A068"
+ ],
+ "notes": "案件番号 A068、訪問 2026-12-04。全国チェーン（FC加盟店）。既存サイトあり（本部サイト pisola.jp）。営業開始時刻はGoogle表示で未取得のため仮置き。要確認。",
+ "google_maps_url": "https://maps.app.goo.gl/t2EJkkCUKKWohyWKA",
+ "lat": 35.8078259,
+ "lng": 139.6664601,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ・メニュー",
+   "url": "https://images.unsplash.com/photo-1770678724766-08268bbc61e2",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー",
+   "url": "https://images.unsplash.com/photo-1708518369786-c7a0cc6c08a5",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー",
+   "url": "https://images.unsplash.com/photo-1651980979183-79425af50103",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/pizza-and-pasta-table",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ]
+}
