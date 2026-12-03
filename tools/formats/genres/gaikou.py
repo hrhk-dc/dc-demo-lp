@@ -10,7 +10,7 @@ place = {
  "address": "岐阜県岐阜市長良0-0-0（テスト用の架空店舗）", "area": "岐阜市",
  "phone": "058-000-0000", "phone_digits": "0580000000",
  "hours": [{"day": d, "text": "定休日" if d == "日" else "8:00〜17:00"} for d in "月火水木金土日"],
- "closed_days": "日曜日・雨の日は電話受付のみ", "rating": 4.8, "review_count": 39,
+ "closed_days": "日曜日", "rating": 4.8, "review_count": 39,
  "review_points": ["手入れが楽な庭を提案してくれたという声", "剪定のあとの片付けがきれいだったという声", "年間の手入れを決まった時期に来てくれるという声"],
  "price_level": None, "website": None,
  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E8%89%AF%E5%B7%9D",
