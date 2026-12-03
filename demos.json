@@ -1,5 +1,5 @@
 {
- "count": 49,
+ "count": 50,
  "demos": [
   {
    "date": "2026-12-04",
@@ -26,6 +26,15 @@
    "category": "酒・食料品店",
    "area": "戸田市・喜沢",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kameya-store-kizawa-nw38/",
+   "google_maps_url": "https://maps.app.goo.gl/pwe9xPmtncCMkgvD7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "kameya-store-w4c8",
+   "name": "かめやストアー",
+   "category": "ストア",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kameya-store-w4c8/",
    "google_maps_url": "https://maps.app.goo.gl/pwe9xPmtncCMkgvD7?g_st=ic"
   },
   {
