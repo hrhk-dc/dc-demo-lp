@@ -7,6 +7,7 @@ import re
 
 ALWAYS = ["k-updates", "k-arrivals"]
 DROP = {
+    "build-koumuten": ["work", "area"], "build-tosou": ["seats", "work"], "build-gaikou": ["seats", "work"],
     "beauty-hair": ["k-slider", "k-people", "work", "seats", "first"],
     "beauty-nail": ["first"], "beauty-esthe": ["first"],
     "apparel-select": ["first"], "apparel-furugi": ["first"], "apparel-kutsu": ["first"], "apparel-gofuku": ["seats"],
@@ -15,7 +16,10 @@ DROP = {
     "food-teishoku": ["work", "seats"], "food-yakiniku": ["work", "seats"], "food-yakitori": ["work", "seats"],
     "food-ramen": ["work", "first"], "food-snack": ["first"],
     "seitai-relax": ["work", "first"], "seitai-seikotsu": ["work", "first"],
+    "fudosan-chintai": ["seats", "first", "work"], "fudosan-baibai": ["seats", "first", "work"],
     "seitai-seitai": ["first"], "seitai-shinkyu": ["first"],
+    "build-setsubi": ["work", "strengths", "seats"], "build-kaitai": ["work", "strengths", "seats", "first"],
+    "school-juku": ["seats", "work", "strengths"], "other-hanyou": ["seats", "work"],
 }
 FALLBACK = {"seats": "k-anshin", "first": "k-anshin", "work": "strengths", "k-people": "staff",
             "k-slider": "k-kanban", "k-arrivals": "menu"}
