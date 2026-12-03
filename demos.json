@@ -1,6 +1,15 @@
 {
- "count": 42,
+ "count": 48,
  "demos": [
+  {
+   "date": "2026-12-04",
+   "slug": "tailor-maruyama-q6h2",
+   "name": "テーラーマルヤマ",
+   "category": "テーラー",
+   "area": "戸田市・上戸田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tailor-maruyama-q6h2/",
+   "google_maps_url": "https://maps.app.goo.gl/bD9HJzmfvbMgXC4Y7?g_st=ic"
+  },
   {
    "date": "2026-12-04",
    "slug": "tsunan-k7m2",
@@ -48,6 +57,24 @@
   },
   {
    "date": "2026-12-03",
+   "slug": "hasegawa-cycle-m2k9",
+   "name": "長谷川サイクル",
+   "category": "自転車店",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/hasegawa-cycle-m2k9/",
+   "google_maps_url": "https://maps.app.goo.gl/H1R9MqwFwpQW7HX39?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "riyo-kawasaki-j8n4",
+   "name": "理容 カワサキ",
+   "category": "理容室",
+   "area": "蕨市・南町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/riyo-kawasaki-j8n4/",
+   "google_maps_url": "https://maps.app.goo.gl/Lap2wVDv84cwaSZq5?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
    "slug": "sushiwa-toda-h6n2",
    "name": "寿司和",
    "category": "寿司店",
@@ -66,12 +93,30 @@
   },
   {
    "date": "2026-12-03",
+   "slug": "kizawa-nettaigyoten-d7f3",
+   "name": "喜沢熱帯魚店",
+   "category": "熱帯魚店",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/kizawa-nettaigyoten-d7f3/",
+   "google_maps_url": "https://maps.app.goo.gl/m3pC3JPqZUVSpcNm7?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
    "slug": "marusan-toso-toda-w8r4",
    "name": "マルサン塗装社",
    "category": "塗装業",
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/marusan-toso-toda-w8r4/",
    "google_maps_url": "https://maps.app.goo.gl/swT7BEeU2BSNMcadA?g_st=ic"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "hair-salon-uchizawa-t3w8",
+   "name": "ヘアーサロンウチザワ",
+   "category": "美容室",
+   "area": "蕨市・南町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/hair-salon-uchizawa-t3w8/",
+   "google_maps_url": "https://maps.app.goo.gl/tkscgpQmSBCsNGjy8?g_st=ic"
   },
   {
    "date": "2026-12-03",
@@ -99,6 +144,15 @@
    "area": "埼玉県戸田市本町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/tsunan-toda-w4k9/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%AA%E3%82%93"
+  },
+  {
+   "date": "2026-12-03",
+   "slug": "chiisana-garasu-kobo-x5p6",
+   "name": "ちいさな硝子工房",
+   "category": "ガラス工房",
+   "area": "蕨市・南町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-03/chiisana-garasu-kobo-x5p6/",
+   "google_maps_url": "https://maps.app.goo.gl/c6GvJfuUkmFDSFio9?g_st=ic"
   },
   {
    "date": "2026-12-03",
