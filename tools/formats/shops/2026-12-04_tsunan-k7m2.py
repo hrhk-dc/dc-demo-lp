@@ -28,14 +28,14 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 250" role="img" aria-label="お�
 C = dict(main="#3B2218", main2="#4F2F22", paper="#FBF4EA", wood="#F1E0C8", acc="#B5432A", ink="#2A1810", gold="#E0A94F", line="#e6d3b6", on="#FBF4EA", sub="#6b5646")
 ASK = "お店に確認して記入します"
 G = dict(
- place=place, title_genre="お店", description="埼玉県埼玉県のお店「つなん」のご案内（営業用サンプル）。住所・電話・地図を掲載しています。",
+ place=place, title_genre="お店", description="埼玉県戸田市のお店「つなん」のご案内（営業用サンプル）。住所・電話・地図を掲載しています。",
  fonts_href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=BIZ+UDPGothic:wght@400;700&display=swap",
  font_head='"Zen Maru Gothic",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=900, colors=C, radius="14px", rv_menu=True,
  tex=dict(paper="none", wood="none", main="none", alt="none"),
- defs=defs, area_line="営業時間・場所は確認中", name_small="お店", name_big="つなん",
- catch="「つなん」のご案内ページ（営業用サンプル）。<br>店名以外の情報は、お店に確認して記入します。", hero=hero, btn2=("#access", "営業時間を見る"), fixed2=("#access", "アクセス"),
+ defs=defs, area_line="埼玉県戸田市", name_small="お店", name_big="つなん",
+ catch="「つなん」のご案内ページ（営業用サンプル）。<br>所在地は埼玉県戸田市。そのほかの情報は、お店に確認して記入します。", hero=hero, btn2=("#access", "営業時間を見る"), fixed2=("#access", "アクセス"),
  nav=[("#menu", "料金", "bag"), ("#first", "ご来店", "talk"), ("#faq", "ご質問", "first"), ("#access", "アクセス", "pin")],
- share_title="つなん（お店のご案内）", schema="LocalBusiness",
+ share_title="つなん（戸田市のお店）", schema="LocalBusiness",
  sections=[
   scene("お出かけ前に、<br>ご確認ください。", "営業時間と場所を、まとめました。", [("お品書き", "サービスと料金<br>（表示例）", "#menu", ICONS["menu"]), ("ご質問", "気になることを<br>確認できます", "#faq", ICONS["talk"]), ("場所", "営業時間と<br>地図", "#access", ICONS["pin"])], style="tile"),
   price_table("お品書き（表示例）", "メニュー名・料金は、お店に確認して記入します。下の表はイメージです。", [
@@ -65,5 +65,5 @@ G = dict(
 # 2026-11-30 確認修正：白いステータス表示の文字色、トップ画像の上の文字を読みやすく
 G["css"] += '.fv .status,.fv-photo .status{color:#1d2b3a}.fv-photo::after{background:linear-gradient(180deg,rgba(20,24,30,.5) 0%,rgba(20,24,30,.58) 45%,rgba(20,24,30,.88) 100%)}.fv-photo h1,.fv-photo h1 .nm,.fv-photo .area,.fv-photo .kana{color:#fff}'
 G["css"] += '.fv-photo .wrap p:not(.status),.fv-photo .cap,.fv-photo .catch{color:#fff!important}.fv-photo .btn.line{color:#fff!important;border-color:rgba(255,255,255,.85)!important}'
-G["mq"] = ["埼玉県のお店", "営業時間は確認中", "電話番号は確認中", "メニュー・料金は、お店に確認して記入します（表示例）"]
+G["mq"] = ["戸田市のお店", "営業時間は確認中", "電話番号は確認中", "メニュー・料金は、お店に確認して記入します（表示例）"]
 G["mq_style"] = {"bg": "#7A2E1D", "fg": "#FFF4E6", "sep": "◆", "sepc": "#F0C27A", "font": "serif"}
