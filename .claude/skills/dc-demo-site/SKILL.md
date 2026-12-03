@@ -1,0 +1,197 @@
+---
+name: "dc-demo-site"
+description: "株式会社DCの営業用デモサイト（ジャンル別お手本をもとにしたHPサンプル）を作り、GitHub→Cloudflare Pagesで公開して営業報告まで出す。Googleマップのリンクだけが送られてきた時、または「このお店のデモ作って」「訪問用のサンプルHP」と頼まれた時に使う。"
+---
+
+# DC デモサイト自動生成
+
+Googleマップのリンク1本から、次の3つを出力する。
+
+1. `demo-lp/<訪問日>/<slug>/index.html` … スマホで見せるデモサイト（**点数の上限なし。お客さんが「買いたい」と思える品質**。ジャンル別お手本33種類を土台に作る。お手本は人気店サイトの型入り・12項目・ジャンル別背景（2026-12刷新）。一覧 https://dc-demo-sites.pages.dev/templates/ ）
+2. `demo-lp/<訪問日>/<slug>/place.json` … 取得した店舗情報（根拠データ）
+3. 営業担当への報告（公開URL、訪問前チェック、トークメモ、未確認事項）
+
+置き場所は GitHub `hrhk-dc/dc-demo-lp`（`/home/claude/dc-demo-lp` にクローン）。訪問日が分からなければ今日の日付。完了報告アプリの訪問リストからの依頼をまとめて処理する時は `dc-demo-auto` スキルの流れを使う。
+
+**提案シート（proposal.html）は作らない**（2026-11-02 方針変更。デモサイトだけでよい）。頼まれた時だけ `references/proposal-sheet.md` で作る。
+**Netlifyは使わない**（2026-11-05 方針変更。公開は GitHub → Cloudflare Pages）。
+**70点の制限はなし**（2026-11-08 方針変更。リポジトリ `tools/formats/` のジャンル別お手本から作る）。
+**写真禁止はやめた**（2026-11-22 方針変更）。トップ（ファーストビュー）は **画像生成AIで作った高品質な画像**（Gemini→Cloudflare Workers AIなどClaudeから使える画像生成AI→どちらもダメな時だけフリー写真。2026-12-03 DCの方針）、ほかは商用利用できるフリー写真を使う（下の「画像のルール」）。`references/features.md`・`site-spec.md`・`design/common.md` にある「写真は使わない」「SVGイラストだけ」の記述は古いので従わない。
+**フッターにSNSロゴを並べる**（2026-11-22 追加）。
+
+食べログ・ホットペッパー・Instagram のリンクや営業メモが一緒に渡されたら補足情報として使う。
+
+## リンクだけ届いた時の進め方
+
+Googleマップのリンクが1本だけ送られてきたら、それが依頼のすべて。**確認待ちで止まらず、手順1〜8を最後まで通す。**（聞きたいことがあれば質問は出してよいが、返事を待たずに進める）
+最初に一言「〇〇（店名）のデモを作ります」と伝えてタスクリストを作り、終わったら手順8の報告と公開URLだけを返す。
+
+- 途中で止めてよいのは2つだけ：店が閉業・休業している（`business_status` が OPERATIONAL 以外）／GitHubに push できない（add_repo で接続できない）。後者の場合も、デモの作成とチェックは先に終えておき、状況を報告して待つ。
+- 既にWebサイトがある店は、作成は続けたうえで報告の先頭に「既存サイトあり」と書く。
+- スクショ確認は最大3周。
+- トップ画像が作れない・間に合わない時も止まらない。商用利用OKのフリー写真（なるべくUnsplash、ダメならPexels）でトップを作り、報告に「トップ画像：フリー写真（生成できず：理由）」と一言書く。
+
+## 絶対に守る社内ルール
+
+- **お店の実物ではない画像には必ず注記する**。画像（または画像のまとまり）の直下に「※写真はイメージです。ご契約後、お店の写真に差し替えます。」と書く。
+- **使ってはいけない画像**：Googleマップ・食べログ・Instagram等にあるお店や他店の写真、ライセンスが不明な画像、商用利用不可の画像、実在する他店の看板・ロゴ・店名が写った画像、顔がはっきり分かる人物の写真。
+- `<meta name="robots" content="noindex,nofollow">` を必ず入れる（実在店のサンプルが検索に出て、お店の公式サイトと間違われないようにする）。
+- **集客・売上・施術の効果を保証する表現は禁止**（「必ず」「確実に」「治ります」「売上アップ保証」「お客様が増えます」等）。料金の計算機（概算・初期費用など）は「目安」「表示例」と書き、実際の金額はお店が決めることを明記する。
+- 店名を一番目立たせる。電話番号はタップで発信できるようにする。
+- フッターに「このページは株式会社DCが制作したサンプルです」と明記する。
+- 口コミ本文はそのまま載せない。「評判のポイント」として自分の言葉で要約する。
+- 分からない情報は推測で埋めない。`null` にして、サイト上は載せない（価格不明なら価格を書かない）。
+- 金額はすべて税込で書く。料金は `references/pricing.md`。会社の料金が変わっている可能性があるので、`dc-hp-business-policy` スキルや社内文書が使える環境ではそちらを優先する。
+
+## 手順
+
+タスクリストを作り、次の順で進める。
+
+### 1. 店舗情報を取る → `place.json`
+
+スキーマは `references/place-schema.md`。
+
+- **A：APIキーがある場合（推奨）**：環境変数 `GOOGLE_MAPS_API_KEY` があれば
+  `python3 scripts/fetch_place.py "<マップのURL>" --out <置き場所>/place.json`
+- **B：APIキーがない場合**：完了報告アプリの依頼に入っている店舗情報（`info`）を土台にし、WebFetch や使えるブラウザでリンクを開いてページのテキストを読み、`place.json` を手で作る。店名・住所・電話・営業時間・定休日・カテゴリ・評価・口コミ件数・口コミの傾向・Webサイト有無を拾う。
+- 追加リンク（食べログ等）があれば、メニュー・価格帯・こだわりを補う。どの情報がどこから来たかを `sources` に残す。
+- 営業時間は `{"day":"月","text":"11:30〜14:00, 17:00〜22:00"}`（休みは `"定休日"`）の形にする。営業中バッジ・店休日カレンダー・予約の時間がこれで動く。
+- `slug` は店名のローマ字＋ランダム4文字（例 `soba-yuzuki-k3f9`）。URL推測で他店のデモを見られないようにするため。
+- 既にWebサイトがある店（`website` が埋まる）は、そのことを営業報告の先頭で知らせる（対象外の可能性）。
+
+### 1.5 画像を用意する（画像のルール）
+
+**A. トップ（ファーストビュー）＝画像生成AIで作る**（2026-12-03 DCの方針）
+- 目的は「思わずこの店に行きたくなる」高品質な1枚。看板メニューや店の空気を主役に、シズル感（湯気・照り・光）と奥行きのある構図にする。
+- **作業の最初に、ほかの手順と並行して作り始める。** 画像を待ってほかの作業を止めない。サイトは仮のトップ写真で先に作り、できた画像をすぐ差し替えられるようにしておく。デモはサクッと仕上げるのが優先。
+- 使う順番（上がダメな時や時間がかかりすぎる時だけ次へ）：
+  1. DCのパソコンのChrome（Claude in Chrome）がつながっている時は、Gemini（gemini.google.com）で作る。手順はスキル `gemini-image-making`。
+  2. Chromeが使えない時は、Claudeから使える画像生成AIで作る。まずCloudflare Workers AI（無料枠。下の決まり）、キーが無い時はその時つながっている画像生成AI（Canva・Figma・Picsartなど。ファイルとして取り込めるものだけ）。
+  3. どちらもできない時だけ、商用利用可のフリー写真（B）。
+- 1つの手段で長く粘らない。課金・プラン変更はしない。
+- 以下はCloudflare Workers AIを使う時の決まり。
+- **無料枠の範囲だけで使う。** モデルは `@cf/black-forest-labs/flux-1-schnell`（Apache 2.0で商用利用可）、`steps` は 4、1店につき **生成は1枚だけ**（1024×1024。横長・縦長は同じ1枚を `object-fit:cover` と `object-position` で切り出す）。1枚およそ60ニューロン、無料枠は1日1万ニューロン（毎朝9時・日本時間にリセット）なので1日約150枚が目安。作り直しは1店1回まで。
+- 呼び出し：環境変数 `CF_ACCOUNT_ID` と `CF_API_TOKEN`（Workers AI の権限だけ付けたトークン）がある時に
+  `POST https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/@cf/black-forest-labs/flux-1-schnell`、本文 `{"prompt": "…", "steps": 4}`、返り値 `result.image`（base64のJPEG）をデコードして保存する。
+- **有料に進まない**：Cloudflare の Workers Paid プランには入らない・切り替えない。無料枠を超えると API がエラー（429 や「daily free allocation」系のメッセージ）を返すので、その時はその日の残りの店すべてを次の手段に切り替え、何度もやり直さない。キーが無い・通信できない時も次の手段に切り替える。
+- 生成画像も「※写真はイメージです。」の注記対象。使ったことを `place.json` の `images` に `{"use":"トップ","source":"Cloudflare Workers AI (FLUX.1 schnell)","license":"Apache-2.0（AI生成）"}` で残す。
+- プロンプトは英語で書く（その方が精度が高い）。型：「Hero photo for the website of a 〔業種 in English〕 in 〔地名〕, Japan. Main subject: 〔看板メニュー／仕事道具〕. 〔時間帯・光〕, 〔雰囲気〕. Professional advertising photography, shallow depth of field, warm tones. No text, no logos, no signage, no recognizable faces.」
+- 生成した画像に文字・看板・崩れた手や顔が出ていたら1回だけ作り直し、それでもダメなら次の手段に切り替える。
+- 画像には文字を入れない（店名はHTMLの文字で重ねる。読みやすさのため画像の上に半透明の暗いグラデーションを敷く）。
+- 保存先：`demo-lp/<訪問日>/<slug>/img/hero-wide.webp`・`hero-tall.webp`（横幅1600px／900px、WebP、各300KB以下）。`<picture>` でスマホは縦長を出す。LCPのため `loading="lazy"` は付けず `fetchpriority="high"`。
+
+**B. トップ以外（メニュー・こだわり・店内など）＝商用利用OKのフリー写真**
+- 使ってよい配布元：Unsplash・Pexels・Pixabay（いずれも商用利用可・クレジット不要。ただし配布元のライセンスページの条件をその都度守る）。ぱくたそ・写真ACは利用規約を確認できた時だけ。
+- WebSearch／WebFetch で業種とLPの色・雰囲気に合う写真を探す（暖色の居酒屋なら暖色の夜の写真、白基調のカフェなら明るい自然光の写真、と全体のトーンをそろえる）。
+- シェルからは外部サイトに接続できないことが多いので、ダウンロードできない時は配布元の画像URL（例 `images.unsplash.com/...?w=900&auto=format`）を直接 `<img>` で使う。
+- 使った写真は `place.json` の `images` に `{"use":"メニュー","url":…,"source":"Unsplash","page":写真ページURL,"license":"Unsplash License"}` で残す。
+- すべての `<img>` に `alt`・`width`・`height`、トップ以外は `loading="lazy"`。
+- 写真が見つからない場所は、従来のSVGイラストのままでよい（注記は「※イラストはイメージです」）。
+
+**C. フッターのSNSロゴ**
+- フッターに Instagram・LINE・X・Facebook・TikTok・YouTube・Googleマップ のロゴを横並びにし、見出しは「SNSとの連携イメージ」、下に「ご契約後、お店のアカウントとつなげます（リンクはサンプルのため無効）」と書く。
+- ロゴは simple-icons（CC0、`npm i simple-icons`）のSVGをインラインで使い、各社の公式色か店のテーマ色の単色にする。形・比率は変えない。
+- お店が実際にSNSを持っていて分かった時（補足リンク等）は、そのアイコンだけ実際のURLにつないでよい。
+- 各アイコンに `aria-label`（例「Instagram（連携イメージ）」）。
+
+### 2. ジャンル（お手本）を選ぶ
+
+`cd /home/claude/dc-demo-lp && python3 tools/formats/make_shop.py list` で一覧を出し、Googleのカテゴリとメニューから一番近いお手本を1つ選ぶ。迷ったらお手本のページ（一覧に出るURL）を開いて比べる。どれにも当てはまらなければ `hanyou`（汎用）。報告に「お手本：〇〇」と書く。
+
+| 業種 | お手本（ジャンル名） |
+| --- | --- |
+| 飲食店 | sushi（寿司・和食・割烹）／yakitori／izakaya／ramen／cafe／yakiniku／soba（そば・うどん）／bakery（パン・洋菓子・和菓子）／bistro（イタリアン・フレンチ）／chuka／teishoku（定食・とんかつ・洋食）／snack（バー・スナック） |
+| 美容院 | beauty（美容室）／barber／nail（ネイル・まつげ）／esthe（エステ・脱毛） |
+| アパレル | select（セレクト・婦人服）／furugi／gofuku（呉服・着物）／kutsu（靴・バッグ・小物） |
+| 整体・整骨院 | seikotsu／seitai（整体・カイロ）／shinkyu（鍼灸）／relax（リラクゼーション） |
+| 不動産 | chintai（賃貸仲介）／baibai（売買・買取） |
+| 建築・土木 | koumuten（工務店・リフォーム）／tosou（塗装）／setsubi（水道・電気・設備）／gaikou（外構・造園）／kaitai（土木・解体） |
+| その他 | hanyou（汎用。シグネチャーを店の用件に置きかえる） |
+
+各ジャンルで調べたこと・効いている見せ方・営業トークは、claude.ai プロジェクト「lpフォーマット制作」の `research-ジャンル別まとめ.md` と、お手本の `place.json` の `template.research` にある。
+
+### 3. お手本から店の設定ファイルを作り、書き換える
+
+```
+python3 tools/formats/make_shop.py new <ジャンル名> <訪問日> <slug>
+```
+→ `tools/formats/shops/<訪問日>_<slug>.py` ができる（place は手順1の place.json を読む）。
+このファイルの **文章と数字をすべてお店に合わせて書き換える**。お手本の架空店舗の内容は残さない。
+
+- `area_line`・`name_small`/`name_big`（店名を大きく。長い店名は `.fv h1 .nm` の font-size を下げ、はみ出さないようにする）・`catch`・`description`・`title_genre`・`share_title`・`schema`
+- メニュー・料金表：分かったものだけ。価格が不明なら品名だけにする。架空の値段を残さない
+- シグネチャー（ジャンルの目玉の仕掛け：部位マップ・計算機・タブなど）：中身をお店のメニュー・料金・言葉に差し替える。お店に合わなければ別の仕掛けに変えてよい
+- `scene`（使い方の入口）・`flow`（はじめての流れ）・`work`（こだわり）・`greeting`（ごあいさつ。仮文の付箋つき。名前が分からなければ肩書きだけ）・`space`（店内の見取り図）・`review` の見出し・`news`・`faq`（分からない答えは None）・`access`（駅からの道。分からなければ書かない）
+- 人気店サイトの型（`G["kata"]`：看板3つ・スライダー・流れ・料金の内訳・ご相談の前に・担当者など）も、お店の内容に書き換える。分からない所は表示例のまま残さず、その部品ごと外してよい
+- 項目は10〜12個のまま。お知らせ・ブログ・新着など毎日の更新が要る項目は足さない
+- 色・書体はお手本のままでもよいが、店名・地名・看板メニュー・創業年などから **この店だけの要素を1つ** 入れる
+- お手本のSVGイラストは、手順1.5の写真に差し替える（トップは生成画像、ほかはフリー写真）。差し替えない場所のSVGは `role="img"` 1枚1500文字以内
+- 文章は店の言葉づかいに寄せた「仮文」。オーナーに直してもらう前提で、盛りすぎない
+
+### 4. 作る
+
+```
+python3 tools/formats/make_shop.py build tools/formats/shops/<訪問日>_<slug>.py
+```
+お手本の架空店舗の名前・電話・住所が残っていると NG で止まるので、直してやり直す。
+
+### 5. チェック（機械＋見た目、最大3周）
+
+```
+sh tools/formats/qa.sh demo-lp/<訪問日>/<slug>
+```
+- 機械チェックがすべて OK になるまで直す（チェック項目は下の「機械チェック項目」）。
+- 写真が見るポイントに加わる：トップ画像で行きたくなるか／店名が画像の上でも読めるか／写真どうしのトーンがそろっているか／他店の看板・ロゴが写り込んでいないか／画像が重すぎないか。
+- `/tmp/qa/<slug>/sheet.png`（スマホ全体を並べた一覧）と `m*.png`・`d0.png`（PC）を Read で見る。
+- 見るポイント：店名が一番目立つか、はみ出していないか／文字の重なり・横スクロール／電話ボタンが押しやすいか／イラストが崩れていないか、何の店か一目で分かるか／架空店舗の文章が残っていないか／シグネチャーの仕掛けが動くか（計算結果が出るか）／「目安」「表示例」の注意書きがあるか。
+- 直したら 4 → 5 をもう一度。品質の基準はお手本と同じかそれ以上。
+- お手本自体の不具合に気づいたら `tools/formats/genres/<ジャンル>.py` か `engine.py` を直し、`python3 tools/formats/build.py <ジャンル>` → `sh tools/formats/qa.sh <お手本のslug>` で確かめて一緒に push する。
+
+### 6. 公開（GitHub → Cloudflare Pages）
+
+- `add_repo(owner: "hrhk-dc", repo: "dc-demo-lp", access: "push")` で接続し、`/home/claude/dc-demo-lp` にクローン（既にあれば `git pull`）。
+- `python3 tools/build_index.py` で一覧ページ（トップ・日付ごと・お手本一覧）を作り直す。
+- `find tools -name __pycache__ -exec rm -rf {} +` のあと commit（メッセージに店名、分かれば案件番号）し、`git fetch origin main && git rebase origin/main` してから main に push。Cloudflare Pages（dc-demo-sites）が自動で公開する。
+- 公開URL `https://dc-demo-sites.pages.dev/demo-lp/<訪問日>/<slug>/` をスマホ幅で開き、表示・営業中バッジ・よくある質問・予約イメージを確認する（公開まで1〜2分）。
+- 完了報告アプリの案件番号が分かっていて、環境変数 `DC_INTEGRATION_TOKEN` があれば `python3 tools/queue.py done <案件番号> <公開URL> <マップURL>` で登録する（訪問リスト・完了報告に「デモサイトを開く」が出る）。
+- EmDashの「デモLP」ページは一覧 https://dc-demo-sites.pages.dev/ にリンク済みなので、編集は不要。
+- 公開前に営業担当へ確認を取る必要はない（デモはサンプル扱い）。ただし本番ドメインやWordPressには載せない。
+
+### 機械チェック項目（2026-11-22 改定）
+
+リポジトリの `check_demo.py` を次の内容に合わせる（古い版のままなら直して push する）。
+
+- 削除：`<img>` を使っていない／背景画像に写真を使っていない／イメージイラスト3枚以上／イラストがシンプル（1500文字以内）※SVGを残した時だけ判定
+- 変更：『イラストはイメージです』の注記 → 『写真はイメージです』（イラストを残した場合は両方）
+- 追加：
+  - トップ画像がある（`img/hero-*` を `<picture>` で表示、`fetchpriority="high"`）
+  - すべての `<img>` に alt・width・height
+  - トップ以外の `<img>` に `loading="lazy"`
+  - 画像の出どころが許可リスト内（同じフォルダ／images.unsplash.com／images.pexels.com／pixabay.com）
+  - Googleの写真URL（googleusercontent.com・ggpht.com）を使っていない
+  - 画像ファイル1枚300KB以下
+  - `place.json` の `images` に出典がある
+  - フッターのSNSロゴ（Instagram・LINEを含む5種以上）と「連携イメージ」の表記
+  - `noindex` の指定
+  - OGP（og:title・og:image）
+
+### 7. 営業担当への報告
+
+`references/sales-report.md` の形で返す。トップ画像をどの手段で作ったか（Gemini／ほかの画像生成AI／フリー写真と理由）を一言書く。チャットに貼れる長さに収める。「お手本：〇〇」と、そのジャンルの営業トーク（research-ジャンル別まとめ.md の「こうした方がいい」）を1つ入れる。
+
+## ファイル一覧
+
+- リポジトリ `tools/formats/`（**今の作り方の本体**）
+  - `engine.py` 共通フォーマット（FV・ナビ・使い方の入口・メニュー・シグネチャー・こだわり・評判・予約（5万円プラン）・LINE（3万円プラン）・FAQ・アクセス・固定バー・フッター）
+  - `kata.py` 人気店サイトの型の部品（看板3つ・期間限定・スライダー・流れ・料金の内訳・初回料金・空き状況・取り扱い・ご相談の前に・担当者）。各ジャンルの `G["kata"]` に書いたものだけ入る
+  - `sections.py` 項目を10〜12個に絞る（お知らせ・新着は全種で外す）／`backdrop.py` ジャンル別の背景デザイン（各 genres の BACKDROP）
+  - `genres/*.py` ジャンル別お手本33種類（架空店舗）
+  - `make_shop.py` 実店舗デモの作成（list / new / build）
+  - `build.py` お手本の作り直し／`qa.sh` チェック＋スクショ／`check_demo.py` 機械チェック／`screenshot.py`
+  - `illust_kit.py`・`textures.py` イラスト部品・背景の質感
+- このスキルの `references/`
+  - `place-schema.md` place.json の形／`pricing.md` 料金（税込）／`sales-report.md` 営業への報告テンプレ／`proposal-sheet.md` 提案シート（頼まれた時だけ）
+  - `site-spec.md`・`features.md`・`design/*.md` は旧方式の資料。色や言葉づかいの参考にだけ使う（構成はお手本に従う）
+- このスキルの `scripts/fetch_place.py` マップURL→店舗情報（Places API）。同じフォルダの `check_demo.py`・`screenshot.py`・`illust_kit.py`・`textures.py` は旧版なので、リポジトリ `tools/formats/` の方を使う
+- `assets/samples/` 旧基準のお手本（参考程度。今の基準は https://dc-demo-sites.pages.dev/templates/ ）
+- `scripts/deploy_netlify.sh`・`scripts/pack_for_drop.py` は旧方式（Netlify）。使わない。

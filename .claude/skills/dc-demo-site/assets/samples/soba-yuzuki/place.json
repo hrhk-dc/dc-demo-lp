@@ -1,0 +1,38 @@
+{
+  "name": "手打ちそば 柚木",
+  "name_kana": "てうちそば ゆずき",
+  "category": "そば店",
+  "types": ["restaurant", "food"],
+  "address": "埼玉県川口市芝0-0-0（テスト用の架空店舗）",
+  "postal_code": "333-0000",
+  "area": "川口市芝・蕨駅",
+  "phone": "048-000-1234",
+  "phone_digits": "0480001234",
+  "hours": [
+    {"day": "月", "text": "11:00〜15:00, 17:30〜20:00"},
+    {"day": "火", "text": "定休日"},
+    {"day": "水", "text": "11:00〜15:00, 17:30〜20:00"},
+    {"day": "木", "text": "11:00〜15:00, 17:30〜20:00"},
+    {"day": "金", "text": "11:00〜15:00, 17:30〜20:00"},
+    {"day": "土", "text": "11:00〜20:00"},
+    {"day": "日", "text": "11:00〜15:00"}
+  ],
+  "closed_days": "火曜日",
+  "rating": 4.3,
+  "review_count": 86,
+  "review_points": ["十割そばの香りとコシを挙げる声が多い", "天ぷらが揚げたてで軽い", "昼は混むので開店直後がおすすめという声"],
+  "price_level": "1,000〜2,000円",
+  "menu": [
+    {"name": "十割ざるそば", "price": "1,100円", "note": null},
+    {"name": "天ざるそば", "price": "1,650円", "note": null},
+    {"name": "鴨せいろ", "price": "1,700円", "note": null}
+  ],
+  "strengths": ["毎朝その日の分だけ打つ十割そば", "揚げたての天ぷら", "蕨駅から歩ける距離"],
+  "website": null,
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%89%8B%E6%89%93%E3%81%A1%E3%81%9D%E3%81%B0+%E6%9F%9A%E6%9C%A8",
+  "lat": 35.81, "lng": 139.69,
+  "business_status": "OPERATIONAL",
+  "sources": ["test_fixture"],
+  "fetched_at": "2026-11-02",
+  "notes": "動作確認用の架空店舗"
+}

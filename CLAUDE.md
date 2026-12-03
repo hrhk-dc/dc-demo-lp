@@ -26,3 +26,6 @@ Netlifyは使わない。使うのは Claude Code / GitHub / Cloudflare Pages / 
 - slug は店名ローマ字＋ランダム4文字（推測されにくくする）。noindex・robots 設定済み
 - GitHubのAPIはセッションに接続したリポジトリだけ通る。add_repo(owner: hrhk-dc, repo: dc-demo-lp, access: push) で接続する
 - 合言葉はリポジトリやコミットに書かない
+
+## GitHub Actions 上で動く場合
+GitHub Actions 上で動く場合は、add_repo は不要（リポジトリはチェックアウト済み）。DC_INTEGRATION_TOKEN、CF_API_TOKEN、CF_ACCOUNT_ID は環境変数で渡される。

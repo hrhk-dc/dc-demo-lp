@@ -1,0 +1,42 @@
+name: demo-dispatch
+
+on:
+  workflow_dispatch:
+    inputs:
+      caseNo:
+        description: 完了報告アプリの案件番号
+        required: true
+        type: string
+      mapsUrl:
+        description: GoogleマップのURL
+        required: true
+        type: string
+      visitDate:
+        description: 訪問日（YYYY-MM-DD）
+        required: false
+        type: string
+
+concurrency:
+  group: demo-dispatch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: anthropics/claude-code-action@v1
+        env:
+          DC_INTEGRATION_TOKEN: ${{ secrets.DC_INTEGRATION_TOKEN }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            リンクが来たから、オートスキルズデモを起動してデモ作って貼り付けて。リンク：${{ inputs.mapsUrl }}／貼り付け先：完了報告アプリの案件 ${{ inputs.caseNo }}（訪問日は ${{ inputs.visitDate }}）

@@ -1,0 +1,46 @@
+{
+  "name": "やまとや",
+  "name_kana": null,
+  "category": "焼き鳥店",
+  "types": ["restaurant", "food"],
+  "address": "埼玉県川口市八幡木2丁目8-26",
+  "postal_code": "334-0012",
+  "area": "川口市八幡木",
+  "phone": "048-284-9869",
+  "phone_digits": "0482849869",
+  "hours": [
+    {"day": "月", "text": "17:00〜20:00"},
+    {"day": "火", "text": "17:00〜20:00"},
+    {"day": "水", "text": "定休日"},
+    {"day": "木", "text": "17:00〜20:00"},
+    {"day": "金", "text": "17:00〜20:00"},
+    {"day": "土", "text": "定休日"},
+    {"day": "日", "text": "定休日"}
+  ],
+  "closed_days": "水曜日・土曜日・日曜日",
+  "rating": 4.5,
+  "review_count": 72,
+  "review_points": [
+    "串（レバー・シロなど）の味の評価が高い",
+    "串だけでなく、もつ煮やお新香まで評判がよい",
+    "店主が気さくで、一人でも入りやすいという声がある",
+    "値段が手頃で、持ち帰りの客も多い"
+  ],
+  "price_level": "1人あたり2,000〜3,000円（Googleマップ上のユーザー報告）",
+  "menu": [
+    {"name": "串焼き（タン・ナンコツ・カシラ）", "price": null, "note": "Googleマップで『人気』表示"},
+    {"name": "もつ煮", "price": null, "note": "Googleマップで『人気』表示"},
+    {"name": "レバー・シロ", "price": null, "note": "口コミで名前の挙がる串"}
+  ],
+  "strengths": ["串焼き（やきとん）", "もつ煮", "テイクアウト対応（Googleマップの表示）"],
+  "service_options": ["イートイン", "テイクアウト"],
+  "website": null,
+  "google_maps_url": "https://maps.app.goo.gl/8BezujA392ZgtaAC9",
+  "google_maps_cid_url": "https://maps.google.com/?cid=15808188462292278692",
+  "lat": 35.8163374,
+  "lng": 139.7484907,
+  "business_status": "OPERATIONAL",
+  "sources": ["google_maps_page:https://maps.app.goo.gl/8BezujA392ZgtaAC9"],
+  "fetched_at": "2026-11-02",
+  "notes": "火曜(11/3 文化の日)は『時間変更の可能性』とGoogle表示。口コミに『やきとんお任せ10本 1100円』との記載あり（未確認のためサイトには載せない）。"
+}
