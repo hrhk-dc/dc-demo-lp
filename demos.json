@@ -1,5 +1,5 @@
 {
- "count": 57,
+ "count": 61,
  "demos": [
   {
    "date": "2026-12-04",
@@ -39,12 +39,48 @@
   },
   {
    "date": "2026-12-04",
+   "slug": "oshu-mendokoro-hiden-w2n7",
+   "name": "奥州麺処 秘伝",
+   "category": "ラーメン店",
+   "area": "戸田市付近",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/oshu-mendokoro-hiden-w2n7/",
+   "google_maps_url": "https://www.google.com/maps/search/%E5%A5%A5%E5%B7%9E%E9%BA%BA%E5%87%A6%20%E7%A7%98%E4%BC%9D/@35.8120728,139.6828043,19z"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "nihachi-soba-shoeian-r4k8",
+   "name": "二八そば 松栄庵",
+   "category": "そば店",
+   "area": "戸田市付近",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/nihachi-soba-shoeian-r4k8/",
+   "google_maps_url": "https://www.google.com/maps/search/%E4%BA%8C%E5%85%AB%E3%81%9D%E3%81%B0%E3%80%80%E6%9D%BE%E6%A0%84%E5%BA%B5/@35.818436,139.6773501,19z"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "kamei-sushi-h9t5",
+   "name": "亀井鮨",
+   "category": "寿司店",
+   "area": "戸田市付近",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kamei-sushi-h9t5/",
+   "google_maps_url": "https://www.google.com/maps/search/%E4%BA%80%E4%BA%95%E9%AE%A8/@35.8159655,139.6729998,19z"
+  },
+  {
+   "date": "2026-12-04",
    "slug": "tailor-maruyama-q6h2",
    "name": "テーラーマルヤマ",
    "category": "テーラー",
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tailor-maruyama-q6h2/",
    "google_maps_url": "https://maps.app.goo.gl/bD9HJzmfvbMgXC4Y7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "sukatto-m6y3",
+   "name": "スカット",
+   "category": "飲食店",
+   "area": "戸田市付近",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/sukatto-m6y3/",
+   "google_maps_url": "https://www.google.com/maps/search/%E3%82%B9%E3%82%AB%E3%83%83%E3%83%88/@35.8160732,139.6709302,19z"
   },
   {
    "date": "2026-12-04",
