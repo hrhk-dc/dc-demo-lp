@@ -1,0 +1,98 @@
+{
+ "name": "PISOLA 戸田公園店",
+ "name_kana": null,
+ "category": "レストラン",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "埼玉県戸田市新曽南3丁目12-17",
+ "postal_code": "335-0026",
+ "area": "戸田市・新曽南",
+ "phone": "048-229-9811",
+ "phone_digits": "0482299811",
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜23:00"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": 4.4,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A068)"
+ ],
+ "notes": "案件番号 A068、訪問 2026-12-04。確認できたのは店名・レストラン・住所・電話・評価4.4・水曜の営業時間(11:00〜23:00)・公式サイト(pisola.jp)・席予約リンク(resty.jp)の表示のみ。料理の種類・メニュー・価格・定休日・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/t2EJkkCUKKWohyWKA",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1776763255189-3c8237aec808",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（お料理）",
+   "url": "img/g1.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1784649667262-fd1bb54c384f",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（お料理）",
+   "url": "img/g2.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1513104890138-7c749659a591",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（店内）",
+   "url": "img/g3.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1766832255363-c9f060ade8b0",
+   "license": "Unsplash License（商用利用可）"
+  },
+  {
+   "use": "横スワイプ（お料理）",
+   "url": "img/g4.webp",
+   "source": "Unsplash",
+   "page": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9",
+   "license": "Unsplash License（商用利用可）"
+  }
+ ]
+}
