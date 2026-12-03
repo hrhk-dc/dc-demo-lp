@@ -1,0 +1,83 @@
+{
+ "name": "二八そば 松栄庵",
+ "name_kana": null,
+ "category": "そば店",
+ "types": [
+  "store"
+ ],
+ "address": "住所は要確認（Googleマップの位置：埼玉県戸田市付近）",
+ "postal_code": "",
+ "area": "戸田市付近",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "火",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "水",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "木",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "金",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "土",
+   "text": "要確認（お店に確認して記入します）"
+  },
+  {
+   "day": "日",
+   "text": "要確認（お店に確認して記入します）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A093)"
+ ],
+ "notes": "案件番号 A093、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "google_maps_url": "https://www.google.com/maps/search/%E4%BA%8C%E5%85%AB%E3%81%9D%E3%81%B0%E3%80%80%E6%9D%BE%E6%A0%84%E5%BA%B5/@35.818436,139.6773501,19z",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-02",
+ "images": [
+  {
+   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4518705/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（おそばのイメージ）",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/39692060/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "横スワイプ（麺のお店のイメージ）",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31001129/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
