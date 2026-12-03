@@ -1,5 +1,5 @@
 {
- "count": 67,
+ "count": 72,
  "demos": [
   {
    "date": "2026-12-04",
@@ -18,6 +18,15 @@
    "area": "川口市・小谷場",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/akahoshi-shoten-x3b7/",
    "google_maps_url": "https://maps.app.goo.gl/u5B7Xs6Ww2di6VeS7?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "houmon-kaigo-rian-m4x9",
+   "name": "訪問介護りあん",
+   "category": "訪問介護",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/houmon-kaigo-rian-m4x9/",
+   "google_maps_url": "https://maps.app.goo.gl/urt6eoXTGUfXVxuD7?g_st=ic"
   },
   {
    "date": "2026-12-04",
@@ -99,6 +108,15 @@
    "area": "蕨市・中央",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/pied-de-tronche-w3h8/",
    "google_maps_url": "https://maps.app.goo.gl/LGSHZrtfbHnMCP587?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "harmony-hirata-w6t2",
+   "name": "ハーモニーヒラタ (有)平田商会",
+   "category": "設備・住宅関連",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/harmony-hirata-w6t2/",
+   "google_maps_url": "https://maps.app.goo.gl/GX3QUAB8gtNKhPp88?g_st=ic"
   },
   {
    "date": "2026-12-04",
@@ -201,6 +219,15 @@
   },
   {
    "date": "2026-12-04",
+   "slug": "tanaka-denki-p2n6",
+   "name": "Panasonic shop 田中電気商会",
+   "category": "電器店",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tanaka-denki-p2n6/",
+   "google_maps_url": "https://maps.app.goo.gl/g5wmGg3qgcCudkgv5?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
    "slug": "pisola-toda-koen-k7m3",
    "name": "PISOLA 戸田公園店",
    "category": "イタリアンレストラン（窯焼きピッツァ・生パスタ）",
@@ -225,6 +252,15 @@
    "area": "埼玉県戸田市新曽",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tent-1010-t4k8/",
    "google_maps_url": "https://maps.app.goo.gl/d3h87UkfABMFxH1g6?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "komiya-shoten-hinotsume-c8h5",
+   "name": "(株)小宮商店 樋ノ爪店",
+   "category": "商店",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/komiya-shoten-hinotsume-c8h5/",
+   "google_maps_url": "https://maps.app.goo.gl/M8vSrJeiKquxwj7M6?g_st=ic"
   },
   {
    "date": "2026-12-03",
@@ -486,6 +522,15 @@
    "area": "戸田市・中町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-30/moana-toda-s2h6/",
    "google_maps_url": "https://maps.app.goo.gl/F54cZ95pwkD7AVPU7"
+  },
+  {
+   "date": "2026-11-23",
+   "slug": "nepal-garlic-r3q7",
+   "name": "ネパール・インド料理 ガーリック",
+   "category": "飲食店",
+   "area": "埼玉県戸田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-11-23/nepal-garlic-r3q7/",
+   "google_maps_url": "https://maps.app.goo.gl/tQTduAn9FQ2sSA916?g_st=ic"
   },
   {
    "date": "2026-11-20",

@@ -1,0 +1,84 @@
+{
+ "name": "ハーモニーヒラタ (有)平田商会",
+ "name_kana": null,
+ "category": "設備・住宅関連",
+ "types": [],
+ "address": "埼玉県川口市芝樋ノ爪１丁目１６−３０",
+ "postal_code": "333-0852",
+ "area": "埼玉県川口市",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A104)"
+ ],
+ "notes": "案件番号 A104、訪問 2026-12-04。マップの共有リンクから店名・住所のみ取得。電話・営業時間は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/GX3QUAB8gtNKhPp88?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": null,
+ "fetched_at": "2026-12-03",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/14953886/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/5534767/pexels-photo-5534767.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5534767/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/14953886/pexels-photo-14953886.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/14953886/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "setsubi",
+ "template_slug": "build-setsubi",
+ "images_from_template": true
+}
