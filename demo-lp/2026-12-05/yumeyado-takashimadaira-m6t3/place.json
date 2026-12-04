@@ -1,0 +1,74 @@
+{
+ "name": "カラオケ居酒屋 夢宿",
+ "name_kana": null,
+ "category": "カラオケ居酒屋",
+ "types": [
+  "bar"
+ ],
+ "address": "東京都板橋区高島平9丁目1−9",
+ "postal_code": "175-0082",
+ "area": "板橋区高島平",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/v5Qu6wDgnAUdPmDRA?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所。短縮URLの遷移先から取得)",
+  "依頼info(業種・エリア)"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "依頼infoの営業時間は終了時刻が壊れており（13:00-undefined:00）使えない。ウェブ検索（店名・住所）でも公式サイト・食べログ等の店舗ページ・OSM登録が見つからず取得不可（来店時に要確認。13:00開店の可能性のみ）",
+  "strengths": "店の特徴・メニュー・価格は取得不可。業態（カラオケ居酒屋）に合わせ居酒屋お手本の表示例で構成",
+  "phone": "調査対象外"
+ },
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
