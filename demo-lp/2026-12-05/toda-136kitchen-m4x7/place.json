@@ -1,0 +1,102 @@
+{
+ "name": "136キッチン",
+ "name_kana": null,
+ "category": "飲食店（キッチン。洋食・定食系と推定、未確認）",
+ "types": [],
+ "address": "埼玉県戸田市上戸田1丁目19-2",
+ "postal_code": "335-0022",
+ "area": "戸田市・上戸田",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps（完了報告アプリ依頼 A111。マップのリンク先の店名・郵便番号・住所のみ取得）"
+ ],
+ "notes": "案件番号 A111、訪問 2026-12-05。ジャンルは店名と「飲食店」から定食・洋食系と判断（未確認）。電話・営業時間・メニューは未取得で、品書き・料金は「表示例」。",
+ "google_maps_url": "https://maps.app.goo.gl/uBw3MjXuhWTcUFWu8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、Web検索にも掲載が見つからないため未取得（推測しない）",
+  "strengths": "同上。メニュー・店の特徴は未取得のためお手本のサンプルを「表示例」として表示"
+ },
+ "template": "teishoku",
+ "template_slug": "food-teishoku",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/884596/pexels-photo-884596.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/884596/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/6249398/pexels-photo-6249398.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6249398/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/1310777/pexels-photo-1310777.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1310777/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/835814/pexels-photo-835814.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
