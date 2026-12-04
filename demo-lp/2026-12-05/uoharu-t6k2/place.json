@@ -1,7 +1,7 @@
 {
  "name": "魚春",
  "name_kana": null,
- "category": "（未取得。店名から海鮮系と推定。依頼のカテゴリは「その他」）",
+ "category": "鮮魚店",
  "types": [],
  "address": "埼玉県戸田市喜沢2丁目",
  "postal_code": "335-0013",
@@ -49,61 +49,61 @@
  "sources": [
   "google_maps（完了報告アプリ依頼 A108。マップのリンク先の店名・郵便番号・町名のみ取得）"
  ],
- "notes": "案件番号 A108、訪問 2026-12-05 13:20。電話・営業時間・業種・メニューは未確認。ジャンルは店名からの推定でお手本は寿司・割烹（表示例）。",
+ "notes": "案件番号 A108、訪問 2026-12-05 13:20。販売店のため汎用（hanyou）をお手本に作成。電話・営業時間・取扱品目は未確認で、料金などは「表示例」。",
  "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic",
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
  "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、Web検索にも掲載が見つからないため未取得（推測しない）",
+  "strengths": "同上。メニュー・店の特徴は未取得のためお手本のサンプルを「表示例」として表示"
+ },
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
  "images": [
   {
    "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "こだわり（仕込み）",
-   "url": "img/work.webp",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "出前・お持ち帰り",
-   "url": "img/demae.webp",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "品書き（並）",
-   "url": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "品書き（上）",
-   "url": "https://images.unsplash.com/photo-1724115890005-a610449d9ab7",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "品書き（特上）",
-   "url": "https://images.unsplash.com/photo-1563612116625-3012372fccce",
-   "source": "Unsplash",
-   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
-   "license": "Unsplash License（商用利用可・クレジット不要）"
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
- "template": "sushi",
- "template_slug": "food-sushi",
- "images_from_template": true,
- "info_unavailable": {
-  "hours": "Googleマップ（JSアプリ）を読み取れず、Web検索にも掲載が見つからないため未取得（推測しない）",
-  "strengths": "同上。メニュー・店の特徴は未取得のためお手本のサンプルを「表示例」として表示"
- }
+ "images_from_template": true
 }
