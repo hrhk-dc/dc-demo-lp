@@ -1,0 +1,115 @@
+{
+ "name": "拉麺 アイオイ",
+ "name_kana": "らーめん あいおい",
+ "category": "ラーメン店",
+ "types": [
+  "restaurant",
+  "food"
+ ],
+ "address": "東京都板橋区志村3丁目9-4 都営志村3丁目アパート4号棟",
+ "postal_code": "174-0056",
+ "area": "板橋区・志村",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜21:00"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜21:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": 3.8,
+ "review_count": 408,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  "味噌ラーメン（口コミ・紹介記事に記載）",
+  "チャーハン（口コミ・紹介記事に記載）",
+  "ラーメン・チャーハンのお持ち帰り（紹介記事に記載）"
+ ],
+ "strengths": [
+  "2016年開業のラーメン店（Foodle掲載）",
+  "八幡山の人気店出身の店主（Foodle掲載）",
+  "味噌ラーメンとチャーハンが口コミで挙がる"
+ ],
+ "website": null,
+ "sources": [
+  "google_maps（マップリンクの遷移先：住所・店名）",
+  "完了報告アプリ demo-queue A133（営業時間：毎日11:00-21:00）",
+  "FooTinder / Foodle（開業年・評価・メニュー。第三者サイト）"
+ ],
+ "info_unavailable": {
+  "hours": "依頼データの営業時間（毎日11:00〜21:00）を採用。公式サイト・食べログは検索で見つからず、別ソースでの裏取りは未実施",
+  "regularHoliday": "公式サイト・食べログ等で確認できず（取得不可）",
+  "phone": "調査対象外"
+ },
+ "notes": "案件番号 A133、訪問 2026-12-05。電話は載せない。定休日・席数・駅徒歩は未確認。",
+ "google_maps_url": "https://maps.app.goo.gl/EGtamkWNMv1nQfGc9?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "license": "Apache-2.0（AI生成）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images_from_template": true
+}
