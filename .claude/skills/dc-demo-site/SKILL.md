@@ -33,7 +33,7 @@ Googleマップのリンク1本から、次の3つを出力する。
 
 ### 店舗情報の調査手順と書き戻し（dc-demo-auto と同一ルール・2026-12-04 追加）
 
-dc-demo-auto の依頼経由で作る時は、`dc-demo-auto` の「店舗情報の調査手順（共通）」の順序で調べる：①マップリンクから店名・住所を確定 → ②店名でウェブ検索し公式サイト・食べログ等の店舗ページ・OSM登録情報を当たる → ③**Google API（Places等）は使わない**・マップのページ単独にも依存しない → ④分からない項目は推測で埋めず空欄（`info_unavailable`、書き戻しには送らない）。登録（`queue.py done`）が成功した後に、確認できた項目だけを `POST /api/demo-store-info`（`caseNo`・`token`・`fields`{hours, regularHoliday, phone, address, features}・`sourceUrl`）でアプリへ書き戻す。失敗してもデモの成功は取り消さず、報告に残す。
+dc-demo-auto の依頼経由で作る時は、`dc-demo-auto` の「店舗情報の調査手順（共通）」の順序で調べる：①マップリンクから店名・住所を確定 → ②店名でウェブ検索し公式サイト・食べログ等の店舗ページ・OSM登録情報を当たる → ③**Google API（Places等）は使わない**・マップのページ単独にも依存しない → ④分からない項目は推測で埋めず空欄（`info_unavailable`、書き戻しには送らない）。登録（`queue.py done`）が成功した後に、確認できた項目だけを `POST /api/demo-store-info`（`caseNo`・`token`・`fields`{hours, regularHoliday, address, features の4項目だけ。電話番号は調査も書き戻しもしない}・`sourceUrl`）でアプリへ書き戻す。失敗してもデモの成功は取り消さず、報告に残す。
 
 ### 業種ミスマッチの禁止（dc-demo-auto と同一ルール・2026-12-04 追加）
 

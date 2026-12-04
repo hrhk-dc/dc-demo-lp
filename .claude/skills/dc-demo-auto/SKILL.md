@@ -14,7 +14,7 @@ description: "完了報告アプリの訪問リストに保存されたGoogleマ
 3. このスキルで依頼を受け取り、デモを作り、GitHub `hrhk-dc/dc-demo-lp` の main に push する
 4. Cloudflare Pages（プロジェクト dc-demo-sites）が自動公開する → `https://dc-demo-sites.pages.dev/demo-lp/<訪問日>/<slug>/`
 5. `/api/demo-url` にURLを登録する → 訪問リストと完了報告に「デモサイトを開く」が出る（アプリは5分ごとに確認）。依頼は自動で消える
-6. 調べた店舗情報（営業時間・定休日・電話・住所・特徴）を `/api/demo-store-info` に書き戻す（任意の追加の一手。失敗してもデモは有効）
+6. 調べた店舗情報（営業時間・定休日・住所・特徴。電話番号は調査も書き戻しもしない）を `/api/demo-store-info` に書き戻す（任意の追加の一手。失敗してもデモは有効）
 6. EmDash（my-emdash-site.hrhk.workers.dev）の「デモLP」ページは日付フォルダの一覧 https://dc-demo-sites.pages.dev/ にリンクしているので、毎回の編集は不要
 
 ## 品質の大原則（必読）
@@ -70,15 +70,15 @@ description: "完了報告アプリの訪問リストに保存されたGoogleマ
 1. **マップリンク（mapsUrl）から店名・住所を確定する**（依頼の `info` と突き合わせる）。
 2. **店名（＋市区町村）でウェブ検索**し、公式サイト・食べログ等の店舗ページ・OSM（OpenStreetMap）登録情報を当たる。同名の別店に注意し、住所が一致するページだけを採用する。
 3. **Google API（Places等）は使わない**（`GOOGLE_MAPS_API_KEY`・`fetch_place.py` はこの調査では使わない）。**マップのページ単独にも依存しない**（JSアプリで読めないことが多い）。
-4. **分からなかった項目は推測で埋めない。** デモ側は `info_unavailable` に理由を書き、書き戻しには**送らない**（空欄のまま）。
+4. **調べる対象は営業時間・定休日・住所・店の特徴の4項目だけ（電話番号は調べない）。分からなかった項目は推測で埋めない。** デモ側は `info_unavailable` に理由を書き、書き戻しには**送らない**（空欄のまま）。
 5. 確認に使ったページのURLを1つ控える（書き戻しの `sourceUrl`）。
 
 ### 書き戻し送信（登録成功の後）
 デモ作成→公開確認→`queue.py done`（/api/demo-url への登録）が成功した**後に**、調べた店舗情報をアプリへ送る。
 
 - 送信先：`POST https://kanryohkk-app.pages.dev/api/demo-store-info`（認証は登録と同じ合言葉トークン `DC_INTEGRATION_TOKEN`。**トークンは画面・ログ・報告に出さない**）
-- 形式：`{"caseNo": "A123", "token": "<環境変数 DC_INTEGRATION_TOKEN の値>", "fields": {"hours": "...", "regularHoliday": "...", "phone": "...", "address": "...", "features": "..."}, "sourceUrl": "<出典ページのURL>"}`
-- **`fields` には実際に確認できた項目だけ**を入れる（取れなかったキーは入れない。1つも無ければ送信しない）。出典URLは確認に使ったページのものを**1つ**。
+- 形式：`{"caseNo": "A123", "token": "<環境変数 DC_INTEGRATION_TOKEN の値>", "fields": {"hours": "...", "regularHoliday": "...", "address": "...", "features": "..."}, "sourceUrl": "<出典ページのURL>"}`
+- **`fields` は hours・regularHoliday・address・features の4項目だけ**（**電話番号は調査も書き戻しもしない**。`phone` は送らない）。その中でも**実際に確認できた項目だけ**を入れる（取れなかったキーは入れない。1つも無ければ送信しない）。出典URLは確認に使ったページのものを**1つ**。
 - 送信はPythonなどで環境変数からトークンを読んで行う（コマンド履歴にトークンを残さない）。
 - **送信に失敗しても、デモ作成の成功は取り消さない。** 書き戻しは追加の一手として扱い、失敗（HTTPコード・理由）を報告に残す。再送は1回まで。
 - 報告には案件ごとに「書き戻し：送信した項目／送らなかった項目／結果（ok・失敗）」を書く。
