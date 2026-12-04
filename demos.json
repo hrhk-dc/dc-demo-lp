@@ -1,5 +1,5 @@
 {
- "count": 77,
+ "count": 78,
  "demos": [
   {
    "date": "2026-12-05",
@@ -9,6 +9,15 @@
    "area": "戸田市・喜沢",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/uoharu-t6k2/",
    "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "tokiwa-estate-k7m2",
+   "name": "有限会社トキワエステート",
+   "category": "不動産",
+   "area": "川口市・芝樋ノ爪",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tokiwa-estate-k7m2/",
+   "google_maps_url": "https://maps.app.goo.gl/RzkgMrmi2Emr3RbK8?g_st=ic"
   },
   {
    "date": "2026-12-05",
