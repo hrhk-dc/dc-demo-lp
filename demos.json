@@ -1,6 +1,15 @@
 {
- "count": 75,
+ "count": 76,
  "demos": [
+  {
+   "date": "2026-12-05",
+   "slug": "uoharu-t6k2",
+   "name": "魚春",
+   "category": "（未取得。店名から海鮮系と推定。依頼のカテゴリは「その他」）",
+   "area": "戸田市・喜沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/uoharu-t6k2/",
+   "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic"
+  },
   {
    "date": "2026-12-04",
    "slug": "takasago3-baru-j4h8",
