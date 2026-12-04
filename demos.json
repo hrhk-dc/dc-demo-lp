@@ -41,7 +41,7 @@
    "date": "2026-12-04",
    "slug": "houmon-kaigo-rian-kawaguchi-h4q7",
    "name": "訪問介護りあん",
-   "category": "訪問介護事業所",
+   "category": "訪問介護",
    "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/houmon-kaigo-rian-kawaguchi-h4q7/",
    "google_maps_url": "https://maps.app.goo.gl/urt6eoXTGUfXVxuD7?g_st=ic"
@@ -51,7 +51,7 @@
    "slug": "houmon-kaigo-rian-m4x9",
    "name": "訪問介護りあん",
    "category": "訪問介護",
-   "area": "埼玉県川口市",
+   "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/houmon-kaigo-rian-m4x9/",
    "google_maps_url": "https://maps.app.goo.gl/urt6eoXTGUfXVxuD7?g_st=ic"
   },
@@ -78,7 +78,7 @@
    "slug": "kawakami-seika-vegetaro-m4q9",
    "name": "川上青果 ベジ太郎",
    "category": "青果店",
-   "area": "埼玉県蕨市",
+   "area": "蕨市・北町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kawakami-seika-vegetaro-m4q9/",
    "google_maps_url": "https://maps.app.goo.gl/N33wP2BNotWr44FM9"
   },
@@ -131,7 +131,7 @@
    "date": "2026-12-04",
    "slug": "pied-de-tronche-w3h8",
    "name": "ピエ・デ・トロンシェ トロンシェ",
-   "category": "お店",
+   "category": "洋菓子店・ベーカリー",
    "area": "蕨市・中央",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/pied-de-tronche-w3h8/",
    "google_maps_url": "https://maps.app.goo.gl/LGSHZrtfbHnMCP587?g_st=ic"
@@ -140,7 +140,7 @@
    "date": "2026-12-04",
    "slug": "harmony-hirata-kawaguchi-w6n2",
    "name": "ハーモニーヒラタ (有)平田商会",
-   "category": "店舗・事業所",
+   "category": "自転車店",
    "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/harmony-hirata-kawaguchi-w6n2/",
    "google_maps_url": "https://maps.app.goo.gl/GX3QUAB8gtNKhPp88?g_st=ic"
@@ -149,8 +149,8 @@
    "date": "2026-12-04",
    "slug": "harmony-hirata-w6t2",
    "name": "ハーモニーヒラタ (有)平田商会",
-   "category": "設備・住宅関連",
-   "area": "埼玉県川口市",
+   "category": "自転車店",
+   "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/harmony-hirata-w6t2/",
    "google_maps_url": "https://maps.app.goo.gl/GX3QUAB8gtNKhPp88?g_st=ic"
   },
@@ -248,7 +248,7 @@
    "date": "2026-12-04",
    "slug": "panasonic-tanaka-denki-kawaguchi-m3r9",
    "name": "Panasonic shop 田中電気商会",
-   "category": "電気店",
+   "category": "電器店",
    "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/panasonic-tanaka-denki-kawaguchi-m3r9/",
    "google_maps_url": "https://maps.app.goo.gl/g5wmGg3qgcCudkgv5?g_st=ic"
@@ -258,7 +258,7 @@
    "slug": "tanaka-denki-p2n6",
    "name": "Panasonic shop 田中電気商会",
    "category": "電器店",
-   "area": "埼玉県川口市",
+   "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tanaka-denki-p2n6/",
    "google_maps_url": "https://maps.app.goo.gl/g5wmGg3qgcCudkgv5?g_st=ic"
   },
@@ -293,8 +293,8 @@
    "date": "2026-12-04",
    "slug": "komiya-shoten-hinotsume-c8h5",
    "name": "(株)小宮商店 樋ノ爪店",
-   "category": "商店",
-   "area": "埼玉県川口市",
+   "category": "米・食料品店",
+   "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/komiya-shoten-hinotsume-c8h5/",
    "google_maps_url": "https://maps.app.goo.gl/M8vSrJeiKquxwj7M6?g_st=ic"
   },
@@ -302,7 +302,7 @@
    "date": "2026-12-04",
    "slug": "komiya-shoten-hinotsume-kawaguchi-t8c5",
    "name": "(株)小宮商店 樋ノ爪店",
-   "category": "商店",
+   "category": "米・食料品店",
    "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/komiya-shoten-hinotsume-kawaguchi-t8c5/",
    "google_maps_url": "https://maps.app.goo.gl/M8vSrJeiKquxwj7M6?g_st=ic"
