@@ -1,0 +1,32 @@
+name: site-check
+
+# 完了報告アプリ（Maplist）の候補の店について、Googleマップのウェブサイト欄（地球儀マーク）が独自ドメインかを調べ、結果を完了報告アプリの KV に保存する。
+# Cloudflare からは Google に断られるため、GitHub のランナーから調べる（public リポジトリなので Actions は無料）。
+# 起動：完了報告アプリの /api/ml-site-check が、結果の無い店を shops に入れて起動する。
+on:
+  workflow_dispatch:
+    inputs:
+      shops:
+        description: 'JSON：[[保存キー, 店名, 住所, 緯度, 経度], ...]（最大20件）'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: hrhk-dc/kanryohkk-app
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node tools/site-check-run.mjs
+        env:
+          SHOPS: ${{ inputs.shops }}
+          DC_INTEGRATION_TOKEN: ${{ secrets.DC_INTEGRATION_TOKEN }}
