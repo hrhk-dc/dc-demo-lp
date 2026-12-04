@@ -1,5 +1,5 @@
 {
- "count": 91,
+ "count": 92,
  "demos": [
   {
    "date": "2026-12-05",
@@ -117,6 +117,15 @@
    "area": "板橋区・高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tasty-cafe-m4x7/",
    "google_maps_url": "https://maps.app.goo.gl/zq3BEKJbqTczM1JdA?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "trebian-nishidai-j6w3",
+   "name": "コーヒーハウス トレビアン",
+   "category": "カフェ・喫茶",
+   "area": "板橋区・高島平（西台駅前）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/trebian-nishidai-j6w3/",
+   "google_maps_url": "https://maps.app.goo.gl/hAcRas9NC8EovUDX8?g_st=ic"
   },
   {
    "date": "2026-12-05",
