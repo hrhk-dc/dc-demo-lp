@@ -1,0 +1,74 @@
+{
+ "name": "魚春",
+ "category": "その他（マップ上の分類）",
+ "address": "埼玉県戸田市喜沢2丁目",
+ "postal_code": "335-0013",
+ "area": "戸田市・喜沢",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps_share_link (2026-12-04)",
+  "完了報告アプリ demo-queue A108"
+ ],
+ "info_unavailable": {
+  "hours": "マップの共有ページ・Web検索（魚春 戸田市喜沢）で営業時間を確認できず。推測しない。",
+  "strengths": "同上。業種もマップ分類「その他」のみで、店の特徴は取得不可。"
+ },
+ "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic",
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "sushi",
+ "template_slug": "food-sushi",
+ "images_from_template": true
+}
