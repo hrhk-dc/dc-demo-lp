@@ -1,5 +1,5 @@
 {
- "count": 81,
+ "count": 82,
  "demos": [
   {
    "date": "2026-12-05",
@@ -324,6 +324,15 @@
    "area": "埼玉県戸田市新曽",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/tent-1010-t4k8/",
    "google_maps_url": "https://maps.app.goo.gl/d3h87UkfABMFxH1g6?g_st=ic"
+  },
+  {
+   "date": "2026-12-04",
+   "slug": "kinu-chiffon-q7d3",
+   "name": "101 シフォンケーキ専門店 Kinu.",
+   "category": "シフォンケーキ専門店",
+   "area": "蕨市・北町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-04/kinu-chiffon-q7d3/",
+   "google_maps_url": "https://maps.app.goo.gl/bwyzjYX4bg6peZMC8?g_st=ic"
   },
   {
    "date": "2026-12-04",

@@ -1,0 +1,118 @@
+{
+ "name": "101 シフォンケーキ専門店 Kinu.",
+ "name_kana": "きぬ",
+ "category": "シフォンケーキ専門店",
+ "types": [
+  "bakery"
+ ],
+ "address": "埼玉県蕨市北町2丁目5-2 ハイセレント101",
+ "postal_code": "335-0001",
+ "area": "蕨市・北町",
+ "phone": "048-420-5133",
+ "phone_digits": "0484205133",
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜18:00（第2・第4火曜は定休）"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "日",
+   "text": "10:00〜18:00"
+  }
+ ],
+ "closed_days": "毎週月曜日、第2・第4火曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  "シフォンケーキ（約40種類・季節限定あり）",
+  "特製シフォン（バニラ味）",
+  "ハンドメイドグッズ"
+ ],
+ "strengths": [
+  "約40種類のシフォンケーキ",
+  "小さな型で焼き、しっとり感を保つ",
+  "ベーキングパウダー不使用・メレンゲだけで無添加でふっくら",
+  "すべて手作業で製造",
+  "温めてもおいしい（レンジ・トースター）"
+ ],
+ "website": null,
+ "sources": [
+  "埼玉県 南部産業労働センター 商店紹介ページ（r7_kinu）",
+  "google_maps (完了報告アプリ demo-queue A114)"
+ ],
+ "notes": "案件番号 A114、訪問 2026-12-04。価格は未掲載のため載せない。",
+ "google_maps_url": "https://maps.app.goo.gl/bwyzjYX4bg6peZMC8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1359331/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/1605486/pexels-photo-1605486.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1605486/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/1359318/pexels-photo-1359318.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1359318/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11019175/pexels-photo-11019175.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11019175/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/1359328/pexels-photo-1359328.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1359328/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/34411312/pexels-photo-34411312.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34411312/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "bakery",
+ "template_slug": "food-bakery",
+ "images_from_template": true
+}
