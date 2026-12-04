@@ -1,6 +1,15 @@
 {
- "count": 75,
+ "count": 76,
  "demos": [
+  {
+   "date": "2026-12-05",
+   "slug": "bakery-doushi-hvge",
+   "name": "【テスト】動作確認用ベーカリー",
+   "category": "飲食店（パン）",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/bakery-doushi-hvge/",
+   "google_maps_url": "https://maps.app.goo.gl/dcTEST0000"
+  },
   {
    "date": "2026-12-04",
    "slug": "takasago3-baru-j4h8",

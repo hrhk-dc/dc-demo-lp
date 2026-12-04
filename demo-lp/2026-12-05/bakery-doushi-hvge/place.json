@@ -1,0 +1,75 @@
+{
+ "name": "【テスト】動作確認用ベーカリー",
+ "name_kana": null,
+ "category": "飲食店（パン）",
+ "types": [
+  "bakery"
+ ],
+ "address": null,
+ "postal_code": null,
+ "area": "",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "完了報告アプリ demo-queue A107（店名・業種のみ）"
+ ],
+ "notes": "案件番号 A107、訪問 2026-12-05。マップリンク https://maps.app.goo.gl/dcTEST0000 は404で開けず、住所・電話・営業時間・特徴は取得不可。動作確認用の案件。",
+ "info_unavailable": {
+  "hours": "マップリンクが404（存在しない）。依頼データにも営業時間なし。推測では書かない。",
+  "strengths": "同上。依頼の店名・業種（飲食店）以外の情報なし。"
+ },
+ "google_maps_url": "https://maps.app.goo.gl/dcTEST0000",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/25068164/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/30667030/pexels-photo-30667030.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/30667030/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/18946615/pexels-photo-18946615.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/18946615/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/20140442/pexels-photo-20140442.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/20140442/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/25068164/pexels-photo-25068164.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/25068164/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "bakery",
+ "template_slug": "food-bakery",
+ "images_from_template": true
+}
