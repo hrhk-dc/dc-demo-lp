@@ -1,0 +1,93 @@
+{
+ "name": "寿製麺 よしかわ 西台駅前店",
+ "category": "ラーメン店",
+ "address": "東京都板橋区蓮根3丁目8-14",
+ "postal_code": "174-0046",
+ "area": "板橋区・蓮根（西台駅前）",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜21:00（L.O. 20:30）"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜20:00（L.O. 19:30）"
+  }
+ ],
+ "regular_holiday": "年中無休（夏季・冬季休業あり）",
+ "website": null,
+ "mapsUrl": "https://maps.app.goo.gl/N7V59NJC2zgKySbs8",
+ "strengths": [
+  "白醤油ベースの煮干しそば（4種類の煮干しのだし）",
+  "店舗限定の濃厚ぶりつけそば",
+  "カウンター9席・食券制",
+  "西台駅から徒歩2〜3分"
+ ],
+ "sources": [
+  "マップリンク先の住所",
+  "https://tabelog.com/tokyo/A1322/A132205/13228611/"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "google_maps_url": "https://maps.app.goo.gl/N7V59NJC2zgKySbs8",
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images_from_template": true
+}
