@@ -1,0 +1,109 @@
+{
+ "name": "六月居",
+ "name_full": "メトロード西台 西台駅徒歩1分 六月居JUNE’S TEA",
+ "category": "ドリンクスタンド（台湾茶・タピオカ・フルーツティー）",
+ "address": "東京都板橋区蓮根3丁目9-7 メトロード西台",
+ "postal_code": "174-0046",
+ "area": "板橋区・蓮根（西台駅）",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "12:00〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "12:00〜19:00"
+  },
+  {
+   "day": "木",
+   "text": "12:00〜19:00"
+  },
+  {
+   "day": "金",
+   "text": "12:00〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "12:00〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "12:00〜19:00"
+  }
+ ],
+ "closed_days": "火曜",
+ "rating": null,
+ "review_count": null,
+ "website": null,
+ "business_status": "OPERATIONAL",
+ "strengths": [
+  "台湾から取り寄せたお茶",
+  "旬のフルーツを生のまま使うフルーツティー",
+  "タピオカ・チーズフォームなど種類が豊富",
+  "西台駅から徒歩約1分、メトロード西台内"
+ ],
+ "info_unavailable": {
+  "menu_prices": "紹介記事は2019年時点で現在の価格を確認できず、サイトでは品名・価格とも「表示例」扱い。席数・支払い方法も取得不可"
+ },
+ "template_slug": "food-cafe",
+ "sources": [
+  "依頼info（営業時間・店名）",
+  "Googleマップリンクの遷移先（住所）",
+  "https://itabashi-times.com/archives/junes-tea.html",
+  "https://oitano.work/junes-tea-nishidai/",
+  "https://tabelog.com/tokyo/A1322/A132205/13235067/（検索結果の要約）"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（ハンドドリップ）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/coffee-on-white-ceramic-mug-rwwMB7kTNes",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（コーヒー）",
+   "url": "https://images.unsplash.com/photo-1484157239365-80e635261db7",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/cafe-coffee-cup（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（タルト）",
+   "url": "https://images.unsplash.com/photo-1771556621626-353ce8ecb5e9",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/fruit-tart（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（トースト）",
+   "url": "https://images.unsplash.com/photo-1608100743854-decfbbea206e",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/thick-toast-butter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "焼き菓子のお持ち帰り",
+   "url": "https://images.unsplash.com/photo-1670819916757-e8d5935a6c65",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/fruit-tart（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "google_maps_url": "https://maps.app.goo.gl/JPcontqbFkLxKk2e8?g_st=ic",
+ "template": "cafe",
+ "images_from_template": true,
+ "name_en": "JUNE'S TEA"
+}

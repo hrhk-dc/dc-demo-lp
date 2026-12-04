@@ -1,5 +1,5 @@
 {
- "count": 99,
+ "count": 100,
  "demos": [
   {
    "date": "2026-12-05",
@@ -107,6 +107,15 @@
    "category": "紅茶専門店（茶葉・ティー）",
    "area": "東京都板橋区・西台",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/junes-tea-rokugatsukyo-q4w7/",
+   "google_maps_url": "https://maps.app.goo.gl/JPcontqbFkLxKk2e8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "junes-tea-nishidai-r7q4",
+   "name": "六月居",
+   "category": "ドリンクスタンド（台湾茶・タピオカ・フルーツティー）",
+   "area": "板橋区・蓮根（西台駅）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/junes-tea-nishidai-r7q4/",
    "google_maps_url": "https://maps.app.goo.gl/JPcontqbFkLxKk2e8?g_st=ic"
   },
   {
