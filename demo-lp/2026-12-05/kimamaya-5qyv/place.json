@@ -1,0 +1,108 @@
+{
+ "name": "きままや",
+ "name_kana": null,
+ "category": "居酒屋",
+ "types": [
+  "restaurant",
+  "bar"
+ ],
+ "address": "埼玉県戸田市上戸田1丁目20-1 グローラ",
+ "postal_code": "335-0022",
+ "area": "戸田市上戸田",
+ "phone": "048-432-5578",
+ "phone_digits": "0484325578",
+ "hours": [
+  {
+   "day": "月",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "火",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "水",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "木",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "金",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "土",
+   "text": "17:00〜24:00"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/XosPdGsYxgoHE7pD8",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所)",
+  "mapion:https://www.mapion.co.jp/phonebook/M01014/11224/G6372934-001/（営業時間・電話）",
+  "web検索(tabelog/hitosara: 戸田駅徒歩12分・戸田市役所徒歩3分、居酒屋。直接取得は403)"
+ ],
+ "fetched_at": "2026-12-04",
+ "notes": "Maps表示名は「グローラ きままや」（グローラは建物名）。営業時間は情報源で差あり、訪問時に要確認。",
+ "info_unavailable": {
+  "hours": "Mapion(月〜土17-24・日定休)を採用。ヒトサラも月曜17-24。Googleマップ本体・食べログは取得不可(403/JS)のため未確認",
+  "strengths": "Googleマップ・食べログ・ヒトサラ本体が取得できず、店の特徴・メニュー・価格帯・評価は取得不可。お手本の表示例で構成",
+  "rating": "取得不可"
+ },
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images_from_template": true
+}
