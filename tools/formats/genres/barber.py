@@ -32,7 +32,7 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 270" role="img" aria-label="サ�
         '<rect x="0" y="250" width="360" height="20" fill="#1d1d1d"/></g></svg>')
 
 OPT = [("cut", "カット（シャンプー込み）", 3800, 40, True), ("shave", "顔そり", 1200, 20, True), ("mayu", "眉カット", 500, 10, False), ("spa", "ヘッドスパ", 1500, 15, False), ("gray", "白髪ぼかし", 2500, 30, False)]
-combo = sec("combo", "combo", h2("今日のメニューを、<br>組み合わせる。", "やりたいものを選ぶと、合計と、だいたいの時間が出ます。") +
+combo = sec("combo", "combo", h2("メニューを、<br>組み合わせる。", "やりたいものを選ぶと、合計と、だいたいの時間が出ます。") +
   '<div class="cb"><div class="cbo">' + "".join(f'<label><input type="checkbox" value="{p}" data-t="{t}" data-n="{n}"{" checked" if on else ""}><span><b>{n}</b><em>{p:,}円・{t}分</em></span></label>' for k, n, p, t, on in OPT) + '</div>'
   '<div class="cbr" aria-live="polite"><p>合計</p><p class="cbt"><b id="cbt">5,000</b>円</p><p id="cbm" class="cbm"></p><p class="cap">料金は表示例です。学生・お子様の料金もご契約時に記入します。</p></div></div>')
 
@@ -102,11 +102,6 @@ apply_sora(globals(), "barber")
 # ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
 from sora_conf import PX
 G["kata"] = dict(
- campaign={"title": "今月の定額メニュー", "period": "12月1日〜12月28日", "lead": "年末に向けて、さっぱりしたい方のための定額メニューです。",
-           "items": [("カット＋顔そり", "5,000円", "仕上げの蒸しタオルまで、いつも通りに。", PX(30911662, 600, 600), "理容室のカットのイメージ写真"),
-                     ("白髪ぼかし＋カット", "5,800円", "白髪をなじませて、若々しい印象に。通常より1,000円お得です。", PX(8218487, 600, 600), "ヘアカラーのイメージ写真"),
-                     ("キッズカット", "2,500円", "小学生までのお子様向けです。", PX(3654937, 600, 600), "子どもの散髪のイメージ写真")],
-           "btn": ("#reserve", "このメニューで予約する")},
  anshin={"title": "ご来店の前に", "lead": "はじめての方も、気軽にどうぞ。",
          "tags": ["当日受付OK", "指名OK", "半個室あり", "2回目以降の特典あり", "駐車場2台", "カード・電子マネー可"],
          "rows": [("席数", "理容椅子3台・半個室1台"), ("お支払い", "現金・クレジットカード・交通系IC・QR決済"), ("キャンセル", "前日までにお電話で"), ("当日のご予約", "空きがあればお電話で承ります")]},

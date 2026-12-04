@@ -10,7 +10,7 @@ place = {
  "phone": "0766-00-0000", "phone_digits": "0766000000",
  "hours": [{"day": d, "text": "定休日" if d == "日" else ("11:00〜14:00" if d == "土" else "11:00〜14:00, 17:00〜20:00")} for d in "月火水木金土日"],
  "closed_days": "日曜日", "rating": 4.2, "review_count": 198,
- "review_points": ["日替わり定食が手ごろで、毎日来ても飽きないという声", "ご飯とキャベツのおかわりが自由でうれしいという声", "とんかつが揚げたてで、衣がさくさくという声"],
+ "review_points": ["ロースかつ定食が手ごろで、毎日来ても飽きないという声", "ご飯とキャベツのおかわりが自由でうれしいという声", "とんかつが揚げたてで、衣がさくさくという声"],
  "price_level": "1,000円前後", "website": None,
  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%B2%A1%E9%A7%85",
  "business_status": "OPERATIONAL", "sources": ["test_fixture"], "notes": "お手本用の架空店舗。店名・住所・電話・価格はすべて架空",
@@ -33,30 +33,26 @@ def teishoku(label, main="katsu"):
             f'<use href="#{main}" x="70" y="30" width="160" height="100"/><use href="#kobachi" x="30" y="56" width="50" height="33"/></g></svg>')
 
 hero = ('<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="お盆にのったとんかつ定食のイメージイラスト"><rect width="360" height="260" fill="#F2C14E"/>'
-        '<rect x="20" y="16" width="320" height="60" fill="#3E6B48"/><text x="180" y="56" text-anchor="middle" font-family="Mochiy Pop One,sans-serif" font-size="24" fill="#FBF7EC" letter-spacing="6">日替わり定食 850円</text>'
+        '<rect x="20" y="16" width="320" height="60" fill="#3E6B48"/><text x="180" y="56" text-anchor="middle" font-family="Mochiy Pop One,sans-serif" font-size="24" fill="#FBF7EC" letter-spacing="6">ロースかつ定食 850円</text>'
         '<g transform="translate(20 80)"><g filter="url(#rough)"><use href="#obon" width="320" height="192"/><use href="#gohan" x="32" y="102" width="86" height="76"/><use href="#shiru" x="202" y="102" width="86" height="76"/>'
         '<use href="#katsu" x="74" y="30" width="172" height="108"/><use href="#kobachi" x="30" y="58" width="54" height="36"/></g></g>'
         '<g class="steam" fill="none" stroke="#fff" stroke-width="3"><path d="M70 182q-8-12 0-24t0-24"/><path d="M262 182q-8-12 0-24t0-24"/></g></svg>')
 
 WEEK = [("月", "生姜焼き"), ("火", "アジフライとコロッケ"), ("水", "鶏の唐揚げ"), ("木", "さばの味噌煮"), ("金", "ハンバーグ"), ("土", "カツ丼とミニそば")]
-board = sec("higawari", "higawari", h2("曜日ごとの、<br>定番定食。", "今日の分に印がつきます。ご飯・味噌汁・小鉢つき 850円。") +
-  '<ul class="week" id="week">' + "".join(f'<li data-w="{"月火水木金土".index(d)+1}"><span class="d">{d}</span><b>{m}</b><em></em></li>' for d, m in WEEK) + '</ul>'
-  '<p class="okawari">ご飯・キャベツ　<b>おかわり自由</b></p><p class="note">曜日ごとの定番は表示例です。ご契約時にお店の献立に合わせて決めます（毎週の書き換えは不要です）。</p>')
 
 C = dict(main="#3E6B48", main2="#4B7C55", paper="#FBF7EC", wood="#F6E7BE", acc="#C8442E", ink="#2a2118", gold="#F2C14E", line="#e6d8b4", on="#FBF7EC", sub="#62574a")
 G = dict(
- place=place, title_genre="定食・とんかつ", description="高岡・末広町の「まるや食堂」。日替わり定食850円、揚げたてのとんかつ。ご飯とキャベツはおかわり自由。",
+ place=place, title_genre="定食・とんかつ", description="高岡・末広町の「まるや食堂」。ロースかつ定食850円、揚げたてのとんかつ。ご飯とキャベツはおかわり自由。",
  fonts_href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@400;500;700&display=swap",
  font_head='"Mochiy Pop One",sans-serif', font_body='"Zen Maru Gothic",sans-serif', name_weight=400, colors=C, radius="10px",
  tex=dict(paper=dots("#3E6B48", .05, 20, 1.4), wood=stripes("#C8442E", .05, 10), main=noise(1,1,1,.05,".8",4), alt=dots("#3E6B48", .05, 20, 1.4)),
- defs=defs, ticker=["ご飯・キャベツはおかわり自由です", "今日の日替わりは店先の黒板で（表示例）"],
+ defs=defs, ticker=["ご飯・キャベツはおかわり自由です", "揚げたてのとんかつ・生姜焼き定食"],
  area_line="高岡・末広町　昭和から続く町の食堂", name_small="お食事処", name_big="まるや食堂",
- catch="今日の日替わりは、なんだろう。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#higawari", "曜日の日替わり"), fixed2=("#higawari", "日替わり"),
- nav=[("#higawari", "日替わり", "cal"), ("#menu", "定食", "menu"), ("#seats", "お席", "seat"), ("#access", "営業時間", "pin")],
+ catch="とんかつも、生姜焼きも。<br>ご飯とキャベツは、<br>おかわり自由です。", hero=hero, btn2=("#menu", "定食を見る"), fixed2=("#menu", "定食"),
+ nav=[("#menu", "定食", "menu"), ("#seats", "お席", "seat"), ("#access", "営業時間", "pin")],
  share_title="まるや食堂（高岡の定食屋）", schema="Restaurant",
  sections=[
-  scene("お昼は、<br>なににしますか。", "迷ったら日替わり。がっつりならとんかつ。", [("迷ったら", "日替わり<br>850円", "#higawari", ICONS["cal"]), ("がっつり", "ロースかつ<br>大盛り", "#menu", ICONS["menu"]), ("ひとりで", "カウンター<br>さっと", "#seats", ICONS["seat"]), ("持ち帰り", "お弁当<br>電話で", "#takeout", ICONS["bag"])], style="tile"),
-  board,
+  scene("お昼は、<br>なににしますか。", "定番の定食をそろえています。", [("定番", "ロースかつ<br>850円", "#menu", ICONS["cal"]), ("がっつり", "ロースかつ<br>大盛り", "#menu", ICONS["menu"]), ("ひとりで", "カウンター<br>さっと", "#seats", ICONS["seat"]), ("持ち帰り", "お弁当<br>電話で", "#takeout", ICONS["bag"])], style="tile"),
   menu_cards("定食", "すべてご飯・味噌汁・小鉢・お新香つき。", [
     ("ロースかつ定食", "1,180円", "看板", "注文を受けてから揚げます。キャベツたっぷり", teishoku("ロースかつ定食")),
     ("生姜焼き定食", "980円", "人気", "甘辛いたれで、ご飯がすすみます", teishoku("生姜焼き定食", "shoga")),
@@ -69,9 +65,9 @@ G = dict(
         + "".join(f'<rect x="{x}" y="112" width="60" height="40" rx="4" fill="#fff" stroke="#2a2118"/>' for x in (24, 104, 184, 256)) +
         '<g font-family="Zen Maru Gothic,sans-serif" font-size="12" fill="#2a2118"><text x="114" y="46" text-anchor="middle">厨房</text><text x="114" y="100" text-anchor="middle">カウンター 7席</text><text x="273" y="68" text-anchor="middle">小上がり</text><text x="170" y="170" text-anchor="middle">テーブル 4名×4</text><text x="85" y="166" fill="#C8442E" text-anchor="middle">入口</text></g></svg>',
         [("カウンター", "7席。お一人でさっと。"), ("テーブル", "4名様×4卓。"), ("小上がり", "6名様まで。お子様連れに。")]),
-  review(place, ["日替わりが手ごろ", "おかわり自由", "揚げたて"]),
+  review(place, ["定食が手ごろ", "おかわり自由", "揚げたて"]),
   flow("takeout", "お弁当の持ち帰り", "定食のおかずを、お弁当にできます。", None, "", [("お電話で", "11時からお電話で受け付けます。前日のご予約も。"), ("受け取り", "時間を決めてお店で。容器代はかかりません。"), ("たくさんの時", "10個以上は前日までにご相談ください。")]),
-  reserve("お弁当の予約", "受け取りの日・お弁当・時間を選ぶだけ。定休日は選べないようになっています。", mode="menu", menus=["日替わり弁当", "ロースかつ弁当", "生姜焼き弁当", "唐揚げ弁当"], line_text="今日の日替わりと、売り切れのお知らせをお届け。"),
+  reserve("お弁当の予約", "受け取りの日・お弁当・時間を選ぶだけ。定休日は選べないようになっています。", mode="menu", menus=["ロースかつ弁当", "ミックスフライ弁当", "生姜焼き弁当", "唐揚げ弁当"], line_text="新しい定食と、臨時休業のお知らせをお届け。"),
   news([("12月01日", "年末は28日まで営業します。"), ("11月15日", "冬季限定のかきフライ定食を始めました。"), ("11月01日", "お弁当の前日予約を始めました。")], "店休日（毎週日曜）"),
   faq([("定休日はいつですか？", "毎週日曜日です。土曜はお昼だけ営業しています。"), ("ご飯のおかわりはできますか？", "ご飯とキャベツはおかわり自由です。"), ("ひとりでも入れますか？", "はい、カウンター席がございます。"),
        ("お弁当は何個から頼めますか？", "1個から承ります。"), ("出前はしていますか？", None), ("駐車場はありますか？", None), ("カードや電子マネーは使えますか？", None)]),
@@ -123,11 +119,11 @@ G["kata"] = dict(
          "rows": [("席数", "カウンター7席・テーブル4名様×4卓・小上がり6名様まで"), ("個室・貸切", "個室はございません。小上がりは6名様までです。"),
                   ("お支払い", "現金・電子マネー・クレジットカード"), ("キャンセル規定", "お弁当のご予約は、前日までにお電話でご連絡ください。"),
                   ("予約の締め切り", "お弁当は前日まで（お席は、空きがあればお電話で承ります）")],
-         "notes": ["お昼どきは、お席が混み合います。少しお待ちいただく場合があります。", "お弁当は、11時からお電話で承ります。", "日替わりの内容は、店頭でご確認ください。"]},
+         "notes": ["お昼どきは、お席が混み合います。少しお待ちいただく場合があります。", "お弁当は、11時からお電話で承ります。", "定食の内容は、店頭でご確認ください。"]},
  people={"title": "厨房に立つのは、<br>この人です。", "lead": "祖母から続く食堂で、毎日のお昼をつくっています。",
          "items": [{"ini": "S", "role": "三代目", "name": "さいき", "stats": [("3", "代目", "食堂を続けています"), ("20", "年", "厨房での経験"), ("6", "時", "毎朝、キャベツを切り始める時刻")],
                     "quals": ["調理師", "食品衛生責任者"], "msg": "ご飯は、おかわり自由です。毎日、朝から炊いています。"}]},
- updates={"title": "最近の、<br>お店のこと。", "lead": "お弁当の予約と、冬の日替わりのお知らせです。",
+ updates={"title": "最近の、<br>お店のこと。", "lead": "お弁当の予約と、お弁当のお知らせです。",
           "items": [("12.01", "お知らせ", "年末のお弁当は、前日までご予約を承ります", PX(884596, 600, 600), "ロースかつ定食のイメージ写真"),
                     ("11.20", "季節の新メニュー", "寒い季節に、豚汁の日替わりを始めました", PX(6249398, 600, 600), "生姜焼き定食のイメージ写真"),
                     ("11.03", "今日の仕入れ", "朝、とんかつ用のロース肉を仕入れて、筋を切りました", PX(1310777, 600, 600), "アジフライ定食のイメージ写真")]},

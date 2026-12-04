@@ -37,24 +37,19 @@ hero = ('<svg class="hero-ill" viewBox="0 0 360 270" role="img" aria-label="か�
         '<use href="#kago" x="20" y="150" width="320" height="120"/></g><g class="steam" fill="none" stroke="#fff" stroke-width="3"><path d="M150 40q-8-12 0-24t0-24"/><path d="M180 36q-8-12 0-24t0-24"/></g></svg>')
 
 YAKI = [("7:30", "食パン（角・山）", "shoku"), ("8:00", "クロワッサン", "croi"), ("9:00", "塩パン", "shio"), ("10:30", "あんぱん・クリームパン", "anpan"), ("11:30", "惣菜パン", "croi"), ("13:00", "塩パン（2回目）", "shio"), ("15:00", "食パン（2回目）", "shoku")]
-yaki = sec("yaki", "yaki", h2("今日の、<br>焼き上がり時間。", "いまの時間に合わせて、焼きたての印がつきます。") +
-  '<ol class="ytl" id="ytl">' + "".join(f'<li data-t="{t}"><time>{t}</time><span class="yi"><svg viewBox="0 0 160 100" aria-hidden="true"><use href="#{sym}"/></svg></span><b>{n}</b><em></em></li>' for t, n, sym in YAKI) + '</ol>'
-  '<p class="note">時刻は表示例です。お店の実際の焼き上がりに合わせて書き直します。売り切れの時は、LINEでお知らせできます。</p>')
-
 C = dict(main="#4A2E1E", main2="#5E3C28", paper="#FBF6EC", wood="#F1E4C8", acc="#C2542D", ink="#3A2418", gold="#F7D07A", line="#e3d4b5", on="#FBF6EC", sub="#6e5b4a")
 G = dict(
  place=place, title_genre="パン屋・焼きたて", description="岡崎・康生の「パン工房 むぎのわ」。朝7時半から焼きたて。食パンと塩パンの取り置きもできます。",
  fonts_href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap",
  font_head='"Zen Maru Gothic",sans-serif', font_body='"Zen Maru Gothic",sans-serif', font_name='"Kiwi Maru",serif', name_weight=500, colors=C, radius="18px", rv_menu=True,
  tex=dict(paper=dots("#C2542D", .05, 22, 1.4), wood=noise(.5,.4,.25,.08,".7",3), main=dots("#fff", .06, 20, 1.4), alt=stripes("#C2542D", .04, 14)),
- defs=defs, ticker=["本日の塩パンは13時に2回目が焼き上がります（表示例）", "食パンの取り置きは前日まで（表示例）"],
+ defs=defs, ticker=["朝7時半から焼きたて", "食パンの取り置きは前日まで（表示例）"],
  area_line="岡崎・康生通り　朝7時半から焼きたて", name_small="パン工房", name_big="むぎのわ",
- catch="朝いちばんの食パンから、<br>おやつの時間のあんぱんまで。", hero=hero, btn2=("#yaki", "焼き上がり時間"), fixed2=("#reserve", "取り置き"),
- nav=[("#yaki", "焼き上がり", "first"), ("#menu", "パン", "menu"), ("#reserve", "取り置き", "bag"), ("#access", "営業時間", "pin")],
+ catch="朝いちばんの食パンから、<br>おやつの時間のあんぱんまで。", hero=hero, btn2=("#menu", "パンを見る"), fixed2=("#reserve", "取り置き"),
+ nav=[("#menu", "パン", "menu"), ("#reserve", "取り置き", "bag"), ("#access", "営業時間", "pin")],
  share_title="パン工房 むぎのわ（岡崎のパン屋）", schema="Bakery",
  sections=[
-  scene("どんなパンを<br>さがしてますか。", "朝ごはん、お昼、おやつ、手みやげ。", [("朝ごはんに", "食パン<br>クロワッサン", "#menu", ICONS["first"]), ("お昼に", "惣菜パン<br>サンド", "#yaki", ICONS["bag"]), ("おやつに", "あんぱん<br>焼き菓子", "#menu", ICONS["talk"]), ("取っておく", "前日までに<br>取り置き", "#reserve", ICONS["cal"])], style="tile"),
-  yaki,
+  scene("どんなパンを<br>さがしてますか。", "朝ごはん、お昼、おやつ、手みやげ。", [("朝ごはんに", "食パン<br>クロワッサン", "#menu", ICONS["first"]), ("お昼に", "惣菜パン<br>サンド", "#menu", ICONS["bag"]), ("おやつに", "あんぱん<br>焼き菓子", "#menu", ICONS["talk"]), ("取っておく", "前日までに<br>取り置き", "#reserve", ICONS["cal"])], style="tile"),
   menu_cards("人気のパン", "価格は1個の値段です。", [
     ("むぎのわ食パン", "450円", "看板", "1斤。もちもち。厚切りでトーストに", ill("食パン", "shoku", "0 0 160 120")),
     ("塩パン", "180円", "人気", "外はかりっと、中はバターがじゅわっと", ill("塩パン", "shio")),

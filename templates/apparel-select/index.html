@@ -614,7 +614,7 @@ footer{padding-top:56px}
 <body class="">
 <svg class="defs" aria-hidden="true" focusable="false"><defs><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="1"/></filter><symbol id="hanger" viewBox="0 0 80 40"><path d="M40 14q0-8 6-8t6 6-12 8L6 34h68L40 20" fill="none" stroke="#3D3A36" stroke-width="2.5" stroke-linejoin="round"/></symbol><symbol id="rack" viewBox="0 0 300 200"><path d="M20 20h260M30 20v176M270 20v176M20 196h260" stroke="#3D3A36" stroke-width="3"/></symbol><symbol id="tee" viewBox="0 0 80 90"><path d="M24 4l-20 14 10 14 8-6v60h36V26l8 6 10-14-20-14q-6 8-16 8t-16-8z" stroke="#3D3A36" stroke-width="2"/></symbol><symbol id="dress" viewBox="0 0 80 120"><path d="M28 4h24l4 30 20 82H4l20-82z" stroke="#3D3A36" stroke-width="2"/></symbol></defs></svg>
 
-<header class="fv fv-photo" id="top"><div class="s-frame" aria-hidden="true"></div><div class="s-dust" aria-hidden="true"></div><p class="s-eyebrow" aria-hidden="true"><span>ATELIER TSUMUGI — SELECT SHOP</span><i></i></p><p class="s-tate" aria-hidden="true">今日の一着を、選ぶ。</p>
+<header class="fv fv-photo" id="top"><div class="s-frame" aria-hidden="true"></div><div class="s-dust" aria-hidden="true"></div><p class="s-eyebrow" aria-hidden="true"><span>ATELIER TSUMUGI — SELECT SHOP</span><i></i></p><p class="s-tate" aria-hidden="true">一着を、選ぶ。</p>
  <picture class="fv-bg"><source media="(max-width:700px)" srcset="img/hero-tall.webp"><img src="img/hero-wide.webp" alt="ラックに服が並ぶセレクトショップのイメージ写真" width="1600" height="900" fetchpriority="high" decoding="async"></picture>
  
  <div class="wrap">
@@ -665,10 +665,10 @@ renderStatus();setInterval(renderStatus,60000);
  let n=2,selTime=null,selDay=null;const {d}=nowJST();const unit=window.RV_UNIT||"人";
  for(let i=0;i<10;i++){const dd=(d+i)%7,dt=new Date(Date.now()+i*864e5);const b=document.createElement("button");b.type="button";
   b.innerHTML=`${i===0?"今日":i===1?"明日":(dt.getMonth()+1)+"/"+dt.getDate()}<small>${WD[dd]}</small>`;
-  if(!(HOURS[dd]||[]).length){b.disabled=true;b.title="定休日"}
+  if(HOURS[dd]!==null&&!(HOURS[dd]||[]).length){b.disabled=true;b.title="定休日"}
   b.onclick=()=>{selDay=dd;days.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");build()};
   b.setAttribute("aria-pressed","false");days.appendChild(b)}
- function build(){times.innerHTML="";selTime=null;for(const[s,e]of HOURS[selDay]||[]){for(let t=toMin(s);t<=toMin(e)-60;t+=30){const b=document.createElement("button");b.type="button";const l=`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;b.textContent=l;b.setAttribute("aria-pressed","false");b.onclick=()=>{selTime=l;times.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true")};times.appendChild(b)}}}
+ function build(){times.innerHTML="";selTime=null;for(const[s,e]of (HOURS[selDay]===null?[["10:00","18:00"]]:(HOURS[selDay]||[]))){for(let t=toMin(s);t<=toMin(e)-60;t+=30){const b=document.createElement("button");b.type="button";const l=`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;b.textContent=l;b.setAttribute("aria-pressed","false");b.onclick=()=>{selTime=l;times.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true")};times.appendChild(b)}}}
  const first=[...days.querySelectorAll("button")].find(b=>!b.disabled);first&&first.click();
  const out=document.getElementById("rv-n");let menu="";
  if(out){document.getElementById("rv-minus").onclick=()=>{n=Math.max(1,n-1);out.textContent=n+"人"};document.getElementById("rv-plus").onclick=()=>{n=Math.min(12,n+1);out.textContent=n+"人"}}

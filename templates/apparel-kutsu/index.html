@@ -664,10 +664,10 @@ renderStatus();setInterval(renderStatus,60000);
  let n=2,selTime=null,selDay=null;const {d}=nowJST();const unit=window.RV_UNIT||"人";
  for(let i=0;i<10;i++){const dd=(d+i)%7,dt=new Date(Date.now()+i*864e5);const b=document.createElement("button");b.type="button";
   b.innerHTML=`${i===0?"今日":i===1?"明日":(dt.getMonth()+1)+"/"+dt.getDate()}<small>${WD[dd]}</small>`;
-  if(!(HOURS[dd]||[]).length){b.disabled=true;b.title="定休日"}
+  if(HOURS[dd]!==null&&!(HOURS[dd]||[]).length){b.disabled=true;b.title="定休日"}
   b.onclick=()=>{selDay=dd;days.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");build()};
   b.setAttribute("aria-pressed","false");days.appendChild(b)}
- function build(){times.innerHTML="";selTime=null;for(const[s,e]of HOURS[selDay]||[]){for(let t=toMin(s);t<=toMin(e)-60;t+=30){const b=document.createElement("button");b.type="button";const l=`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;b.textContent=l;b.setAttribute("aria-pressed","false");b.onclick=()=>{selTime=l;times.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true")};times.appendChild(b)}}}
+ function build(){times.innerHTML="";selTime=null;for(const[s,e]of (HOURS[selDay]===null?[["10:00","18:00"]]:(HOURS[selDay]||[]))){for(let t=toMin(s);t<=toMin(e)-60;t+=30){const b=document.createElement("button");b.type="button";const l=`${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}`;b.textContent=l;b.setAttribute("aria-pressed","false");b.onclick=()=>{selTime=l;times.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true")};times.appendChild(b)}}}
  const first=[...days.querySelectorAll("button")].find(b=>!b.disabled);first&&first.click();
  const out=document.getElementById("rv-n");let menu="";
  if(out){document.getElementById("rv-minus").onclick=()=>{n=Math.max(1,n-1);out.textContent=n+"人"};document.getElementById("rv-plus").onclick=()=>{n=Math.min(12,n+1);out.textContent=n+"人"}}
