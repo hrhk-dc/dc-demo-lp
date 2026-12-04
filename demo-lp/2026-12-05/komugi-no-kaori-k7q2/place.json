@@ -1,0 +1,109 @@
+{
+ "name": "小麦の香り",
+ "name_kana": null,
+ "category": "パン屋・ベーカリー（ジャンルはその他として依頼）",
+ "types": [],
+ "address": "埼玉県蕨市南町4丁目1-21",
+ "postal_code": "335-0003",
+ "area": "蕨市・南町",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps（完了報告アプリ依頼 A109。マップのリンク先の店名・郵便番号・住所のみ取得）"
+ ],
+ "notes": "案件番号 A109、訪問 2026-12-05 13:50。店名からパン屋と推定しbakeryをお手本に作成（業種は依頼上「その他」。要確認）。電話・営業時間・メニューは未確認で、中身は「表示例」。",
+ "google_maps_url": "https://maps.app.goo.gl/5Wkdv8CgbEtFZqRd6?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）の本文を取得できず、営業時間は未取得（推測しない）",
+  "strengths": "同上。メニュー・店の特徴は未取得のためお手本のサンプルを「表示例」として表示"
+ },
+ "template": "bakery",
+ "template_slug": "food-bakery",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
