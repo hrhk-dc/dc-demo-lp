@@ -260,6 +260,15 @@ renderStatus();setInterval(renderStatus,60000);
  b.innerHTML=h+"</tr>";})();
 """
 
+def drop_daily(html):
+    """毎日・直近で更新しないと古くなる項目は作らない（2026-12-04）：空き状況（今日・明日／直近の空き）・日替わり・ブログ・日付入りの新着／イベント告知。お店側で毎日直せないため。make_shop の最終段でも呼ぶ"""
+    K = r"(?:k-aki|k-updates|k-blog|k-event|higawari|blog)"
+    html = re.sub(r'<section class="[^"]*\b' + K + r'\b[^"]*" id="[^"]*"[^>]*>.*?</section>\s*', "", html, flags=re.S)
+    html = re.sub(r'<li><a href="#' + K + r'">.*?</a></li>', "", html, flags=re.S)
+    html = re.sub(r'<a href="#' + K + r'"[^>]*>.*?</a>', "", html, flags=re.S)
+    return html
+
+
 def page(G):
     P = G["place"]; C = G["colors"]; X = G["tex"]
     ticker = ""
@@ -622,6 +631,7 @@ def page(G):
         c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
         return f'<section class="news cal-only" id="news"><div class="wrap">{c.group(0)}</div></section>\n' if c else ""
     html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', _cal_only, html, flags=re.S)
+    html = drop_daily(html)
     html = re.sub(r'<li><a href="#news">.*?</a></li>', "", html, flags=re.S)
     html = re.sub(r'<a href="#news"[^>]*>.*?</a>', "", html, flags=re.S)
     html = html.replace("</style>", ".nw{white-space:nowrap}.tk span,.ticker span{white-space:nowrap}"

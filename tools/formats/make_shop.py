@@ -141,6 +141,7 @@ def cmd_build(path):
         html = __import__("sora").apply(html, m.G, m.SORA)
     html = __import__("engine").finalize(html, m.G)  # 共通UI：ハンバーガー・固定バーの出入り・横スクロール・マーキー
     html = __import__("backdrop").apply(html, getattr(m, "BACKDROP", None) or getattr(tplm, "BACKDROP", None), m.G)  # ジャンルの背景デザイン
+    html = __import__("engine").drop_daily(html)  # 日時依存の項目（空き状況・日替わり・ブログ・日付入り新着）は作らない
     tg = getattr(tplm, "G", {})
     leak_words = [tpl["name"], tpl["phone"], tpl["address"].split("（")[0], tpl.get("area"), tg.get("name_big"), "テスト用の架空店舗", "お手本用の架空店舗", "tel:None", "tel:null"]
     left = [v for v in leak_words if v and len(v) >= 2 and v in html and v not in m.place["name"] and v != m.place.get("area")]

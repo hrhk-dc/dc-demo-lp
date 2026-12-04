@@ -127,6 +127,7 @@ def main():
     # 「○万円プランの機能イメージ」は料金・機能の説明。お手本と同じく、予約・LINE・SNSの機能の上に必ず残す（2026-12-04 方針。実店舗デモでも消さない）
     check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
     check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
+    daily_checks(html, text, check)
     plan_checks(html, check)
     name_checks(d, html, text, place, check)
     info_checks(html, text, place, check)
@@ -220,6 +221,14 @@ def name_checks(d, html, text, place, check):
 
 
 TIMEY = re.compile(r"\d{1,2}[:：]\d{2}")
+
+
+def daily_checks(html, text, check):
+    """毎日・直近で更新しないと古くなる項目（空き状況・日替わり・ブログ・日付入りの新着/イベント）が入っていない。"""
+    bad = [w for w in ["今日・明日の空き", "直近の空き状況", "本日の空席", "今日の空き", "日替わり", "ブログ", "本日のおすすめ", "本日の営業"] if w in text]
+    bad += re.findall(r"<time>[^<]*\d[^<]*</time>", html)[:3]
+    bad += [k for k in ["k-aki", "k-updates", "k-blog", "k-event", "higawari"] if re.search(r'<section[^>]*class="[^"]*\b' + k + r'\b', html)]
+    check(not bad, "日時依存の項目（ブログ・日付入りの新着・今日の空き・日替わり・直近イベント）が入っていない", " / ".join(map(str, bad))[:120])
 
 
 def info_checks(html, text, place, check):
