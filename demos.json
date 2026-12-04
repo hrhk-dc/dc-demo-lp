@@ -1,5 +1,5 @@
 {
- "count": 85,
+ "count": 86,
  "demos": [
   {
    "date": "2026-12-05",
@@ -63,6 +63,15 @@
    "area": "板橋区蓮根・西台",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/wato-nishidai-k7m2/",
    "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "watou-nishidai-r5k8",
+   "name": "中華料理・和唐 西台店",
+   "category": "中華料理（四川・広東料理）",
+   "area": "板橋区・蓮根（西台）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/watou-nishidai-r5k8/",
+   "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8?g_st=ic"
   },
   {
    "date": "2026-12-05",

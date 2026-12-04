@@ -1,0 +1,117 @@
+{
+ "name": "中華料理・和唐 西台店",
+ "name_kana": null,
+ "category": "中華料理（四川・広東料理）",
+ "types": [],
+ "address": "東京都板橋区蓮根2丁目29-1",
+ "postal_code": "174-0046",
+ "area": "板橋区・蓮根（西台）",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "火",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜22:30"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜22:30"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [
+  "四川・広東の本格中華",
+  "ランチは3品選べるセット",
+  "コース・飲み放題あり"
+ ],
+ "price_level": null,
+ "menu": [
+  "麻婆豆腐",
+  "担々麺",
+  "10品のコース（2時間飲み放題付き選択可）",
+  "ランチ3品選べるセット"
+ ],
+ "strengths": [
+  "四川料理（花椒の痺れる辛さ）と広東料理（素材を生かした味）",
+  "麻婆豆腐・担々麺",
+  "コース料理に2時間飲み放題を付けられる",
+  "日本酒・焼酎・ワイン・カクテルなどのドリンク"
+ ],
+ "website": null,
+ "sources": [
+  "tabelog https://tabelog.com/en/tokyo/A1322/A132205/13177021/（住所がマップのピンと一致）",
+  "google_maps（完了報告アプリ依頼 A117）"
+ ],
+ "notes": "案件番号 A117、訪問 2026-12-05。営業時間は食べログ掲載（11:30〜22:30）。定休日・電話は未確認で推測しない。中板橋店（別店舗）の情報は使っていない。品書き・料金は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "regular_holiday": "食べログに定休日の記載なし。別店舗（中板橋店）の情報は流用せず未取得",
+  "phone": "調査対象外"
+ },
+ "template": "chuka",
+ "template_slug": "food-chuka",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/218769/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/1860195/pexels-photo-1860195.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1860195/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/7287719/pexels-photo-7287719.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7287719/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8584426/pexels-photo-8584426.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8584426/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/960856/pexels-photo-960856.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/960856/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
