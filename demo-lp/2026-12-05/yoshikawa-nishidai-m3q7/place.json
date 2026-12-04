@@ -1,0 +1,106 @@
+{
+ "name": "寿製麺 よしかわ 西台駅前店",
+ "category": "ラーメン",
+ "address": "東京都板橋区蓮根3丁目8-14",
+ "postal_code": "174-0046",
+ "area": "板橋区蓮根・西台",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜21:00（L.O.20:30）"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜20:00（L.O.19:30）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "白醤油煮干そば（看板）",
+  "濃厚ぶりつけそば 900円（西台駅前店限定）"
+ ],
+ "strengths": [
+  "看板は白醤油煮干そば",
+  "西台駅前店限定の濃厚ぶりつけそば（蕎麦仕立て）",
+  "カウンター席のみ9席・券売機で食券を買う方式",
+  "ラーメンTOKYO百名店2025選出（食べログ掲載情報）"
+ ],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/N7V59NJC2zgKySbs8",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所。短縮URLの遷移先から取得)",
+  "食べログ検索結果の掲載情報 https://tabelog.com/tokyo/A1322/A132205/13228611/（営業時間 月〜土11:00-21:00 L.O.20:30／日祝11:00-20:00 L.O.19:30、9席カウンター）",
+  "4travel https://4travel.jp/dm_shisetsu/11894928（西台駅から徒歩2〜3分・食券制）",
+  "依頼info"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "regularHoliday": "年中無休（夏季・冬季休業あり）との掲載のみ。年末年始は要確認",
+  "phone": "調査対象外"
+ },
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
