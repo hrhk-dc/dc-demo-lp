@@ -17,7 +17,7 @@ on:
         type: string
 
 concurrency:
-  group: demo-dispatch
+  group: demo-${{ inputs.caseNo || 'queue' }}   # 案件ごとに分ける（同時に何件も起動しても、待機中の別案件が取り消されない）
   cancel-in-progress: false
 
 permissions:
@@ -41,4 +41,4 @@ jobs:
           claude_args: '--allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch" --max-turns 100'
           allowed_bots: '*'
           show_full_output: true
-          prompt: ${{ inputs.caseNo != '' && format('リンクが来たから、オートスキルズデモを起動してデモ作って貼り付けて。リンク：{0}／貼り付け先：完了報告アプリの案件 {1}（訪問日は {2}）', inputs.mapsUrl, inputs.caseNo, inputs.visitDate) || 'queue フォルダに新しい依頼ファイル（JSON）が置かれた。古いものから順に最大5件まで、dc-demo-auto スキルでデモを作成し、完了報告アプリへ登録してほしい。各ファイルには caseNo・mapsUrl・visitDate・shopName・area・category が入っている。処理が終わったファイルは queue/done/ フォルダへ移動して push すること。' }}
+          prompt: ${{ inputs.caseNo != '' && format('リンクが来たから、オートスキルズデモを起動してデモ作って貼り付けて。リンク：{0}／貼り付け先：完了報告アプリの案件 {1}（訪問日は {2}）。別の案件と同時に動くことがあるので、push が競合したら git pull --rebase して python3 tools/build_index.py をやり直してから push し直すこと', inputs.mapsUrl, inputs.caseNo, inputs.visitDate) || 'queue フォルダに新しい依頼ファイル（JSON）が置かれた。古いものから順に最大5件まで、dc-demo-auto スキルでデモを作成し、完了報告アプリへ登録してほしい。各ファイルには caseNo・mapsUrl・visitDate・shopName・area・category が入っている。処理が終わったファイルは queue/done/ フォルダへ移動して push すること。' }}
