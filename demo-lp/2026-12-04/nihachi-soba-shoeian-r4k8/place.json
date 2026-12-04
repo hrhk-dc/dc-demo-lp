@@ -59,25 +59,46 @@
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/4518705/",
+   "page": "https://www.pexels.com/photo/2098135/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（おそばのイメージ）",
-   "url": "img/g1.webp",
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/31318769/pexels-photo-31318769.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/39692060/",
+   "page": "https://www.pexels.com/photo/31318769/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（麺のお店のイメージ）",
-   "url": "img/g2.webp",
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/2098131/pexels-photo-2098131.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/31001129/",
+   "page": "https://www.pexels.com/photo/2098131/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/36617968/pexels-photo-36617968.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/36617968/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/34239739/pexels-photo-34239739.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34239739/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
+  "strengths": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う"
+ },
+ "template": "soba",
+ "template_slug": "food-soba",
+ "images_from_template": true
 }

@@ -6,45 +6,49 @@
  "address": "埼玉県川口市芝樋ノ爪１丁目１１−３３",
  "postal_code": "333-0852",
  "area": "埼玉県川口市",
- "phone": null,
- "phone_digits": null,
+ "phone": "048-458-3474",
+ "phone_digits": "0484583474",
  "hours": [
   {
    "day": "月",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "火",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "水",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "木",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "金",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "土",
-   "text": "要確認"
+   "text": "9:00〜18:00"
   },
   {
    "day": "日",
-   "text": "要確認"
+   "text": "定休日"
   }
  ],
- "closed_days": null,
+ "closed_days": "日曜・祝日・年末年始",
  "rating": null,
  "review_count": null,
  "review_points": [],
  "price_level": null,
  "menu": [],
- "strengths": [],
+ "strengths": [
+  "訪問介護（ご自宅での身体介護・生活援助）",
+  "通院等乗降介助",
+  "川口市芝樋ノ爪のご自宅へ伺います"
+ ],
  "website": null,
  "sources": [
   "google_maps (完了報告アプリ demo-queue A103)"
@@ -101,5 +105,6 @@
  ],
  "template": "hanyou",
  "template_slug": "other-hanyou",
- "images_from_template": true
+ "images_from_template": true,
+ "source_note": "厚生労働省の介護事業所情報の検索結果抜粋（原ページ403のため原本未確認）。実際の営業時間・内容はお店でご確認ください。"
 }

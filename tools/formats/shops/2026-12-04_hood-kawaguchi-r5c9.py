@@ -16,7 +16,6 @@ import engine as _e
 _orig_page = _e.page
 def _page(G):
     h = _orig_page(G)
-    h = re.sub(r'<span class="tag">[0-9]+万円プランの<wbr>機能イメージ</span>', '', h)
     h = h.replace('<a class="btn acc" href="tel:None">電話する　None</a>', '<a class="btn acc" href="https://www.google.com/maps/search/hood/@35.803281999999996,139.75022479999998,19z" target="_blank" rel="noopener">Googleマップで開く</a>')
     h = h.replace('<a class="tel" href="tel:None">電話する</a>', '<a class="tel" href="#access">営業時間</a>')
     h = h.replace('<p><a class="tel" href="tel:None">None</a></p>', '<p>電話番号：お店に確認して記入します</p>')

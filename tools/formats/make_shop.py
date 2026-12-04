@@ -146,7 +146,7 @@ def cmd_build(path):
     left = [v for v in leak_words if v and len(v) >= 2 and v in html and v not in m.place["name"] and v != m.place.get("area")]
     if left:
         sys.exit("NG お手本の架空店舗の情報が残っています: " + " / ".join(left))
-    html = re.sub(r'<span class="tag">(?:[^<]|<wbr>)*万円プラン(?:[^<]|<wbr>)*</span>', "", html)  # 実店舗デモはプラン名のタグを出さない
+    # 「○万円プランの機能イメージ」は料金・機能の説明。お手本と同じく予約・LINE・SNSの上に必ず残す（2026-12-04：消す処理を廃止）
     out.mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(html, encoding="utf-8")
     # place.json に土台のお手本と写真の出典を記録（品質ゲートが使う）

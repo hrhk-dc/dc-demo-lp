@@ -59,25 +59,46 @@
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/29309717/",
+   "page": "https://www.pexels.com/photo/38475583/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（テーブルのイメージ）",
-   "url": "img/g1.webp",
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/17749744/pexels-photo-17749744.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/35381767/",
+   "page": "https://www.pexels.com/photo/17749744/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（店内のイメージ）",
-   "url": "img/g2.webp",
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/590477/pexels-photo-590477.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/32738698/",
+   "page": "https://www.pexels.com/photo/590477/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/5710181/pexels-photo-5710181.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5710181/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/16167168/pexels-photo-16167168.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/16167168/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
+  "strengths": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う"
+ },
+ "template": "bistro",
+ "template_slug": "food-bistro",
+ "images_from_template": true
 }

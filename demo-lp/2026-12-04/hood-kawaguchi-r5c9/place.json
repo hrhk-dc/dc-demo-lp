@@ -59,32 +59,53 @@
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "Unsplash",
-   "page": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
-   "license": "Unsplash License（商用利用可）"
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（コーヒーのイメージ）",
-   "url": "img/g1.webp",
-   "source": "Unsplash",
-   "page": "https://images.unsplash.com/photo-1484157239365-80e635261db7",
-   "license": "Unsplash License（商用利用可）"
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（お料理のイメージ）",
-   "url": "img/g2.webp",
-   "source": "Unsplash",
-   "page": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
-   "license": "Unsplash License（商用利用可）"
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（パンのイメージ）",
-   "url": "img/g3.webp",
-   "source": "Unsplash",
-   "page": "https://images.unsplash.com/photo-1608100743854-decfbbea206e",
-   "license": "Unsplash License（商用利用可）"
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
+  "strengths": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う"
+ },
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images_from_template": true
 }

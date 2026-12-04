@@ -101,5 +101,9 @@
  ],
  "template": "select",
  "template_slug": "apparel-select",
- "images_from_template": true
+ "images_from_template": true,
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
+  "strengths": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う"
+ }
 }

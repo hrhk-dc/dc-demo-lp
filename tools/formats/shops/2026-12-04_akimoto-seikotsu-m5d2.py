@@ -146,6 +146,7 @@ BACKDROP = {'tex': 'soft', 'pat': 'ripple', 'alt': 'dots', 'dark': 'velvet', 'gl
 G.update(
     area_line="戸田市・喜沢　整骨院・接骨院",      # FVの小さな地域行
     name_small="",                          # 店名を2行にする時の上の行（不要なら "" ）
+    name_html="",
     name_big="秋元整骨院",                      # 店名（一番目立たせる）
     title_genre="整骨院",
     description="戸田市・喜沢の整骨院「秋元整骨院」のご案内（営業用サンプル）。",

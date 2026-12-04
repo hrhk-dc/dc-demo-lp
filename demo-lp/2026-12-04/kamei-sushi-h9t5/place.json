@@ -59,25 +59,53 @@
  "fetched_at": "2026-12-02",
  "images": [
   {
-   "use": "トップ（業態に似たイメージ写真・お店の写真ではありません）",
+   "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/6249501/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（お寿司のイメージ）",
-   "url": "img/g1.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/11661143/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "こだわり（仕込み）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   },
   {
-   "use": "横スワイプ（職人さんのイメージ）",
-   "url": "img/g2.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/35333667/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
+   "use": "出前・お持ち帰り",
+   "url": "img/demae.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（並）",
+   "url": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（上）",
+   "url": "https://images.unsplash.com/photo-1724115890005-a610449d9ab7",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特上）",
+   "url": "https://images.unsplash.com/photo-1563612116625-3012372fccce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "info_unavailable": {
+  "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
+  "strengths": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う"
+ },
+ "template": "sushi",
+ "template_slug": "food-sushi",
+ "images_from_template": true
 }

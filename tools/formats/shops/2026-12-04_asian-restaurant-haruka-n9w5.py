@@ -18,7 +18,6 @@ def _page(G):
     h = h.replace('<a class="btn acc" href="tel:None">電話する　None</a>', '<a class="btn acc" href="https://maps.app.goo.gl/6M3sXhpNQ7EVatjX8?g_st=ic" target="_blank" rel="noopener">Googleマップで開く</a>')
     h = h.replace('<a class="tel" href="tel:None">電話する</a>', '<a class="tel" href="#access">営業時間</a>')
     h = h.replace('<p><a class="tel" href="tel:None">None</a></p>', '<p>電話番号：お店に確認して記入します</p>')
-    h = re.sub(r'<span class="tag">[0-9]+万円プランの<wbr>機能イメージ</span>','',h)
     h = h.replace('"telephone": null, ', '').replace('"telephone": null,', '')
     return h
 _e.page = _page
@@ -38,6 +37,7 @@ G = dict(
     note="掲載内容はサンプルです。実際の内容・料金は、お店でご確認ください。"),
   flow("first", "ご来店の流れ（表示例）", "ご来店からの流れは、お店に確認して記入します。下はイメージです。", None, "",
        [("ご来店前（表示例）", "予約の要否は、お店に確認して記入します。"), ("ご来店（表示例）", "お店に確認して記入します。"), ("ご案内（表示例）", "内容は、お店に確認して記入します。")]),
+  reserve("ご予約（表示例）", "日にち・人数・時間を選ぶだけ。定休日は選べないようになっています（表示例）。", mode="people", line_text="臨時休業やお知らせをお届けします（表示例）。"),
   news([("12月01日", "営業日・営業時間のお知らせは、ここに載せます（表示例）。")], "定休日はお店に確認して記入します"),
   faq([("営業時間を教えてください", None), ("定休日はいつですか？", None), ("料金を教えてください", None), ("予約は必要ですか？", None), ("駐車場はありますか？", None), ("支払い方法は？", None)]),
   access(place, "最寄り駅からの徒歩時間は、お店に確認して記入します", "%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E6%B5%A6%E5%92%8C%E5%8C%BA%E9%AB%98%E7%A0%823%E4%B8%81%E7%9B%AE10-1%20Shintei%20Urawa%20Building%201F%20%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%B3%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3%20%E3%83%8F%E3%83%AB%E3%82%AB", title="営業時間・アクセス"),

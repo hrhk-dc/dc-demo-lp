@@ -124,11 +124,12 @@ def main():
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
-    if is_shop:  # 実店舗デモは、プラン名のタグを出さない（2026-12 方針）
-        check("万円プラン" not in text, "実店舗デモにプラン名のタグがない")
-    else:
-        check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
-        check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
+    # 「○万円プランの機能イメージ」は料金・機能の説明。お手本と同じく、予約・LINE・SNSの機能の上に必ず残す（2026-12-04 方針。実店舗デモでも消さない）
+    check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
+    check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
+    plan_checks(html, check)
+    name_checks(d, html, text, place, check)
+    info_checks(html, text, place, check)
     check(html.count("<details") >= 4, "よくある質問（4問以上）", f"{html.count('<details')}問")
     check("navigator.share" in html, "友だちに送るボタン")
     sns = re.findall(r'class="sns-i"[^>]*aria-label="([^"（]+)', html)
@@ -144,6 +145,109 @@ def main():
         template_gate(d, html, text, place, check)
 
     report(results)
+
+
+# ---------------- 公開前チェック3点（2026-12-04 追加。違反したら公開しない） ----------------
+TAGRE = r"[0-9０-９五三]万円プランの(?:<wbr>)?機能イメージ"
+
+
+def plan_checks(html, check):
+    """【2】予約・LINE・SNS の機能の上に『○万円プランの機能イメージ』が残っている（セクションごと落とさない）"""
+    check('id="reserve"' in html, "プラン表示：予約（LINE）セクションがある（お手本のセクションを落とさない）")
+    m = re.search(r'<section\b[^>]*\bid="reserve"[\s\S]*?</section>', html)
+    rv = m.group(0) if m else ""
+    if 'class="rv-box"' in rv:
+        check(re.search(r"5万円プランの(?:<wbr>)?機能イメージ", rv), "プラン表示：ネット予約の上に『5万円プランの機能イメージ』")
+    if 'class="line-box"' in rv:
+        lb = re.search(r'<div class="line-box"[\s\S]*?</div></div>', rv)
+        check(lb and re.search(TAGRE, lb.group(0)), "プラン表示：LINEの上に『3万円プランの機能イメージ』")
+    sn = re.search(r'<p class="sns-t">[\s\S]*?</p>', html)
+    check(sn and re.search(TAGRE, sn.group(0)), "プラン表示：フッターSNSの上に『3万円プランの機能イメージ』")
+
+
+CORP = re.compile(r"株式会社|有限会社|合同会社|[（(](株|有|合)[）)]")
+GENERIC = {"お店", "店舗", "ストア", "商店", "hood"}
+
+
+def core_name(n):
+    return re.sub(r"[\s　]+", "", CORP.sub("", n or ""))
+
+
+def name_checks(d, html, text, place, check):
+    """【1】店名は全箇所（title・OGP・ヘッダー・ヒーロー・本文・フッター・構造化データ）をその店の名前に。お手本・他店の名前が残らない"""
+    name = place.get("name") or ""
+    core = core_name(name)
+    nz = lambda s: re.sub(r"[\s　]+", "", s or "")
+    if not core:
+        check(False, "店名：place.json に name がある")
+        return
+    title = (re.search(r"<title>([\s\S]*?)</title>", html) or [None, ""])[1]
+    og = (re.search(r'property="og:title"\s+content="([^"]*)"', html) or [None, ""])[1]
+    h1 = re.sub(r"<[^>]+>", "", " ".join(re.findall(r"<h1\b[\s\S]*?</h1>", html)))
+    ft = re.sub(r"<[^>]+>", "", " ".join(re.findall(r"<footer\b[\s\S]*?</footer>", html)))
+    ld = " ".join(re.findall(r'<script type="application/ld\+json">([\s\S]*?)</script>', html))
+    where = {"title": title, "OGP": og, "ヒーロー見出し(h1)": h1, "フッター": ft, "構造化データ": ld, "本文": text}
+    miss = [k for k, v in where.items() if core not in core_name(v)]
+    check(not miss, "店名：title・OGP・ヒーロー・本文・フッター・構造化データの全箇所にこの店の名前", "足りない: " + "、".join(miss))
+    root = Path(__file__).resolve().parents[2]
+    foreign = []
+    for f in sorted((root / "templates").glob("*/place.json")):
+        try:
+            tn = json.loads(f.read_text(encoding="utf-8")).get("name")
+        except Exception:
+            continue
+        if tn and nz(tn) in nz(html):
+            foreign.append(tn)
+    for g in sorted((root / "tools" / "formats" / "genres").glob("*.py")):
+        try:
+            gs = g.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        for tok in re.findall(r"""name_big\s*[=:]\s*["']([^"']{2,20})["']""", gs):
+            if tok not in core and core not in tok and tok in nz(html):
+                foreign.append(f"{tok}（お手本の店名）")
+    try:
+        demos = json.loads((root / "demos.json").read_text(encoding="utf-8"))
+        demos = demos if isinstance(demos, list) else demos.get("items", demos.get("demos", []))
+    except Exception:
+        demos = []
+    for dm in demos:
+        on = dm.get("name") or ""
+        oc = core_name(on)
+        if len(oc) >= 4 and oc not in GENERIC and oc != core and oc not in core and core not in oc and oc in nz(html):
+            foreign.append(on)
+    check(not foreign, "店名：お手本・他店の店名が1つも残っていない（検索で確認）", "、".join(sorted(set(foreign))))
+
+
+TIMEY = re.compile(r"\d{1,2}[:：]\d{2}")
+
+
+def info_checks(html, text, place, check):
+    """【3】営業時間・住所・業種・店の特徴をマップ等の情報から本文に反映"""
+    nz = lambda s: re.sub(r"[\s　]+", "", s or "")
+    fx = lambda s: nz(s).replace("～", "〜").replace("~", "〜").replace("：", ":")
+    unavail = place.get("info_unavailable") or {}
+    hrs = [h.get("text", "") for h in place.get("hours") or [] if TIMEY.search(h.get("text") or "")]
+    if not hrs and unavail.get("hours"):
+        check(True, "営業時間：取得不可（探した範囲と理由を place.json に記録済み。報告に必ず書く）", unavail["hours"][:60])
+    elif hrs:
+        miss = [h for h in sorted(set(hrs)) if fx(h).split("（")[0] not in fx(text)]
+        check(not miss, "営業時間：place.json の営業時間がすべて本文に出ている", "、".join(miss))
+    else:
+        check(False, "営業時間：place.json に時刻つきの営業時間がある（無ければマップ・紹介ページから集める）")
+    cat = nz(place.get("category"))
+    if cat not in ("", "お店", "店舗", "店舗・事業所", "ストア", "商店", "その他"):
+        check(cat[:2] in nz(html), "業種：place.json の業種が本文・説明に出ている", cat)
+    feats = list(place.get("strengths") or [])
+    feats += [m.get("name") if isinstance(m, dict) else m for m in (place.get("menu") or [])]
+    feats = [nz(f) for f in feats if f]
+    if not feats and unavail.get("strengths"):
+        check(True, "特徴：取得不可（探した範囲と理由を place.json に記録済み。報告に必ず書く）", unavail["strengths"][:60])
+        return
+    check(bool(feats), "特徴：place.json に店の特徴（strengths / menu）がある（無ければ集め直す）")
+    if feats:
+        hit = [f for f in feats if f[:5] in nz(text)]
+        check(hit, "特徴：店の特徴が本文に入っている", f"{len(hit)}/{len(feats)}件")
 
 
 def metrics(html: str) -> dict:
