@@ -1,7 +1,7 @@
 {
  "name": "訪問介護りあん",
  "name_kana": null,
- "category": "訪問介護事業所",
+ "category": "訪問介護",
  "types": [],
  "address": "埼玉県川口市芝樋ノ爪1丁目11-33",
  "postal_code": "333-0852",
@@ -53,7 +53,7 @@
  "sources": [
   "google_maps（完了報告アプリ依頼 A103。マップのリンク先の店名・住所のみ取得）"
  ],
- "notes": "案件番号 A103、訪問 2026-12-04。電話・営業時間・取扱は未確認。",
+ "notes": "案件番号 A103、訪問 2026-12-04。電話・営業時間・取扱は未確認。 2026-12-04作り直し：汎用お手本（クリーニング）を使わず、業種に合わせたオリジナル構成（品書き・料金は表示例）。",
  "google_maps_url": "https://maps.app.goo.gl/urt6eoXTGUfXVxuD7?g_st=ic",
  "lat": null,
  "lng": null,
