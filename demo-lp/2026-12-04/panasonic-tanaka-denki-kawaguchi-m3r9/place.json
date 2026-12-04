@@ -1,7 +1,7 @@
 {
  "name": "Panasonic shop 田中電気商会",
  "name_kana": null,
- "category": "電気店",
+ "category": "電器店",
  "types": [],
  "address": "埼玉県川口市芝樋ノ爪1丁目16-29",
  "postal_code": "333-0852",
@@ -49,7 +49,7 @@
  "sources": [
   "google_maps（完了報告アプリ依頼 A106。マップのリンク先の店名・住所のみ取得）"
  ],
- "notes": "案件番号 A106、訪問 2026-12-04。電話・営業時間・取扱は未確認。",
+ "notes": "案件番号 A106、訪問 2026-12-04。電話・営業時間・取扱は未確認。 2026-12-04作り直し：汎用お手本（クリーニング）を使わず、業種に合わせたオリジナル構成（品書き・料金は表示例）。",
  "google_maps_url": "https://maps.app.goo.gl/g5wmGg3qgcCudkgv5?g_st=ic",
  "lat": null,
  "lng": null,
@@ -60,26 +60,47 @@
    "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/14953886/",
+   "page": "https://www.pexels.com/photo/10565603/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真1",
-   "url": "https://images.pexels.com/photos/5534767/pexels-photo-5534767.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/5534767/",
+   "page": "https://www.pexels.com/photo/10565607/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真2",
-   "url": "https://images.pexels.com/photos/14953886/pexels-photo-14953886.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/14953886/",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
- "template": "setsubi",
- "template_slug": "build-setsubi",
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
  "images_from_template": true,
  "info_unavailable": {
   "hours": "Googleマップ（JSアプリ）を読み取れず、検索・紹介サイトにも掲載が見つからないため未取得。店舗側の情報（またはGOOGLE_MAPS_API_KEY）で補う",
