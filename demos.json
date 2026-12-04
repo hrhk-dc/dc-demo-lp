@@ -1,5 +1,5 @@
 {
- "count": 98,
+ "count": 99,
  "demos": [
   {
    "date": "2026-12-05",
@@ -189,6 +189,15 @@
    "area": "戸田市上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/kimamaya-5qyv/",
    "google_maps_url": "https://maps.app.goo.gl/XosPdGsYxgoHE7pD8"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "komaya-okonomiyaki-r4h8",
+   "name": "お好み焼き こまや",
+   "category": "お好み焼き・もんじゃ焼き",
+   "area": "板橋区志村",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/komaya-okonomiyaki-r4h8/",
+   "google_maps_url": "https://maps.app.goo.gl/jLtsqa9LogkvkQ6K7?g_st=ic"
   },
   {
    "date": "2026-12-05",

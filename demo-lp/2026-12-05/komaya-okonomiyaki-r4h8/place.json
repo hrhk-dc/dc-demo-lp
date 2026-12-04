@@ -1,0 +1,109 @@
+{
+ "name": "お好み焼き こまや",
+ "category": "お好み焼き・もんじゃ焼き",
+ "address": "東京都板橋区志村3丁目9−4 都営志村3丁目アパート4号棟 106",
+ "postal_code": "174-0056",
+ "area": "板橋区志村",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "17:00〜23:30（L.O.23:00）"
+  },
+  {
+   "day": "水",
+   "text": "17:00〜23:30（L.O.23:00）"
+  },
+  {
+   "day": "木",
+   "text": "17:00〜23:30（L.O.23:00）"
+  },
+  {
+   "day": "金",
+   "text": "17:00〜23:30（L.O.23:00）"
+  },
+  {
+   "day": "土",
+   "text": "17:00〜23:30（L.O.23:00）"
+  },
+  {
+   "day": "日",
+   "text": "17:00〜23:30（L.O.23:00）"
+  }
+ ],
+ "closed_days": "月曜・第3火曜",
+ "rating": null,
+ "review_count": null,
+ "website": null,
+ "maps_url": "https://maps.app.goo.gl/jLtsqa9LogkvkQ6K7?g_st=ic",
+ "google_maps_url": "https://maps.app.goo.gl/jLtsqa9LogkvkQ6K7?g_st=ic",
+ "features": [
+  "生地に出汁が効いたお好み焼き",
+  "お好み焼きともんじゃ焼き",
+  "自分で焼くスタイル",
+  "テーブル席・掘りごたつ・カウンター",
+  "志村三丁目駅から徒歩1分ほど"
+ ],
+ "sources": [
+  "Googleマップのリンク先（店名・住所）",
+  "https://tabelog.com/tokyo/A1322/A132205/13097616/dtlmenu/",
+  "https://itabashi-times.com/archives/komaya.html",
+  "https://map.yahoo.co.jp/v3/place/3qM4FH3PBCE"
+ ],
+ "info_unavailable": {
+  "phone": "調査対象外（電話番号は調べない）",
+  "menu_prices": "同一店舗のメニュー・価格を確認できず。サイト上の品書きは表示例"
+ },
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true,
+ "strengths": [
+  "生地に出汁が効いたお好み焼き",
+  "お好み焼きともんじゃ焼き",
+  "自分で焼くスタイル",
+  "テーブル席・掘りごたつ・カウンター",
+  "志村三丁目駅から徒歩1分ほど"
+ ],
+ "menu": []
+}
