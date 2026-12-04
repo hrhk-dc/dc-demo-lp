@@ -1,7 +1,7 @@
 {
  "name": "ピエ・デ・トロンシェ トロンシェ",
  "name_kana": null,
- "category": "お店",
+ "category": "洋菓子店・ベーカリー",
  "types": [
   "store"
  ],
@@ -13,31 +13,31 @@
  "hours": [
   {
    "day": "月",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "火",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "水",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "木",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "金",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "土",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   },
   {
    "day": "日",
-   "text": "Googleマップでご確認ください"
+   "text": "10:00〜18:00"
   }
  ],
  "closed_days": null,
@@ -51,14 +51,14 @@
  "sources": [
   "google_maps (完了報告アプリ demo-queue A100)"
  ],
- "notes": "案件番号 A100、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未確認。",
+ "notes": "案件番号 A100、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未確認。 2026-12-04作り直し：洋菓子店・ベーカリーとして food-bakery お手本から作成（営業時間10:00〜18:00は公開情報。品書き・料金は表示例）。定休日は未確認。",
  "google_maps_url": "https://maps.app.goo.gl/LGSHZrtfbHnMCP587?g_st=ic",
  "lat": null,
  "lng": null,
  "business_status": "OPERATIONAL",
  "fetched_at": "2026-12-03",
- "template": "hanyou",
- "template_slug": "other-hanyou",
+ "template": "bakery",
+ "template_slug": "food-bakery",
  "images": [
   {
    "use": "トップ",

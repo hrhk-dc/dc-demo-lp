@@ -1,125 +1,130 @@
-"""実店舗デモ：demo-lp/2026-12-04/pied-de-tronche-w3h8（お手本 genres/hanyou.py の全コピーから作成）
+"""実店舗デモ：demo-lp/2026-12-04/pied-de-tronche-w3h8（お手本 genres/bakery.py の全コピーから作成）
 お手本の構造・全セクション・機能は削らない。書き換えるのは末尾の「店舗固有の差し替え」ブロックだけ。
 トップ画像・メニュー写真など：お手本の img/ と同じ枚数・配置が自動でコピーされる（ジャンルに合う画像）。
 SNS：お店の実アカウントが分かれば place.json の sns に {"Instagram": "URL"} を入れる。"""
 from engine import *
 
-SLUG, LABEL, GROUP, ORDER = "other-hanyou", "汎用（例：クリーニング）", "その他", 10
-RESEARCH = ["全国クリーニング生活衛生同業組合連合会：クリーニングの上手な利用（仕上がり日・事故賠償基準）", "消費者庁：クリーニングのトラブル（受け取り時の確認）", "ホットペッパー・エキテンなど、業種をまたいだ口コミの傾向（料金が分かる・待たない）",
-            "これまでの全ジャンルの共通点（料金を先に見せる・はじめての流れ・よくある質問）", "Googleビジネスプロフィール：営業時間・定休日の正確さ"]
+SLUG, LABEL, GROUP, ORDER = "food-bakery", "パン・洋菓子・和菓子", "飲食店", 80
+RESEARCH = ["パン アンコール（静岡新聞）", "スマイリングベーカリー にこにこ（取り置き予約）", "静岡の町のパン屋（静岡新聞）", "Wixのカフェ・ベーカリーテンプレート", "カフェ・焼き菓子の調査（food-cafe と共通）"]
 
 import json, pathlib
 OUT = "demo-lp/2026-12-04/pied-de-tronche-w3h8"
-TEMPLATE = "hanyou"
+TEMPLATE = "bakery"
 place = json.load(open(pathlib.Path(__file__).parents[3] / OUT / "place.json", encoding="utf-8"))
 
-defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="47"/><feDisplacementMap in="SourceGraphic" scale="1"/></filter>'
- '<symbol id="shirt" viewBox="0 0 90 100"><path d="M28 6l-24 16 10 18 10-6v62h42V34l10 6 10-18-24-16q-6 8-17 8T28 6z" stroke="#24524A" stroke-width="2"/><path d="M38 8l7 14 7-14" fill="none" stroke="#24524A" stroke-width="2"/>'
- '<path d="M45 22v70" stroke="#24524A" stroke-dasharray="2 8"/></symbol>'
- '<symbol id="bubble" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" fill="#fff" stroke="#24524A" stroke-width="2"/><path d="M10 16q2-6 8-8" stroke="#9fd0c3" stroke-width="3" fill="none"/></symbol>'
- '<symbol id="hanger2" viewBox="0 0 80 40"><path d="M40 14q0-8 6-8t6 6-12 8L6 34h68L40 20" fill="none" stroke="#24524A" stroke-width="2.5" stroke-linejoin="round"/></symbol>'
+defs = ('<filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".04" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="1.5"/></filter>'
+ '<linearGradient id="gCrust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8913E"/><stop offset="1" stop-color="#A55F22"/></linearGradient>'
+ '<linearGradient id="gCroi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7A54C"/><stop offset="1" stop-color="#B66A26"/></linearGradient>'
+ '<symbol id="shoku" viewBox="0 0 160 120"><path d="M20 110V54q0-40 30-40h60q30 0 30 40v56z" fill="url(#gCrust)" stroke="#4A2E1E" stroke-width="3"/><path d="M36 50q0-24 22-24M76 50q0-24 22-24" stroke="#F2C98A" stroke-width="4" fill="none" opacity=".6"/><path d="M20 110h120" stroke="#4A2E1E" stroke-width="3"/></symbol>'
+ '<symbol id="croi" viewBox="0 0 160 100"><path d="M10 70Q40 20 80 20t70 50q-20 10-30 0-10-30-40-30t-40 30q-10 10-30 0z" fill="url(#gCroi)" stroke="#4A2E1E" stroke-width="3"/>' + "".join(f'<path d="M{x} {y}q6 14 0 30" stroke="#8A4A1A" stroke-width="2" fill="none"/>' for x, y in [(50,34),(66,26),(82,24),(98,26),(114,34)]) + '</symbol>'
+ '<symbol id="shio" viewBox="0 0 160 100"><path d="' + blob(80, 56, 64, 30, 12, .05, 3) + '" fill="url(#gCroi)" stroke="#4A2E1E" stroke-width="3"/>' + "".join(f'<path d="M{40+i*20} 36q10 20 4 40" stroke="#8A4A1A" stroke-width="2" fill="none"/>' for i in range(5)) + "".join(f'<rect x="{x}" y="{y}" width="3" height="3" fill="#fff"/>' for x, y in [(60,40),(84,36),(104,44),(74,52),(96,30)]) + '</symbol>'
+ '<symbol id="anpan" viewBox="0 0 160 100"><ellipse cx="80" cy="62" rx="62" ry="32" fill="url(#gCrust)" stroke="#4A2E1E" stroke-width="3"/><ellipse cx="66" cy="48" rx="18" ry="6" fill="#fff" opacity=".25"/>' + "".join(f'<circle cx="{x}" cy="{y}" r="1.6" fill="#2a1a10"/>' for x, y in [(76,40),(82,38),(88,42),(80,44),(86,36)]) + '</symbol>'
+ '<symbol id="kago" viewBox="0 0 300 140"><path d="M10 50h280l-24 84H34z" fill="#C9A06A" stroke="#4A2E1E" stroke-width="3"/>' + "".join(f'<path d="M{20+i*20} 54l{(-1)**i*8} 76" stroke="#8A6A3E" stroke-width="2"/>' for i in range(14)) + '<path d="M10 50h280" stroke="#4A2E1E" stroke-width="5"/></symbol>'
+ '<symbol id="oven" viewBox="0 0 200 160"><rect x="10" y="10" width="180" height="140" rx="10" fill="#3A3A3A" stroke="#1d1d1d" stroke-width="3"/><rect x="26" y="36" width="148" height="70" rx="6" fill="#F2A34A"/><rect x="26" y="36" width="148" height="70" rx="6" fill="none" stroke="#1d1d1d" stroke-width="3"/>'
+ '<path d="M30 92h140" stroke="#8A4A1A" stroke-width="3"/><rect x="40" y="16" width="16" height="10" rx="3" fill="#bbb"/><rect x="64" y="16" width="16" height="10" rx="3" fill="#bbb"/><rect x="26" y="118" width="148" height="10" rx="5" fill="#bbb"/></symbol>'
 )
 
-hero = ('<svg class="hero-ill" viewBox="0 0 360 260" role="img" aria-label="ハンガーにかかったシャツと泡のイメージイラスト"><rect width="360" height="260" rx="24" fill="#DDF0EA"/><g filter="url(#rough)">'
-        '<path d="M20 40h320" stroke="#24524A" stroke-width="5"/>' + "".join(f'<use href="#hanger2" x="{x}" y="40" width="70" height="35"/><use href="#shirt" x="{x-5}" y="60" width="80" height="90" fill="{c}"/>' for x, c in [(30, "#fff"), (140, "#BFE3F2"), (250, "#F7E3B5")]) +
-        '<use href="#bubble" x="60" y="170" width="50" height="50"/><use href="#bubble" x="120" y="196" width="30" height="30"/><use href="#bubble" x="230" y="176" width="40" height="40"/><path d="M0 236h360" stroke="#24524A" stroke-width="3"/></g></svg>')
+def ill(label, sym, vb="0 0 160 100"):
+    return f'<svg viewBox="{vb}" role="img" aria-label="{label}のイメージイラスト"><g filter="url(#rough)"><use href="#{sym}"/></g></svg>'
 
-YK = [("shirt", "ワイシャツ", 220, 1), ("pants", "ズボン・スカート", 550, 2), ("suit", "スーツ上下", 1430, 3), ("coat", "コート", 1650, 4), ("down", "ダウンジャケット", 2750, 7), ("futon", "布団（1枚）", 4400, 10)]
-yoken = sec("hayami", "hayami", h2("出したいものを選ぶと、<br>料金と仕上がり日が出ます。", "数は＋と－で変えられます。") +
-  '<div class="hy"><ul class="hyl">' + "".join(f'<li data-p="{p}" data-d="{d}"><span class="hyn">{n}<small>{p:,}円・{d}日</small></span><span class="hyc"><button type="button" aria-label="{n}をへらす">−</button><output>0</output><button type="button" aria-label="{n}をふやす">＋</button></span></li>' for k, n, p, d in YK) + '</ul>'
-  '<div class="hyr" aria-live="polite"><p>料金の目安<b id="hyp">0円</b></p><p>仕上がり<b id="hyd">—</b></p></div></div>'
-  '<p class="note">料金と日数は表示例です（税込）。シミぬきや特別な素材は、お店で見てからお伝えします。定休日をよけて仕上がり日を出しています。</p>')
+hero = ('<svg class="hero-ill" viewBox="0 0 360 270" role="img" aria-label="かごに入った焼きたての食パン・クロワッサン・塩パンのイメージイラスト"><circle cx="180" cy="120" r="112" fill="#F7D07A"/>'
+        + "".join(f'<path d="M180 120L{180+150*__import__("math").cos(a*0.5236):.0f} {120+150*__import__("math").sin(a*0.5236):.0f}" stroke="#fff" stroke-width="10" opacity=".25"/>' for a in range(12)) +
+        '<g filter="url(#rough)"><use href="#shoku" x="90" y="40" width="150" height="112"/><use href="#croi" x="20" y="110" width="150" height="94"/><use href="#shio" x="190" y="110" width="140" height="88"/><use href="#anpan" x="110" y="130" width="130" height="81"/>'
+        '<use href="#kago" x="20" y="150" width="320" height="120"/></g><g class="steam" fill="none" stroke="#fff" stroke-width="3"><path d="M150 40q-8-12 0-24t0-24"/><path d="M180 36q-8-12 0-24t0-24"/></g></svg>')
 
-C = dict(main="#24524A", main2="#2e6359", paper="#F8FBF9", wood="#DDF0EA", acc="#E8833A", ink="#1d332f", gold="#9fd0c3", line="#d6e6e0", on="#F8FBF9", sub="#58686a")
+YAKI = [("7:30", "食パン（角・山）", "shoku"), ("8:00", "クロワッサン", "croi"), ("9:00", "塩パン", "shio"), ("10:30", "あんぱん・クリームパン", "anpan"), ("11:30", "惣菜パン", "croi"), ("13:00", "塩パン（2回目）", "shio"), ("15:00", "食パン（2回目）", "shoku")]
+C = dict(main="#4A2E1E", main2="#5E3C28", paper="#FBF6EC", wood="#F1E4C8", acc="#C2542D", ink="#3A2418", gold="#F7D07A", line="#e3d4b5", on="#FBF6EC", sub="#6e5b4a")
 G = dict(
- place=place, title_genre="クリーニング・シミぬき・布団", description="山形駅近くの「あおばクリーニング」。朝8時から。料金と仕上がり日を、その場で紙に書いてお渡しします。",
- fonts_href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=BIZ+UDPGothic:wght@400;700&display=swap",
- font_head='"M PLUS Rounded 1c",sans-serif', font_body='"BIZ UDPGothic",sans-serif', name_weight=800, colors=C, radius="14px", rv_menu=False,
- tex=dict(paper="none", wood="none", main="none", alt="none"),
- defs=defs, area_line="山形駅から歩いて5分　朝8時から", name_small="クリーニング", name_big="あおば",
- catch="料金と仕上がり日を、<br>その場でお伝えします。", hero=hero, btn2=("#hayami", "料金と仕上がり日"), fixed2=("#hayami", "料金"),
- nav=[("#hayami", "料金", "bag"), ("#menu", "サービス", "menu"), ("#first", "はじめて", "first"), ("#access", "アクセス", "pin")],
- share_title="あおばクリーニング（山形）", schema="DryCleaningOrLaundry",
+ place=place, title_genre="パン屋・焼きたて", description="岡崎・康生の「パン工房 むぎのわ」。朝7時半から焼きたて。食パンと塩パンの取り置きもできます。",
+ fonts_href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@500&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap",
+ font_head='"Zen Maru Gothic",sans-serif', font_body='"Zen Maru Gothic",sans-serif', font_name='"Kiwi Maru",serif', name_weight=500, colors=C, radius="18px", rv_menu=True,
+ tex=dict(paper=dots("#C2542D", .05, 22, 1.4), wood=noise(.5,.4,.25,.08,".7",3), main=dots("#fff", .06, 20, 1.4), alt=stripes("#C2542D", .04, 14)),
+ defs=defs, ticker=["朝7時半から焼きたて", "食パンの取り置きは前日まで（表示例）"],
+ area_line="岡崎・康生通り　朝7時半から焼きたて", name_small="パン工房", name_big="むぎのわ",
+ catch="朝いちばんの食パンから、<br>おやつの時間のあんぱんまで。", hero=hero, btn2=("#menu", "パンを見る"), fixed2=("#reserve", "取り置き"),
+ nav=[("#menu", "パン", "menu"), ("#reserve", "取り置き", "bag"), ("#access", "営業時間", "pin")],
+ share_title="パン工房 むぎのわ（岡崎のパン屋）", schema="Bakery",
  sections=[
-  scene("こんな時に、<br>使ってください。", "", [("出勤前", "朝8時から<br>あいています", "#access", ICONS["cal"]), ("シミ", "とれるか<br>まず相談", "#first", ICONS["talk"]), ("衣がえ", "冬物を<br>まとめて", "#hayami", ICONS["bag"]), ("布団", "大きいものも<br>どうぞ", "#hayami", ICONS["house"])], style="tile"),
-  yoken,
-  price_table("そのほかのサービス", "すべて税込です。", [
-    ("お手入れ", [("シミぬき", "見てから", "330円〜"), ("撥水加工", "＋1日", "550円〜"), ("ボタン付け", "", "無料")]),
-    ("お預かり", [("冬物の保管（10点まで）", "翌秋まで", "4,400円"), ("仕上がり品のお取りおき", "1か月", "無料")])],
-    note="クリーニング事故の補償は、クリーニング事故賠償基準にそってご相談します。"),
-  flow("first", "はじめての方へ", "", None, "",
-       [("持ってくる", "ポケットの中を空にしてお持ちください。"), ("いっしょに確認", "シミや傷みを、その場で一緒に見ます。"), ("引きかえ券", "料金と仕上がり日を書いた券をお渡しします。"), ("受け取り", "受け取ったら、その場で中を確かめてください。")]),
-  work("出す時に、<br>いっしょに見ます。", '<svg viewBox="0 0 340 200" role="img" aria-label="カウンターでシャツを広げて確認するイメージイラスト"><rect width="340" height="200" fill="#DDF0EA"/><g filter="url(#rough)"><rect x="20" y="140" width="300" height="30" fill="#fff" stroke="#24524A" stroke-width="2.5"/><use href="#shirt" x="80" y="40" width="100" height="110" fill="#BFE3F2"/>'
-       '<circle cx="146" cy="100" r="8" fill="#E8833A" opacity=".7"/><circle cx="146" cy="100" r="18" fill="none" stroke="#E8833A" stroke-width="3"/><rect x="220" y="80" width="70" height="56" fill="#fff" stroke="#24524A" stroke-width="2"/><path d="M230 96h50M230 110h50M230 124h30" stroke="#24524A" stroke-width="2"/></g></svg>',
-       [("見る", "シミや傷みは、お預かりの時に一緒に確かめます。"), ("伝える", "とれにくいシミは、先に正直にお伝えします。"), ("書く", "仕上がり日は、紙に書いてお渡しします。")]),
-  greeting("ごあいさつ", ["大事な服を、お預かりしています。", "シミがとれるかどうか、", "わからないことは正直にお伝えします。", "気軽に相談してください。"], "店主", "青葉 和夫", None, vertical=False),
-  space("店内のご案内", '<svg viewBox="0 0 340 200" role="img" aria-label="店内の見取り図のイメージイラスト" class="plan"><g fill="none" stroke="#24524A" stroke-width="2"><rect x="8" y="8" width="324" height="170" rx="12"/><rect x="24" y="100" width="200" height="34" rx="6" fill="#DDF0EA"/><path d="M24 40h290" stroke-width="6"/><rect x="250" y="80" width="64" height="80" rx="6"/><path d="M80 178v-12h60v12" stroke="#E8833A"/></g>'
-        '<g font-family="BIZ UDPGothic,sans-serif" font-size="12" fill="#1d332f"><text x="124" y="122" text-anchor="middle">受付カウンター</text><text x="170" y="62" text-anchor="middle">仕上がり品のラック</text><text x="282" y="124" text-anchor="middle">工場</text><text x="110" y="158" fill="#E8833A" text-anchor="middle">入口</text></g></svg>',
-        [("駐車場", "店の前に2台。車からすぐ出せます。"), ("工場", "店の奥で、自分たちで洗っています。"), ("受け取り", "仕事帰りの19時まで。")]),
-  review(place, ["仕上がり日を紙で", "シミの説明が正直", "朝8時から"]),
-  reserve("集荷・お届けの予約", "布団など大きいものは、取りにうかがいます（市内）。", mode="people", line_text="仕上がりのお知らせや、衣がえのセールをお届けします。"),
-  news([("12月01日", "年末は12月30日まで受け付けます。"), ("11月15日", "冬物の保管を受け付けています。"), ("11月01日", "布団の集荷を始めました。")], "定休日（日曜）"),
-  faq([("シミはとれますか？", "シミの種類と時間によります。お預かりの時に見て、お伝えします。"), ("急ぎでお願いできますか？", None), ("仕上がり品はいつまで預かってもらえますか？", "1か月までお取りおきします。"),
-       ("革やダウンも出せますか？", "出せます。品物を見てから料金をお伝えします。"), ("カードや電子マネーは使えますか？", None), ("駐車場はありますか？", "店の前に2台あります。")]),
-  access(place, "所在地：埼玉県蕨市中央4丁目12-22（Googleマップで道順を確認できます）", "%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%95%A8%E5%B8%82%E4%B8%AD%E5%A4%AE4%E4%B8%81%E7%9B%AE12-22%20%E3%83%94%E3%82%A8%E3%83%BB%E3%83%87%E3%83%BB%E3%83%88%E3%83%AD%E3%83%B3%E3%82%B7%E3%82%A7%20%E3%83%88%E3%83%AD%E3%83%B3%E3%82%B7%E3%82%A7", title="営業時間・アクセス"),
+  scene("どんなパンを<br>さがしてますか。", "朝ごはん、お昼、おやつ、手みやげ。", [("朝ごはんに", "食パン<br>クロワッサン", "#menu", ICONS["first"]), ("お昼に", "惣菜パン<br>サンド", "#menu", ICONS["bag"]), ("おやつに", "あんぱん<br>焼き菓子", "#menu", ICONS["talk"]), ("取っておく", "前日までに<br>取り置き", "#reserve", ICONS["cal"])], style="tile"),
+  menu_cards("人気のパン", "価格は1個の値段です。", [
+    ("むぎのわ食パン", "450円", "看板", "1斤。もちもち。厚切りでトーストに", ill("食パン", "shoku", "0 0 160 120")),
+    ("塩パン", "180円", "人気", "外はかりっと、中はバターがじゅわっと", ill("塩パン", "shio")),
+    ("クロワッサン", "260円", None, "バターを折り込んで、層をたっぷり", ill("クロワッサン", "croi"))],
+    [("あんぱん", "200円"), ("カレーパン", "250円"), ("食パン（2斤）", "880円"), ("焼き菓子", "150円〜")], dark=False),
+  work("前の晩から、<br>生地を寝かせて。", ill("パン窯", "oven", "0 0 200 160"), [("こねる", "生地は前の晩にこねて、ひと晩ゆっくり寝かせます。"), ("焼く", "朝4時から窯に火を入れます。"), ("並べる", "焼きたてから順に、棚に並べていきます。")], "内容は、お店の実際のやり方に合わせて書き直します。"),
+  greeting("ごあいさつ", ["夫婦ふたりで、小さなパン屋をしています。", "朝いちばんの食パンが焼き上がる時間が、", "いちばん好きな時間です。", "通りがかりに、においにつられて入ってきてください。"], "店主", "むぎのわ", None, vertical=False),
+  review(place, ["朝から焼きたて", "食パンが人気", "塩パンは早めに"]),
+  flow("buy", "お買いものの流れ", "トングとトレーでお好きなパンを選んでください。", ill("パンのかご", "kago", "0 0 300 140"), "",
+       [("トレーにのせる", "棚のパンをトングでトレーへ。"), ("レジで", "袋の大きさや、食パンのスライス（4・6・8枚）をお伝えください。"), ("取り置きのパン", "名前をお伝えいただければ、すぐお渡しします。")]),
+  reserve("パンの取り置き", "受け取りの日・パン・時間を選ぶだけ。定休日は選べないようになっています。", mode="menu", menus=["食パン 1斤", "食パン 2斤", "塩パン 6個", "おまかせ詰め合わせ"], line_text="焼き上がりや、売り切れのお知らせ。取り置きもLINEで。"),
+  news([("12月01日", "クリスマスのシュトーレンの予約をはじめました。"), ("11月15日", "冬の新作、ほうじ茶あんぱんが出ました。"), ("11月01日", "年末年始の営業日のご案内。")], "店休日（毎週月・火曜）"),
+  faq([("定休日はいつですか？", "営業時間は10:00〜18:00です。定休日はお店にご確認ください（表示例）。"), ("取り置きは何日前までですか？", "前日までにご予約ください。"), ("食パンはスライスできますか？", "4枚・6枚・8枚切りにできます。"),
+       ("イートインはありますか？", None), ("卵や乳を使わないパンはありますか？", None), ("駐車場はありますか？", None), ("カードや電子マネーは使えますか？", None)]),
+  access(place, "所在地：埼玉県蕨市中央4丁目12-22（Googleマップで道順を確認できます）", "%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%95%A8%E5%B8%82%E4%B8%AD%E5%A4%AE4%E4%B8%81%E7%9B%AE12-22"),
  ],
  css="""
-.fv{background:#F8FBF9;color:#1d332f}
-.fv .area,.fv .catch{color:#1d332f}
-.fv h1 .nm{font-size:clamp(84px,26vw,170px);color:#24524A;white-space:nowrap}
-.fv .status{background:#fff;border-color:#d6e6e0}.fv .btn.line{color:#1d332f;border-color:#1d332f}.fv .cap{color:#58686a}
-.tile a{background:#fff;border:2px solid #DDF0EA}
-.hayami{background:#fff}
-.hy{background:#DDF0EA;border-radius:16px;padding:14px;margin-top:18px}
-.hyl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-.hyl li{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:8px 10px 8px 14px}
-.hyn{font-weight:700;line-height:1.4}.hyn small{display:block;font-weight:400;color:#58686a}
-.hyc{display:flex;align-items:center;gap:6px}
-.hyc button{width:44px;height:44px;border-radius:50%;border:2px solid #24524A;background:#fff;font:700 20px sans-serif;color:#24524A;cursor:pointer}
-.hyc output{min-width:24px;text-align:center;font:800 20px "M PLUS Rounded 1c",sans-serif}
-.hyr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
-.hyr p{margin:0;background:#24524A;color:#fff;border-radius:12px;padding:10px 12px;font-size:13px}
-.hyr b{display:block;font:800 22px "M PLUS Rounded 1c",sans-serif;color:#fff}
+.fv h1 .nm{font-size:clamp(64px,18vw,140px);color:#F7D07A;white-space:nowrap;letter-spacing:.04em}
+.fv{border-radius:0 0 50% 50% / 0 0 24px 24px}
+h2{font-weight:900}
+.tile a{border-radius:22px;border:2px solid #4A2E1E;box-shadow:4px 4px 0 #F7D07A}
+.yaki{background:var(--wood)}
+.ytl{list-style:none;margin-top:22px;position:relative;padding-left:12px}
+.ytl::before{content:"";position:absolute;left:52px;top:10px;bottom:10px;width:3px;background:#4A2E1E;opacity:.25}
+.ytl li{display:grid;grid-template-columns:52px 60px 1fr auto;gap:10px;align-items:center;padding:8px 0}
+.ytl time{font-weight:900;font-size:16px}
+@media(max-width:380px){.ytl li{grid-template-columns:50px 46px 1fr auto;gap:6px}.ytl em{padding:2px 7px;font-size:11px}}
+@media(max-width:340px){.ytl li{grid-template-columns:46px 36px 1fr auto;gap:4px}.ytl em{padding:2px 5px;font-size:10px}.ytl time{font-size:14px}}
+.yi svg{width:60px;display:block}
+.ytl b{font-size:16px}
+.ytl em{white-space:nowrap;font-style:normal;font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px}
+.ytl li.done em{background:#fff;color:#6e5b4a}
+.ytl li.hot em{background:#C2542D;color:#fff;animation:blink 1.6s infinite}
+.ytl li.next em{background:#F7D07A;color:#3A2418}
 .note{font-size:13px;color:var(--sub);margin-top:10px}
-.menu{background:#DDF0EA}
-.job{border-top-color:#E8833A}.job b{color:#24524A}
+.mcard{border:2px solid #4A2E1E}
+.mill{background:#FBF6EC;border-radius:14px}
+.job{border-top-color:#C2542D;border-radius:14px}
+.aisatsu{background:#4A2E1E!important}
 """,
- js="""(function(){const L=[...document.querySelectorAll(".hyl li")],W="日月火水木金土";function closed(d){return d.getUTCDay()===0}
-function u(){let s=0,m=0;L.forEach(li=>{const n=+li.querySelector("output").value;s+=n*+li.dataset.p;if(n)m=Math.max(m,+li.dataset.d)});
-document.getElementById("hyp").textContent=s.toLocaleString()+"円";if(!m){document.getElementById("hyd").textContent="—";return}
-const d=new Date(Date.now()+9*36e5);let k=0;while(k<m){d.setUTCDate(d.getUTCDate()+1);if(!closed(d))k++}document.getElementById("hyd").textContent=`${d.getUTCMonth()+1}/${d.getUTCDate()}（${W[d.getUTCDay()]}）から`}
-L.forEach((li,i)=>{const o=li.querySelector("output");o.value=i===0?3:0;const[b1,b2]=li.querySelectorAll("button");b1.onclick=()=>{o.value=Math.max(0,+o.value-1);u()};b2.onclick=()=>{o.value=+o.value+1;u()}});u();})();""",
+ js="""(function(){const {m}=nowJST();const lis=[...document.querySelectorAll("#ytl li")];let nextSet=false;
+lis.forEach(li=>{const t=toMin(li.dataset.t),e=li.querySelector("em");if(m>=t&&m<t+60){li.classList.add("hot");e.textContent="焼きたて"}else if(m>=t+60){li.classList.add("done");e.textContent="並んでいます"}else if(!nextSet){li.classList.add("next");e.textContent="次の焼き上がり";nextSet=true}});})();""",
 )
 
+
 from sora_conf import apply_sora
-apply_sora(globals(), "hanyou")
+apply_sora(globals(), "bakery")
 
 # ---- 人気店サイトから学んだ型（2026-12-02、kata.py）----
 from sora_conf import PX
 G["kata"] = dict(
- story={"title": "集荷から仕上がりまで、<br>4つの流れです。", "lead": "お預かりから、お届けまでの流れを先にご覧ください。",
-        "steps": [("予約", "電話か、このページの予約フォームから集荷を申し込みます。"), ("集荷", "指定の時間に、お品物を取りにうかがいます（市内）。"),
-                  ("確認・見積もり", "お品物を広げてシミや素材を確かめ、料金と仕上がり日をお伝えします。"), ("仕上がり・お届け", "仕上がった品は、ご指定の場所へお届けします（市内）。")]},
- slider={"title": "仕上がりの例", "lead": "仕上がりの例は表示例です。横にスワイプできます。",
-         "items": [(PX(10565607, 800, 1000), "洗濯物が干された明るい部屋のイメージ写真", "お預かりした衣類を干す部屋（表示例）"), (PX(4495704, 800, 1000), "衣類のイメージ写真", "ダウンジャケット（表示例）"),
-                   (PX(6068952, 800, 1000), "ワークシャツのイメージ写真", "ワイシャツ（表示例）"), (PX(11899611, 800, 1000), "洗濯物が干された明るい部屋のイメージ写真", "仕上げ前の自然乾燥（表示例）")]},
- anshin={"title": "お預かりの前に", "lead": "お見積もりは、お預かりの前にご確認いただけます。",
-         "tags": ["集荷・お届けOK", "シミ抜きのご相談OK", "お直しのご相談OK", "急ぎのご相談OK", "お一人でもOK", "カード可"],
-         "rows": [("相談・見積もり", "無料（見積もりは、お預かりの前にご確認いただけます）"), ("対応エリア", "山形市内（集荷・お届け）"),
-                  ("お支払い", "現金・クレジットカード・電子マネー"), ("受付時間", "平日8時〜19時、土曜9時〜17時（日曜日はお休み）"),
-                  ("キャンセル規定", "集荷のキャンセル・変更は、前日までにお電話でご連絡ください。")],
-         "notes": ["シミや素材によっては、仕上がりの確約はできません。事前にご相談ください。", "お預かりの際に、お品物の状態を一緒に確認します。", "お届けの時間は、ご希望に合わせてご相談ください。"]},
- updates={"title": "最近の、<br>お店のこと。", "lead": "仕上がりの例と、年末年始のお知らせです。",
-          "items": [("12.01", "お知らせ", "年末年始の受付時間を、店頭に貼り出しました", PX(10565607, 600, 600), "洗濯物が干された明るい部屋のイメージ写真"),
-                    ("11.20", "仕上がりの例", "ダウンジャケットを、洗って乾かした仕上がりの例（表示例）", PX(4495704, 600, 600), "衣類のイメージ写真"),
-                    ("11.03", "季節のお知らせ", "衣替えの季節なので、毛布と布団のお預かりを始めました", PX(11899611, 600, 600), "洗濯物が干された明るい部屋のイメージ写真")]},
- people={"title": "お預かりを担当するのは、<br>この人です。", "lead": "わからないことは、正直にお伝えします。",
-         "items": [{"ini": "M", "role": "仕上げ担当", "name": "まつむら", "stats": [("30", "年", "クリーニングの経験"), ("1", "つ", "資格（クリーニング師）"), ("8", "時", "毎朝、受付を開ける時刻")],
-                    "quals": ["クリーニング師", "シミ抜きの技能"], "msg": "シミがとれるかどうかも、正直にお伝えします。"}]},
+ kanban={"title": "まずは、この3つを。", "lead": "毎朝、焼きたてを棚に並べています。",
+         "items": [("むぎのわ食パン", "450円", "1斤。もちもちの食感で、厚切りにしてトーストにもおすすめです。", PX(30667030, 900, 900), "パンのイメージ写真"),
+                   ("塩パン", "180円", "外はかりっと、中はバターがじゅわっと。焼きたてが一番です。", PX(18946615, 900, 900), "パンのイメージ写真"),
+                   ("クロワッサン", "260円", "バターを折り込んで、層をたっぷりと。", PX(20140442, 900, 900), "パンのイメージ写真")],
+         "more": ("#menu", "人気のパンをすべて見る")},
+ story={"title": "むぎのわ食パンは、<br>四つの楽しみ方があります。", "lead": "朝の一枚から、夜のトーストまで。",
+        "src": PX(25068164, 900, 1100), "alt": "パンのイメージ写真",
+        "steps": [("起", "焼きたての香り。耳をはさむと、ぱりっと音がします。"),
+                  ("承", "そのまま一口。中のふわっとした白い部分が、もちもちと広がります。"),
+                  ("転", "厚切りにしてトーストへ。表面がかりっと、中はしっとりに仕上がります。"),
+                  ("結", "バターをのせて、最後の一枚まで。朝のごはんがやさしく締まります。")]},
+ anshin={"title": "ご来店の前に", "lead": "お持ち帰りのパンを、ご予約なしでも。",
+         "tags": ["取り置きOK", "予約なしでOK", "焼き菓子あり", "テイクアウト", "お子様連れOK", "カード可・電子マネー可"],
+         "rows": [("席数", "店内は、お持ち帰り中心です（イートインはございません）"), ("個室・貸切", "貸切・イートインはございません。"),
+                  ("お支払い", "現金・クレジットカード・電子マネー・QR決済"), ("キャンセル規定", "取り置きは前日までにお電話でご連絡ください。"),
+                  ("予約の締め切り", "前日の18時まで（当日の取り置きは、お電話で承ります）")],
+         "notes": ["焼き上がりの時間は、店頭の時計と一緒に出ています。", "人気のパンは、昼過ぎに少なくなることがあります。", "取り置きのパンは、お受け取りの時間までに店頭でお声がけください。"]},
+ people={"title": "パンを焼くのは、<br>この二人です。", "lead": "夫婦ふたりで、毎朝の窯の火を守っています。",
+         "items": [{"ini": "N", "role": "店主", "name": "ながい", "stats": [("12", "年", "パン職人の経験"), ("4", "時", "朝、窯に火を入れる時刻"), ("2", "人", "夫婦でつくるお店")],
+                    "quals": ["製パン技能の修業", "菓子店での修業"], "msg": "前の晩にこねた生地を、朝いちばんに焼いています。"}]},
+ updates={"title": "最近の、<br>お店のこと。", "lead": "冬の新しいパンと、年末の予定です。",
+          "items": [("12.01", "お知らせ", "年末年始の営業日を、店頭でご案内しています", PX(30667030, 600, 600), "パンのイメージ写真"),
+                    ("11.20", "季節の新メニュー", "冬限定の、くるみとレーズンのパンを始めました", PX(18946615, 600, 600), "パンのイメージ写真"),
+                    ("11.03", "今日の仕入れ", "朝、国産の小麦粉を仕入れて、生地を寝かせました", PX(20140442, 600, 600), "パンのイメージ写真")]},
 )
 
 # 背景デザイン（質感・模様・光）。backdrop.py が使う
-BACKDROP = {'tex': 'soft', 'pat': 'dots', 'alt': 'waves', 'dark': 'velvet', 'glow': '#ffffff', 'op': '.10'}
+BACKDROP = {'tex': 'kraft', 'pat': 'wheat', 'alt': 'dots', 'dark': 'velvet', 'glow': '#fff4dc', 'op': '.12'}
 
 
 # =====================================================================
@@ -128,13 +133,12 @@ BACKDROP = {'tex': 'soft', 'pat': 'dots', 'alt': 'waves', 'dark': 'velvet', 'glo
 #   差し替えないもの  ：品書き・価格・店主紹介・強み等のサンプル内容（build が「表示例」注記を付ける）
 # =====================================================================
 G.update(
-    area_line="蕨市・中央",      # FVの小さな地域行
+    area_line="蕨市・中央　洋菓子・パン",      # FVの小さな地域行
     name_small="",                          # 店名を2行にする時の上の行（不要なら "" ）
     name_big="ピエ・デ・トロンシェ トロンシェ",                      # 店名（一番目立たせる）
-    title_genre="お店",
-    description="蕨市・中央のお店「ピエ・デ・トロンシェ トロンシェ」のご案内（営業用サンプル）。",
-    catch="まずは、お気軽に<br>ご相談ください。",
-    share_title="ピエ・デ・トロンシェ トロンシェ（お店）",
+    title_genre="洋菓子・パン",
+    description="蕨市・中央の洋菓子店・ベーカリー「ピエ・デ・トロンシェ トロンシェ」のご案内（営業用サンプル）。",
+    share_title="ピエ・デ・トロンシェ トロンシェ（洋菓子・パン）",
 )
 # お手本の架空店舗の言葉 → この店の言葉（HTML全体を置換。長い語を先に）。名前・地域は build が自動でも置換する
-SUBS = []
+SUBS = [("パン工房 むぎのわ", "ピエ・デ・トロンシェ トロンシェ"), ("むぎのわ食パン", "食パン"), ("むぎのわ", "トロンシェ")]
