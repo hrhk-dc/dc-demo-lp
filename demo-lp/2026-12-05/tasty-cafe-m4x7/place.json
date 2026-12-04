@@ -1,0 +1,104 @@
+{
+ "name": "テイスティカフェ",
+ "category": "カフェ・喫茶",
+ "address": "東京都板橋区高島平1丁目80-14",
+ "postal_code": "175-0082",
+ "area": "板橋区・高島平",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "火",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "水",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "木",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "金",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "土",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "日",
+   "text": "Googleマップでご確認ください"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [
+  "高島平1丁目にあるカフェ"
+ ],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/zq3BEKJbqTczM1JdA?g_st=ic",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "マップリンクの遷移先（店名・住所〒175-0082 板橋区高島平1丁目80-14）",
+  "FooTinder https://en.footinder.app/places/65403be847ebc19d09e34238（開店8:00の記載のみ。第三者集約のため未採用）"
+ ],
+ "info_unavailable": {
+  "hours": "検索で開店8:00の記載（第三者サイト）が見つかっただけで、閉店時刻・定休日は公式/食べログ等で確認できず。推測せず未掲載",
+  "strengths": "公式サイト・食べログ等の店舗ページが検索で見つからず、特徴は取得不可（カフェ・喫茶であることのみ）"
+ },
+ "template": "cafe",
+ "template_slug": "food-cafe",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/person-pouring-black-coffee-in-white-ceramic-mug-placed-on-brown-wooden-table-during-daytime-N3btvQ51dL0",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（ハンドドリップ）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/coffee-on-white-ceramic-mug-rwwMB7kTNes",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（コーヒー）",
+   "url": "https://images.unsplash.com/photo-1484157239365-80e635261db7",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/cafe-coffee-cup（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（タルト）",
+   "url": "https://images.unsplash.com/photo-1771556621626-353ce8ecb5e9",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/fruit-tart（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（トースト）",
+   "url": "https://images.unsplash.com/photo-1608100743854-decfbbea206e",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/thick-toast-butter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "焼き菓子のお持ち帰り",
+   "url": "https://images.unsplash.com/photo-1670819916757-e8d5935a6c65",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/fruit-tart（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
