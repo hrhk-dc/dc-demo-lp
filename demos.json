@@ -1,5 +1,5 @@
 {
- "count": 93,
+ "count": 94,
  "demos": [
   {
    "date": "2026-12-05",
@@ -108,6 +108,15 @@
    "area": "板橋区・高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/mori-takashimadaira-b8e4/",
    "google_maps_url": "https://maps.app.goo.gl/ufJ8NAeQGv5JSsDT9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "hair-salon-jo-x7k2",
+   "name": "メトロード西台 ヘアーサロン Jo- ジョー",
+   "category": "ヘアーサロン",
+   "area": "板橋区高島平",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/hair-salon-jo-x7k2/",
+   "google_maps_url": "https://maps.app.goo.gl/hi9PbcbeMndwLdem9?g_st=ic"
   },
   {
    "date": "2026-12-05",

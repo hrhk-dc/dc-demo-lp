@@ -1,0 +1,68 @@
+{
+ "name": "メトロード西台 ヘアーサロン Jo- ジョー",
+ "name_kana": null,
+ "category": "ヘアーサロン",
+ "types": [
+  "hair_care"
+ ],
+ "address": "東京都板橋区高島平9丁目1-9 メトロード西台 4番館 No.8",
+ "postal_code": "175-0082",
+ "area": "板橋区高島平",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/hi9PbcbeMndwLdem9?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所。短縮URLの遷移先から取得)",
+  "依頼info"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "店名・住所でウェブ検索したが、公式サイト・食べログ・ホットペッパー等でこの店の掲載ページが見つからず取得不可（同じ建物の別店舗の情報は採用せず）。来店時に要確認",
+  "strengths": "店の特徴・メニュー・価格は取得不可。お手本の表示例で構成",
+  "phone": "調査対象外",
+  "category_note": "美容室か理容室か未確認のため、汎用の美容室（ヘア）お手本を使用。来店時に確認"
+ },
+ "template": "beauty",
+ "template_slug": "beauty-hair",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/13138476/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/3993133/pexels-photo-3993133.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8218487/pexels-photo-8218487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8218487/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
