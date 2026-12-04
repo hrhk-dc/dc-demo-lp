@@ -1,5 +1,5 @@
 {
- "count": 93,
+ "count": 91,
  "demos": [
   {
    "date": "2026-12-05",
@@ -75,15 +75,6 @@
   },
   {
    "date": "2026-12-05",
-   "slug": "yoshikawa-nishidai-m3q7",
-   "name": "寿製麺 よしかわ 西台駅前店",
-   "category": "ラーメン",
-   "area": "板橋区蓮根・西台",
-   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yoshikawa-nishidai-m3q7/",
-   "google_maps_url": "https://maps.app.goo.gl/N7V59NJC2zgKySbs8"
-  },
-  {
-   "date": "2026-12-05",
    "slug": "taipei-gyoza-w7k2",
    "name": "台北 餃子専門店",
    "category": "餃子・台湾料理・居酒屋",
@@ -126,15 +117,6 @@
    "area": "板橋区・高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tasty-cafe-m4x7/",
    "google_maps_url": "https://maps.app.goo.gl/zq3BEKJbqTczM1JdA?g_st=ic"
-  },
-  {
-   "date": "2026-12-05",
-   "slug": "tasty-cafe-takashimadaira-w5n2",
-   "name": "テイスティカフェ",
-   "category": "カフェ・喫茶",
-   "area": "板橋区高島平・西台",
-   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tasty-cafe-takashimadaira-w5n2/",
-   "google_maps_url": "https://maps.app.goo.gl/zq3BEKJbqTczM1JdA"
   },
   {
    "date": "2026-12-05",
