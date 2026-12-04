@@ -1,0 +1,101 @@
+{
+ "name": "居酒屋あすかちゃん",
+ "category": "居酒屋",
+ "address": "埼玉県戸田市上戸田1丁目20-1",
+ "postal_code": "335-0022",
+ "area": "埼玉県戸田市上戸田",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "完了報告アプリの依頼(info)",
+  "Googleマップ短縮URLのリダイレクト先（店名・住所のみ）"
+ ],
+ "info_unavailable": {
+  "hours": "マップのページはJS描画のため取得不可。Web検索（住所・店名）でも該当店の情報が見つからなかった。推測では書かない。",
+  "strengths": "同上。メニュー・特徴は取得できず、お手本の表示例を使用。"
+ },
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "google_maps_url": "https://maps.app.goo.gl/Z9aQXXxXTVetSizT9?g_st=ic",
+ "phone_digits": null,
+ "lat": null,
+ "lng": null,
+ "sns": {},
+ "fetched_at": "2026-12-04",
+ "name_kana": null,
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images_from_template": true
+}
