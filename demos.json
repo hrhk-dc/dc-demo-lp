@@ -1,5 +1,5 @@
 {
- "count": 82,
+ "count": 83,
  "demos": [
   {
    "date": "2026-12-05",
@@ -9,6 +9,15 @@
    "area": "戸田市・喜沢",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/uoharu-t6k2/",
    "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "warabi-rieyo-h4q8",
+   "name": "理容わらび",
+   "category": "理容室",
+   "area": "蕨市・中央",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/warabi-rieyo-h4q8/",
+   "google_maps_url": "https://maps.app.goo.gl/t4LWdA9VTgcW3Kvs5?g_st=ic"
   },
   {
    "date": "2026-12-05",
