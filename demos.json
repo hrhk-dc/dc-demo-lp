@@ -1,5 +1,5 @@
 {
- "count": 92,
+ "count": 93,
  "demos": [
   {
    "date": "2026-12-05",
@@ -126,6 +126,15 @@
    "area": "板橋区・高島平（西台駅前）",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/trebian-nishidai-j6w3/",
    "google_maps_url": "https://maps.app.goo.gl/hAcRas9NC8EovUDX8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "moga-umi-takashimadaira-h3x7",
+   "name": "もが海",
+   "category": "居酒屋",
+   "area": "板橋区高島平",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/moga-umi-takashimadaira-h3x7/",
+   "google_maps_url": "https://maps.app.goo.gl/983iV4hGpp9UsvnZ6?g_st=ic"
   },
   {
    "date": "2026-12-05",

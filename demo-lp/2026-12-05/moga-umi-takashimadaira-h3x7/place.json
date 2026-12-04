@@ -1,0 +1,77 @@
+{
+ "name": "もが海",
+ "name_kana": null,
+ "category": "居酒屋",
+ "types": [
+  "bar"
+ ],
+ "address": "東京都板橋区高島平9丁目5-7 杉本マンション",
+ "postal_code": "175-0082",
+ "area": "板橋区高島平",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/983iV4hGpp9UsvnZ6?g_st=ic",
+ "lat": 35.7891302,
+ "lng": 139.6734168,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所。短縮URLの遷移先から取得)",
+  "OpenStreetMap node 6199638760 (amenity=pub, 名前もが海)",
+  "ホームズ 杉本マンション(高島平9丁目5-7、西台駅徒歩3〜4分)",
+  "依頼info"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "公式サイト・食べログ等の店舗ページがウェブ検索で見つからず、OSMにも営業時間の登録なし。取得不可（来店時に要確認）",
+  "strengths": "店の特徴・メニュー・価格は取得不可。OSMの業種(pub)から居酒屋と判断し、お手本の表示例で構成",
+  "phone": "調査対象外",
+  "category_note": "依頼のカテゴリは「その他」。OSM登録がpubのため居酒屋お手本を使用。来店時に業態を確認"
+ },
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
