@@ -92,6 +92,8 @@ o.addEventListener("change",upd);upd();})();""",
 )
 
 
+import sora_conf
+sora_conf.CONF["barber"] = dict(sora_conf.CONF["barber"], eyebrow="KANEKO RIYOU — CUT & SHAVE")
 from sora_conf import apply_sora
 apply_sora(globals(), "barber")
 
@@ -128,4 +130,4 @@ G.update(
     description="東京都板橋区高島平の理容室「金子理容室」のご案内（営業用サンプル）。",
     share_title="金子理容室（板橋区の理容室）",
 )
-SUBS = [("地下鉄 広瀬通駅から歩いて4分","お店までの道順は、お電話でもご案内します"),("%E5%BA%83%E7%80%AC%E9%80%9A%E9%A7%85","%E3%80%92175-0082%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%BF%E6%A9%8B%E5%8C%BA%E9%AB%98%E5%B3%B6%E5%B9%B39%E4%B8%81%E7%9B%AE5-14%20%E9%87%91%E5%AD%90%E7%90%86%E5%AE%B9%E5%AE%A4"),("BARBER MIYOSHI","KANEKO RIYOU")]
+SUBS = [("地下鉄 広瀬通駅から歩いて4分","お店までの道順は、お電話でもご案内します"),("%E5%BA%83%E7%80%AC%E9%80%9A%E9%A7%85","%E3%80%92175-0082%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%BF%E6%A9%8B%E5%8C%BA%E9%AB%98%E5%B3%B6%E5%B9%B39%E4%B8%81%E7%9B%AE5-14%20%E9%87%91%E5%AD%90%E7%90%86%E5%AE%B9%E5%AE%A4"),("BARBER MIYOSHI","KANEKO RIYOU"),("MIYOSHI","KANEKO")]
