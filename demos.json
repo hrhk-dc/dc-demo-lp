@@ -1,5 +1,5 @@
 {
- "count": 96,
+ "count": 97,
  "demos": [
   {
    "date": "2026-12-05",
@@ -17,6 +17,15 @@
    "category": "理容室",
    "area": "板橋区・高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/kaneko-riyoushitsu-q7x3/",
+   "google_maps_url": "https://maps.app.goo.gl/PefVBrAE2mguaPWd8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "kaneko-riyoushitsu-x7q3",
+   "name": "金子理容室",
+   "category": "理容店",
+   "area": "東京都板橋区高島平",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/kaneko-riyoushitsu-x7q3/",
    "google_maps_url": "https://maps.app.goo.gl/PefVBrAE2mguaPWd8?g_st=ic"
   },
   {
