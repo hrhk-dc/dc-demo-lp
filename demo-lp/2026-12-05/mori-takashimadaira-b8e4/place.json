@@ -1,0 +1,114 @@
+{
+ "name": "モリ",
+ "category": "模型店・ホビーショップ",
+ "address": "東京都板橋区高島平9丁目5-15",
+ "postal_code": "175-0082",
+ "area": "板橋区・高島平",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "火",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "水",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "木",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "金",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "土",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "日",
+   "text": "Googleマップでご確認ください"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [
+  "プラモデルから塗料・工具まで揃う",
+  "品ぞろえはオールジャンル"
+ ],
+ "menu": [],
+ "strengths": [
+  "高島平9丁目にある模型店",
+  "スケールモデルとキャラクターモデルの両方を扱う",
+  "塗料・工具・ジオラマ材料も置いている",
+  "都営三田線 西台駅から歩いて約3分"
+ ],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/ufJ8NAeQGv5JSsDT9?g_st=ic",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "依頼info・マップリンクの遷移先（店名・住所〒175-0082 板橋区高島平9丁目5-15）",
+  "街の模型屋さん探訪記 https://machinomokeiyasan.hatenablog.com/entry/2020/09/23/232354（住所・品ぞろえ・道順）",
+  "エキテン https://www.ekiten.jp/shop_60374/（住所一致・模型店）",
+  "NAVITIME・Yahoo!ロコ等の検索結果（模型/ホビー・西台駅徒歩3分）"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "営業時間・定休日は、エキテン・探訪記・NAVITIME等を当たったが記載なし（検索結果にも出ず）。推測せず「Googleマップでご確認ください」と表示",
+  "strengths": "価格・詳しい品ぞろえの公式情報なし。取扱品の価格は表示例",
+  "phone": "調査対象外"
+ },
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

@@ -1,5 +1,5 @@
 {
- "count": 87,
+ "count": 88,
  "demos": [
   {
    "date": "2026-12-05",
@@ -81,6 +81,15 @@
    "area": "板橋区・蓮根（西台）",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/watou-nishidai-r5k8/",
    "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "mori-takashimadaira-b8e4",
+   "name": "モリ",
+   "category": "模型店・ホビーショップ",
+   "area": "板橋区・高島平",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/mori-takashimadaira-b8e4/",
+   "google_maps_url": "https://maps.app.goo.gl/ufJ8NAeQGv5JSsDT9?g_st=ic"
   },
   {
    "date": "2026-12-05",
