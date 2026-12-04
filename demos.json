@@ -1,5 +1,5 @@
 {
- "count": 97,
+ "count": 98,
  "demos": [
   {
    "date": "2026-12-05",
@@ -99,6 +99,15 @@
    "area": "板橋区・蓮沼町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/taipei-gyoza-w7k2/",
    "google_maps_url": "https://maps.app.goo.gl/HbgPMvBNmAFPtV3q9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "junes-tea-rokugatsukyo-q4w7",
+   "name": "六月居 JUNE’S TEA",
+   "category": "紅茶専門店（茶葉・ティー）",
+   "area": "東京都板橋区・西台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/junes-tea-rokugatsukyo-q4w7/",
+   "google_maps_url": "https://maps.app.goo.gl/JPcontqbFkLxKk2e8?g_st=ic"
   },
   {
    "date": "2026-12-05",
