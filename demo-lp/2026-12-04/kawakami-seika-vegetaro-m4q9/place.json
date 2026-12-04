@@ -5,7 +5,7 @@
  "types": [],
  "address": "埼玉県蕨市北町2丁目5-3",
  "postal_code": "335-0001",
- "area": "埼玉県蕨市",
+ "area": "蕨市・北町",
  "phone": null,
  "phone_digits": null,
  "hours": [
@@ -49,7 +49,7 @@
  "sources": [
   "google_maps (完了報告アプリ demo-queue A102)"
  ],
- "notes": "案件番号 A102。マップ共有リンクから住所のみ確認。電話・営業時間は未確認。",
+ "notes": "案件番号 A102。マップ共有リンクから住所のみ確認。電話・営業時間は未確認。 2026-12-04作り直し：汎用お手本（クリーニング）を使わず、業種に合わせたオリジナル構成（品書き・料金は表示例）。",
  "google_maps_url": "https://maps.app.goo.gl/N33wP2BNotWr44FM9",
  "lat": null,
  "lng": null,
