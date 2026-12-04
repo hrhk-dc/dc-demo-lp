@@ -5,41 +5,12 @@
  "types": [
   "store"
  ],
- "address": "住所は要確認（Googleマップの位置：埼玉県戸田市付近）",
+ "address": "埼玉県戸田市（Googleマップの位置）",
  "postal_code": "",
  "area": "戸田市付近",
  "phone": null,
  "phone_digits": null,
- "hours": [
-  {
-   "day": "月",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "火",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "水",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "木",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "金",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "土",
-   "text": "要確認（お店に確認して記入します）"
-  },
-  {
-   "day": "日",
-   "text": "要確認（お店に確認して記入します）"
-  }
- ],
+ "hours": [],
  "closed_days": null,
  "rating": null,
  "review_count": null,
@@ -49,12 +20,12 @@
  "strengths": [],
  "website": null,
  "sources": [
-  "google_maps (完了報告アプリ demo-queue A093)"
+  "google_maps (完了報告アプリ demo-queue A115)"
  ],
- "notes": "案件番号 A093、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "notes": "案件番号 A115、訪問 2026-12-04。電話・営業時間・定休日・メニュー・価格はGoogleマップから取得できず。",
  "google_maps_url": "https://www.google.com/maps/search/%E4%BA%8C%E5%85%AB%E3%81%9D%E3%81%B0%E3%80%80%E6%9D%BE%E6%A0%84%E5%BA%B5/@35.818436,139.6773501,19z",
- "lat": null,
- "lng": null,
+ "lat": 35.8184707,
+ "lng": 139.6773069,
  "business_status": "OPERATIONAL",
  "fetched_at": "2026-12-02",
  "images": [
