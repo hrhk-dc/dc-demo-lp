@@ -51,7 +51,7 @@
  "sources": [
   "google_maps (完了報告アプリ demo-queue A072)"
  ],
- "notes": "案件番号 A072、訪問 2026-12-03。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。",
+ "notes": "案件番号 A072、訪問 2026-12-03。電話・営業時間・定休日・メニュー・価格は未掲載/未確認。 2026-12-04作り直し：汎用お手本（クリーニング）を使わず、業種に合わせたオリジナル構成（品書き・料金は表示例）。",
  "google_maps_url": "https://maps.app.goo.gl/m3pC3JPqZUVSpcNm7?g_st=ic",
  "lat": null,
  "lng": null,
@@ -103,5 +103,9 @@
  ],
  "template": "hanyou",
  "template_slug": "other-hanyou",
- "images_from_template": true
+ "images_from_template": true,
+ "info_unavailable": {
+  "hours": "Googleマップの掲載に営業時間が無く、検索・紹介サイトにも見つからないため未取得。お店に確認して記入します",
+  "strengths": "Googleマップの掲載に取扱品・特徴の記載が無く未取得。品書き・料金は表示例"
+ }
 }
