@@ -1,0 +1,110 @@
+{
+ "name": "飛鳥",
+ "name_kana": "あすか",
+ "category": "居酒屋",
+ "types": [
+  "restaurant",
+  "bar"
+ ],
+ "address": "東京都板橋区高島平9丁目5-7-105",
+ "postal_code": "175-0082",
+ "area": "板橋区・高島平",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "火",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "水",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "木",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "金",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "土",
+   "text": "17:00〜23:30"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [
+  "おつまみの品数が豊富",
+  "生ハムを使った創作料理（口コミより）",
+  "西台駅から徒歩3分"
+ ],
+ "website": null,
+ "sources": [
+  "完了報告アプリ demo-queue A131（営業時間）",
+  "マップリンクの住所",
+  "https://www.ekiten.jp/shop_246650/ ほか検索結果（居酒屋・西台駅徒歩3分・日曜定休）"
+ ],
+ "notes": "案件番号 A131、訪問 2026-12-05。営業時間はアプリ登録値（17:00-23:30）を採用。電話番号は取得せず。",
+ "info_unavailable": {
+  "phone": "取得せず（調査対象外）",
+  "menu_price": "メニュー・価格は取得不可のためお手本の表示例"
+ },
+ "google_maps_url": "https://maps.app.goo.gl/zVf24vWXiVgV464o8",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images_from_template": true
+}
