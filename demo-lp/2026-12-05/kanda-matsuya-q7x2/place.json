@@ -1,0 +1,108 @@
+{
+ "name": "神田まつや",
+ "category": "そば店",
+ "address": "東京都千代田区神田須田町1-13",
+ "postal_code": null,
+ "area": "千代田区神田須田町",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜20:30（L.O.20:00）"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜20:30（L.O.20:00）"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜20:30（L.O.20:00）"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜20:30（L.O.20:00）"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜20:30（L.O.20:00）"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜19:30（L.O.19:00）"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "もりそば",
+  "かしわ南蛮そば"
+ ],
+ "strengths": [
+  "明治17年（1884年）創業の老舗そば店",
+  "純和風の建物（東京都の歴史的建造物）",
+  "打ちたての手打ちそば",
+  "かしわ南蛮そば（柚子の香り）"
+ ],
+ "website": null,
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E7%94%B0%E3%81%BE%E3%81%A4%E3%82%84+%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E9%A0%88%E7%94%B0%E7%94%BA",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "https://visit-chiyoda.tokyo/app/spot/detail/359",
+  "https://gurunavi.com/ja/g450700/rev/rst",
+  "https://hitosara.com/0006032112/",
+  "依頼info(店名・地域)"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "hours": "平日開店時間は出典で11:00（千代田区観光協会）と10:30（ぐるなび）に差あり。観光協会の11:00を採用",
+  "strengths": "価格・メニュー詳細は取得不可。価格はお手本の表示例",
+  "phone": "調査対象外",
+  "rating": "取得不可"
+ },
+ "template": "soba",
+ "template_slug": "food-soba",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2098135/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/31318769/pexels-photo-31318769.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31318769/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/2098131/pexels-photo-2098131.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2098131/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/36617968/pexels-photo-36617968.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/36617968/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/34239739/pexels-photo-34239739.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34239739/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
