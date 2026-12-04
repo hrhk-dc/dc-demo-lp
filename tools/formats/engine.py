@@ -262,6 +262,7 @@ renderStatus();setInterval(renderStatus,60000);
 
 def drop_daily(html):
     """毎日・直近で更新しないと古くなる項目は作らない（2026-12-04）：空き状況（今日・明日／直近の空き）・日替わり・ブログ・日付入りの新着／イベント告知。お店側で毎日直せないため。make_shop の最終段でも呼ぶ"""
+    html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', "", html, flags=re.S)  # カレンダー形式の項目
     K = r"(?:k-aki|k-updates|k-blog|k-event|higawari|blog)"
     html = re.sub(r'<section class="[^"]*\b' + K + r'\b[^"]*" id="[^"]*"[^>]*>.*?</section>\s*', "", html, flags=re.S)
     html = re.sub(r'<li><a href="#' + K + r'">.*?</a></li>', "", html, flags=re.S)
@@ -629,7 +630,7 @@ def page(G):
     # 「お知らせ」は作らない（見出し・投稿部分は削除）。ただし店休日カレンダーだけは単独のセクションとして残す。メニュー・導線の#newsリンクも外す
     def _cal_only(m):
         c = re.search(r'<div class="cal">.*?<p class="legend">.*?</p></div>', m.group(0), re.S)
-        return f'<section class="news cal-only" id="news"><div class="wrap">{c.group(0)}</div></section>\n' if c else ""
+        return ""  # カレンダー形式（今月の店休日・営業日カレンダー等）は月が替わると古くなるので作らない（2026-12-04）。定休日は文章で書く
     html = re.sub(r'<section class="news[^"]*" id="news"[^>]*>.*?</section>\s*', _cal_only, html, flags=re.S)
     html = drop_daily(html)
     html = re.sub(r'<li><a href="#news">.*?</a></li>', "", html, flags=re.S)

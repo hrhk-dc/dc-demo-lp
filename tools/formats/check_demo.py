@@ -226,9 +226,10 @@ TIMEY = re.compile(r"\d{1,2}[:：]\d{2}")
 def daily_checks(html, text, check):
     """毎日・直近で更新しないと古くなる項目（空き状況・日替わり・ブログ・日付入りの新着/イベント）が入っていない。"""
     bad = [w for w in ["今日・明日の空き", "直近の空き状況", "本日の空席", "今日の空き", "日替わり", "ブログ", "本日のおすすめ", "本日の営業"] if w in text]
+    bad += [w for w in ["今月の店休日", "営業日カレンダー", 'id="cal-b"', 'class="cal"'] if w in html or w in text]
     bad += re.findall(r"<time>[^<]*\d[^<]*</time>", html)[:3]
     bad += [k for k in ["k-aki", "k-updates", "k-blog", "k-event", "higawari"] if re.search(r'<section[^>]*class="[^"]*\b' + k + r'\b', html)]
-    check(not bad, "日時依存の項目（ブログ・日付入りの新着・今日の空き・日替わり・直近イベント）が入っていない", " / ".join(map(str, bad))[:120])
+    check(not bad, "日時依存の項目（ブログ・日付入りの新着・今日の空き・日替わり・直近イベント・カレンダー）が入っていない", " / ".join(map(str, bad))[:120])
 
 
 def info_checks(html, text, place, check):
