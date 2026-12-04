@@ -1,5 +1,5 @@
 {
- "count": 90,
+ "count": 91,
  "demos": [
   {
    "date": "2026-12-05",
@@ -9,6 +9,15 @@
    "area": "戸田市・喜沢",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/uoharu-t6k2/",
    "google_maps_url": "https://maps.app.goo.gl/Rc79NYNAkqbEmHwa6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "menzbar-hayato-n7q3",
+   "name": "西台駅 麺’s BAR らーめん勇人",
+   "category": "ラーメン",
+   "area": "板橋区高島平・西台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/menzbar-hayato-n7q3/",
+   "google_maps_url": "https://maps.app.goo.gl/2ikLqpsHjb56a4Po6"
   },
   {
    "date": "2026-12-05",

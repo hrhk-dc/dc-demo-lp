@@ -1,0 +1,62 @@
+{
+ "name": "西台駅 麺’s BAR らーめん勇人",
+ "category": "ラーメン",
+ "address": "東京都板橋区高島平9丁目1−1",
+ "postal_code": "175-0082",
+ "area": "板橋区高島平・西台",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "website": null,
+ "maps_url": "https://maps.app.goo.gl/2ikLqpsHjb56a4Po6",
+ "sources": [
+  "Googleマップのリンク先（店名・住所）"
+ ],
+ "info_unavailable": {
+  "hours": "店名＋板橋区でウェブ検索（食べログ・ホットペッパー等）したが、同一店舗の営業時間ページを確認できず取得不可。推測で書かない",
+  "strengths": "同上。同一店舗の特徴を確認できず取得不可。サイト上のメニュー・強みはラーメンお手本の表示例"
+ },
+ "google_maps_url": "https://maps.app.goo.gl/2ikLqpsHjb56a4Po6",
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
