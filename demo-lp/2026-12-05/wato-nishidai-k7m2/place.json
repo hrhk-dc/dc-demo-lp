@@ -1,0 +1,101 @@
+{
+ "name": "中華料理・和唐 西台店",
+ "category": "中華料理",
+ "address": "東京都板橋区蓮根2丁目29-1",
+ "postal_code": "174-0046",
+ "area": "板橋区蓮根・西台",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "火",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜23:00"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜23:00"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8",
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所。短縮URLの遷移先から取得)",
+  "Yahoo!ロコ https://loco.yahoo.co.jp/place/g-2C-YDXMEaWk/ (営業時間 月〜日 11:30〜23:00)",
+  "Retty https://retty.me/area/PRE13/ARE24/SUB2401/100001278084/",
+  "クックドア/ホームメイト（11:30〜23:00）",
+  "依頼info"
+ ],
+ "fetched_at": "2026-12-04",
+ "info_unavailable": {
+  "strengths": "メニュー・価格・特徴は信頼できる公式情報が取得できず。お手本の表示例で構成",
+  "hours_note": "出前館は11:30〜14:50/17:00〜21:20・月曜定休だが宅配受付時間の可能性。複数サイトが一致する11:30〜23:00を採用。来店前に要確認",
+  "phone": "調査対象外"
+ },
+ "template": "chuka",
+ "template_slug": "food-chuka",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/218769/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/1860195/pexels-photo-1860195.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1860195/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/7287719/pexels-photo-7287719.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7287719/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8584426/pexels-photo-8584426.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8584426/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/960856/pexels-photo-960856.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/960856/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true,
+ "notes": "定休日：掲載サイトの多くは無休、出前館のみ月曜定休。要確認"
+}
