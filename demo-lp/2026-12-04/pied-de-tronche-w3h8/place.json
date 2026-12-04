@@ -64,42 +64,35 @@
    "use": "トップ",
    "url": "img/hero-wide.webp, img/hero-tall.webp",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/10565603/",
+   "page": "https://www.pexels.com/photo/25068164/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真1",
-   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/30667030/pexels-photo-30667030.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/10565607/",
+   "page": "https://www.pexels.com/photo/30667030/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真2",
-   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/18946615/pexels-photo-18946615.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/4495704/",
+   "page": "https://www.pexels.com/photo/18946615/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真3",
-   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/20140442/pexels-photo-20140442.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/11899611/",
+   "page": "https://www.pexels.com/photo/20140442/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
    "use": "写真4",
-   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "url": "https://images.pexels.com/photos/25068164/pexels-photo-25068164.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
    "source": "Pexels",
-   "page": "https://www.pexels.com/photo/31734675/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "写真5",
-   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/10565603/",
+   "page": "https://www.pexels.com/photo/25068164/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
