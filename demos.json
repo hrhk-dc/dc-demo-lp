@@ -1,5 +1,5 @@
 {
- "count": 102,
+ "count": 103,
  "demos": [
   {
    "date": "2026-12-05",
@@ -72,6 +72,15 @@
    "area": "川口市・芝樋ノ爪",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tokiwa-estate-k7m2/",
    "google_maps_url": "https://maps.app.goo.gl/RzkgMrmi2Emr3RbK8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "aioi-ramen-x7k2",
+   "name": "拉麺 アイオイ",
+   "category": "ラーメン",
+   "area": "板橋区志村・志村三丁目",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/aioi-ramen-x7k2/",
+   "google_maps_url": "https://maps.app.goo.gl/EGtamkWNMv1nQfGc9"
   },
   {
    "date": "2026-12-05",
