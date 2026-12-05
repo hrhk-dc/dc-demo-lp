@@ -1,5 +1,5 @@
 {
- "count": 122,
+ "count": 123,
  "demos": [
   {
    "date": "2026-12-05",
@@ -297,6 +297,15 @@
    "area": "板橋区・坂下（志村坂上）",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/itarian-nano-q7w2/",
    "google_maps_url": "https://maps.app.goo.gl/nWDokjhGYd1MccPC9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "yasubee-r7k2",
+   "name": "らーめん 安べえ",
+   "category": "ラーメン店",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yasubee-r7k2/",
+   "google_maps_url": "https://maps.app.goo.gl/jmgDcnWJ1CTkpuFX9?g_st=ic"
   },
   {
    "date": "2026-12-05",
