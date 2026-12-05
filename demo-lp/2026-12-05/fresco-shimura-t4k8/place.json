@@ -1,0 +1,131 @@
+{
+ "name": "Fresco",
+ "name_kana": "フレスコ",
+ "category": "担々麺・各国料理（夜は居酒屋）",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目1-12",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜14:00, 18:00〜23:00"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜14:00, 18:00〜23:00"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜14:00, 18:00〜23:00"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜14:00, 18:00〜23:00"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜14:00, 18:00〜23:00"
+  }
+ ],
+ "closed_days": "月曜・火曜",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  {
+   "name": "濃厚胡麻担々麺（汁なし）",
+   "price": "880円"
+  },
+  {
+   "name": "マーラー担担麺（汁あり）",
+   "price": "980円"
+  },
+  {
+   "name": "牛のたたきカリカリガーリック",
+   "price": "1,078円"
+  },
+  {
+   "name": "トムヤムクン",
+   "price": "1,078円"
+  },
+  {
+   "name": "ジンジャーチキン",
+   "price": "748円"
+  }
+ ],
+ "strengths": [
+  "濃厚胡麻担々麺が名物（辛さ・しびれを選べる）",
+  "ランチは担々麺、夜はエスニックなど各国料理の居酒屋",
+  "一軒家のカフェのような店内（11席）",
+  "志村坂上駅から徒歩約9分",
+  "2時間飲み放題付きシェフお任せコース4,500円"
+ ],
+ "website": null,
+ "sources": [
+  "Googleマップのリンク（案件A139。店名・住所を確定）",
+  "板橋times https://itabashi-times.com/archives/fresco-tantanmen.html",
+  "ホットペッパー https://www.hotpepper.jp/strJ003850577/（住所一致を確認）"
+ ],
+ "notes": "案件番号 A139、訪問 2026-12-05。営業時間は情報源で食い違い（ホットペッパー：水〜日 11:30〜14:00/18:00〜23:00、月火定休。板橋times：月曜と第2・4火曜ランチ休み）。ホットペッパーに合わせた。電話は載せない。価格は記事・掲載時点のもの。",
+ "google_maps_url": "https://maps.app.goo.gl/8zPw9GX9NiTNeryb7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "phone": "電話番号は調査対象外",
+  "hours": "情報源間で定休日の記載が異なる（第2・4火曜のランチ休みの有無）。ホットペッパーの記載を採用"
+ },
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

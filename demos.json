@@ -1,5 +1,5 @@
 {
- "count": 110,
+ "count": 111,
  "demos": [
   {
    "date": "2026-12-05",
@@ -297,6 +297,15 @@
    "area": "板橋区志村",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/komaya-okonomiyaki-r4h8/",
    "google_maps_url": "https://maps.app.goo.gl/jLtsqa9LogkvkQ6K7?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "fresco-shimura-t4k8",
+   "name": "Fresco",
+   "category": "担々麺・各国料理（夜は居酒屋）",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/fresco-shimura-t4k8/",
+   "google_maps_url": "https://maps.app.goo.gl/8zPw9GX9NiTNeryb7?g_st=ic"
   },
   {
    "date": "2026-12-05",
