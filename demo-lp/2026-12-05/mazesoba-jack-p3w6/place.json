@@ -1,0 +1,97 @@
+{
+ "name": "まぜそばジャック",
+ "category": "まぜそば専門店",
+ "address": "東京都板橋区坂下1丁目3−7",
+ "postal_code": "174-0043",
+ "area": "板橋区坂下・志村三丁目",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "木",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜14:30, 17:30〜21:30"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜",
+ "rating": null,
+ "review_count": null,
+ "website": null,
+ "maps_url": "https://maps.app.goo.gl/V5JcxCEjj1o6pYNX7?g_st=ic",
+ "google_maps_url": "https://maps.app.goo.gl/V5JcxCEjj1o6pYNX7?g_st=ic",
+ "strengths": [
+  "醤油味のもちもち太麺のまぜそば",
+  "追い飯が無料",
+  "大盛りは1.5倍",
+  "揚げ玉・自家製ラー油などの卓上調味料"
+ ],
+ "sources": [
+  "Googleマップのリンク先（店名・住所）",
+  "https://itabashi-times.com/archives/mazesoba-jack-open.html",
+  "https://x.com/mazesoba_jack",
+  "https://news.yahoo.co.jp/expert/articles/7c45ba86a06091e647053c35bd576ed0254449e7"
+ ],
+ "notes": "営業時間は公式Xの案内を採用（掲載サイトにより食い違いあり）。電話番号は未調査。",
+ "template": "ramen",
+ "template_slug": "food-ramen",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-meat-eggs-noodles-and-vegetables-NHEL1M1Cv-A",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（麺）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-bowl-of-ramen-with-chopsticks-and-an-egg-KRYuPwvyEys",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（中華そば）",
+   "url": "https://images.unsplash.com/photo-1526318896980-cf78c088247c",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特製）",
+   "url": "https://images.unsplash.com/photo-1612927601601-6638404737ce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（塩）",
+   "url": "https://images.unsplash.com/photo-1779453873118-0321c47aa1fd",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/ramen-bowl（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

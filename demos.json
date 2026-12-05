@@ -1,5 +1,5 @@
 {
- "count": 112,
+ "count": 113,
  "demos": [
   {
    "date": "2026-12-05",
@@ -270,6 +270,15 @@
    "area": "板橋区高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/moga-umi-takashimadaira-h3x7/",
    "google_maps_url": "https://maps.app.goo.gl/983iV4hGpp9UsvnZ6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "mazesoba-jack-p3w6",
+   "name": "まぜそばジャック",
+   "category": "まぜそば専門店",
+   "area": "板橋区坂下・志村三丁目",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/mazesoba-jack-p3w6/",
+   "google_maps_url": "https://maps.app.goo.gl/V5JcxCEjj1o6pYNX7?g_st=ic"
   },
   {
    "date": "2026-12-05",
