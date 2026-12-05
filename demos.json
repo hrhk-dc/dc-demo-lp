@@ -1,5 +1,5 @@
 {
- "count": 126,
+ "count": 127,
  "demos": [
   {
    "date": "2026-12-05",
@@ -171,6 +171,15 @@
    "area": "板橋区・蓮沼町",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/taipei-gyoza-w7k2/",
    "google_maps_url": "https://maps.app.goo.gl/HbgPMvBNmAFPtV3q9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "kitada-shoten-w6j3",
+   "name": "北田書店",
+   "category": "書店",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/kitada-shoten-w6j3/",
+   "google_maps_url": "https://maps.app.goo.gl/G4LcX3BBAgmdiQwx8?g_st=ic"
   },
   {
    "date": "2026-12-05",
