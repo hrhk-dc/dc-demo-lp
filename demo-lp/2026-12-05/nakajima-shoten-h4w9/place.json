@@ -1,0 +1,106 @@
+{
+ "name": "中島商店",
+ "slug": "nakajima-shoten-h4w9",
+ "address": "〒174-0043 東京都板橋区坂下1丁目16-17 坂下1丁目団地15号棟",
+ "area": "東京都板橋区",
+ "category": "飲食店",
+ "phone": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "火",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "水",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "木",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "金",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "土",
+   "text": "Googleマップでご確認ください"
+  },
+  {
+   "day": "日",
+   "text": "Googleマップでご確認ください"
+  }
+ ],
+ "website": null,
+ "business_status": "OPERATIONAL",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/884596/pexels-photo-884596.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/884596/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/6249398/pexels-photo-6249398.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6249398/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/1310777/pexels-photo-1310777.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1310777/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/835814/pexels-photo-835814.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "sources": [
+  "Googleマップのリンク先（住所・店名）",
+  "依頼 queue/A188.json"
+ ],
+ "info_unavailable": {
+  "hours": "店名＋住所でウェブ検索（2回）したが公式サイト・食べログ・OSM等の該当ページが見つからず取得不可",
+  "strengths": "同上。業種の細目も不明のため、飲食店の汎用として定食・食堂のお手本を表示例で使用"
+ },
+ "lat": null,
+ "lng": null,
+ "rating": null,
+ "name_kana": null,
+ "types": [
+  "restaurant"
+ ],
+ "postal_code": "174-0043",
+ "phone_digits": null,
+ "closed_days": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "google_maps_url": "https://maps.app.goo.gl/8MLvKzstG8oUieAaA?g_st=ic",
+ "fetched_at": "2026-12-05",
+ "notes": "案件番号 A188、訪問 2026-12-05。電話・営業時間・定休日・メニュー・価格は未確認。業種の細目が不明のため定食・食堂のお手本を表示例で使用。",
+ "template": "teishoku",
+ "template_slug": "food-teishoku",
+ "images_from_template": true
+}
