@@ -1,5 +1,5 @@
 {
- "count": 123,
+ "count": 125,
  "demos": [
   {
    "date": "2026-12-05",
@@ -300,6 +300,15 @@
   },
   {
    "date": "2026-12-05",
+   "slug": "yasubee-n4k7",
+   "name": "らーめん 安べえ",
+   "category": "ラーメン店",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yasubee-n4k7/",
+   "google_maps_url": "https://maps.app.goo.gl/jmgDcnWJ1CTkpuFX9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
    "slug": "yasubee-r7k2",
    "name": "らーめん 安べえ",
    "category": "ラーメン店",
@@ -315,6 +324,15 @@
    "area": "板橋区坂下",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yuzu-popo-house-k4t7/",
    "google_maps_url": "https://maps.app.goo.gl/pkpChX5BtDNc5Fyv8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "yabuiwa-h6q3",
+   "name": "やぶ岩",
+   "category": "そば・うどん店",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yabuiwa-h6q3/",
+   "google_maps_url": "https://maps.app.goo.gl/9kZPMV9jqkjgZb538?g_st=ic"
   },
   {
    "date": "2026-12-05",

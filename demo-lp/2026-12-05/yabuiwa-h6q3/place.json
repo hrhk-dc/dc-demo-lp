@@ -1,0 +1,78 @@
+{
+ "name_kana": null,
+ "types": [
+  "store"
+ ],
+ "postal_code": "174-0043",
+ "area": "板橋区坂下",
+ "phone": null,
+ "phone_digits": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "website": null,
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "name": "やぶ岩",
+ "category": "そば・うどん店",
+ "address": "東京都板橋区坂下1-16-9 羽賀ビル",
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "11:30〜19:00"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜19:00"
+  },
+  {
+   "day": "木",
+   "text": "定休日"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "木曜日・日曜日・祝日",
+ "menu": [],
+ "strengths": [
+  "志村三丁目駅から徒歩数分のうどん・そばの店",
+  "食堂・定食系のメニューも楽しめる"
+ ],
+ "info_unavailable": {
+  "strengths": "メニュー・価格は確認できず。本文の品書きは「表示例」"
+ },
+ "sources": [
+  "https://www.hotpepper.jp/strJ000149026/",
+  "https://tabelog.com/tokyo/A1322/A132205/13081154/"
+ ],
+ "notes": "案件番号 A167。マップ住所（坂下1丁目16-9 羽賀ビル）と一致。営業時間はホットペッパー1件のみ。電話番号は調査・掲載しない。",
+ "google_maps_url": "https://maps.app.goo.gl/9kZPMV9jqkjgZb538?g_st=ic",
+ "template": "soba",
+ "template_slug": "food-soba",
+ "images_from_template": true,
+ "images": [
+  {
+   "use": "トップ・各写真（同じ1枚から切り出し）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp, img/p1.webp, img/p2.webp, img/p3.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "license": "Apache-2.0（AI生成）"
+  }
+ ]
+}
