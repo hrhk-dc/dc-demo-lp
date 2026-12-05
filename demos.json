@@ -1,5 +1,5 @@
 {
- "count": 123,
+ "count": 124,
  "demos": [
   {
    "date": "2026-12-05",
@@ -54,6 +54,15 @@
    "area": "板橋区高島平・西台",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/menzbar-hayato-n7q3/",
    "google_maps_url": "https://maps.app.goo.gl/2ikLqpsHjb56a4Po6"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "haga-fudosan-p5w3",
+   "name": "羽賀不動産",
+   "category": "不動産",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/haga-fudosan-p5w3/",
+   "google_maps_url": "https://maps.app.goo.gl/9h78AgY6ZKZBWHPf6?g_st=ic"
   },
   {
    "date": "2026-12-05",

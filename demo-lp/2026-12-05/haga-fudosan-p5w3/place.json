@@ -1,0 +1,107 @@
+{
+ "name": "羽賀不動産",
+ "name_kana": null,
+ "category": "不動産",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目12-4",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "Googleマップ共有リンク（店名・住所）"
+ ],
+ "notes": "案件番号 A179、訪問 2026-12-05。依頼の業種は「住まい・建築」。店名から不動産会社と判断し賃貸仲介のお手本で作成。売買／賃貸の別・電話・営業時間は未確認で、料金などは「表示例」。",
+ "google_maps_url": "https://maps.app.goo.gl/9h78AgY6ZKZBWHPf6?g_st=ic",
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "hours": "マップ共有リンクから店名・住所のみ取得。店名＋住所でウェブ検索したが同一店舗の営業時間ページを確認できず（取得不可）",
+  "strengths": "同上（公式サイト・ポータル掲載を確認できず。推測では書かない）"
+ },
+ "images_from_template": true,
+ "maps_url": "https://maps.app.goo.gl/9h78AgY6ZKZBWHPf6?g_st=ic",
+ "template": "chintai",
+ "template_slug": "fudosan-chintai",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31656143/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/12955837/pexels-photo-12955837.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/12955837/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/31424880/pexels-photo-31424880.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31424880/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/34134899/pexels-photo-34134899.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34134899/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/34135038/pexels-photo-34135038.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34135038/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/31656143/pexels-photo-31656143.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31656143/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
