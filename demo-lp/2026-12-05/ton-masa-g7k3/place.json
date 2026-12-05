@@ -1,0 +1,92 @@
+{
+ "name_kana": null,
+ "types": [],
+ "phone": null,
+ "phone_digits": null,
+ "rating": null,
+ "review_count": null,
+ "price_level": null,
+ "website": null,
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "name": "とん政",
+ "category": "とんかつ店（定食）",
+ "address": "東京都板橋区坂下1丁目29-18",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "毎週月曜日",
+ "review_points": [
+  "ロースカツ定食",
+  "カツ丼",
+  "地元密着のとんかつ店"
+ ],
+ "menu": [
+  "ロースカツ定食",
+  "ロース定食",
+  "焼肉定食",
+  "カツ丼"
+ ],
+ "strengths": [
+  "地元密着のとんかつ店",
+  "16席（テーブル・座敷・カウンター）",
+  "ロースカツ定食1,500円など定食中心"
+ ],
+ "sources": [
+  "tabelog https://tabelog.com/en/tokyo/A1322/A132205/13077866/（住所がマップのピンと一致：板橋区坂下1-29-18）",
+  "google_maps（完了報告アプリ依頼 A136。マップリンクの住所と一致）"
+ ],
+ "notes": "案件番号 A136、訪問 2026-12-05。定休日は月曜（食べログ）。営業時間は掲載なし・推測しない。品書き・料金は一部のみ実データ、他は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/tzGGh5UpmBGa9b4p7?g_st=ic",
+ "info_unavailable": {
+  "hours": "食べログ・ekiten等に時刻つきの営業時間の記載なし（日曜営業の補足のみ）。推測で書かない",
+  "phone": "調査対象外"
+ },
+ "template": "teishoku",
+ "template_slug": "food-teishoku",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/884596/pexels-photo-884596.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/884596/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/6249398/pexels-photo-6249398.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6249398/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/1310777/pexels-photo-1310777.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1310777/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/835814/pexels-photo-835814.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/835814/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

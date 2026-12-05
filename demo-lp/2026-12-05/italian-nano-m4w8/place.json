@@ -1,0 +1,115 @@
+{
+ "name_kana": null,
+ "types": [],
+ "phone": null,
+ "phone_digits": null,
+ "rating": null,
+ "review_count": null,
+ "price_level": null,
+ "website": null,
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "name": "イタリアンNano",
+ "category": "イタリアン（家庭的な小皿イタリアン）",
+ "address": "東京都板橋区坂下1丁目28-8",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下（高島平）",
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜14:00"
+  },
+  {
+   "day": "火",
+   "text": "11:30〜14:00"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜14:00"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜14:00"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜14:00"
+  },
+  {
+   "day": "土",
+   "text": "定休日"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "土曜・日曜",
+ "review_points": [
+  "小盛りで安価なランチパスタ",
+  "近所の家に遊びに来る感じで気軽",
+  "ハウスワインがボトル1,500円"
+ ],
+ "menu": [
+  "ランチパスタ（ミートソースなど）800円",
+  "レアチーズケーキ200円",
+  "シフォンケーキ200円",
+  "ハウスワイン"
+ ],
+ "strengths": [
+  "家庭的なイタリアン・量を抑えた小盛りを手頃な価格で",
+  "14席・オープンテラスあり・貸切は最大20名",
+  "QRコード決済可（カード不可）"
+ ],
+ "sources": [
+  "完了報告アプリ依頼 A137 の info（営業時間 月〜金 11:30-14:00・土日定休）",
+  "tabelog https://tabelog.com/en/tokyo/A1322/A132205/13181744/（住所が坂下1-28-8でマップのピンと一致）"
+ ],
+ "notes": "案件番号 A137、訪問日は依頼が空のため作成日 2026-12-05。営業時間はアプリ info を採用。食べログには水曜 9:00〜17:00 の記載もあり要確認。品書き・料金は一部のみ実データ、他は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/nWDokjhGYd1MccPC9?g_st=ic",
+ "info_unavailable": {
+  "phone": "調査対象外"
+ },
+ "template": "bistro",
+ "template_slug": "food-bistro",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/38475583/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/17749744/pexels-photo-17749744.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17749744/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/590477/pexels-photo-590477.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/590477/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/5710181/pexels-photo-5710181.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5710181/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/16167168/pexels-photo-16167168.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/16167168/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

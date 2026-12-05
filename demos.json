@@ -1,5 +1,5 @@
 {
- "count": 108,
+ "count": 110,
  "demos": [
   {
    "date": "2026-12-05",
@@ -237,6 +237,15 @@
   },
   {
    "date": "2026-12-05",
+   "slug": "italian-nano-m4w8",
+   "name": "イタリアンNano",
+   "category": "イタリアン（家庭的な小皿イタリアン）",
+   "area": "板橋区・坂下（高島平）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/italian-nano-m4w8/",
+   "google_maps_url": "https://maps.app.goo.gl/nWDokjhGYd1MccPC9?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
    "slug": "itarian-nano-q7w2",
    "name": "イタリアンNano",
    "category": "イタリアン（わが家のまかない飯）",
@@ -252,6 +261,15 @@
    "area": "板橋区高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/moga-umi-takashimadaira-h3x7/",
    "google_maps_url": "https://maps.app.goo.gl/983iV4hGpp9UsvnZ6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "ton-masa-g7k3",
+   "name": "とん政",
+   "category": "とんかつ店（定食）",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/ton-masa-g7k3/",
+   "google_maps_url": "https://maps.app.goo.gl/tzGGh5UpmBGa9b4p7?g_st=ic"
   },
   {
    "date": "2026-12-05",
