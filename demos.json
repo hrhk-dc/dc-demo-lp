@@ -1,5 +1,5 @@
 {
- "count": 124,
+ "count": 125,
  "demos": [
   {
    "date": "2026-12-05",
@@ -432,6 +432,15 @@
    "area": "戸田市・上戸田",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/toda-136kitchen-m4x7/",
    "google_maps_url": "https://maps.app.goo.gl/uBw3MjXuhWTcUFWu8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "porc-hanaten-k5w2",
+   "name": "101 ポルク花店",
+   "category": "花店",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/porc-hanaten-k5w2/",
+   "google_maps_url": "https://maps.app.goo.gl/ZmeHMT6RuDxUu8fW7?g_st=ic"
   },
   {
    "date": "2026-12-04",

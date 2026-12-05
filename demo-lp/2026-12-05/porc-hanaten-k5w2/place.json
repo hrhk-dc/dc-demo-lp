@@ -1,0 +1,113 @@
+{
+ "name": "101 ポルク花店",
+ "name_kana": null,
+ "category": "花店",
+ "types": [
+  "store"
+ ],
+ "address": "東京都板橋区坂下1丁目16-12 林荘",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "定休日"
+  },
+  {
+   "day": "金",
+   "text": "16:00〜20:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  }
+ ],
+ "closed_days": "毎週 火・水・木曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "完了報告アプリ依頼 A178（営業時間・店名・業種）",
+  "google_maps（リンク先の住所：〒174-0043 東京都板橋区坂下1丁目16-12 林荘）",
+  "ウェブ検索1回（店名＋住所）：同一店舗のページは見つからず"
+ ],
+ "notes": "案件番号 A178、訪問 2026-12-05。依頼の業種は「小売・販売店」。花店に合うお手本が無いため、汎用（クリーニング）は使わず、自転車店デモと同じ方式で花店用のオリジナル構成で作成。営業時間は依頼の info（アプリ登録）より。電話・メニュー・価格は未確認で、料金などは「表示例」。",
+ "google_maps_url": "https://maps.app.goo.gl/ZmeHMT6RuDxUu8fW7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "strengths": "依頼に特徴の記載なし。店名＋住所のウェブ検索でも同一店舗のページが見つからず未取得（推測しない）。取扱内容は表示例",
+  "phone": "未取得"
+ },
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images_from_template": true
+}
