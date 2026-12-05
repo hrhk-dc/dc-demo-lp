@@ -1,0 +1,69 @@
+{
+ "name": "倉俣珠算塾",
+ "category": "教室・スクール（珠算塾）",
+ "address": "東京都板橋区坂下2丁目31-12",
+ "postal_code": "174-0043",
+ "area": "板橋区坂下",
+ "phone": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "website": null,
+ "maps_url": "https://maps.app.goo.gl/Rxd2PUGSUDQjMCpq5?g_st=ic",
+ "google_maps_url": "https://maps.app.goo.gl/Rxd2PUGSUDQjMCpq5?g_st=ic",
+ "sources": [
+  "Googleマップのリンク先（店名・住所）"
+ ],
+ "info_unavailable": {
+  "hours": "店名・住所でウェブ検索（公式サイト・店舗情報サイト）したが、同一店舗の営業時間・定休日の掲載を確認できなかった（取得不可）",
+  "strengths": "同上。店の特徴を確認できる掲載が見つからなかった（取得不可）。本文のコース・料金・時間割はお手本の表示例"
+ },
+ "template": "juku",
+ "template_slug": "school-juku",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5905443/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/7054755/pexels-photo-7054755.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7054755/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/5905452/pexels-photo-5905452.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5905452/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/5905439/pexels-photo-5905439.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5905439/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/6958531/pexels-photo-6958531.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6958531/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/5905435/pexels-photo-5905435.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5905435/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

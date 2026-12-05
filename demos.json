@@ -1,5 +1,5 @@
 {
- "count": 104,
+ "count": 105,
  "demos": [
   {
    "date": "2026-12-05",
@@ -144,6 +144,15 @@
    "area": "板橋区・蓮根（西台駅）",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/junes-tea-nishidai-r7q4/",
    "google_maps_url": "https://maps.app.goo.gl/JPcontqbFkLxKk2e8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "kuramata-soroban-x7p3",
+   "name": "倉俣珠算塾",
+   "category": "教室・スクール（珠算塾）",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/kuramata-soroban-x7p3/",
+   "google_maps_url": "https://maps.app.goo.gl/Rxd2PUGSUDQjMCpq5?g_st=ic"
   },
   {
    "date": "2026-12-05",
