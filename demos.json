@@ -1,5 +1,5 @@
 {
- "count": 111,
+ "count": 112,
  "demos": [
   {
    "date": "2026-12-05",
@@ -72,6 +72,15 @@
    "area": "蕨市・中央",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/warabi-rieyo-h4q8/",
    "google_maps_url": "https://maps.app.goo.gl/t4LWdA9VTgcW3Kvs5?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "imiraku-t7q2",
+   "name": "炭焼工房 飯味楽",
+   "category": "飲食店（炭焼料理）",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/imiraku-t7q2/",
+   "google_maps_url": "https://maps.app.goo.gl/tDfTc6dDD3sYR18E7?g_st=ic"
   },
   {
    "date": "2026-12-05",

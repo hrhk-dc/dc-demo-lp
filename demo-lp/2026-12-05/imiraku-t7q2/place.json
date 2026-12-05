@@ -1,0 +1,104 @@
+{
+ "name": "炭焼工房 飯味楽",
+ "name_kana": null,
+ "category": "飲食店（炭焼料理）",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目3-11",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜13:30, 17:30〜22:30"
+  },
+  {
+   "day": "火",
+   "text": "11:30〜13:30, 17:30〜22:30"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜13:30, 17:30〜22:30"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜13:30, 17:30〜22:30"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜13:30, 17:30〜22:30"
+  },
+  {
+   "day": "土",
+   "text": "17:30〜22:30"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "毎週日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps（完了報告アプリ依頼 A141。マップリンクの転送先に店名と住所が入っていた）",
+  "完了報告アプリの依頼 info（営業時間）"
+ ],
+ "notes": "案件番号 A141、訪問 2026-12-05。店名・住所・営業時間のみ確認。品書き・料金・特徴は表示例（炭焼の居酒屋・食事処のお手本を使用）。電話は調査対象外。",
+ "google_maps_url": "https://maps.app.goo.gl/tDfTc6dDD3sYR18E7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "strengths": "ウェブ検索（店名＋板橋区）で公式サイト・食べログ・ホットペッパー等のこの店のページが見つからず取得不可",
+  "menu": "同上",
+  "phone": "調査対象外"
+ },
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
