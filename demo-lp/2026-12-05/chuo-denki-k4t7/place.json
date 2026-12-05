@@ -1,0 +1,110 @@
+{
+ "name": "中央電器",
+ "name_kana": null,
+ "category": "電器店",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目17-11",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A147)"
+ ],
+ "notes": "案件番号 A147、訪問 2026-12-05。マップの共有リンクから店名・住所のみ取得。ウェブ検索（店名＋住所）で営業時間・定休日・特徴は確認できず。電話は調査対象外。品書き・料金は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/MUxbFUHTogzPzx8R6?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": null,
+ "fetched_at": "2026-12-05",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/10565607/pexels-photo-10565607.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565607/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/4495704/pexels-photo-4495704.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4495704/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/11899611/pexels-photo-11899611.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11899611/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/31734675/pexels-photo-31734675.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31734675/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真5",
+   "url": "https://images.pexels.com/photos/10565603/pexels-photo-10565603.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10565603/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images_from_template": true,
+ "info_unavailable": {
+  "hours": "店名＋住所でウェブ検索（公式サイト・食べログ等・OSM）したが同一店舗の営業時間が見つからず。本文は「Googleマップでご確認ください」",
+  "strengths": "同上。店の特徴は確認できず、構成の文面は表示例",
+  "phone": "調査対象外"
+ }
+}

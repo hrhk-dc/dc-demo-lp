@@ -1,0 +1,70 @@
+{
+ "name": "ゆずポポハウス",
+ "name_kana": null,
+ "category": "美容室",
+ "types": [
+  "store"
+ ],
+ "address": "東京都板橋区坂下1丁目36-4",
+ "postal_code": "174-0043",
+ "area": "板橋区坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "Googleマップ共有リンク（店名・住所）",
+  "google_maps (完了報告アプリ demo-queue A148)"
+ ],
+ "notes": "案件番号 A148、訪問 2026-12-05。マップのリンクから店名・住所のみ取得（業種は依頼のカテゴリ「美容・理容」）。ウェブ検索で同一店舗の営業時間・メニュー・特徴は確認できず。メニュー・料金・スタッフ等は表示例。電話は調査対象外。",
+ "google_maps_url": "https://maps.app.goo.gl/pkpChX5BtDNc5Fyv8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "hours": "店名＋住所＋ホットペッパービューティー・エキテン等でウェブ検索したが同一店舗の掲載が見つからず取得不可",
+  "strengths": "同上。店の特徴は確認できず、メニュー・料金は表示例",
+  "phone": "調査対象外"
+ },
+ "template": "beauty",
+ "template_slug": "beauty-hair",
+ "images_from_template": true,
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/13138476/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/3993133/pexels-photo-3993133.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8218487/pexels-photo-8218487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8218487/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
