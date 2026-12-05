@@ -1,0 +1,118 @@
+{
+ "name": "折鶴寿司",
+ "name_kana": "おりづるずし",
+ "category": "寿司店",
+ "types": [
+  "store"
+ ],
+ "address": "東京都板橋区坂下1-17-8",
+ "postal_code": "174-0043",
+ "area": "板橋区坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜13:30, 17:30〜22:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜13:30, 17:30〜22:00"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜13:30, 17:30〜22:00"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜13:30, 17:30〜22:00"
+  },
+  {
+   "day": "日",
+   "text": "11:30〜13:30, 17:30〜22:00"
+  }
+ ],
+ "closed_days": "火曜日・水曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [
+  "都営三田線 志村三丁目駅から徒歩約7分",
+  "カウンター7席＋4名テーブル2卓の全15席",
+  "お子様連れ・ベビーカー歓迎",
+  "予約・出前・お持ち帰りに対応",
+  "日本酒と魚が自慢"
+ ],
+ "website": null,
+ "sources": [
+  "https://tabelog.com/en/tokyo/A1322/A132205/13092740/",
+  "Googleマップ共有リンク（店名・住所）"
+ ],
+ "notes": "営業時間・定休日は食べログ掲載情報。変更の可能性あり。電話番号は調査対象外。",
+ "google_maps_url": "https://maps.app.goo.gl/P9rY6dETQoZnADXi9?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "template": "sushi",
+ "template_slug": "food-sushi",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/rice-wrapped-with-fresh-fish-with-garnish-on-top-F7lk3ju2ifQ",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり（仕込み）",
+   "url": "img/work.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-person-cutting-up-a-piece-of-meat-on-a-cutting-board-qLBlMw35508",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "出前・お持ち帰り",
+   "url": "img/demae.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/assorted-nigiri-sushi-on-black-plate-d6IhYcbo84Q",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（並）",
+   "url": "https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（上）",
+   "url": "https://images.unsplash.com/photo-1724115890005-a610449d9ab7",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "品書き（特上）",
+   "url": "https://images.unsplash.com/photo-1563612116625-3012372fccce",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/nigiri-sushi（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true,
+ "info_unavailable": {
+  "phone": "調査対象外",
+  "menu": "食べログにメニュー詳細なし。メニュー・料金は表示例"
+ }
+}
