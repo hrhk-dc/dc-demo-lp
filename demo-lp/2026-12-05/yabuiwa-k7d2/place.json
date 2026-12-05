@@ -1,0 +1,118 @@
+{
+ "name": "やぶ岩",
+ "name_kana": "やぶいわ",
+ "category": "そば・うどん",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目16-9 羽賀ビル",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜15:00, 17:00〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "11:00〜14:30, 17:00〜19:00"
+  },
+  {
+   "day": "水",
+   "text": "11:00〜15:00, 17:00〜19:00"
+  },
+  {
+   "day": "木",
+   "text": "定休日"
+  },
+  {
+   "day": "金",
+   "text": "11:00〜14:30, 17:00〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜14:30, 17:00〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "木曜・日曜",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  {
+   "name": "たぬきそば",
+   "price": null
+  },
+  {
+   "name": "もつ煮",
+   "price": null
+  }
+ ],
+ "strengths": [
+  "町のおそば屋さん",
+  "志村三丁目駅から徒歩約7分",
+  "そば・うどん（たぬき、月見、もつ煮など）"
+ ],
+ "website": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "完了報告アプリ依頼 info（営業時間）",
+  "Googleマップリンク（店名・住所）",
+  "https://www.hotpepper.jp/strJ000149026/",
+  "https://map.yahoo.co.jp/v3/place/LGyoHh-m-Wc"
+ ],
+ "info_unavailable": {
+  "strengths": "公式サイトなし。ブログ・グルメサイトの断片情報のみ。メニュー価格は取得不可（表示例）",
+  "phone": "調査対象外"
+ },
+ "google_maps_url": "https://maps.app.goo.gl/9kZPMV9jqkjgZb538?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "fetched_at": "2026-12-05",
+ "template": "soba",
+ "template_slug": "food-soba",
+ "notes": "案件番号 A167。営業時間は依頼info。電話は載せない。",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2098135/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/31318769/pexels-photo-31318769.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/31318769/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/2098131/pexels-photo-2098131.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2098131/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/36617968/pexels-photo-36617968.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/36617968/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/34239739/pexels-photo-34239739.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/34239739/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}
