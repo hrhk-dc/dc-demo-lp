@@ -1,0 +1,91 @@
+{
+ "name": "101 ポルク花店",
+ "name_kana": null,
+ "category": "花店",
+ "types": [
+  "florist",
+  "store"
+ ],
+ "address": "東京都板橋区坂下1丁目16−12 林荘",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "定休日"
+  },
+  {
+   "day": "木",
+   "text": "定休日"
+  },
+  {
+   "day": "金",
+   "text": "16:00〜20:00"
+  },
+  {
+   "day": "土",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  },
+  {
+   "day": "日",
+   "text": "11:00〜14:00, 16:00〜20:00"
+  }
+ ],
+ "closed_days": "火・水・木",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "完了報告アプリ demo-queue A178（営業時間）",
+  "Googleマップ共有リンクの展開先（住所）"
+ ],
+ "notes": "案件番号 A178、訪問 2026-12-05。花店にあたるお手本が無いため、他業種の汎用お手本は使わずオリジナル構成。品書き・料金は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/ZmeHMT6RuDxUu8fW7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "license": "Apache-2.0（AI生成）"
+  },
+  {
+   "use": "写真",
+   "url": "https://images.pexels.com/photos/5414056/pexels-photo-5414056.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5414056/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真",
+   "url": "https://images.pexels.com/photos/5894099/pexels-photo-5894099.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5894099/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true,
+ "info_unavailable": {
+  "strengths": "公式サイト・店舗ページがウェブ検索で見つからず取得不可（推測では書かない）",
+  "phone": "未取得"
+ },
+ "template": "hanyou",
+ "template_slug": "other-hanyou"
+}
