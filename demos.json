@@ -1,5 +1,5 @@
 {
- "count": 122,
+ "count": 120,
  "demos": [
   {
    "date": "2026-12-05",
@@ -210,15 +210,6 @@
   },
   {
    "date": "2026-12-05",
-   "slug": "chuo-denki-k4t7",
-   "name": "中央電器",
-   "category": "電器店",
-   "area": "板橋区・坂下",
-   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/chuo-denki-k4t7/",
-   "google_maps_url": "https://maps.app.goo.gl/MUxbFUHTogzPzx8R6?g_st=ic"
-  },
-  {
-   "date": "2026-12-05",
    "slug": "chuo-denki-k8t3",
    "name": "中央電器",
    "category": "電器店",
@@ -305,15 +296,6 @@
    "category": "美容・理容",
    "area": "板橋区坂下",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yuzu-popo-house-k4t7/",
-   "google_maps_url": "https://maps.app.goo.gl/pkpChX5BtDNc5Fyv8?g_st=ic"
-  },
-  {
-   "date": "2026-12-05",
-   "slug": "yuzupopo-house-n8c3",
-   "name": "ゆずポポハウス",
-   "category": "美容室",
-   "area": "板橋区坂下",
-   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yuzupopo-house-n8c3/",
    "google_maps_url": "https://maps.app.goo.gl/pkpChX5BtDNc5Fyv8?g_st=ic"
   },
   {
