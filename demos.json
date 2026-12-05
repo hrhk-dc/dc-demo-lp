@@ -1,6 +1,15 @@
 {
- "count": 107,
+ "count": 108,
  "demos": [
+  {
+   "date": "2026-12-05",
+   "slug": "ryuusei-saikan-h7k3",
+   "name": "龍盛菜館",
+   "category": "中華料理",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/ryuusei-saikan-h7k3/",
+   "google_maps_url": "https://maps.app.goo.gl/bAhNKZyc9P3WAEDx9?g_st=ic"
+  },
   {
    "date": "2026-12-05",
    "slug": "uoharu-t6k2",
