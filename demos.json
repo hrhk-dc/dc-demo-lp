@@ -1,5 +1,5 @@
 {
- "count": 118,
+ "count": 119,
  "demos": [
   {
    "date": "2026-12-05",
@@ -207,6 +207,15 @@
    "area": "板橋区・蓮根（西台）",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/watou-nishidai-r5k8/",
    "google_maps_url": "https://maps.app.goo.gl/mkRDnu7a9zogEUJt8?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "chuo-denki-k8t3",
+   "name": "中央電器",
+   "category": "電器店",
+   "area": "板橋区・坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/chuo-denki-k8t3/",
+   "google_maps_url": "https://maps.app.goo.gl/MUxbFUHTogzPzx8R6?g_st=ic"
   },
   {
    "date": "2026-12-05",
