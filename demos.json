@@ -1,5 +1,5 @@
 {
- "count": 116,
+ "count": 117,
  "demos": [
   {
    "date": "2026-12-05",
@@ -323,6 +323,15 @@
    "category": "寿司店",
    "area": "板橋区坂下",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/okano-sushi-v4m8/",
+   "google_maps_url": "https://maps.app.goo.gl/vGD9H5BCJfoR5prv5?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "okano-zushi-w4n6",
+   "name": "おかの鮨",
+   "category": "寿司店",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/okano-zushi-w4n6/",
    "google_maps_url": "https://maps.app.goo.gl/vGD9H5BCJfoR5prv5?g_st=ic"
   },
   {
