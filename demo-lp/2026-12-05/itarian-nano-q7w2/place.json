@@ -1,0 +1,118 @@
+{
+ "name": "イタリアンNano",
+ "name_kana": null,
+ "category": "イタリアン（わが家のまかない飯）",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目28-8",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下（志村坂上）",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜14:00,17:30〜22:30"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜14:00,17:30〜22:30"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜14:00,17:30〜22:30"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜14:00,17:30〜22:30"
+  },
+  {
+   "day": "日",
+   "text": "17:30〜22:30"
+  }
+ ],
+ "closed_days": "月曜・火曜",
+ "rating": null,
+ "review_count": null,
+ "review_points": [
+  "夫婦で営む小さなイタリアン",
+  "和食中心の「わが家のまかない飯」もある",
+  "水曜は愛犬と入店OK"
+ ],
+ "price_level": null,
+ "menu": [
+  "ディナーコース",
+  "アクアパッツァ",
+  "ミラノ風カツレツ"
+ ],
+ "strengths": [
+  "夫婦で営む居心地のよい小さなお店",
+  "イタリアンと和食中心のまかない飯",
+  "ランチ営業あり",
+  "水曜は終日愛犬と入店可（大型犬不可）",
+  "最大12名までの貸切に対応",
+  "全席禁煙（中庭席のみ喫煙可）"
+ ],
+ "website": "https://nano.cocolia.net/",
+ "sources": [
+  "ホットペッパー https://www.hotpepper.jp/strJ001134708/（住所がマップのピンと一致）",
+  "公式サイト https://nano.cocolia.net/",
+  "完了報告アプリ依頼 A137"
+ ],
+ "notes": "案件番号 A137、訪問日は未指定のため作成日 2026-12-05。営業時間・定休日はホットペッパー掲載（情報が古い可能性。公式サイトは文字化けで読めず）。電話は調査対象外。品書き・料金は表示例。既存サイトあり。 日曜は前日までの予約で営業、月・火は前々日までの予約かつ大人6名以上の貸切のみ。",
+ "google_maps_url": "https://maps.app.goo.gl/nWDokjhGYd1MccPC9?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "phone": "調査対象外"
+ },
+ "template": "bistro",
+ "template_slug": "food-bistro",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/218769/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/1860195/pexels-photo-1860195.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1860195/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/7287719/pexels-photo-7287719.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7287719/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8584426/pexels-photo-8584426.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8584426/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/960856/pexels-photo-960856.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/960856/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": true
+}

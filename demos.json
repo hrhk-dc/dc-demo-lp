@@ -1,5 +1,5 @@
 {
- "count": 106,
+ "count": 107,
  "demos": [
   {
    "date": "2026-12-05",
@@ -225,6 +225,15 @@
    "area": "板橋区高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/yumeyado-takashimadaira-m6t3/",
    "google_maps_url": "https://maps.app.goo.gl/v5Qu6wDgnAUdPmDRA?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "itarian-nano-q7w2",
+   "name": "イタリアンNano",
+   "category": "イタリアン（わが家のまかない飯）",
+   "area": "板橋区・坂下（志村坂上）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/itarian-nano-q7w2/",
+   "google_maps_url": "https://maps.app.goo.gl/nWDokjhGYd1MccPC9?g_st=ic"
   },
   {
    "date": "2026-12-05",
