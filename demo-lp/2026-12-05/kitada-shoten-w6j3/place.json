@@ -1,0 +1,102 @@
+{
+ "name": "北田書店",
+ "name_kana": null,
+ "category": "書店",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目11-3",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "要確認"
+  },
+  {
+   "day": "火",
+   "text": "要確認"
+  },
+  {
+   "day": "水",
+   "text": "要確認"
+  },
+  {
+   "day": "木",
+   "text": "要確認"
+  },
+  {
+   "day": "金",
+   "text": "要確認"
+  },
+  {
+   "day": "土",
+   "text": "要確認"
+  },
+  {
+   "day": "日",
+   "text": "要確認"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "sources": [
+  "google_maps (完了報告アプリ demo-queue A189 のマップ共有リンク)"
+ ],
+ "notes": "案件番号 A189、訪問 2026-12-05。マップの共有リンクから店名・住所のみ取得。電話・営業時間は未確認（ウェブ検索2回でも同一店舗の情報なし）。オリジナル構成（shoten）、品書き・料金は表示例。",
+ "google_maps_url": "https://maps.app.goo.gl/G4LcX3BBAgmdiQwx8?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": null,
+ "fetched_at": "2026-12-05",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/590493/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2041540/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/1370295/pexels-photo-1370295.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1370295/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/904616/pexels-photo-904616.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/904616/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真4",
+   "url": "https://images.pexels.com/photos/256450/pexels-photo-256450.jpeg",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/256450/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "hanyou",
+ "template_slug": "other-hanyou",
+ "images_from_template": true,
+ "info_unavailable": {
+  "hours": "マップリンクと店名・住所でのウェブ検索（東京都書店商業組合の近隣店一覧ほか）では同一店舗の営業時間を確認できず（取得不可）",
+  "strengths": "同上。店の特徴は確認できず、本文は表示例"
+ }
+}

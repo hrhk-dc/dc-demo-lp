@@ -105,7 +105,7 @@ def slider(d):
     n = len(_items(d.get("items")))
     dots = "".join(f'<i{" class=on" if i == 0 else ""}></i>' for i in range(n))
     return sec("k-sec k-slider", "k-slider", h2(d.get("title", "仕上がり"), d.get("lead"), d.get("tag")) +
-               f'<div class="k-sl"><div class="k-sl-row" tabindex="0" aria-label="仕上がりの写真（横にスクロール）">{figs}</div>'
+               f'<div class="k-sl"><div class="k-sl-row" tabindex="0" aria-label="写真（横にスクロール）">{figs}</div>'
                f'<div class="k-sl-nav"><button type="button" class="k-sl-b" data-d="-1" aria-label="前の写真">‹</button><span class="k-sl-dots" aria-hidden="true">{dots}</span>'
                f'<button type="button" class="k-sl-b" data-d="1" aria-label="次の写真">›</button></div></div>{PCAP}')
 
