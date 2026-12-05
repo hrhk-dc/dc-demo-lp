@@ -1,0 +1,86 @@
+{
+ "name": "う道",
+ "name_kana": "うどう",
+ "category": "讃岐うどん",
+ "types": [],
+ "address": "東京都板橋区坂下1丁目22-15",
+ "postal_code": "174-0043",
+ "area": "板橋区・坂下",
+ "phone": null,
+ "phone_digits": null,
+ "hours": [
+  {
+   "day": "月",
+   "text": "11:30〜14:30"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "11:30〜14:30"
+  },
+  {
+   "day": "木",
+   "text": "11:30〜14:30"
+  },
+  {
+   "day": "金",
+   "text": "11:30〜14:30"
+  },
+  {
+   "day": "土",
+   "text": "11:30〜14:30"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜・火曜（祝日は営業）",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "price_level": null,
+ "menu": [
+  {
+   "name": "かき揚げぶっかけ",
+   "price": null
+  }
+ ],
+ "strengths": [
+  "讃岐で修行した店主の讃岐うどん",
+  "厚みのあるかき揚げが名物（かき揚げぶっかけ）",
+  "麺は前日に仕込み。麺がなくなり次第終了",
+  "ご夫婦で営む、16席（カウンター・テーブル）の全席禁煙の店内",
+  "志村三丁目駅から徒歩約8分"
+ ],
+ "website": null,
+ "sources": [
+  "Googleマップのリンク（案件A140。店名・住所を確定）",
+  "板橋times https://itabashi-times.com/archives/udou.html（住所一致・営業時間・定休日・特徴）",
+  "Yahoo!マップ https://map.yahoo.co.jp/v3/place/dFF1HxymT3c（住所一致）"
+ ],
+ "notes": "案件番号 A140、訪問 2026-12-05。定休日は情報源で食い違い（板橋times：日・火。Retty：火木金日）。板橋timesに合わせたが要確認。営業時間は板橋timesのみ。電話は載せない。",
+ "google_maps_url": "https://maps.app.goo.gl/G2HcvHCUW72Xu4HM7?g_st=ic",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "fetched_at": "2026-12-05",
+ "info_unavailable": {
+  "phone": "電話番号は調査対象外",
+  "hours": "営業時間は板橋timesの1件のみ。定休日はRettyと食い違い（要確認）"
+ },
+ "template": "soba",
+ "template_slug": "food-soba",
+ "images": [
+  {
+   "use": "トップ・各写真（同じ1枚から切り出し）",
+   "url": "img/hero-wide.webp, img/hero-tall.webp, img/p1.webp, img/p2.webp, img/p3.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "license": "Apache-2.0（AI生成）"
+  }
+ ],
+ "images_from_template": true
+}
