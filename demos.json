@@ -1,5 +1,5 @@
 {
- "count": 105,
+ "count": 106,
  "demos": [
   {
    "date": "2026-12-05",
@@ -234,6 +234,15 @@
    "area": "板橋区高島平",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/moga-umi-takashimadaira-h3x7/",
    "google_maps_url": "https://maps.app.goo.gl/983iV4hGpp9UsvnZ6?g_st=ic"
+  },
+  {
+   "date": "2026-12-05",
+   "slug": "tonmasa-x4k9",
+   "name": "とん政",
+   "category": "飲食店（とんかつ・定食）",
+   "area": "板橋区坂下",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-05/tonmasa-x4k9/",
+   "google_maps_url": "https://maps.app.goo.gl/tzGGh5UpmBGa9b4p7?g_st=ic"
   },
   {
    "date": "2026-12-05",
