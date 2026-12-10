@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭料理の店 ひだまり｜コーポレート・5万円プラン｜MISERU+サンプル</title>
+<style>
+  :root {
+    --navy: #1F2A44;
+    --navy-2: #2B3A5C;
+    --gray: #6B7280;
+    --gray-line: #D5D9E0;
+    --bg-soft: #F3F4F6;
+    --white: #FFFFFF;
+    --accent: #3A6EA5;
+    --text: #1F2A44;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--white);
+    color: var(--text);
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+  }
+  img, svg { max-width: 100%; }
+  a { color: var(--accent); }
+  .plan-badge {
+    display: block;
+    font-size: 12px;
+    color: var(--gray);
+    padding: 6px 24px;
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--gray-line);
+  }
+  .back-link {
+    display: block;
+    font-size: 13px;
+    padding: 6px 24px;
+    color: var(--gray);
+    background: var(--bg-soft);
+  }
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  /* 12カラムのグリッド */
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  /* sticky header */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255,255,255,0.97);
+    border-bottom: 1px solid var(--gray-line);
+  }
+  .site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  .brand { font-weight: 700; color: var(--navy); font-size: 16px; }
+  .site-nav { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .site-nav a {
+    color: var(--navy);
+    text-decoration: none;
+    font-size: 13px;
+    padding: 10px 2px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+    transition: border-color .2s ease;
+  }
+  .site-nav a:hover { border-bottom-color: var(--accent); }
+
+  /* hero */
+  .hero {
+    background: var(--navy);
+    color: var(--white);
+    padding: 88px 0 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .hero .container { position: relative; }
+  .hero-eyebrow {
+    font-size: 12px;
+    letter-spacing: .2em;
+    color: #C9D6EA;
+    margin: 0 0 14px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4.2vw, 44px);
+    line-height: 1.35;
+    margin: 0 0 18px;
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  .hero .lead { margin: 0 0 28px; color: #DDE5F0; max-width: 36em; }
+  .hero-grid { align-items: end; }
+  .hero-text { grid-column: span 7; }
+  .hero-photo {
+    grid-column: span 5;
+    aspect-ratio: 4 / 5;
+    background: linear-gradient(160deg, #6E7FA3 0%, #2B3A5C 55%, #1A2540 100%);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 24px;
+    border: 1px solid var(--white);
+    background: var(--white);
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease;
+  }
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    background: #E9EEF6;
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--white);
+    margin-left: 12px;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+
+  /* sections */
+  .sec { padding: 96px 0; border-bottom: 1px solid var(--gray-line); }
+  .sec-alt { background: var(--bg-soft); }
+  .sec-head { margin: 0 0 40px; }
+  .sec-no {
+    display: block;
+    font-size: 13px;
+    letter-spacing: .15em;
+    color: var(--accent);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  h2 {
+    font-size: clamp(22px, 2.6vw, 30px);
+    line-height: 1.4;
+    margin: 0;
+    color: var(--navy);
+    font-weight: 700;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--navy);
+    display: inline-block;
+    min-width: 40%;
+  }
+  h3 {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+    color: var(--navy);
+  }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--gray); }
+
+  /* こだわり 3つの柱 */
+  .pillar {
+    grid-column: span 4;
+    border-top: 3px solid var(--navy);
+    padding: 22px 0 0;
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .pillar:hover { transform: translateY(-4px); }
+  .pillar .num {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    margin: 0 0 14px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* 数字で見る実績 */
+  .stats { background: var(--navy); color: var(--white); }
+  .stats h2 { color: var(--white); border-bottom-color: var(--white); }
+  .stats .sec-no { color: #AFC4E0; }
+  .stat {
+    grid-column: span 2;
+    border-left: 1px solid rgba(255,255,255,0.25);
+    padding: 6px 0 6px 18px;
+  }
+  .stat .value {
+    font-size: clamp(30px, 3.6vw, 44px);
+    font-weight: 700;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+    margin: 0 0 6px;
+  }
+  .stat .value small { font-size: 16px; font-weight: 400; margin-left: 4px; }
+  .stat .label { font-size: 13px; color: #C9D6EA; margin: 0; }
+
+  /* メニュー（表） */
+  .menu-wrap { grid-column: span 7; }
+  .menu-side { grid-column: span 5; }
+  .menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  .menu-table th, .menu-table td {
+    text-align: left;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--gray-line);
+    vertical-align: top;
+  }
+  .menu-table thead th {
+    font-size: 12px;
+    color: var(--gray);
+    font-weight: 400;
+    letter-spacing: .08em;
+    border-bottom: 2px solid var(--navy);
+  }
+  .menu-table .price { text-align: right; white-space: nowrap; font-weight: 700; color: var(--navy); }
+  .menu-table tbody tr:hover td { background: var(--bg-soft); }
+  .menu-note { font-size: 13px; color: var(--gray); margin-top: 12px; }
+  .menu-photo {
+    aspect-ratio: 4 / 5;
+    background: linear-gradient(170deg, #C3CAD6 0%, #7B8597 60%, #4B5566 100%);
+    border: 1px solid var(--gray-line);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .menu-photo:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(31,42,68,0.18); }
+
+  /* ギャラリー（写真枠4枚以上・非対称グリッド） */
+  .gallery .g {
+    background: linear-gradient(135deg, #9AA5B8 0%, #515D74 100%);
+    border: 1px solid var(--gray-line);
+    transition: transform .25s ease, box-shadow .25s ease;
+    min-height: 220px;
+  }
+  .gallery .g:hover { transform: translateY(-4px); box-shadow: 0 16px 30px rgba(31,42,68,0.2); }
+  .g-1 { grid-column: span 7; aspect-ratio: 16 / 10; background: linear-gradient(135deg, #8E9AB0 0%, #3E4A63 100%) !important; }
+  .g-2 { grid-column: span 5; aspect-ratio: 4 / 5; background: linear-gradient(160deg, #B7C0CF 0%, #6B778C 100%) !important; }
+  .g-3 { grid-column: span 5; aspect-ratio: 1 / 1; background: linear-gradient(200deg, #D0D6E0 0%, #7A859A 100%) !important; }
+  .g-4 { grid-column: span 7; aspect-ratio: 16 / 9; background: linear-gradient(120deg, #6A7690 0%, #2B3A5C 100%) !important; }
+  .gallery-cap { grid-column: span 12; font-size: 12px; color: var(--gray); margin: 4px 0 0; }
+
+  /* 店舗情報（表組み） */
+  .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+  .info-table th, .info-table td {
+    text-align: left;
+    padding: 14px 4px;
+    border-bottom: 1px solid var(--gray-line);
+    vertical-align: top;
+  }
+  .info-table th {
+    width: 9em;
+    color: var(--gray);
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .info-col { grid-column: span 6; }
+  .info-col h3 { border-bottom: 2px solid var(--navy); padding-bottom: 8px; }
+  .tel {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 2px solid var(--navy);
+    padding: 0 2px;
+  }
+  .tel:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .access-note { font-size: 14px; color: var(--gray); }
+
+  .photo-note { font-size: 12px; color: var(--gray); margin: 0; padding: 20px 0 0; }
+
+  footer {
+    background: var(--navy);
+    color: #C9D6EA;
+    padding: 28px 0 36px;
+    font-size: 12px;
+  }
+  footer p { margin: 0 0 6px; }
+  footer .brand-foot { color: var(--white); font-weight: 700; font-size: 14px; }
+
+  @media (max-width: 960px) {
+    .stat { grid-column: span 4; }
+    .pillar { grid-column: span 12; }
+  }
+  @media (max-width: 640px) {
+    .container { padding: 0 20px; }
+    .sec { padding: 64px 0; }
+    .hero { padding: 56px 0 52px; }
+    .hero-text, .hero-photo { grid-column: span 12; }
+    .hero-photo { aspect-ratio: 16 / 10; }
+    .btn-ghost { margin-left: 0; margin-top: 10px; }
+    .stat { grid-column: span 6; }
+    .menu-wrap, .menu-side, .info-col { grid-column: span 12; }
+    .gallery .g, .g-1, .g-2, .g-3, .g-4 { grid-column: span 12; aspect-ratio: 4 / 3; }
+    .info-table th { width: 6em; }
+    .site-nav a { font-size: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+    .pillar:hover, .menu-photo:hover, .gallery .g:hover, .btn:hover, .menu-table tbody tr:hover td { transform: none; }
+  }
+</style>
+</head>
+<body>
+<span class="plan-badge">5万円プラン・デザイン</span>
+<a class="back-link" href="../../../index.html">← 型一覧へ戻る</a>
+
+<header class="site-header">
+  <div class="container">
+    <span class="brand">家庭料理の店 ひだまり</span>
+    <nav class="site-nav" aria-label="ページ内リンク">
+      <a href="#concept">こだわり</a>
+      <a href="#numbers">数字で見る</a>
+      <a href="#menu">メニュー</a>
+      <a href="#gallery">ギャラリー</a>
+      <a href="#info">店舗情報</a>
+      <a href="#access">アクセス</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container grid-12 hero-grid">
+    <div class="hero-text">
+      <p class="hero-eyebrow">HOME COOKING HIDAMARI</p>
+      <h1 id="hero-title">旬の野菜を、毎日の手で。</h1>
+      <p class="lead">旬の野菜と手作りにこだわる、ほっとする家庭料理の店です。ランチとディナーで、季節の献立をお届けしています。</p>
+      <div>
+        <a class="btn" href="#menu">メニューを見る</a>
+        <a class="btn btn-ghost" href="#access">アクセスを見る</a>
+      </div>
+    </div>
+    <div class="hero-photo" role="img" aria-label="季節の野菜を使った家庭料理のイメージ"></div>
+  </div>
+</section>
+
+<section class="sec" id="concept" aria-labelledby="concept-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">01 — CONCEPT</span>
+      <h2 id="concept-title">こだわり</h2>
+    </div>
+    <div class="grid-12">
+      <article class="pillar">
+        <p class="num">01</p>
+        <h3>旬の野菜を、その日の状態で</h3>
+        <p class="muted">季節ごとに味の乗る野菜を選び、火加減と切り方を合わせて仕上げます。</p>
+      </article>
+      <article class="pillar">
+        <p class="num">02</p>
+        <h3>提携農家との直接のつながり</h3>
+        <p class="muted">顔の見える生産者から食材を仕入れ、品質と産地を大切に選んでいます。</p>
+      </article>
+      <article class="pillar">
+        <p class="num">03</p>
+        <h3>手作りの味を毎日のごはんに</h3>
+        <p class="muted">だしや煮物などの基本から手をかけ、ほっとできる味を目指しています。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec stats" id="numbers" aria-labelledby="numbers-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">02 — NUMBERS</span>
+      <h2 id="numbers-title">数字で見る ひだまり</h2>
+    </div>
+    <dl class="grid-12" style="margin:0">
+      <div class="stat"><dt class="label">創業</dt><dd class="value" style="margin:0">2011<small>年</small></dd></div>
+      <div class="stat"><dt class="label">提携農家</dt><dd class="value" style="margin:0">12<small>軒</small></dd></div>
+      <div class="stat"><dt class="label">年間の提供メニュー</dt><dd class="value" style="margin:0">32<small>品</small></dd></div>
+      <div class="stat"><dt class="label">リピート率</dt><dd class="value" style="margin:0">68<small>%</small></dd></div>
+      <div class="stat"><dt class="label">席数</dt><dd class="value" style="margin:0">26<small>席</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="menu" aria-labelledby="menu-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">03 — MENU</span>
+      <h2 id="menu-title">メニュー・料金</h2>
+    </div>
+    <div class="grid-12">
+      <div class="menu-wrap">
+        <table class="menu-table">
+          <thead>
+            <tr><th scope="col">料理</th><th scope="col" class="price">料金</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>日替わり定食</td><td class="price">980円</td></tr>
+            <tr><td>ひだまり御膳</td><td class="price">1,480円</td></tr>
+            <tr><td>野菜たっぷりカレー</td><td class="price">880円</td></tr>
+            <tr><td>季節の焼き魚定食</td><td class="price">1,180円</td></tr>
+            <tr><td>デザートセット</td><td class="price">550円</td></tr>
+            <tr><td>ドリンク</td><td class="price">350円〜</td></tr>
+          </tbody>
+        </table>
+        <p class="menu-note">年間の提供メニュー32品の中から、季節ごとに献立を入れ替えています。</p>
+      </div>
+      <div class="menu-side">
+        <div class="menu-photo" role="img" aria-label="季節の焼き魚定食のイメージ"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">04 — GALLERY</span>
+      <h2 id="gallery-title">ギャラリー</h2>
+    </div>
+    <div class="grid-12">
+      <div class="g g-1" role="img" aria-label="店内のカウンター席のイメージ"></div>
+      <div class="g g-2" role="img" aria-label="野菜たっぷりカレーのイメージ"></div>
+      <div class="g g-3" role="img" aria-label="デザートセットのイメージ"></div>
+      <div class="g g-4" role="img" aria-label="ひだまり御膳のイメージ"></div>
+      <p class="gallery-cap">写真はイメージです。</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="info" aria-labelledby="info-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">05 — INFORMATION</span>
+      <h2 id="info-title">店舗情報</h2>
+    </div>
+    <div class="grid-12">
+      <div class="info-col">
+        <h3>営業時間</h3>
+        <table class="info-table">
+          <tbody>
+            <tr><th scope="row">ランチ</th><td>11:00〜15:00</td></tr>
+            <tr><th scope="row">ディナー</th><td>17:00〜21:00</td></tr>
+            <tr><th scope="row">定休日</th><td>水曜日</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="info-col">
+        <h3>店舗概要</h3>
+        <table class="info-table">
+          <tbody>
+            <tr><th scope="row">店名</th><td>家庭料理の店 ひだまり</td></tr>
+            <tr><th scope="row">住所</th><td>東京都世田谷区桜丘2-14-8</td></tr>
+            <tr><th scope="row">電話</th><td>03-1234-5678</td></tr>
+            <tr><th scope="row">席数</th><td>26席</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="access" aria-labelledby="access-title">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-no">06 — ACCESS</span>
+      <h2 id="access-title">アクセス</h2>
+    </div>
+    <div class="grid-12">
+      <div class="info-col">
+        <p>桜丘駅から徒歩5分です。</p>
+        <p class="access-note">東京都世田谷区桜丘2-14-8</p>
+        <p><a class="tel" href="tel:03-1234-5678">03-1234-5678</a></p>
+        <p class="muted">お問い合わせ・ご相談はお電話でお願いいたします。</p>
+      </div>
+      <div class="info-col">
+        <div class="menu-photo" role="img" aria-label="店舗外観のイメージ" style="aspect-ratio:16/10"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<p class="container photo-note">※写真はイメージです（画像はCSS・SVGで描いたイメージです）</p>
+
+<footer>
+  <div class="container">
+    <p class="brand-foot">家庭料理の店 ひだまり</p>
+    <p>※このサイトはMISERU+のサンプルです。店舗・メニュー・料金は架空のものです。</p>
+  </div>
+</footer>
+</body>
+</html>

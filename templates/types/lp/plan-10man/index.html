@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭料理の店 ひだまり｜LP・10万円プラン｜MISERU+サンプル</title>
+<style>
+  :root{--accent:#E0603A;--accent-deep:#b9462a;--green:#2F5D50;--paper:#FBF8F2;--ink:#2B2622;--line:#e2dacd;--muted:#6f655b;--white:#fff;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+    --sans:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:24px;}
+  /* 原則4：本文16px・行間1.8。書体は明朝（見出し）・ゴシック（本文）の2種 */
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;letter-spacing:.02em;overflow-x:hidden;padding-bottom:0;}
+  a{color:var(--green);}
+  h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.4;text-wrap:balance;}
+  h2{font-size:32px;color:var(--green);letter-spacing:.04em;}
+  h3{font-size:19px;margin-bottom:8px;}
+  p{margin:0 0 14px;text-wrap:pretty;}
+  .pc{display:inline;}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px;}
+  .badge{display:block;background:var(--ink);color:var(--paper);font-size:13px;text-align:center;padding:6px 12px;letter-spacing:.1em;}
+  .back{max-width:1120px;margin:10px auto 0;padding:0 20px;font-size:14px;}
+  /* 原則3：番号＋英字（上段）／日本語見出し（下段） */
+  .eyebrow{display:block;font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--accent-deep);margin:0 0 6px;}
+  /* 原則5：区画余白はスマホ64px・PC120px */
+  .sec{padding:64px 0;}
+  @media (min-width:641px){.sec{padding:120px 0;}}
+  .sec-head{margin-bottom:40px;}
+  @media (min-width:641px){.sec-head{margin-bottom:56px;}}
+  .sec-head .eyebrow{margin-bottom:6px;}
+  .lead{font-size:17px;line-height:1.8;max-width:34em;}
+
+  /* 共通ボタン（CTAは「電話で予約・問い合わせ」に統一） */
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:16px 30px;font-size:17px;letter-spacing:.06em;box-shadow:0 5px 0 var(--accent-deep);transition:transform .25s ease,box-shadow .25s ease;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--accent-deep),0 14px 24px rgba(43,38,34,.16);}
+  .btn-ghost{display:inline-block;color:var(--green);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent);padding:6px 0;letter-spacing:.06em;margin-left:20px;}
+
+  /* 原則1：ヒーロー＝主役（写真）＋一言＋ボタン */
+  .sec-hero{background:var(--paper);position:relative;padding:56px 0 72px;overflow:hidden;}
+  @media (min-width:641px){.sec-hero{padding:120px 0 130px;}}
+  .sec-hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:min(720px,90vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(224,96,58,.18),rgba(224,96,58,0) 65%);pointer-events:none;}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center;position:relative;}
+  @media (min-width:900px){.hero-grid{grid-template-columns:1.25fr 1fr;gap:72px;}}
+  .hero-eyebrow{font-family:var(--serif);font-size:13px;letter-spacing:.2em;color:var(--accent-deep);margin:0 0 14px;}
+  .hero-title{font-family:var(--serif);font-size:clamp(40px,6.6vw,84px);line-height:1.32;letter-spacing:.03em;color:var(--ink);font-weight:700;margin:0 0 20px;}
+  .hero-title .accent{color:var(--accent);}
+  .hero-lead{font-size:17px;color:var(--green);font-weight:700;letter-spacing:.06em;margin:0 0 28px;}
+  .hero-actions{display:flex;gap:16px 22px;align-items:center;flex-wrap:wrap;}
+  .hero-meta{font-size:14px;color:var(--muted);margin:24px 0 0;}
+  /* 写真枠（ヒーローの主役のみ4:5の窓枠。ほかの写真は4:3に統一） */
+  .hero-photo{position:relative;aspect-ratio:4/5;max-width:440px;width:100%;justify-self:center;border-radius:200px 200px 12px 12px;background:linear-gradient(170deg,#2F5D50 0%,#8fb0a0 48%,#f2c8b4 80%,#E0603A 100%);box-shadow:0 26px 50px rgba(43,38,34,.22);}
+  .hero-photo::after{content:"";position:absolute;inset:14px;border:1px solid rgba(251,248,242,.55);border-radius:190px 190px 6px 6px;}
+  .hero-caption{position:absolute;left:-8px;bottom:28px;background:var(--paper);padding:10px 16px;font-size:12px;letter-spacing:.08em;border-left:3px solid var(--accent);box-shadow:0 8px 18px rgba(43,38,34,.12);}
+
+  .ph{position:relative;aspect-ratio:4/3;border-radius:6px;overflow:hidden;}
+  .ph-a{background:linear-gradient(135deg,#8fb0a0,#2F5D50);}
+  .ph-b{background:linear-gradient(170deg,#f3dccb,#E0603A);}
+  .ph-c{background:linear-gradient(200deg,#e9e0cf,#c9d8cf);}
+  .ph-d{background:linear-gradient(120deg,#2F5D50,#f6d3c4);}
+  .ph-e{background:linear-gradient(160deg,#f3dccb 0%,#2F5D50 110%);}
+  .ph-f{background:linear-gradient(140deg,#f6d3c4,#8fb0a0);}
+  .ph-g{background:linear-gradient(200deg,#e4d6c2,#7d8f84);}
+  figcaption{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.06em;}
+  .caption{font-size:12px;color:var(--muted);margin:10px 0 0;letter-spacing:.04em;}
+
+  /* 01 メニュー（写真＋名前＋価格＋所要時間＋一言 / 人気6件） */
+  .sec-menu{background:#fff;}
+  .menu-grid{display:grid;grid-template-columns:1fr;gap:32px 24px;}
+  @media (min-width:641px){.menu-grid{grid-template-columns:1fr 1fr;}}
+  @media (min-width:960px){.menu-grid{grid-template-columns:repeat(3,1fr);}}
+  .dish{background:var(--paper);border-radius:10px;overflow:hidden;}
+  .dish .ph{border-radius:0;}
+  .dish-body{padding:18px 20px 22px;}
+  .dish .tag{display:inline-block;font-size:12px;color:var(--accent-deep);letter-spacing:.12em;border:1px solid var(--accent);border-radius:999px;padding:0 10px;margin:0 0 10px;}
+  .dish-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;}
+  .dish-head h3{margin:0;}
+  .dish .price{font-family:var(--serif);font-size:20px;color:var(--ink);white-space:nowrap;}
+  .dish .meta{font-size:13px;color:var(--green);margin:4px 0 6px;}
+  .dish p.desc{font-size:14px;color:var(--muted);margin:0;}
+
+  /* 中盤CTA */
+  .mid-cta{text-align:center;padding:48px 20px;background:var(--paper);}
+  .mid-cta p{font-family:var(--serif);font-size:clamp(17px,2vw,21px);margin-bottom:20px;}
+
+  /* 02 こだわり（悩み→解決） */
+  .sec-solve{background:var(--green);color:var(--paper);}
+  .sec-solve h2{color:var(--paper);}
+  .sec-solve .eyebrow{color:#f6d3c4;}
+  .pain-list{display:grid;grid-template-columns:1fr;gap:16px;margin:0 0 40px;padding:0;list-style:none;}
+  @media (min-width:641px){.pain-list{grid-template-columns:repeat(3,1fr);}}
+  .pain-list li{border-top:1px solid rgba(251,248,242,.35);padding-top:14px;font-size:15px;color:#e6eee8;}
+  .pain-list li b{display:block;font-family:var(--serif);font-size:17px;color:#fff;margin-bottom:4px;}
+  .solve-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:start;}
+  @media (min-width:900px){.solve-grid{grid-template-columns:1fr 1.1fr;gap:72px;}}
+  .solve-body p{color:#e6eee8;}
+  .craft{display:grid;grid-template-columns:1fr;gap:24px;margin-top:40px;}
+  @media (min-width:641px){.craft{grid-template-columns:repeat(2,1fr);gap:36px;}}
+  .craft article{border-top:1px solid rgba(251,248,242,.35);padding-top:20px;}
+  .craft h3{color:#fff;}
+  .craft p{color:#dbe6df;font-size:15px;margin:0;}
+  .numbers{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;text-align:center;border-top:1px solid rgba(251,248,242,.35);margin-top:56px;padding-top:32px;}
+  @media (min-width:641px){.numbers{grid-template-columns:repeat(5,1fr);}}
+  .numbers .n{font-family:var(--serif);font-size:36px;color:#f6d3c4;line-height:1.2;font-weight:700;}
+  .numbers .n small{font-size:.45em;margin-left:2px;color:var(--paper);}
+  .numbers .l{font-size:13px;color:#dbe6df;margin-top:6px;}
+
+  /* 03 写真（商品・人・手元・空間） */
+  .gal{display:grid;grid-template-columns:1fr;gap:24px;}
+  .gal figure{margin:0;}
+  @media (min-width:641px){.gal{grid-template-columns:1fr 1fr;gap:28px;} .gal .g2{margin-top:48px;}}
+
+  /* 04 お客様の声（口コミ3件） */
+  .voices{display:grid;grid-template-columns:1fr;gap:20px;}
+  @media (min-width:900px){.voices{grid-template-columns:repeat(3,1fr);}}
+  .voice{margin:0;background:#fff;border-radius:10px;padding:26px 24px;border:1px solid var(--line);}
+  .voice .quote{font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink);margin:0 0 16px;}
+  .voice .who{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin:0;}
+  .sample-note{font-size:12px;color:var(--muted);margin:20px 0 0;}
+
+  /* 05 FAQ（5問） */
+  .faq{max-width:820px;}
+  details{border-bottom:1px solid var(--line);padding:18px 0;}
+  details:first-of-type{border-top:1px solid var(--line);}
+  summary{cursor:pointer;font-family:var(--serif);font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px;align-items:center;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";font-family:var(--sans);color:var(--accent-deep);font-size:22px;line-height:1;}
+  details[open] summary::after{content:"−";}
+  details p{margin:14px 0 0;font-size:15px;color:var(--muted);}
+
+  /* 06 店舗情報・予約（店舗カード） */
+  .sec-access{background:var(--ink);color:var(--paper);}
+  .sec-access h2{color:var(--paper);}
+  .sec-access .eyebrow{color:#f6d3c4;}
+  .access-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center;}
+  @media (min-width:900px){.access-grid{grid-template-columns:1fr 1fr;gap:72px;}}
+  .access-grid dl{display:grid;grid-template-columns:6.5em 1fr;gap:12px 16px;margin:0;}
+  .access-grid dt{color:#f6d3c4;font-weight:700;}
+  .access-grid dd{margin:0;}
+  .access-grid a{color:var(--paper);}
+  .ph-map{aspect-ratio:4/3;border-radius:10px;background:linear-gradient(135deg,#2F5D50 0%,#3a3530 60%,#E0603A 140%);}
+  .map-note{font-size:12px;color:#cfc6bb;margin:10px 0 0;}
+
+  /* 最後のCTA */
+  .sec-final{background:var(--paper);text-align:center;}
+  .sec-final h2{font-size:clamp(28px,4vw,44px);margin-bottom:18px;}
+  .sec-final p{color:var(--muted);margin-bottom:30px;}
+  .note{font-size:12px;color:var(--muted);text-align:center;margin:0;padding:18px 20px 0;letter-spacing:.04em;}
+  footer.site-foot{background:var(--ink);color:#cfc6bb;padding:26px 20px 34px;text-align:center;font-size:12px;}
+
+  /* 原則6：スマホは下部固定バー */
+  .sp-bar{display:none;}
+  @media (max-width:640px){
+    .pc{display:none;}
+    .btn{display:block;text-align:center;padding:15px 22px;font-size:16px;}
+    .btn-ghost{margin-left:0;margin-top:12px;display:inline-block;}
+    .hero-caption{left:8px;}
+    body{padding-bottom:76px;}
+    .sp-bar.is-on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:var(--ink);}
+    .sp-bar a{flex:1;display:block;text-align:center;min-height:50px;line-height:50px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:6px;box-shadow:0 4px 0 var(--accent-deep);}
+  }
+
+  /* 原則10：動きは3種（ヒーロー写真の静止表示・スクロールのフェードイン・ボタンの反応）。視差効果を減らす設定に対応 */
+  .js .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease;}
+  .js .reveal.is-in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+    .js .reveal{opacity:1;transform:none;}
+    .btn:hover{transform:none;}
+  }
+</style>
+</head>
+<body>
+<span class="badge">10万円プラン・プロ仕様</span>
+<p class="back"><a href="../../../index.html">← 型一覧へ戻る</a></p>
+
+<!-- 原則1：ヒーロー＝主役（写真）＋一言＋ボタン -->
+<header class="sec sec-hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hero-eyebrow">家庭料理の店 ひだまり ／ 創業2011年</p>
+      <h1 class="hero-title">旬の野菜を、<br class="pc">毎日の手で。</h1>
+      <p class="hero-lead">旬の野菜と手作りの家庭料理</p>
+      <div class="hero-actions">
+        <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+        <a class="btn-ghost" href="#menu">メニューを見る</a>
+      </div>
+      <p class="hero-meta">ランチ 11:00〜15:00 ／ ディナー 17:00〜21:00 ／ 定休日 水曜日</p>
+    </div>
+    <div class="hero-photo" role="img" aria-label="旬の野菜を使った定食の写真イメージ">
+      <span class="hero-caption">季節の一皿（イメージ）</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 原則2・3・8：01 MENU（人気メニュー6件。写真＋名前＋価格＋所要時間＋一言） -->
+  <section class="sec sec-menu reveal" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">01 ― MENU</p>
+        <h2 id="menu-title">お品書き</h2>
+        <p class="lead">毎日の定食と、季節の一皿。料金と所要時間（目安）を明記しています。</p>
+      </div>
+      <div class="menu-grid">
+        <article class="dish reveal">
+          <div class="ph ph-e" role="img" aria-label="日替わり定食の写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">日替わり</span>
+            <div class="dish-head"><h3>日替わり定食</h3><span class="price">980円</span></div>
+            <p class="meta">所要時間 約20分（目安）</p>
+            <p class="desc">その日の旬の野菜を使った、毎日変わる定食です。</p>
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph ph-b" role="img" aria-label="ひだまり御膳の写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">おすすめ</span>
+            <div class="dish-head"><h3>ひだまり御膳</h3><span class="price">1,480円</span></div>
+            <p class="meta">所要時間 約30分（目安）</p>
+            <p class="desc">小鉢を味わう、当店の看板の御膳です。</p>
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph ph-c" role="img" aria-label="野菜たっぷりカレーの写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">人気</span>
+            <div class="dish-head"><h3>野菜たっぷりカレー</h3><span class="price">880円</span></div>
+            <p class="meta">所要時間 約15分（目安）</p>
+            <p class="desc">野菜の甘みがカレーにとけ込んだ、やさしい味です。</p>
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph ph-d" role="img" aria-label="季節の焼き魚定食の写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">季節</span>
+            <div class="dish-head"><h3>季節の焼き魚定食</h3><span class="price">1,180円</span></div>
+            <p class="meta">所要時間 約25分（目安）</p>
+            <p class="desc">香ばしく焼いた、季節の魚の定食です。</p>
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph ph-f" role="img" aria-label="デザートセットの写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">デザート</span>
+            <div class="dish-head"><h3>デザートセット</h3><span class="price">550円</span></div>
+            <p class="meta">所要時間 約10分（目安）</p>
+            <p class="desc">季節の果物と、お茶のセット。</p>
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph ph-g" role="img" aria-label="ドリンクの写真イメージ"></div>
+          <div class="dish-body">
+            <span class="tag">ドリンク</span>
+            <div class="dish-head"><h3>ドリンク</h3><span class="price">350円〜</span></div>
+            <p class="meta">所要時間 約5分（目安）</p>
+            <p class="desc">お茶やソフトドリンクを、食事に合わせて。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="mid-cta reveal">
+    <p>まずは一度、旬の定食をご賞味ください。</p>
+    <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+  </div>
+
+  <!-- 原則2・11：02 こだわり（悩み→解決。こだわり3項目＋店内の数字） -->
+  <section class="sec sec-solve reveal" id="solve" aria-labelledby="solve-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">02 ― CRAFT</p>
+        <h2 id="solve-title">解決は、旬の野菜と手作りの毎日です。</h2>
+      </div>
+      <ul class="pain-list">
+        <li><b>野菜をとる余裕がない</b>忙しい日は、食事がつい簡単になりがちです。</li>
+        <li><b>外食が続いて体が重い</b>手軽な外食が続くと、体の調子が落ちてきます。</li>
+        <li><b>家では手の込んだ料理が難しい</b>一品ずつ作る時間がない日にこそ。</li>
+      </ul>
+      <div class="solve-grid">
+        <div class="solve-body">
+          <p>当店は、旬の野菜をおいしく食べていただくことを大切にしています。素材の持ち味を生かすため、だしや煮物も店内で手作りしています。</p>
+          <p>創業は2011年。提携農家12軒と話し合いながら、季節に合わせて献立を組み立てています。</p>
+          <p>変わらないのは、家庭で食べるような、ほっとする味わいです。</p>
+        </div>
+        <div class="ph ph-a" role="img" aria-label="仕込みの様子の写真イメージ（手元）"></div>
+      </div>
+      <div class="craft">
+        <article>
+          <h3>旬の野菜を、産地から</h3>
+          <p>提携農家12軒から届く野菜は、その季節にいちばん味が乗るものを選んでいます。同じ料理でも、季節で表情が変わります。</p>
+        </article>
+        <article>
+          <h3>素材を、毎日仕込む</h3>
+          <p>だしは毎朝ひいて、煮物は時間をかけて仕込みます。手間を惜しまないことが、やさしい味につながると考えています。</p>
+        </article>
+      </div>
+      <div class="numbers reveal" aria-label="店内の数字">
+        <div><div class="n">2011<small>年</small></div><div class="l">創業</div></div>
+        <div><div class="n">12<small>軒</small></div><div class="l">提携農家</div></div>
+        <div><div class="n">32<small>品</small></div><div class="l">年間の提供メニュー</div></div>
+        <div><div class="n">68<small>%</small></div><div class="l">リピート率</div></div>
+        <div><div class="n">26<small>席</small></div><div class="l">席数</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原則2・9：03 PHOTO（空間・人・手元・商品の4種。比率は4:3に統一） -->
+  <section class="sec reveal" id="gallery" aria-labelledby="gallery-title" style="background:var(--paper)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">03 ― PHOTO</p>
+        <h2 id="gallery-title">店内と料理の様子</h2>
+      </div>
+      <div class="gal">
+        <figure class="g1"><div class="ph ph-a" role="img" aria-label="店内のカウンター席（空間）の写真イメージ"></div><figcaption>空間：店内のカウンター席（イメージ）</figcaption></figure>
+        <figure class="g2"><div class="ph ph-c" role="img" aria-label="店主のイメージ（人）"></div><figcaption>人：毎朝だしをひく店主（イメージ）</figcaption></figure>
+        <figure class="g3"><div class="ph ph-d" role="img" aria-label="野菜の仕込みの手元の写真イメージ（手元）"></div><figcaption>手元：朝の野菜の仕込み（イメージ）</figcaption></figure>
+        <figure class="g4"><div class="ph ph-b" role="img" aria-label="ひだまり御膳の写真イメージ（商品）"></div><figcaption>商品：ひだまり御膳（イメージ）</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原則11：04 VOICE（口コミ3件） -->
+  <section class="sec sec-voice reveal" id="voice" aria-labelledby="voice-title" style="background:var(--white)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">04 ― VOICE</p>
+        <h2 id="voice-title">お客様の声</h2>
+      </div>
+      <div class="voices">
+        <figure class="voice"><p class="quote">野菜がたっぷりで、仕事のあとでもほっとできます。</p><p class="who">30代 会社員 Yさん</p></figure>
+        <figure class="voice"><p class="quote">季節ごとに料理が変わるので、来るたびに楽しみです。</p><p class="who">40代 主婦 Kさん</p></figure>
+        <figure class="voice"><p class="quote">優しい味つけで、食べ終わるとゆっくり体が温まります。</p><p class="who">20代 大学生 Sさん</p></figure>
+      </div>
+      <p class="sample-note">※お客様の声は架空のサンプルです。本採用時は許可を得た実際の声に差し替えます。</p>
+    </div>
+  </section>
+
+  <!-- 原則11：05 FAQ（5問） -->
+  <section class="sec reveal" id="faq" aria-labelledby="faq-title" style="background:var(--white)">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">05 ― FAQ</p>
+        <h2 id="faq-title">よくあるご質問</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>予約なしで伺ってもよいですか？</summary>
+          <p>はい、お伺いいただけます。混み合う時間帯はお席をお待ちいただく場合がありますので、ご希望の方はお電話でお問い合わせください。</p>
+        </details>
+        <details>
+          <summary>予約はできますか？</summary>
+          <p>ご予約は電話でお受けしています（03-1234-5678）。お電話の際に、ご希望の時間帯をお知らせください。</p>
+        </details>
+        <details>
+          <summary>ランチとディナーで料理は変わりますか？</summary>
+          <p>定食の内容は時間帯で一部異なります。詳しくはお電話でお気軽にご相談ください。</p>
+        </details>
+        <details>
+          <summary>水曜日は営業していますか？</summary>
+          <p>水曜日は定休日です。営業日は店頭の案内やお電話でご確認ください。</p>
+        </details>
+        <details>
+          <summary>駐車場はありますか？</summary>
+          <p>駐車場のご用意はありません。お車でお越しの際は、周辺の駐車場をご利用ください。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 原則7・8：06 店舗情報・予約（店舗カード）＋末尾CTA -->
+  <section class="sec sec-access reveal" id="access" aria-labelledby="access-title">
+    <div class="wrap access-grid">
+      <div>
+        <p class="eyebrow">06 ― INFORMATION</p>
+        <h2 id="access-title">店舗情報・予約</h2>
+        <dl style="margin-top:28px">
+          <dt>店名</dt><dd>家庭料理の店 ひだまり</dd>
+          <dt>住所</dt><dd>東京都世田谷区桜丘2-14-8</dd>
+          <dt>最寄り駅</dt><dd>桜丘駅から徒歩5分</dd>
+          <dt>ランチ</dt><dd>11:00〜15:00</dd>
+          <dt>ディナー</dt><dd>17:00〜21:00</dd>
+          <dt>定休日</dt><dd>水曜日</dd>
+          <dt>予約</dt><dd>お電話で承ります</dd>
+          <dt>電話</dt><dd><a href="tel:03-1234-5678">03-1234-5678</a></dd>
+        </dl>
+        <p style="margin-top:24px"><a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a></p>
+      </div>
+      <div>
+        <div class="ph-map" role="img" aria-label="店舗周辺の地図のイメージ"></div>
+        <p class="map-note">※地図はイメージです。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 末尾CTA -->
+  <section class="sec sec-final reveal" aria-labelledby="final-title">
+    <div class="wrap">
+      <h2 id="final-title">ご予約・ご相談は、お電話でどうぞ。</h2>
+      <p>旬の野菜と手作りの家庭料理を、ひだまりでお楽しみください。</p>
+      <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+    </div>
+  </section>
+</main>
+
+<p class="note">※写真はイメージです（画像はCSS・SVGで描いたイメージです）</p>
+<footer class="site-foot">
+  <p>※このサイトはMISERU+のサンプルです。店舗・メニュー・料金は架空のものです。</p>
+</footer>
+
+<!-- 原則6：スマホ下部固定バー（同じCTA） -->
+<div class="sp-bar" aria-label="予約">
+  <a href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+</div>
+
+<script>
+/* 原則10②：スクロールでのフェードイン */
+(function(){
+  document.documentElement.classList.add('js');
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var i = 0; i < items.length; i++) items[i].classList.add('is-in');
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  for (var j = 0; j < items.length; j++) io.observe(items[j]);
+})();
+
+/* 固定の下部バーは、ヒーローのCTAと重ならないよう少しスクロールしてから出す */
+(function () {
+  var bar = document.querySelector('.sp-bar');
+  if (!bar) return;
+  function upd() { bar.classList.toggle('is-on', window.scrollY > 480); }
+  window.addEventListener('scroll', upd, { passive: true });
+  upd();
+})();
+</script>
+</body>
+</html>

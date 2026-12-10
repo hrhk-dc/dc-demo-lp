@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭料理の店 ひだまり｜和モダン・1万円プラン｜MISERU+サンプル</title>
+<style>
+:root{--vermilion:#B5472B;--paper:#F5EFE2;--sumi:#1F1B17;--usucha:#8C7A66;--aini:#5E6B73}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--sumi);font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:16px;line-height:1.9;overflow-x:hidden;word-break:break-word}
+a{color:var(--sumi)}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.plan-badge{display:inline-block;margin:16px 0 0;padding:4px 10px;border:1px solid var(--sumi);font-size:12px;letter-spacing:.05em}
+.back{display:inline-block;margin-top:8px;font-size:13px}
+.navline{font-size:13px;padding:10px 0;border-bottom:1px solid var(--sumi)}
+.navline a{margin-right:14px}
+
+/* ヒーロー（1万円：縦書きの見出しは1箇所のみ） */
+.hero{padding:36px 0 28px}
+.hero-name{margin:0;font-size:14px;color:var(--usucha)}
+.hero-body{display:flex;gap:22px;align-items:flex-start;margin-top:14px}
+.hero h1{writing-mode:vertical-rl;margin:0;font-size:26px;line-height:1.7;letter-spacing:.2em;font-weight:normal}
+.hero-text{margin:0;padding-top:4px;font-size:15px}
+.ph{display:block;position:relative;background:linear-gradient(150deg,#e9cfae 0%,#c98b63 55%,#8a4a33 100%);border-radius:2px}
+.ph-hero{height:200px;margin-top:20px}
+.ph-menu{height:150px;margin:14px 0 18px}
+.stamp{flex:0 0 auto;width:46px;height:46px;border-radius:50%;background:var(--vermilion);color:var(--paper);display:flex;align-items:center;justify-content:center;font-size:12px;line-height:1;writing-mode:vertical-rl;margin-left:auto}
+
+section.sec{padding:34px 0;border-top:1px solid rgba(31,27,23,.25)}
+section.sec h2{margin:0 0 14px;font-size:19px;font-weight:normal;padding-left:10px;border-left:3px solid var(--vermilion);line-height:1.5}
+section.sec p{margin:0 0 12px;font-size:15px}
+
+ul.menu{list-style:none;margin:0;padding:0}
+ul.menu li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dotted rgba(31,27,23,.4);font-size:15px}
+ul.menu li span:last-child{white-space:nowrap}
+.note-small{font-size:12px;color:var(--sumi);margin-top:8px}
+
+table.info{width:100%;border-collapse:collapse;font-size:15px}
+table.info th,table.info td{padding:10px 4px;border-bottom:1px solid rgba(31,27,23,.25);text-align:left;vertical-align:top}
+table.info th{width:6.5em;font-weight:normal;color:var(--usucha)}
+
+.tel{display:inline-block;margin-top:6px;font-size:20px;letter-spacing:.04em;border-bottom:1px solid var(--sumi);text-decoration:none}
+.photo-note{font-size:12px;color:var(--usucha);margin:28px 0 0;text-align:center}
+
+footer.site-foot{margin-top:24px;padding:20px 0 32px;border-top:1px solid var(--sumi);font-size:12px;text-align:center}
+
+@media (max-width:640px){
+  .hero h1{writing-mode:horizontal-tb;font-size:24px;letter-spacing:.08em}
+  .hero-body{display:block}
+  .stamp{display:none}
+  table.info th{width:5.5em}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="plan-badge">1万円プラン・シンプル</div><br>
+  <a class="back" href="../../../index.html">← 型一覧へ戻る</a>
+
+  <nav class="navline" aria-label="ページ内リンク">
+    <a href="#menu">メニュー</a><a href="#hours">営業時間</a><a href="#access">アクセス</a>
+  </nav>
+
+  <header class="hero">
+    <p class="hero-name">家庭料理の店 ひだまり</p>
+    <div class="hero-body">
+      <h1>旬の野菜を、<br>毎日の手で。</h1>
+      <p class="hero-text">旬の野菜と手作りにこだわる、ほっとする家庭料理の店です。</p>
+      <div class="stamp" aria-hidden="true">ひだまり</div>
+    </div>
+    <div class="ph ph-hero" role="img" aria-label="料理の写真イメージ（グラデーション）"></div>
+  </header>
+
+  <section class="sec" id="about">
+    <h2>当店について</h2>
+    <p>当店は2011年に創業しました。提携農家12軒から届く旬の野菜を使い、毎日手で仕込んだ家庭料理をお出ししています。</p>
+    <p>席数は26席。ランチとディナーで、ゆっくりお過ごしいただけます。</p>
+  </section>
+
+  <section class="sec" id="menu">
+    <h2>メニュー・料金</h2>
+    <div class="ph ph-menu" role="img" aria-label="定食の写真イメージ（グラデーション）"></div>
+    <ul class="menu">
+      <li><span>日替わり定食</span><span>980円</span></li>
+      <li><span>ひだまり御膳</span><span>1,480円</span></li>
+      <li><span>野菜たっぷりカレー</span><span>880円</span></li>
+      <li><span>季節の焼き魚定食</span><span>1,180円</span></li>
+      <li><span>デザートセット</span><span>550円</span></li>
+      <li><span>ドリンク</span><span>350円〜</span></li>
+    </ul>
+  </section>
+
+  <section class="sec" id="hours">
+    <h2>営業時間</h2>
+    <table class="info">
+      <tr><th>ランチ</th><td>11:00〜15:00</td></tr>
+      <tr><th>ディナー</th><td>17:00〜21:00</td></tr>
+      <tr><th>定休日</th><td>水曜日</td></tr>
+    </table>
+  </section>
+
+  <section class="sec" id="access">
+    <h2>アクセス</h2>
+    <table class="info">
+      <tr><th>住所</th><td>東京都世田谷区桜丘2-14-8</td></tr>
+      <tr><th>最寄り駅</th><td>桜丘駅から徒歩5分</td></tr>
+      <tr><th>電話</th><td><a class="tel" href="tel:03-1234-5678">03-1234-5678</a></td></tr>
+    </table>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2>お問い合わせ</h2>
+    <p>ご予約・ご相談は、お電話でお気軽にどうぞ。</p>
+    <a class="tel" href="tel:03-1234-5678">03-1234-5678</a>
+  </section>
+
+  <p class="photo-note">※写真はイメージです（画像はCSS・SVGで描いたイメージです）</p>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">※このサイトはMISERU+のサンプルです。店舗・メニュー・料金は架空のものです。</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭料理の店 ひだまり｜LP・5万円プラン｜MISERU+サンプル</title>
+<style>
+  :root{--accent:#E0603A;--green:#2F5D50;--paper:#FBF8F2;--ink:#2B2622;--line:#e2dacd;--muted:#6f655b;}
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;font-size:16px;line-height:1.9;overflow-x:hidden;}
+  a{color:var(--green);}
+  h1,h2,h3{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;margin:0;line-height:1.45;}
+  h1{font-size:clamp(28px,4.4vw,44px);}
+  h2{font-size:clamp(22px,3vw,30px);color:var(--green);}
+  h3{font-size:18px;margin-bottom:6px;}
+  p{margin:0 0 12px;}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px;}
+  .badge{display:block;background:var(--green);color:var(--paper);font-size:13px;text-align:center;padding:6px 12px;letter-spacing:.08em;}
+  .back{max-width:1040px;margin:10px auto 0;padding:0 20px;font-size:14px;}
+
+  /* ヘッダー */
+  .site-head{position:sticky;top:0;z-index:10;background:rgba(251,248,242,.96);border-bottom:1px solid var(--line);}
+  .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap;}
+  .logo{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-weight:700;color:var(--green);text-decoration:none;}
+  .gnav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;}
+  .gnav a{color:var(--ink);text-decoration:none;}
+  .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:6px;padding:14px 26px;font-size:17px;box-shadow:0 4px 0 #b9462a;transition:transform .2s,box-shadow .2s;}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #b9462a,0 10px 18px rgba(43,38,34,.18);}
+  .btn-sm{padding:8px 14px;font-size:14px;box-shadow:none;}
+  .btn-sm:hover{box-shadow:0 4px 10px rgba(43,38,34,.2);}
+  .btn-line{display:inline-block;color:var(--green);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent);padding:4px 0;}
+
+  /* ヒーロー（深緑） */
+  .hero{background:var(--green);color:var(--paper);padding:56px 0 64px;}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;}
+  .hero .eyebrow{font-size:13px;letter-spacing:.14em;color:#f6d3c4;margin-bottom:14px;}
+  .hero p.lead{margin:18px 0 26px;font-size:16px;color:#e9efe9;}
+  .hero .actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+  .hero .btn-line{color:var(--paper);border-bottom-color:#f6d3c4;}
+  .ph{border-radius:10px;background:linear-gradient(135deg,#8fb0a0 0%,#e7c3ad 60%,#E0603A 100%);box-shadow:0 14px 30px rgba(20,30,26,.3);transition:transform .3s,box-shadow .3s;}
+  .ph:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(20,30,26,.35);}
+  .ph-hero{aspect-ratio:4/5;}
+
+  section.sec{padding:72px 0;}
+  .sec-pain{background:var(--paper);}
+  .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;transition:transform .25s,box-shadow .25s;}
+  .card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(43,38,34,.10);}
+  .card .no{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:var(--accent);font-size:14px;letter-spacing:.12em;}
+  .sec-solve{background:#f3efe6;}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;}
+  .pillar{border-top:3px solid var(--green);padding-top:14px;}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:40px;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden;}
+  .stat{padding:20px 10px;text-align:center;border-right:1px solid var(--line);}
+  .stat:last-child{border-right:0;}
+  .stat .num{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:30px;color:var(--green);font-weight:700;line-height:1.2;}
+  .stat .num small{font-size:14px;margin-left:2px;}
+  .stat .lbl{font-size:13px;color:var(--muted);margin-top:4px;}
+
+  .cta-band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:36px 0;text-align:center;}
+  .cta-band p{font-size:17px;margin-bottom:16px;}
+
+  .sec-menu{background:var(--ink);color:var(--paper);}
+  .sec-menu h2{color:#f6d3c4;}
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px;align-items:start;}
+  .menu-list{list-style:none;margin:0;padding:0;}
+  .menu-list li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed #5b524a;padding:14px 0;}
+  .menu-list .name{font-weight:700;}
+  .menu-list .desc{display:block;font-size:13px;color:#cfc6bb;font-weight:400;}
+  .menu-list .price{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;color:#ffb89f;white-space:nowrap;font-size:18px;}
+  .ph-menu{aspect-ratio:4/3;background:linear-gradient(200deg,#f5d9c8 0%,#2F5D50 100%);}
+
+  .sec-gallery{background:var(--paper);}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;}
+  .gallery .ph{aspect-ratio:3/4;}
+  .gallery .ph:nth-child(2){background:linear-gradient(160deg,#2F5D50 0%,#cfe0d6 100%);}
+  .gallery .ph:nth-child(3){background:linear-gradient(120deg,#E0603A 0%,#f6d3c4 100%);}
+  .gallery .ph:nth-child(4){background:linear-gradient(180deg,#e9e0cf 0%,#2F5D50 100%);}
+
+  .sec-voice{background:#f3efe6;}
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;}
+  .voice{background:#fff;border-radius:10px;padding:24px;border-left:4px solid var(--accent);}
+  .voice p{margin-bottom:10px;}
+  .voice .who{font-size:14px;color:var(--muted);}
+
+  .sec-price{background:var(--paper);}
+  table.price-table{width:100%;border-collapse:collapse;margin-top:24px;background:#fff;border-radius:10px;overflow:hidden;}
+  .price-table th,.price-table td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;}
+  .price-table th{color:var(--green);font-weight:700;}
+  .price-table td.v{text-align:right;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:18px;}
+
+  .sec-access{background:var(--green);color:var(--paper);}
+  .sec-access h2{color:var(--paper);}
+  .access-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px;}
+  .access-grid dl{display:grid;grid-template-columns:7em 1fr;gap:10px 14px;margin:0;}
+  .access-grid dt{color:#f6d3c4;font-weight:700;}
+  .access-grid dd{margin:0;}
+  .access-grid a{color:var(--paper);}
+  .ph-access{aspect-ratio:16/10;background:linear-gradient(135deg,#1f3f36 0%,#8fb0a0 100%);}
+
+  .sec-final{background:var(--paper);text-align:center;padding:80px 0;}
+  .sec-final p{margin-bottom:22px;font-size:17px;}
+  .note{font-size:12px;color:var(--muted);text-align:center;margin:0;padding:16px 20px 0;}
+  footer.site-foot{background:var(--ink);color:#cfc6bb;padding:24px 20px 32px;text-align:center;font-size:12px;}
+
+  @media (max-width:900px){
+    .hero .wrap,.menu-grid,.access-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .stat:nth-child(2){border-right:0;}
+    .stat:nth-child(-n+2){border-bottom:1px solid var(--line);}
+    .gallery{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 16px;}
+    .pain-grid,.pillars,.voices{grid-template-columns:1fr;}
+    .gnav{display:none;}
+    .site-head .wrap{justify-content:space-between;}
+    .btn{font-size:16px;padding:14px 18px;}
+    .ph-hero{aspect-ratio:4/3;}
+    .stats{grid-template-columns:1fr 1fr;}
+    .access-grid dl{grid-template-columns:5.5em 1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+<span class="badge">5万円プラン・デザイン</span>
+<p class="back"><a href="../../../index.html">← 型一覧へ戻る</a></p>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top">家庭料理の店 ひだまり</a>
+    <nav class="gnav" aria-label="ページ内リンク">
+      <a href="#solve">こだわり</a>
+      <a href="#menu">メニュー</a>
+      <a href="#voice">お客様の声</a>
+      <a href="#price">料金</a>
+      <a href="#access">アクセス</a>
+    </nav>
+    <a class="btn btn-sm" href="tel:03-1234-5678">電話で予約</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- CTA 1（ファーストビュー） -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">世田谷区・桜丘駅から徒歩5分</p>
+        <h1 id="hero-title">旬の野菜を、毎日の手で。<br>ほっとひと息つける家庭料理。</h1>
+        <p class="lead">当店は、旬の野菜と手作りにこだわる、ほっとする家庭料理の店です。仕事帰りのごはんにも、休日のゆったりした食事にも。</p>
+        <div class="actions">
+          <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+          <a class="btn-line" href="#access">アクセスを見る</a>
+        </div>
+      </div>
+      <div class="ph ph-hero" role="img" aria-label="旬の野菜を使った定食の写真イメージ"></div>
+    </div>
+  </section>
+
+  <!-- 悩み -->
+  <section class="sec sec-pain" aria-labelledby="pain-title">
+    <div class="wrap">
+      <h2 id="pain-title">こんなお悩みありませんか？</h2>
+      <div class="pain-grid">
+        <article class="card"><p class="no">お悩み</p><h3>野菜が足りていない</h3><p>忙しい日が続くと、野菜をとる余裕がなくなってしまう。</p></article>
+        <article class="card"><p class="no">お悩み</p><h3>外食が続いて重たい</h3><p>毎日の外食は手軽ですが、なんとなく体が重く感じることがあります。</p></article>
+        <article class="card"><p class="no">お悩み</p><h3>家では手が回らない</h3><p>家で一品ずつ作る時間がなく、食事がおざなりになりがちです。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 解決（こだわり3つの柱・数字） -->
+  <section class="sec sec-solve" id="solve" aria-labelledby="solve-title">
+    <div class="wrap">
+      <h2 id="solve-title">解決は、旬の野菜と手作りの毎日です。</h2>
+      <div class="pillars">
+        <div class="pillar"><h3>旬の野菜を、産地から</h3><p>提携農家12軒から届く旬の野菜を使っています。季節ごとに変わる味を素直に感じていただけます。</p></div>
+        <div class="pillar"><h3>毎日、手で仕込む</h3><p>だしや煮物、ドレッシングまで、できるかぎり店内で手作りしています。</p></div>
+        <div class="pillar"><h3>ほっとできる席づくり</h3><p>席数は26席。ゆったり食事を楽しめるように、席の間隔にも気を配っています。</p></div>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><div class="num">2011<small>年</small></div><div class="lbl">創業</div></div>
+        <div class="stat" role="listitem"><div class="num">12<small>軒</small></div><div class="lbl">提携農家</div></div>
+        <div class="stat" role="listitem"><div class="num">32<small>品</small></div><div class="lbl">年間の提供メニュー</div></div>
+        <div class="stat" role="listitem"><div class="num">68<small>%</small></div><div class="lbl">リピート率</div></div>
+        <div class="stat" role="listitem"><div class="num">26<small>席</small></div><div class="lbl">席数</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 2（中盤） -->
+  <div class="cta-band">
+    <div class="wrap">
+      <p>まずは一度、旬の定食を味わってみませんか。</p>
+      <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ</a>
+    </div>
+  </div>
+
+  <!-- メニュー -->
+  <section class="sec sec-menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <h2 id="menu-title">おすすめは、毎日の定食と季節の一皿です。</h2>
+      <div class="menu-grid">
+        <div>
+          <ul class="menu-list">
+            <li><span><span class="name">日替わり定食</span><span class="desc">その日の旬の野菜を使った、毎日変わる定食です。</span></span><span class="price">980円</span></li>
+            <li><span><span class="name">ひだまり御膳</span><span class="desc">お店のおすすめを一度に楽しめる、ぜいたくな御膳です。</span></span><span class="price">1,480円</span></li>
+            <li><span><span class="name">野菜たっぷりカレー</span><span class="desc">野菜を煮込んだ、やさしい味わいのカレーです。</span></span><span class="price">880円</span></li>
+            <li><span><span class="name">季節の焼き魚定食</span><span class="desc">季節の魚を、香ばしく焼き上げた定食です。</span></span><span class="price">1,180円</span></li>
+          </ul>
+        </div>
+        <div class="ph ph-menu" role="img" aria-label="日替わり定食の写真イメージ"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section class="sec sec-gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <h2 id="gallery-title">店内と料理の様子</h2>
+      <div class="gallery">
+        <div class="ph" role="img" aria-label="提供される定食の写真イメージ"></div>
+        <div class="ph" role="img" aria-label="店内の席の写真イメージ"></div>
+        <div class="ph" role="img" aria-label="デザートセットの写真イメージ"></div>
+        <div class="ph" role="img" aria-label="野菜の仕込みの写真イメージ"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- お客様の声 -->
+  <section class="sec sec-voice" id="voice" aria-labelledby="voice-title">
+    <div class="wrap">
+      <h2 id="voice-title">お客様の声</h2>
+      <div class="voices">
+        <figure class="voice" style="margin:0"><p>野菜がたっぷりで、仕事のあとでもほっとできます。</p><p class="who">30代 会社員 Yさん</p></figure>
+        <figure class="voice" style="margin:0"><p>季節ごとに料理が変わるので、来るたびに楽しみです。</p><p class="who">40代 主婦 Kさん</p></figure>
+        <figure class="voice" style="margin:0"><p>優しい味つけで、食べ終わるとゆっくり体が温まります。</p><p class="who">20代 大学生 Sさん</p></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 料金 -->
+  <section class="sec sec-price" id="price" aria-labelledby="price-title">
+    <div class="wrap">
+      <h2 id="price-title">料金は、分かりやすく明朗に。</h2>
+      <table class="price-table">
+        <tr><th>日替わり定食</th><td class="v">980円</td></tr>
+        <tr><th>ひだまり御膳</th><td class="v">1,480円</td></tr>
+        <tr><th>野菜たっぷりカレー</th><td class="v">880円</td></tr>
+        <tr><th>季節の焼き魚定食</th><td class="v">1,180円</td></tr>
+        <tr><th>デザートセット</th><td class="v">550円</td></tr>
+        <tr><th>ドリンク</th><td class="v">350円〜</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- CTA 3（最後） + アクセス -->
+  <section class="sec sec-access" id="access" aria-labelledby="access-title">
+    <div class="wrap">
+      <h2 id="access-title">アクセス・営業時間</h2>
+      <div class="access-grid">
+        <div>
+          <dl>
+            <dt>住所</dt><dd>東京都世田谷区桜丘2-14-8</dd>
+            <dt>最寄り駅</dt><dd>桜丘駅から徒歩5分</dd>
+            <dt>ランチ</dt><dd>11:00〜15:00</dd>
+            <dt>ディナー</dt><dd>17:00〜21:00</dd>
+            <dt>定休日</dt><dd>水曜日</dd>
+            <dt>電話</dt><dd><a href="tel:03-1234-5678">03-1234-5678</a></dd>
+          </dl>
+        </div>
+        <div class="ph ph-access" role="img" aria-label="店舗外観の写真イメージ"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-final" aria-labelledby="final-title">
+    <div class="wrap">
+      <h2 id="final-title">ご予約・ご相談は、お電話でどうぞ。</h2>
+      <p>旬の野菜と手作りの家庭料理を、ひだまりでお楽しみください。</p>
+      <a class="btn" href="tel:03-1234-5678">電話で予約・問い合わせ　03-1234-5678</a>
+    </div>
+  </section>
+</main>
+
+<p class="note">※写真はイメージです（画像はCSS・SVGで描いたイメージです）</p>
+<footer class="site-foot">
+  <p>※このサイトはMISERU+のサンプルです。店舗・メニュー・料金は架空のものです。</p>
+</footer>
+</body>
+</html>
