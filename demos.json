@@ -1,6 +1,15 @@
 {
- "count": 128,
+ "count": 129,
  "demos": [
+  {
+   "date": "2026-12-14",
+   "slug": "wadachi-sample-e08b",
+   "name": "酒と肴 和だち（サンプルサイト）",
+   "category": "居酒屋",
+   "area": "三木・本町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-14/wadachi-sample-e08b/",
+   "google_maps_url": "https://maps.app.goo.gl/mrjZLmGUYYVEsjCJ7?g_st=il"
+  },
   {
    "date": "2026-12-14",
    "slug": "wadachi-miki-q7m2",

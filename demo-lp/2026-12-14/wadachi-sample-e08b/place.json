@@ -1,0 +1,110 @@
+{
+ "name": "酒と肴 和だち（サンプルサイト）",
+ "name_kana": "さけとさかな わだち",
+ "category": "居酒屋",
+ "types": [
+  "izakaya"
+ ],
+ "address": "兵庫県三木市本町2-4-2 ヒロムビルヂング1F",
+ "postal_code": "673-0431",
+ "area": "三木・本町",
+ "phone": "080-4248-1855",
+ "phone_digits": "08042481855",
+ "hours": [
+  {
+   "day": "月",
+   "text": "定休日"
+  },
+  {
+   "day": "火",
+   "text": "17:00〜"
+  },
+  {
+   "day": "水",
+   "text": "17:00〜"
+  },
+  {
+   "day": "木",
+   "text": "17:00〜"
+  },
+  {
+   "day": "金",
+   "text": "17:00〜"
+  },
+  {
+   "day": "土",
+   "text": "17:00〜"
+  },
+  {
+   "day": "日",
+   "text": "17:00〜"
+  }
+ ],
+ "closed_days": "月曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [],
+ "strengths": [],
+ "website": null,
+ "google_maps_url": "https://maps.app.goo.gl/mrjZLmGUYYVEsjCJ7?g_st=il",
+ "lat": null,
+ "lng": null,
+ "business_status": "OPERATIONAL",
+ "sources": [
+  "google_maps_link(店名・住所)",
+  "ぐるなび 酒と肴 和だち(電話・住所・三木駅徒歩5分)",
+  "検索結果の要約(営業17:00〜・定休日月曜。閉店時刻は掲載により異なる)"
+ ],
+ "access": "神戸電鉄粟生線 三木駅 徒歩5分",
+ "fetched_at": "2026-12-14",
+ "info_unavailable": {
+  "hours": "開店17:00〜・定休日月曜は検索結果の要約から。閉店時刻・L.O.は掲載により食い違い（24:00との記載あり）確定できず。食べログ・ヒトサラは取得不可（403）",
+  "strengths": "席数・個室・コース・看板メニューは取得不可（食べログ等が読めず）。居酒屋のお手本の表示例で構成",
+  "phone": "ぐるなび掲載の番号（080-4248-1855）。Instagramに別番号の記載あり、要確認"
+ },
+ "template": "izakaya",
+ "template_slug": "food-izakaya",
+ "sns": {
+  "Instagram": "https://www.instagram.com/_sakesaka_wadachi/"
+ },
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Cloudflare Workers AI (FLUX.1 schnell)",
+   "page": "https://unsplash.com/photos/skewers-and-drinks-on-a-wooden-table-L57f63Hlldw",
+   "license": "Apache-2.0（AI生成）"
+  },
+  {
+   "use": "幹事さんへ（宴会料理）",
+   "url": "img/kanji.webp",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/photos/a-white-plate-topped-with-meat-and-vegetables-EoB2StfEMvw",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（もつ煮込みのイメージ）",
+   "url": "https://images.unsplash.com/photo-1496113811466-78d040e80004",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/izakaya-food（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（唐揚げ）",
+   "url": "https://images.unsplash.com/photo-1788931285595-d54b16c88cf4",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/karaage（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "名物（刺身）",
+   "url": "https://images.unsplash.com/photo-1758384075930-6e3835d22b1d",
+   "source": "Unsplash",
+   "page": "https://unsplash.com/s/photos/sashimi-platter（検索結果から選定）",
+   "license": "Unsplash License（商用利用可・クレジット不要）"
+  }
+ ],
+ "images_from_template": false,
+ "note": "Claudeのページ（artifact HwTS8BULwdwQmMZ5nHrEYx）から移した1ファイル版。画像はindex.htmlに埋め込み"
+}
