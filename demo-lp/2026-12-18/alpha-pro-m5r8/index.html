@@ -81,6 +81,32 @@ footer{background:#000;padding:60px 24px 40px;text-align:center;font-size:13px;c
 .jx{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s}.jx.in{opacity:1;transform:none}
 @media(max-width:760px){.chap{display:none}.scrl,.planbadge{display:none}section{padding:76px 0}.edi{grid-template-columns:1fr}.edi .v{writing-mode:horizontal-tb;font-size:22px;letter-spacing:.3em}.pil{grid-template-columns:1fr}.pil div{border-right:0;border-bottom:1px solid var(--line)}.stfs{grid-template-columns:repeat(2,1fr)}.mgrid,.sig,.acc,.plan ul{grid-template-columns:1fr;gap:24px}.mgrid{gap:0}.line-box{flex-direction:column;text-align:center}.facts{flex-direction:column}.facts li{border-right:0;border-bottom:1px solid var(--line)}.hd{padding:16px}.sh .n{font-size:48px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.jx{opacity:1;transform:none}html{scroll-behavior:auto}}
+/* === motion layer (PRO) === */
+.pbar{position:fixed;z-index:30;top:0;left:0;height:2px;width:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+.mo .fv .rule{transform:scaleX(0);transform-origin:0 50%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .2s}
+.mo .fv .kick,.mo .fv .catch,.mo .fv .status,.mo .fv .btns,.mo .fv h1 small{opacity:0;transform:translateY(18px);transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1)}
+.mo .fv .ln{display:inline-block;overflow:hidden;vertical-align:top}.mo .fv .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.3s cubic-bezier(.16,.84,.24,1)}
+.mo.ld .fv .rule{transform:none}.mo.ld .fv .ln>span{transform:none}
+.mo.ld .fv .kick,.mo.ld .fv h1 small,.mo.ld .fv .catch,.mo.ld .fv .status,.mo.ld .fv .btns{opacity:1;transform:none}
+.mo.ld .fv .kick{transition-delay:.35s}.mo.ld .fv h1 small{transition-delay:.5s}.mo.ld .fv .catch{transition-delay:1.15s}.mo.ld .fv .status{transition-delay:1.3s}.mo.ld .fv .btns{transition-delay:1.45s}
+.mo .scrl:after{content:"";display:block;width:1px;height:64px;margin:14px auto 0;background:linear-gradient(var(--gold),transparent);transform-origin:50% 0;animation:cue 2.4s cubic-bezier(.6,0,.3,1) infinite}@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:50% 0}51%{transform-origin:50% 100%}100%{transform:scaleY(0);transform-origin:50% 100%}}
+.mo .fv .glint{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(105deg,transparent 40%,rgba(228,207,159,.13) 50%,transparent 60%);background-size:250% 100%;animation:glint 7s ease-in-out 1.6s infinite}@keyframes glint{0%{background-position:120% 0}60%,100%{background-position:-60% 0}}
+.mq2{overflow:hidden;white-space:nowrap;padding:26px 0;background:var(--bk)}.mq2 div{display:inline-block;will-change:transform;font-family:"Cormorant Garamond",serif;font-size:clamp(44px,9vw,110px);line-height:1;letter-spacing:.08em;color:transparent;-webkit-text-stroke:1px rgba(201,167,106,.55)}.mq2 div i{font-style:normal;color:var(--gold);-webkit-text-stroke:0;margin:0 .35em;font-size:.5em;vertical-align:middle}
+/* coverflow */
+.gal.cov .rail{position:relative;display:block;overflow:visible;height:clamp(420px,118vw,520px);padding:0;perspective:1200px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline-offset:6px}.gal.cov .rail.drag{cursor:grabbing}
+.gal.cov .plate{position:absolute;left:50%;top:50%;width:min(300px,64vw);margin:0;transform-style:preserve-3d;will-change:transform,opacity;transition:transform .75s cubic-bezier(.2,.75,.25,1),opacity .6s,filter .6s;backface-visibility:hidden}
+.gal.cov .rail.drag .plate{transition:none}
+.gal.cov .plate:after{content:"";position:absolute;inset:0;background:#0d0b09;opacity:var(--sh,0);pointer-events:none;transition:opacity .6s}
+.gal.cov .plate img{-webkit-user-drag:none;pointer-events:none}
+.gal.cov .plate.is-c{box-shadow:0 50px 70px -30px rgba(0,0,0,.95),0 0 0 1px rgba(228,207,159,.4)}
+.gal.cov .dots{display:flex;justify-content:center;gap:8px;margin-top:6px}.gal.cov .dots b{width:18px;height:2px;background:var(--line);transition:background .4s,width .4s}.gal.cov .dots b.on{width:34px;background:var(--gold)}
+/* reveal extras */
+.mo .rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.mo .rv.in{opacity:1;transform:none}
+.mo .rvi{clip-path:inset(0 0 100% 0);transition:clip-path 1.4s cubic-bezier(.7,0,.2,1)}.mo .rvi.in{clip-path:inset(0 0 0 0)}.mo .rvi img{transform:scale(1.18);transition:transform 2s cubic-bezier(.2,.7,.2,1)}.mo .rvi.in img{transform:none}
+.mo .sh:after{transform:scaleY(0);transform-origin:50% 0;transition:transform 1s cubic-bezier(.2,.7,.2,1) .4s}.mo .sh.in:after{transform:none}
+.mo .tl{border-left-color:transparent;background:linear-gradient(var(--gold),var(--gold)) 0 0/1px 0 no-repeat;transition:background-size 1.6s cubic-bezier(.2,.7,.2,1)}.mo .tl.in{background-size:1px 100%}
+@media(hover:hover){.btn{position:relative;overflow:hidden}.stf{transition:transform .4s,border-color .4s}.stf:hover{transform:translateY(-6px);border-color:var(--gold)}}
+@media(prefers-reduced-motion:reduce){.pbar,.mq2{display:none}.gal.cov .plate{transition:none!important}}
 </style>
 </head>
 <body>
@@ -230,5 +256,56 @@ const MENU=[["カット",5500,false],["カラー",5500,true],["ダブルカラ�
  const up=document.createElement("button");up.type="button";up.textContent="↑ TOP";up.setAttribute("aria-label","ページの先頭へ戻る");up.style.cssText="position:fixed;right:14px;bottom:78px;z-index:19;background:var(--bk);color:var(--gold2);border:1px solid var(--line);padding:8px 12px;font:12px Cormorant Garamond,serif;letter-spacing:.2em;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s";document.body.appendChild(up);
  up.onclick=()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
  addEventListener("scroll",()=>{const on=scrollY>innerHeight;up.style.opacity=on?1:0;up.style.pointerEvents=on?"auto":"none"},{passive:true});})();
+</script>
+<script>
+(function(){const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,D=document,R=D.documentElement;
+/* coverflow (RM時も静的な3D配置＋ボタン操作は有効) */
+(function(){const g=D.querySelector(".gal"),r=D.getElementById("rail");if(!g||!r)return;const cs=[...r.querySelectorAll(".plate")],n=cs.length,out=D.getElementById("gc");g.classList.add("cov");
+ const dots=D.createElement("div");dots.className="dots";dots.setAttribute("aria-hidden","true");cs.forEach(()=>dots.appendChild(D.createElement("b")));g.querySelector(".ctl").after(dots);
+ r.setAttribute("aria-label","写真ギャラリー（左右にスワイプ・矢印キーで切り替え）");r.setAttribute("aria-roledescription","カルーセル");
+ let pos=0,cur=0;const W=()=>Math.min(300,innerWidth*.64);
+ const lay=()=>{const w=W();cs.forEach((c,i)=>{let d=((i-pos)%n+n)%n;if(d>n/2)d-=n;const a=Math.abs(d),s=d<0?-1:1,ne=Math.min(a,1),fa=Math.max(a-1,0);const x=s*(ne*.62*w+fa*.26*w),z=-(ne*220+fa*110),ry=-s*ne*48,k=1-ne*.1;c.style.transform="translate3d(calc(-50% + "+x.toFixed(1)+"px),-50%,"+z.toFixed(1)+"px) rotateY("+ry.toFixed(2)+"deg) scale("+k.toFixed(3)+")";c.style.zIndex=100-Math.round(a*10);c.style.opacity=Math.max(0,Math.min(1,(3.2-a)*1.2)).toFixed(3);c.style.setProperty("--sh",(Math.min(a,2)*.3).toFixed(2));c.classList.toggle("is-c",a<.5);c.setAttribute("aria-hidden",a>.5)});
+  cur=((Math.round(pos)%n)+n)%n;if(out)out.textContent=(cur+1)+" / "+n;[...dots.children].forEach((b,i)=>b.classList.toggle("on",i===cur))};
+ const go=k=>{pos=Math.round(k);lay()};
+ D.getElementById("gp").onclick=()=>{go(pos-1);kick()};D.getElementById("gn").onclick=()=>{go(pos+1);kick()};
+ r.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"){go(pos-1);kick()}else if(e.key==="ArrowRight"){go(pos+1);kick()}});
+ cs.forEach((c,i)=>c.addEventListener("click",()=>{if(moved)return;let d=((i-pos)%n+n)%n;if(d>n/2)d-=n;if(Math.round(d)){go(pos+d);kick()}}));
+ let down=false,sx=0,sy=0,sp=0,moved=false,lock=0;
+ r.addEventListener("pointerdown",e=>{down=true;moved=false;lock=0;sx=e.clientX;sy=e.clientY;sp=pos;stop()});
+ r.addEventListener("pointermove",e=>{if(!down)return;const dx=e.clientX-sx,dy=e.clientY-sy;if(!lock){if(Math.abs(dx)<6&&Math.abs(dy)<6)return;lock=Math.abs(dx)>Math.abs(dy)?1:-1;if(lock>0){r.setPointerCapture(e.pointerId);r.classList.add("drag")}}if(lock<0)return;moved=true;pos=sp-Math.max(-3,Math.min(3,dx/(W()*.85)));lay()});
+ const up=()=>{if(!down)return;down=false;r.classList.remove("drag");if(moved){const dlt=pos-sp;go(Math.abs(dlt)>.15&&Math.abs(dlt)<.5?sp+Math.sign(dlt):pos)}setTimeout(()=>moved=false,0);kick()};
+ r.addEventListener("pointerup",up);r.addEventListener("pointercancel",up);
+ let t=0,vis=false,hov=false;const stop=()=>{clearInterval(t);t=0};const kick=()=>{stop();if(RM||!vis||hov||D.hidden)return;t=setInterval(()=>go(pos+1),3800)};
+ g.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){hov=true;stop()}});g.addEventListener("pointerleave",()=>{hov=false;kick()});
+ r.addEventListener("focusin",()=>{hov=true;stop()});r.addEventListener("focusout",()=>{hov=false;kick()});
+ D.addEventListener("visibilitychange",kick);
+ if("IntersectionObserver" in window)new IntersectionObserver(es=>{vis=es[0].isIntersecting;kick()},{threshold:.35}).observe(r);
+ addEventListener("resize",lay,{passive:true});lay()})();
+if(RM)return;
+R.classList.add("mo");
+/* hero */
+const h1=D.querySelector(".fv h1");if(h1){const sm=h1.querySelector("small");const parts=h1.innerHTML.replace(sm.outerHTML,"").split(/<br\s*\/?>/i);h1.innerHTML=sm.outerHTML+parts.map(p=>'<span class="ln"><span>'+p+"</span></span>").join("<br>");[...h1.querySelectorAll(".ln>span")].forEach((s,i)=>s.style.transitionDelay=(.6+i*.18)+"s")}
+const fv=D.querySelector(".fv");if(fv){const gl=D.createElement("div");gl.className="glint";gl.setAttribute("aria-hidden","true");fv.querySelector(".fv-bg").after(gl)}
+requestAnimationFrame(()=>requestAnimationFrame(()=>R.classList.add("ld")));
+/* scroll progress + 流れる文字帯（スクロール速度連動） */
+const pb=D.createElement("div");pb.className="pbar";pb.setAttribute("aria-hidden","true");D.body.appendChild(pb);
+const m2=D.createElement("div");m2.className="mq2";m2.setAttribute("aria-hidden","true");const row=("alpha<i>✦</i>Shintokorozawa<i>✦</i>Hair &amp; Eye<i>✦</i>").repeat(4);m2.innerHTML="<div>"+row+row+"</div>";const ms=D.getElementById("menu");if(ms)ms.before(m2);const m2d=m2.firstChild;
+const mq1=D.querySelector(".mq div");
+let ox=0,lastY=scrollY,vel=0,m2on=true;if("IntersectionObserver" in window)new IntersectionObserver(es=>{m2on=es[0].isIntersecting},{}).observe(m2);
+const hero=D.querySelector(".fv-bg");const fvw=D.querySelector(".fv .wrap");
+(function tick(){const y=scrollY,dy=y-lastY;lastY=y;vel+=(dy-vel)*.1;const H=D.documentElement.scrollHeight-innerHeight;pb.style.transform="scaleX("+(H>0?y/H:0).toFixed(4)+")";
+ if(m2on){ox-=(.6+Math.min(Math.abs(vel)*.25,9))*(vel<-0.5?-1:1);const hw=m2d.scrollWidth/2;if(hw){ox=((ox%hw)-hw)%hw}m2d.style.transform="translate3d("+ox.toFixed(1)+"px,0,0)"}
+ if(mq1)mq1.style.animationDuration=Math.max(14,40-Math.abs(vel)*1.5)+"s";
+ if(fvw&&y<innerHeight){fvw.style.transform="translate3d(0,"+(y*.12).toFixed(1)+"px,0)";fvw.style.opacity=(1-y/(innerHeight*.85)).toFixed(3)}
+ requestAnimationFrame(tick)})();
+/* スクロール連動の出現（時間差） */
+const add=(sel,cls,step)=>D.querySelectorAll(sel).forEach(p=>{[...p.children].forEach((c,i)=>{if(c.classList.contains("jx"))return;c.classList.add(cls);c.style.setProperty("--d",(Math.min(i,8)*step)+"s")})});
+add(".pil","rv",.12);add(".stfs","rv",.08);add(".facts","rv",.1);add(".tl","rv",.12);add(".plan ul","rv",.04);add(".mgrid","rv",.03);
+D.querySelectorAll(".qa,.feeb,.sim,.rv-box,.line-box,.acc>*,.cf").forEach(e=>{if(!e.closest(".jx"))e.classList.add("rv")});
+D.querySelectorAll(".sig figure").forEach(e=>e.classList.add("rvi"));D.querySelectorAll(".tl").forEach(e=>e.classList.add("rv-l"));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -10% 0px",threshold:.08});
+D.querySelectorAll(".rv,.rvi,.sh,.tl").forEach(e=>io.observe(e));
+setTimeout(()=>D.querySelectorAll(".rv:not(.in),.rvi:not(.in)").forEach(e=>{if(e.getBoundingClientRect().top<innerHeight)e.classList.add("in")}),1600);
+})();
 </script>
 </body></html>
