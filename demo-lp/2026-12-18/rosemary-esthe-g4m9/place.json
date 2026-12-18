@@ -1,0 +1,140 @@
+{
+ "name": "ローズマリー",
+ "name_kana": "ローズマリー",
+ "official_name": "image up salon ローズマリー",
+ "category": "エステサロン",
+ "types": [
+  "beauty_salon",
+  "spa"
+ ],
+ "address": "埼玉県川口市戸塚2-4-1 ヒルトップ東川口303",
+ "area": "川口・東川口",
+ "phone": "048-294-8082",
+ "phone_digits": "0482948082",
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "火",
+   "text": "定休日"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜19:00"
+  },
+  {
+   "day": "日",
+   "text": "10:00〜19:00"
+  }
+ ],
+ "closed_days": "火曜日（研修により火曜日以外に休む場合あり）",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "マスクモデラン（石膏）トリートメント",
+  "インナーマッスルトリートメント",
+  "ホットストーンリラックスコース",
+  "毛穴洗浄・ニキビ・敏感肌コース",
+  "動脈マッサージ",
+  "シミ・イボ・ホクロ等のお悩み",
+  "まつ毛パーマ",
+  "着付け"
+ ],
+ "strengths": [
+  "1ベッドのみの完全個室・完全予約制",
+  "CIDESCO認定・日本エステティック協会認定エステティシャン（オーナー）",
+  "ドクターサポート体制・過敏症やアトピーの方も相談可",
+  "雑誌『美人百花』ウエディング特集に掲載"
+ ],
+ "website": "https://www.rosemary-placenta.com/",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E5%8F%A3%E5%B8%82%E6%88%B8%E5%A1%9A2-4-1+%E3%83%92%E3%83%AB%E3%83%88%E3%83%83%E3%83%97%E6%9D%B1%E5%B7%9D%E5%8F%A3",
+ "business_status": "OPERATIONAL",
+ "access": "東川口駅から徒歩5〜6分・駐車場1台分",
+ "payment": "現金のみ",
+ "sources": [
+  "https://www.rosemary-placenta.com/（トップ・about・facial・facial02・trouble・massage・eyelash・kitsuke・faq・voice・campaign/mask_moderan を2026-12-18に確認）",
+  "サイトニュース最終更新 2026/05/14、トップ Last-Modified 2025-09-10（営業継続の根拠）"
+ ],
+ "notes": "プロ版（世界観型・緑×金配色）。料金・営業時間・定休日・メニュー・資格は公式サイト掲載のとおり。予約フォーム・LINE枠は表示例。営業お断り文言なし。",
+ "fetched_at": "2026-12-18",
+ "images": [
+  {
+   "use": "トップ（エステの施術室のイメージ）",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11774389/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：タオルとキャンドル",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/35884499/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：アロマに包まれた施術",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3865773/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：まつ毛の施術",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8554941/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：アロマオイル",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7795827/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：キャンドル",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1926811/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：着付け（帯と着物）",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7300465/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：スパのイメージ",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/208504/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "beauty",
+ "template_slug": "beauty-esthe",
+ "images_from_template": false,
+ "kata": {
+  "name": "世界観",
+  "reason": "完全個室・完全予約制のプライベートエステで、雰囲気とこだわりで選ばれる店のため「世界観」型（配色は店名のハーブにちなむ深緑×金に変更）"
+ }
+}

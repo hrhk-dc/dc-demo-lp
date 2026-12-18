@@ -1,0 +1,162 @@
+{
+ "name": "Sleep",
+ "name_kana": "スリープ",
+ "category": "ネイルサロン",
+ "types": [
+  "nail_salon"
+ ],
+ "address": "東京都世田谷区奥沢5-41-8 ソル・パティオ自由が丘105",
+ "postal_code": "158-0083",
+ "area": "自由が丘・中目黒",
+ "phone": "03-6715-6751",
+ "phone_digits": "0367156751",
+ "stores": [
+  {
+   "name": "Sleep 自由が丘店",
+   "address": "東京都世田谷区奥沢5-41-8 ソル・パティオ自由が丘105",
+   "postal_code": "158-0083",
+   "phone": "03-6715-6751",
+   "mail": "info@sleepnail.com",
+   "hours": "10:00〜22:00（最終受付20:00）",
+   "closed_days": "公式トップは火曜日定休、サロン紹介ページは不定休（記載が食い違うためデモでは両方を注記）",
+   "access": "自由が丘駅（東急東横線・大井町線）徒歩4分／奥沢駅（東急目黒線）徒歩4分"
+  },
+  {
+   "name": "Sleep 中目黒店",
+   "address": "東京都目黒区青葉台1-15-1 AK-1annex B1",
+   "postal_code": "153-0042",
+   "phone": "03-6677-8702",
+   "mail": "info-n@sleepnail.com",
+   "hours": "10:00〜22:00（最終受付20:00）",
+   "closed_days": "水曜日",
+   "access": "中目黒駅（東急東横線）徒歩7分"
+  }
+ ],
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜22:00（最終受付20:00）"
+  },
+  {
+   "day": "日",
+   "text": "10:00〜22:00（最終受付20:00）"
+  }
+ ],
+ "closed_days": "自由が丘：火曜日（トップ）／不定休（サロン紹介）、中目黒：水曜日",
+ "menu": [
+  "ハンドジェル",
+  "フットジェル",
+  "ケア",
+  "ポリッシュ",
+  "オプション",
+  "ブライダル",
+  "メンズ"
+ ],
+ "strengths": [
+  "「Art」なネイルサロン（アンティーク家具・植物・現代アーティストの作品を配した空間）",
+  "自由が丘は全2室の完全個室・全室TV付き、お子さま連れも可（ベビーチェア等）",
+  "爪に優しいジェル（カルジェル）を使用"
+ ],
+ "website": "https://sleepnail.com/",
+ "business_status": "OPERATIONAL",
+ "payment": "VISA/Master/AMEX/JCB/Diners/Discover・PayPay",
+ "sources": [
+  "https://sleepnail.com/（トップ・店舗情報）",
+  "https://sleepnail.com/salon/jiyugaoka/",
+  "https://sleepnail.com/salon/nakameguro/",
+  "https://sleepnail.com/menu/（税込価格）"
+ ],
+ "notes": "2店舗1ブランド。スタッフ写真・ネイル実作例は掲載せず、写真はPexelsのイメージ。確認できない内容は『表示例』注記。営業お断り・閉店告知は確認したページ（トップ・サロン2ページ・menu・news）に見当たらず。",
+ "fetched_at": "2026-12-18",
+ "images": [
+  {
+   "use": "トップ（ネイルのイメージ）",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/704815/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー1：フレンチ",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/12653044/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー2：ポリッシュ",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10609757/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー3：チップ",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー4：フットケア",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5240677/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー5：くつろぎ",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6724507/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー6：ネイルとカラー",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6429663/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー7：ジェルライト",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3997392/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー8：施術",
+   "url": "img/g8.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3997390/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "beauty",
+ "template_slug": "beauty-nail",
+ "kata": {
+  "name": "世界観",
+  "reason": "アンティーク・植物・アートを配した完全個室のプライベートサロンで、雰囲気とアートで選ばれる店のため「世界観」型（暗色＋ローズ系の配色に変更）を選択"
+ }
+}
