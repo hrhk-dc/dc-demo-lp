@@ -1,0 +1,119 @@
+{
+ "name": "天ぷら 天秀",
+ "name_kana": "てんぷら てんひで",
+ "category": "天ぷら専門店",
+ "types": [
+  "restaurant"
+ ],
+ "address": "東京都新宿区西新宿7-12-21",
+ "postal_code": "160-0023",
+ "area": "新宿・西新宿",
+ "phone": "03-5386-3630",
+ "phone_digits": "0353863630",
+ "hours": [
+  {
+   "day": "月〜金",
+   "text": "11:30〜13:30（L.O.13:30）／17:00〜22:00（L.O.21:00）"
+  },
+  {
+   "day": "土・祝",
+   "text": "17:00〜22:00（L.O.21:00）"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "closed_days": "日曜日",
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "Sコース 11,000円",
+  "おまかせコース 13,200円",
+  "Aコース 10,450円",
+  "Bコース 8,250円",
+  "天重 1,650円",
+  "かき揚げ丼 1,300円",
+  "天ぷら定食 2,750円"
+ ],
+ "strengths": [
+  "明治三十六年から続く老舗「天兼」の技を受け継ぐ",
+  "カウンター10席を含む18席（テーブル8席）",
+  "毎朝豊洲市場で仕入れ／玉締め絞り胡麻油／継ぎ足しの天つゆ"
+ ],
+ "website": "https://www.ten-hide.com/",
+ "source_url": "https://www.ten-hide.com/",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF7-12-21+%E5%A4%A9%E3%81%B7%E3%82%89+%E5%A4%A9%E7%A7%80",
+ "business_status": "OPERATIONAL",
+ "access": "JR新宿駅西口 徒歩7分／丸ノ内線 新宿駅A18出口 徒歩4分／大江戸線 新宿西口駅D4出口 徒歩4分",
+ "sources": [
+  "https://www.ten-hide.com/（トップ・店舗情報・特定商取引法に基づく表記：住所・電話・営業時間・定休日・席数）",
+  "https://www.ten-hide.com/menu.html（コース・ランチ料金）",
+  "https://www.ten-hide.com/tenpura.html（沿革・こだわり）",
+  "https://www.ten-hide.com/scene.html（カウンター・テーブル）",
+  "https://www.ten-hide.com/sake.html（日本酒・ドリンク）",
+  "https://www.ten-hide.com/takeout.html（お持ち帰り）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "notes": "プロ版（和モダン型）。料金は店のメニュー料金のみ公式サイト掲載（税込）。店休日は日曜、公式のお知らせ欄に季節の営業案内（日曜ディナー営業・年末年始休業）があるが日付が古い可能性があるため載せず公式確認を促す。キャンセル料金は公式内で記載ゆれ（6,050円/8,250円）のため金額は載せない。予約フォーム・フォームは表示例。",
+ "fetched_at": "2026-12-18",
+ "images": [
+  {
+   "use": "トップ（天ぷらの盛り合わせ・イメージ）",
+   "url": "img/hero.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー：天ぷらのイメージ",
+   "url": "img/g1.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー：天ぷらのイメージ",
+   "url": "img/g2.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー：天ぷらのイメージ",
+   "url": "img/g3.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー：天ぷらのイメージ",
+   "url": "img/g4.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー：天ぷらのイメージ",
+   "url": "img/g5.webp",
+   "source": "フリー素材",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  },
+  {
+   "use": "ギャラリー／衣の写真：トップ写真から天ぷらの皿を切り出し",
+   "url": "img/g6.webp",
+   "source": "フリー素材（hero.webpの切り出し）",
+   "page": "",
+   "license": "前任が取得したフリー素材（Pexels等）。ページIDは記録なし。無断転載ではないことをご契約前に再確認し、店の実写真へ差し替える"
+  }
+ ],
+ "template": "food",
+ "template_slug": "food-sushi",
+ "images_from_template": false,
+ "kata": {
+  "name": "和モダン",
+  "reason": "江戸前天ぷらの老舗系譜の和食店（木目の和モダンな店内）のため、サンプルメーカーの「和モダン」型（和紙・墨・朱・明朝）を選択"
+ }
+}

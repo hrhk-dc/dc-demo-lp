@@ -1,0 +1,127 @@
+{
+ "name": "森田カイロプラクティック",
+ "category": "整体・カイロプラクティック",
+ "address": "東京都八王子市千人町2-4-4 プレデンシャル千人町1F",
+ "postal_code": "193-0835",
+ "area": "八王子市・西八王子",
+ "phone": "042-673-6786",
+ "phone_digits": "0426736786",
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜21:00"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜21:00"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜21:00"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜21:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜21:00"
+  },
+  {
+   "day": "土",
+   "text": "10:00〜18:00"
+  },
+  {
+   "day": "日",
+   "text": "10:00〜18:00"
+  }
+ ],
+ "hours_note": "祝日は10:00〜18:00",
+ "closed_days": null,
+ "menu": [
+  "カイロプラクティックコース 初検料2,000円／施術料5,000円／回数券25,000円（6回）"
+ ],
+ "strengths": [
+  "開院16周年・のべ25,000人以上",
+  "JACM認定院・西八王子駅徒歩3分",
+  "「ホームページを見た」で初検料無料（トップ記載。料金ページは1,000円の記載も残るため注記）"
+ ],
+ "website": "http://www.morita-chiropractic.com/",
+ "template_slug": "seitai-seitai",
+ "kata": {
+  "name": "LP",
+  "reason": "整体（悩み・症例→根本改善の理由→実績の数字→施術の流れ→料金とCTAの縦長訴求）のため「LP」型を選択。清潔感のあるティール配色"
+ },
+ "sources": [
+  "http://www.morita-chiropractic.com/（トップ・開院16周年・初検料特典）",
+  "http://www.morita-chiropractic.com/category/1330616.html（適応・症例）",
+  "http://www.morita-chiropractic.com/category/1330617.html（施術の流れ）",
+  "http://www.morita-chiropractic.com/category/1330618.html（コースと料金）",
+  "http://www.morita-chiropractic.com/category/1330619.html（スタッフ紹介）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5473182/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：キャンドルとタオル",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1926811/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：足の施術",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/19695966/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：足の施術",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5240677/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：足の施術",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6628700/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：タオルとアロマ",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7795827/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：施術ベッド",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/35884499/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：落ち着いた施術室",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/11774389/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "notes": "料金・流れ・症例・院長経歴は公式サイトの記載。トップは初検料無料、料金ページは1,000円の記載で食い違いがあるためデモ内で注記。",
+ "google_maps_url": "",
+ "business_status": "OPERATIONAL（公式サイト更新を確認）",
+ "fetched_at": "2026-12-18",
+ "template": "",
+ "images_from_template": false
+}

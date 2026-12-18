@@ -1,0 +1,109 @@
+{
+ "name": "有限会社東匠技建",
+ "category": "工務店・大工工事・リフォーム",
+ "address": "埼玉県朝霞市宮戸4-11-45",
+ "postal_code": "351-0031",
+ "area": "朝霞市",
+ "phone": "048-487-7141",
+ "phone_digits": "0484877141",
+ "hours": [],
+ "info_unavailable": {
+  "hours": "公式サイト（トップ・会社概要・お問い合わせ）に営業時間・定休日の記載なし。デモ内は「お電話でご確認」と表示"
+ },
+ "hours_note": "記載なし",
+ "closed_days": null,
+ "menu": [
+  "住まいのよろず事",
+  "住宅リフォーム",
+  "住宅新築",
+  "バリアフリー・高齢者用住宅"
+ ],
+ "strengths": [
+  "営業・打合せ・工事を大工1人で対応するため低コスト",
+  "どんな小さな大工工事も対応",
+  "新築は施工中も打ち合わせ可能",
+  "福祉住環境コーディネーター2級・総合建設業 埼玉県知事許可（般-20）62451号"
+ ],
+ "website": "http://www.tosho-giken.co.jp/",
+ "template_slug": "build-koumuten",
+ "kata": {
+  "name": "LP",
+  "reason": "工務店（悩み→解決→安心の理由→サービス→流れ→問い合わせの縦長訴求）のため、サンプルメーカーの「LP」型を選択。木の温かみのある生成り＋ブラウン配色"
+ },
+ "sources": [
+  "http://www.tosho-giken.co.jp/（トップ・サービス内容）",
+  "http://www.tosho-giken.co.jp/company/index.html（会社概要・資格・施工地域）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント：大工1人で全部対応・福祉住環境コーディネーター2級）"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17410734/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：大工工事",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8820187/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：木造の骨組み",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8829896/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：現場作業",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8830259/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：大工仕事",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/14953886/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：水まわり工事の道具",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5583116/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：内装塗装",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5798972/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：塗装作業",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/994164/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：道具",
+   "url": "img/g8.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5534767/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "notes": "お悩み・流れは公式サイトの内容をもとにした『表示例』と注記。営業時間は記載がないため載せない。料金表示なし。",
+ "google_maps_url": "",
+ "business_status": "OPERATIONAL（公式サイト更新を確認）",
+ "fetched_at": "2026-12-18",
+ "template": "",
+ "images_from_template": false
+}

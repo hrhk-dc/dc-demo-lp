@@ -1,0 +1,138 @@
+{
+ "name": "有限会社松島自動車工業",
+ "category": "自動車整備・板金塗装",
+ "address": "東京都江東区猿江1-15-3（第1工場）／東京都江東区北砂1-3-4（第2工場）",
+ "postal_code": "135-0003",
+ "area": "江東区",
+ "phone": "03-3631-5882",
+ "phone_digits": "0336315882",
+ "hours": [
+  {
+   "day": "月",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "火",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "水",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "木",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "金",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "土",
+   "text": "8:30〜18:30"
+  },
+  {
+   "day": "日",
+   "text": "定休日"
+  }
+ ],
+ "hours_note": "定休日は日曜日・祝日・第2土曜日",
+ "closed_days": "日曜日、祝日、第2土曜日",
+ "menu": [
+  "板金",
+  "塗装・キズリペア",
+  "ボディ・ガラスコーティング",
+  "自動車整備・点検",
+  "中古車販売・買取",
+  "自動車保険代理店（あいおい損保）"
+ ],
+ "strengths": [
+  "第1・第2工場の8人体制",
+  "修理中の代車は無料",
+  "修理した箇所は乗り続ける限り面倒を見る",
+  "保険修理の工賃20%キャッシュバック・アンケートでクオカード500円"
+ ],
+ "website": "http://www.matushima.com/",
+ "template_slug": "build-setsubi",
+ "kata": {
+  "name": "コーポレート",
+  "reason": "自動車整備・板金塗装の会社（事業内容・設立年・工場数など実績の数字で訴求）のため「コーポレート」型を選択。白基調＋紺＋赤"
+ },
+ "sources": [
+  "http://www.matushima.com/（トップ）",
+  "http://www.matushima.com/company.html（社長挨拶・会社概要）",
+  "http://www.matushima.com/service.html（サービス・特典）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4489794/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：整備士",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3807517/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：タイヤ交換",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3806249/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：車の下まわり",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4489749/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：リフト整備",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4489732/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：下回り整備",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/2244746/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：エンジンまわり",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/190574/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：診断機",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4116193/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：ボンネット内",
+   "url": "img/g8.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/1409999/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "notes": "個別の修理料金は公式サイトの掲載がデモ内に無く、料金は載せていない（見積り無料と記載）。流れは『表示例』。",
+ "google_maps_url": "",
+ "business_status": "OPERATIONAL（公式サイト更新を確認）",
+ "fetched_at": "2026-12-18",
+ "template": "",
+ "images_from_template": false
+}

@@ -1,0 +1,46 @@
+{
+ "name": "ジョン石橋ビルダーズ",
+ "legal_name": "株式会社ジョン石橋ビルダーズ",
+ "category": "工務店",
+ "address": "東京都世田谷区喜多見3-25-11",
+ "area": "世田谷区喜多見",
+ "phone": "03-3417-1908",
+ "phone_digits": "0334171908",
+ "email": "info@j1484.co.jp",
+ "hours": [
+  {"day":"月","text":"8:00〜19:00（電話受付）"},
+  {"day":"火","text":"8:00〜19:00（電話受付）"},
+  {"day":"水","text":"8:00〜19:00（電話受付）"},
+  {"day":"木","text":"8:00〜19:00（電話受付）"},
+  {"day":"金","text":"8:00〜19:00（電話受付）"},
+  {"day":"土","text":"8:00〜19:00（電話受付）"},
+  {"day":"日","text":"定休日（祝日も定休）"}
+ ],
+ "closed_days": "日曜・祝日",
+ "strengths": ["品質の見える化（測って数字にしてから提案）", "赤外線カメラ・含水計・ファイバースコープ・騒音計を活用", "耐震診断・耐震補強・インスペクション・雨漏れ調査・防音工事に対応", "法令に基づく管理基準を徹底"],
+ "menu": ["注文住宅（新築）", "リフォーム", "耐震診断・耐震補強", "住宅調査診断（インスペクション）", "雨漏れ調査診断", "防音工事"],
+ "website": "http://j1484.co.jp/",
+ "source_url": "http://j1484.co.jp/",
+ "sources": [
+  "http://j1484.co.jp/（公式。Cloudflareのブラウザ確認ページが返り、curl/WebFetchでは本文を取得できなかった。メールアドレス info@j1484.co.jp と『品質の見える化＝赤外線カメラ・含水計・ファイバースコープ・騒音計』は outbox_drafts/candidates10_2026-12-18.md の事前確認結果を使用）",
+  "https://www.ekiten.jp/shop_3068661/ ほか企業情報ページ（住所・電話03-3417-1908・電話受付8:00〜19:00・日祝定休・事業内容。複数ディレクトリで電話番号が一致）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "notes": "プロ版（コーポレート型）。公式サイトはボット確認ページのため本文を直接取得できず、所在地・電話・受付時間・事業内容は外部の企業情報ページ（複数一致）で補い、本文にその旨を注記。計測機器の説明・計測レポート・進め方は『表示例』。個別化ポイント『品質の見える化（測って数字にしてから提案）』を専用セクション・タブ・レポートで反映。送信前に公式サイトで住所・電話・時間を再確認すること。写真はすべてフリー素材のイメージ。",
+ "fetched_at": "2026-12-18",
+ "business_status": "OPERATIONAL（企業情報ページに掲載あり。閉店・休業の記載は見つからず）",
+ "images": [
+  {"use":"トップ（壁の点検・イメージ）","url":"img/hero.webp","source":"Pexels","page":"https://www.pexels.com/photo/8470047/","license":"Pexels License（商用利用可・クレジット不要）"},
+  {"use":"ギャラリー1","url":"img/g1.webp","source":"Pexels","page":"https://www.pexels.com/photo/6474459/","license":"Pexels License"},
+  {"use":"ギャラリー2","url":"img/g2.webp","source":"Pexels","page":"https://www.pexels.com/photo/7937963/","license":"Pexels License"},
+  {"use":"ギャラリー3","url":"img/g3.webp","source":"Pexels","page":"https://www.pexels.com/photo/7937758/","license":"Pexels License"},
+  {"use":"ギャラリー4","url":"img/g4.webp","source":"Pexels","page":"https://www.pexels.com/photo/7937365/","license":"Pexels License"},
+  {"use":"ギャラリー5","url":"img/g5.webp","source":"Pexels","page":"https://www.pexels.com/photo/8292785/","license":"Pexels License"},
+  {"use":"ギャラリー6","url":"img/g6.webp","source":"Pexels","page":"https://www.pexels.com/photo/4792480/","license":"Pexels License"},
+  {"use":"ギャラリー7","url":"img/g7.webp","source":"Pexels","page":"https://www.pexels.com/photo/271667/","license":"Pexels License"},
+  {"use":"事業内容の写真","url":"img/sig.webp","source":"Pexels","page":"https://www.pexels.com/photo/7937668/","license":"Pexels License"}
+ ],
+ "template": "build",
+ "template_slug": "build-koumuten",
+ "kata": {"name":"コーポレート","reason":"『品質の見える化』を数字・機器・実績で訴求する企業型の工務店のため、白基調×ネイビー、実績の数字・事業内容・計測レポートで見せる「コーポレート」型を選択"}
+}

@@ -1,0 +1,103 @@
+{
+ "name": "株式会社浅井自動車工業",
+ "category": "自動車整備・鈑金（トラック）",
+ "address": "埼玉県越谷市谷中町4丁目287",
+ "postal_code": "343-0856",
+ "area": "越谷市",
+ "phone": "048-966-2480",
+ "phone_digits": "0489662480",
+ "fax": "048-963-7707",
+ "email": "info@asai-auto.com",
+ "hours": [
+  {
+   "day": "平日",
+   "text": "8:30〜18:00"
+  }
+ ],
+ "hours_note": "表示例：公式サイトに営業時間・定休日の明記なし（採用情報の就業時間8:30〜18:00をもとにした仮表示）。年末年始休み 2026-12-29〜2027-01-04（公式お知らせ）。",
+ "menu": [
+  "トラック車検・整備",
+  "鈑金・塗装・製作",
+  "保険修理対応",
+  "部品販売"
+ ],
+ "strengths": [
+  "認証工場 4-5279",
+  "1984年設立・従業員15人",
+  "OBD検査による故障診断",
+  "荷台の床板を厚さ18mm・幅300mmの竹材に張り替える施工事例（個別化ポイント）"
+ ],
+ "website": "https://asai-auto.com/",
+ "template_slug": "build-setsubi",
+ "kata": {
+  "name": "コーポレート",
+  "reason": "トラック整備・鈑金の法人向け工場（設立年・従業員数・認証工場番号など実績の数字、施工事例の写真と工程で訴求）のため白基調＋紺＋橙のコーポレート型を選択"
+ },
+ "sources": [
+  "https://asai-auto.com/（トップ：コンセプト・サービス案内・製作事例・代表挨拶・会社概要）",
+  "https://asai-auto.com/2026/09/09/open/（年末年始休み）",
+  "https://asai-auto.com/recruit/（採用情報・就業時間）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "施工事例（イメージ）",
+   "url": "img/g6.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：エンジンまわり",
+   "url": "img/g1.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：整備待ちのトラック",
+   "url": "img/g3.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：特装車",
+   "url": "img/g4.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：キャブ下点検",
+   "url": "img/g7.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：工具の手元",
+   "url": "img/g8.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：エンジン部品",
+   "url": "img/g2.webp",
+   "source": "Pexels（フリー素材）",
+   "page": "写真IDは前任の取得ログに記録なし",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "notes": "料金は載せていない（公式に料金表PDFあり）。営業時間・流れ・施工事例の写真は『表示例／イメージ』と注記。公式の施工写真は転載していない。",
+ "business_status": "OPERATIONAL（公式サイト2026-09更新を確認）",
+ "fetched_at": "2026-12-18"
+}

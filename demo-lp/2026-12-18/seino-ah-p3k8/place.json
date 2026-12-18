@@ -1,0 +1,143 @@
+{
+ "name": "セイノ動物病院",
+ "legal_name": "有限会社セイノ動物病院",
+ "category": "動物病院",
+ "address": "埼玉県さいたま市緑区原山4-6-4",
+ "postal_code": "336-0931",
+ "area": "さいたま市緑区原山",
+ "phone": "048-881-3828",
+ "phone_digits": "0488813828",
+ "fax": "048-881-1319",
+ "hours": [
+  {
+   "day": "月",
+   "text": "午前 9:00〜12:00　午後 4:00〜7:00"
+  },
+  {
+   "day": "火",
+   "text": "午前 9:00〜12:00　午後 4:00〜7:00"
+  },
+  {
+   "day": "水",
+   "text": "午前 9:00〜12:00　午後 4:00〜7:00"
+  },
+  {
+   "day": "木",
+   "text": "休診"
+  },
+  {
+   "day": "金",
+   "text": "午前 9:00〜12:00　午後 4:00〜7:00"
+  },
+  {
+   "day": "土",
+   "text": "午前 9:00〜12:00　午後 4:00〜7:00"
+  },
+  {
+   "day": "日・祝",
+   "text": "午前 9:00〜12:00　午後は休診（祝日も同じ）"
+  }
+ ],
+ "closed_days": "木曜日（日曜・祝日は午後のみ休診）",
+ "animals": [
+  "犬",
+  "猫",
+  "小鳥",
+  "ウサギ",
+  "ハムスター など"
+ ],
+ "access": "JR浦和駅東口から国際興業バス1番線／JR東浦和駅から浦和駅西口行きバス、「原山3丁目」下車すぐ。駐車場4台",
+ "emergency": "時間外は病院へ電話。21時〜3時の急患はどうぶつの総合病院（048-229-7299）へ",
+ "website": "http://www.wan-nyan-ah.com/",
+ "source_url": "http://www.wan-nyan-ah.com/",
+ "sources": [
+  "http://www.wan-nyan-ah.com/（トップ：住所・電話・診療時間・休診・時間外案内）",
+  "http://www.wan-nyan-ah.com/info.html（診療案内：診療動物・診察時間表）",
+  "http://www.wan-nyan-ah.com/access.html（アクセス：バス・駐車場）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "notes": "プロ版（ポップ型）。ペットホテル・トリミング・病院案内・FAQ は公式サイトが『作成中』のため内容を作らず『準備中』と記載。症状チェック・来院の流れは『表示例』。写真はすべてフリー素材のイメージ。",
+ "fetched_at": "2026-12-18",
+ "business_status": "OPERATIONAL（公式サイトに『3月の診療時間の変更・臨時休診はありません』の掲示）",
+ "images": [
+  {
+   "use": "トップ（診察のイメージ）",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7470754/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー1",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/39550296/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー2",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6234618/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー3",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/4074726/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー4",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7329892/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー5",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/16395150/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー6",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/406014/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "ギャラリー7",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/6816836/",
+   "license": "Pexels License"
+  },
+  {
+   "use": "診療案内の写真",
+   "url": "img/sig.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/9341729/",
+   "license": "Pexels License"
+  }
+ ],
+ "template": "seitai",
+ "template_slug": "seitai-seikotsu",
+ "kata": {
+  "name": "ポップ・EC",
+  "reason": "動物病院は「やさしさ・親しみやすさ」で選ばれる店のため、明るい色と丸みのポップ型（オレンジ×ミント、丸ゴシック）を選択"
+ },
+ "strengths": [
+  "犬・猫・小鳥・ウサギ・ハムスターなどを診療",
+  "夜9時〜深夜3時の急患は総合病院へ案内",
+  "敷地内に駐車場4台"
+ ],
+ "menu": [
+  "診療案内",
+  "ペットホテル",
+  "トリミング"
+ ]
+}
