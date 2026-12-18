@@ -1,0 +1,106 @@
+{
+ "name": "alpha",
+ "name_kana": "アルファ",
+ "category": "美容室",
+ "types": [
+  "hair_salon"
+ ],
+ "address": "埼玉県所沢市緑町2-7-17 新井ビル 2F",
+ "postal_code": "359-1111",
+ "area": "所沢・新所沢",
+ "phone": "04-2935-4327",
+ "phone_digits": "0429354327",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "カット",
+  "カラー",
+  "ダブルカラー・ハイライト",
+  "パーマ",
+  "縮毛矯正・ストレート",
+  "トリートメント",
+  "マツエク",
+  "まつ毛パーマ（ラッシュリフト）",
+  "美眉コーディネート"
+ ],
+ "strengths": [
+  "お客様にゆっくり過ごしていただきたいという思いから予約制",
+  "ヘアスタイリスト4名とアイデザイナーが在籍",
+  "ヘアとまつ毛（マツエク・まつ毛パーマ）を同じお店で"
+ ],
+ "website": "https://peraichi.com/landing_pages/view/alpha2019",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%B7%91%E7%94%BA2-7-17+alpha",
+ "business_status": "OPERATIONAL",
+ "access": "新所沢エリア（所沢市緑町）",
+ "sources": [
+  "https://peraichi.com/landing_pages/view/alpha2019（住所・電話・営業時間・メニュー・スタッフ・予約制の記載）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "notes": "営業時間：ヘア9〜19時（カット最終18時・カラーパーマ最終17時）、まつエク9〜17時（最終15時）。店休日は日付指定のため載せない。料金は載せない。曜日ごとの定休は情報源に無い。",
+ "fetched_at": "2026-12-18",
+ "images": [
+  {
+   "use": "トップ",
+   "url": "img/hero-wide.webp, img/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真1",
+   "url": "https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/13138476/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真2",
+   "url": "https://images.pexels.com/photos/3993133/pexels-photo-3993133.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "写真3",
+   "url": "https://images.pexels.com/photos/8218487/pexels-photo-8218487.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=900&h=600",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8218487/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "beauty",
+ "template_slug": "beauty-hair",
+ "images_from_template": true
+}

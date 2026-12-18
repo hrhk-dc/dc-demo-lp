@@ -1,6 +1,15 @@
 {
- "count": 129,
+ "count": 130,
  "demos": [
+  {
+   "date": "2026-12-18",
+   "slug": "alpha-shintokorozawa-h7k2",
+   "name": "alpha",
+   "category": "美容室",
+   "area": "所沢・新所沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/alpha-shintokorozawa-h7k2/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%B7%91%E7%94%BA2-7-17+alpha"
+  },
   {
    "date": "2026-12-14",
    "slug": "wadachi-sample-e08b",
