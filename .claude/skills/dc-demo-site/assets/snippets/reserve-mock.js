@@ -1,4 +1,4 @@
-/* ネット予約のイメージ（5万円プランの見本。送信はしない）
+/* ネット予約のイメージ（見本。送信はしない。料金・プランのタグは付けない）
    open-status.js の HOURS / WD / toMin / nowJST を先に読み込んでおくこと。
    HTML側に必要なもの：
      <form class="rv-box" onsubmit="return false">

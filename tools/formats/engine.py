@@ -6,7 +6,7 @@
 
 共通で入るもの（format v2）：ファーストビュー／ページ内ナビ／使い方で選ぶ／お品書き（ジャンル独自）／
 シグネチャー（ジャンル独自）／仕事・こだわり／店主のあいさつ／席・空間／評判／流れ（出前・初めての方へ等）／
-予約（5万円）＋LINE（3万円）／お知らせ＋店休日カレンダー／よくある質問／営業時間・アクセス／固定ボタン／フッター
+予約＋LINE／お知らせ＋店休日カレンダー／よくある質問／営業時間・アクセス／固定ボタン／フッター
 """
 import re, json, math, random, urllib.parse
 from html import escape as E
@@ -87,7 +87,7 @@ def sns_row(links=None):
             out += f'<a class="sns-i" href="{E(links[n])}" target="_blank" rel="noopener" aria-label="{n}">{ic}</a>'
         else:
             out += f'<span class="sns-i" role="img" aria-label="{n}（連携イメージ）" aria-disabled="true">{ic}</span>'
-    return (f'<div class="sns"><p class="sns-t">SNSとの連携イメージ<span class="tag">3万円プランの機能イメージ</span></p><div class="sns-row">{out}</div>'
+    return (f'<div class="sns"><p class="sns-t">SNSとの連携イメージ</p><div class="sns-row">{out}</div>'
             '<p class="sns-n">ご契約後、お店のアカウントとつなげます（リンクはサンプルのため無効）</p></div>')
 DNUM = {"日": 0, "月": 1, "火": 2, "水": 3, "木": 4, "金": 5, "土": 6}
 
@@ -189,11 +189,11 @@ def reserve(title="ご予約", lead="日にち・人数・時間を選ぶだけ�
         mid = '<label>メニュー</label><div class="chips" id="rv-menu">' + "".join(f'<button type="button" aria-pressed="{"true" if i==0 else "false"}">{m}</button>' for i, m in enumerate(menus or [])) + "</div>"
     form = (f'<form class="rv-box" onsubmit="return false"><label>日にち</label><div class="chips" id="rv-days"></div>{mid}'
             '<label>時間</label><div class="chips" id="rv-times"></div><button type="submit" id="rv-go">この内容で予約する</button><p id="rv-msg" role="status"></p></form>')
-    line = (f'<div class="line-box"><div class="qr" aria-hidden="true"></div><div><span class="tag">3万円プランの機能イメージ</span>'
+    line = (f'<div class="line-box"><div class="qr" aria-hidden="true"></div><div>'
             f'<p><b>LINEで友だち追加</b><br>{line_text}</p><span class="lbtn" aria-disabled="true">友だち追加</span></div></div>')
     if mode == "none":  # 予約のない業態：LINEの案内だけ出す
-        return sec("rv", "reserve", h2(title, lead, "3万円プランの機能イメージ") + line, extra=' data-noreserve="1"')
-    return sec("rv", "reserve", h2(title, lead, "5万円プランの機能イメージ") + form + line)
+        return sec("rv", "reserve", h2(title, lead) + line, extra=' data-noreserve="1"')
+    return sec("rv", "reserve", h2(title, lead) + form + line)
 
 def news(items, closed_label):
     li = "".join(f"<li><time>{d}</time><span>{t}</span></li>" for d, t in items)

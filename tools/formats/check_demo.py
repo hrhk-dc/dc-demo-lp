@@ -124,9 +124,6 @@ def main():
     if place.get("hours"):
         check('id="status"' in html and "Asia/Tokyo" in html, "営業中バッジ（日本時間で判定）")
     check("output=embed" in html, "地図の埋め込み")
-    # 「○万円プランの機能イメージ」は料金・機能の説明。お手本と同じく、予約・LINE・SNSの機能の上に必ず残す（2026-12-04 方針。実店舗デモでも消さない）
-    check("5万円プランの機能イメージ" in text or "五万円プランの機能イメージ" in text or "data-noreserve" in html, "予約イメージ（5万円プランのタグ）")
-    check("3万円プランの機能イメージ" in text or "三万円プランの機能イメージ" in text, "LINEイメージ（3万円プランのタグ）")
     daily_checks(html, text, check)
     plan_checks(html, check)
     name_checks(d, html, text, place, check)
@@ -149,21 +146,17 @@ def main():
 
 
 # ---------------- 公開前チェック3点（2026-12-04 追加。違反したら公開しない） ----------------
-TAGRE = r"[0-9０-９五三]万円プランの(?:<wbr>)?機能イメージ"
+# 【2】料金・プラン表示を入れない（2026-12-18 ユーザー指示。旧「機能イメージ表示を落とさない」は廃止）
+PLAN_RE = re.compile(r"[0-9０-９一二三四五六七八九十百]+(?:\.[0-9]+)?万円(?:\s*(?:<wbr>)?\s*)プラン|機能イメージ|この見本の内容|全プラン共通|PRO\s*PLAN|プラン(?:に含まれ|の違い|比較)|1万円プラン|(?:ライト|スタンダード|プロ|フル)プラン|月額?\s*[0-9,]+円（?(?:保守|管理)", re.I)
 
 
 def plan_checks(html, check):
-    """【2】予約・LINE・SNS の機能の上に『○万円プランの機能イメージ』が残っている（セクションごと落とさない）"""
-    check('id="reserve"' in html, "プラン表示：予約（LINE）セクションがある（お手本のセクションを落とさない）")
-    m = re.search(r'<section\b[^>]*\bid="reserve"[\s\S]*?</section>', html)
-    rv = m.group(0) if m else ""
-    if 'class="rv-box"' in rv:
-        check(re.search(r"5万円プランの(?:<wbr>)?機能イメージ", rv), "プラン表示：ネット予約の上に『5万円プランの機能イメージ』")
-    if 'class="line-box"' in rv:
-        lb = re.search(r'<div class="line-box"[\s\S]*?</div></div>', rv)
-        check(lb and re.search(TAGRE, lb.group(0)), "プラン表示：LINEの上に『3万円プランの機能イメージ』")
-    sn = re.search(r'<p class="sns-t">[\s\S]*?</p>', html)
-    check(sn and re.search(TAGRE, sn.group(0)), "プラン表示：フッターSNSの上に『3万円プランの機能イメージ』")
+    """料金・プラン表示（○万円プラン／機能イメージ／この見本の内容／PRO PLAN 等）が1つでも入っていたら不合格。店のメニュー料金は対象外"""
+    body = re.sub(r"<script\b[\s\S]*?</script>|<style\b[\s\S]*?</style>", "", html, flags=re.I)
+    txt = re.sub(r"<[^>]+>", "", body.replace("<wbr>", ""))
+    hits = sorted({m.group(0) for m in PLAN_RE.finditer(txt)})
+    check('id="plan"' not in html, "プラン紹介セクション（id=plan）がない")
+    check(not hits, "料金・プラン表示の語が本文にない", "、".join(hits[:5]))
 
 
 CORP = re.compile(r"株式会社|有限会社|合同会社|[（(](株|有|合)[）)]")
