@@ -130,5 +130,9 @@
  ],
  "template": "beauty",
  "template_slug": "beauty-hair",
- "images_from_template": true
+ "images_from_template": true,
+ "kata": {
+  "name": "世界観",
+  "reason": "美容室（予約制でゆっくり過ごす雰囲気で選ばれる店）のため、サンプルメーカーの「世界観」型（gold）を選択"
+ }
 }
