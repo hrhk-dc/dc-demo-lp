@@ -1,0 +1,134 @@
+{
+ "name": "alpha",
+ "name_kana": "アルファ",
+ "category": "美容室",
+ "types": [
+  "hair_salon"
+ ],
+ "address": "埼玉県所沢市緑町2-7-17 新井ビル 2F",
+ "postal_code": "359-1111",
+ "area": "所沢・新所沢",
+ "phone": "04-2935-4327",
+ "phone_digits": "0429354327",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "火",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "水",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "木",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "金",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "土",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  },
+  {
+   "day": "日",
+   "text": "9:00〜19:00（ヘア）,9:00〜17:00（まつエク）"
+  }
+ ],
+ "closed_days": null,
+ "rating": null,
+ "review_count": null,
+ "review_points": [],
+ "menu": [
+  "カット",
+  "カラー",
+  "ダブルカラー・ハイライト",
+  "パーマ",
+  "縮毛矯正・ストレート",
+  "トリートメント",
+  "マツエク",
+  "まつ毛パーマ（ラッシュリフト）",
+  "美眉コーディネート"
+ ],
+ "strengths": [
+  "お客様にゆっくり過ごしていただきたいという思いから予約制",
+  "ヘアスタイリスト4名とアイデザイナーが在籍",
+  "ヘアとまつ毛（マツエク・まつ毛パーマ）を同じお店で"
+ ],
+ "website": "https://peraichi.com/landing_pages/view/alpha2019",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%B7%91%E7%94%BA2-7-17+alpha",
+ "business_status": "OPERATIONAL",
+ "access": "新所沢エリア（所沢市緑町）",
+ "sources": [
+  "https://peraichi.com/landing_pages/view/alpha2019（住所・電話・営業時間・メニュー・スタッフ・予約制の記載）",
+  "outbox_drafts/candidates10_2026-12-18.md（個別化ポイント）"
+ ],
+ "notes": "10万円プラン（プロ）版：ミセルプラスのサンプルメーカー（世界観×プロ）の構成を参考。料金は公式サイト掲載のもの。店休日は日付指定のため載せない。まつ毛の最終受付は公式サイト内で15時と16時の記載ゆれがあるため載せない。",
+ "fetched_at": "2026-12-18",
+ "images": [
+  {
+   "use": "トップ（美容室のミラーとカット・イメージ）",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7755251/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：カットのイメージ",
+   "url": "img/g1.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7755222/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：ミラー前のイメージ",
+   "url": "img/g2.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3993133/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：まつ毛のイメージ",
+   "url": "img/g3.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7755523/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：アイデザインのイメージ",
+   "url": "img/g4.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/8554941/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：スタイリングのイメージ",
+   "url": "img/g5.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17784004/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：サロンのイメージ",
+   "url": "img/g6.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/13138476/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー：ヘアケアのイメージ",
+   "url": "img/g7.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3356170/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template": "beauty",
+ "template_slug": "beauty-hair",
+ "images_from_template": true
+}
