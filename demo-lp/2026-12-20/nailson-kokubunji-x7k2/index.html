@@ -1,195 +1,256 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>NAILS ON salon&amp;school｜国立・国分寺のネイルサロン＆スクール</title>
-<meta name="description" content="JR国立駅北口徒歩5分。JNA認定校・JNA認定ネイルサロン NAILS ON salon&school。サロンとスクール、英語対応スタッフ在籍。完全予約制。">
+<title>NAILS ON salon&amp;school｜国分寺・国立駅北口のネイルサロン＆スクール</title>
+<meta name="description" content="JR国立駅北口から徒歩5分。JNA認定校・JNA認定ネイルサロン、サロンとスクールが一緒になったネイルの場所。完全予約制、英語対応スタッフ在籍。">
+<meta property="og:title" content="NAILS ON salon&amp;school｜国分寺・国立駅北口のネイルサロン＆スクール">
+<meta property="og:description" content="JNA認定校 × JNA認定ネイルサロン。「きれいにしたい」も「学んでみたい」も、まずは気軽にご相談ください。">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--pink:#ff5c8a;--coral:#ff8a5c;--yellow:#ffc94d;--mint:#3ec6a7;--blue:#4d96ff;--ink:#2b2430;--bg:#fff8f2;--card:#ffffff}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8}
+:root{--ink:#3a2c26;--sub:#7a6a61;--bg:#faf6f1;--card:#fff;--gold:#b08a4f;--gold-d:#96703c;--line:#e8ddd2;--dark:#2e2320}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Kaku Gothic New",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:50;background:rgba(255,248,242,.92);backdrop-filter:blur(8px);border-bottom:3px dotted #ffd3e0}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-.logo{font-weight:900;font-size:1.25rem;letter-spacing:.04em}
-.logo span{color:var(--pink)}
-.nav nav{display:flex;gap:22px;font-size:.92rem;font-weight:700}
-.nav nav a:hover{color:var(--pink)}
-.btn{display:inline-block;padding:13px 30px;border-radius:999px;background:var(--pink);color:#fff;font-weight:800;box-shadow:0 6px 0 #d63d6c;transition:.15s}
-.btn:hover{transform:translateY(3px);box-shadow:0 3px 0 #d63d6c}
-.btn.sub{background:var(--mint);box-shadow:0 6px 0 #2a9a80}
-.hero{position:relative;overflow:hidden;padding:84px 0 72px;background:linear-gradient(135deg,#ffe3ee 0%,#fff3d6 55%,#dff6ef 100%)}
-.blob{position:absolute;border-radius:50%;opacity:.55}
-.b1{width:340px;height:340px;background:#ffb3c9;top:-120px;right:-60px}
-.b2{width:220px;height:220px;background:#ffe29a;bottom:-90px;left:6%}
-.b3{width:140px;height:140px;background:#a8e6d5;top:40px;left:42%}
-.hero .wrap{position:relative}
-.badge{display:inline-block;background:#fff;border:2px solid var(--pink);color:var(--pink);font-weight:800;font-size:.85rem;padding:4px 16px;border-radius:999px;margin-bottom:20px}
-h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.25;font-weight:900}
-h1 .hl{background:linear-gradient(transparent 62%,#ffd3e0 62%)}
-.hero p.lead{margin:22px 0 30px;font-size:1.08rem;max-width:620px}
-.hero .cta{display:flex;gap:16px;flex-wrap:wrap}
-.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:52px}
-.point{background:var(--card);border-radius:22px;padding:24px;box-shadow:0 10px 28px rgba(255,92,138,.14)}
-.point .ic{font-size:1.7rem}
-.point h3{margin:8px 0 6px;font-size:1.05rem}
-.point p{font-size:.92rem;color:#5c5464}
-section{padding:78px 0}
-.sec-head{text-align:center;margin-bottom:44px}
-.sec-head .en{color:var(--pink);font-weight:900;letter-spacing:.28em;font-size:.82rem}
-.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:900;margin-top:6px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
-.card{background:var(--card);border-radius:24px;overflow:hidden;box-shadow:0 10px 28px rgba(43,36,48,.08)}
-.card .thumb{height:150px;display:flex;align-items:center;justify-content:center;font-size:3rem}
-.t1{background:linear-gradient(135deg,#ffb3c9,#ff8a5c)}
-.t2{background:linear-gradient(135deg,#ffe29a,#ffc94d)}
-.t3{background:linear-gradient(135deg,#a8e6d5,#3ec6a7)}
-.t4{background:linear-gradient(135deg,#b3d4ff,#4d96ff)}
-.card .body{padding:22px}
-.card h3{font-size:1.1rem;margin-bottom:8px}
-.card p{font-size:.93rem;color:#5c5464}
-.school{background:linear-gradient(135deg,#2b2430,#453a52);color:#fff;border-radius:36px;padding:56px 40px}
-.school h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:900}
-.school .en{color:var(--yellow);font-weight:900;letter-spacing:.28em;font-size:.82rem}
-.school ul{list-style:none;margin:26px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.school li{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;font-size:.95rem}
-.faq details{background:#fff;border-radius:18px;padding:20px 24px;margin-bottom:14px;box-shadow:0 6px 20px rgba(43,36,48,.06)}
-.faq summary{font-weight:800;cursor:pointer}
-.faq p{margin-top:10px;color:#5c5464;font-size:.95rem}
-.access{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
-.info{background:#fff;border-radius:24px;padding:32px;box-shadow:0 10px 28px rgba(43,36,48,.08)}
-.info table{width:100%;border-collapse:collapse;font-size:.95rem}
-.info th{text-align:left;padding:12px 8px 12px 0;color:var(--pink);white-space:nowrap;vertical-align:top}
-.info td{padding:12px 0;border-bottom:1px dotted #e8dfe6}
-.map{background:linear-gradient(135deg,#dff6ef,#ffe3ee);border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:36px;text-align:center}
-.map .pin{font-size:3rem}
-footer{background:#2b2430;color:#cfc6d8;padding:54px 0 34px;text-align:center}
-footer .flogo{color:#fff;font-weight:900;font-size:1.5rem;margin-bottom:10px}
-footer .flogo span{color:var(--pink)}
-footer small{display:block;margin-top:22px;color:#8d8299}
-.demo-note{background:#fff3d6;border:2px dashed var(--yellow);border-radius:16px;padding:14px 20px;font-size:.88rem;text-align:center;margin:28px auto 0;max-width:760px}
-@media(max-width:760px){.nav nav{display:none}.access{grid-template-columns:1fr}.school{padding:40px 24px}}
+h1,h2,h3,.mincho{font-family:"Shippori Mincho",serif}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:1080px;margin:0 auto}
+.logo{font-family:"Shippori Mincho",serif;font-weight:700;font-size:18px;letter-spacing:.04em}
+.logo small{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:10px;color:var(--sub);letter-spacing:.18em}
+nav.gn{display:flex;gap:22px;font-size:13px;font-weight:500}
+nav.gn a:hover{color:var(--gold-d)}
+@media(max-width:760px){nav.gn{display:none}}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#f6ede2,#faf6f1 60%)}
+.hero-in{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:64px 20px 56px;max-width:1080px;margin:0 auto}
+@media(max-width:760px){.hero-in{grid-template-columns:1fr;padding:40px 20px}}
+.kicker{color:var(--gold-d);font-size:12px;letter-spacing:.28em;font-weight:700;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,5.4vw,48px);line-height:1.45;font-weight:700}
+.hero p.lead{margin:20px 0 26px;color:var(--sub);font-size:15px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:14px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(150,112,60,.25)}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#fff}
+.btn-line{border:1.5px solid var(--gold);color:var(--gold-d);background:#fff}
+.hero-img{border-radius:24px;overflow:hidden;box-shadow:0 24px 48px rgba(58,44,38,.18)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.note{font-size:11px;color:var(--sub);margin-top:8px}
+.mq{overflow:hidden;background:var(--dark);color:#e9dcc9;padding:10px 0;white-space:nowrap}
+.mq div{display:inline-block;animation:mq 28s linear infinite;font-family:"Shippori Mincho",serif;letter-spacing:.14em;font-size:13px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.badges{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:36px 20px;max-width:1080px;margin:0 auto}
+@media(max-width:760px){.badges{grid-template-columns:repeat(2,1fr)}}
+.badge{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 14px;text-align:center}
+.badge b{display:block;font-family:"Shippori Mincho",serif;font-size:17px;color:var(--gold-d)}
+.badge span{font-size:12px;color:var(--sub)}
+section{padding:72px 0}
+.sec-head{margin-bottom:36px}
+.sec-head .en{color:var(--gold);letter-spacing:.3em;font-size:11px;font-weight:700}
+.sec-head h2{font-size:clamp(24px,4vw,34px);margin-top:6px}
+.sec-head p{color:var(--sub);margin-top:10px;font-size:14px;max-width:640px}
+.num{font-family:"Shippori Mincho",serif;color:var(--gold);font-size:13px;letter-spacing:.2em}
+.entry{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.entry{grid-template-columns:1fr}}
+.entry a{border-radius:20px;padding:30px 28px;color:#fff;position:relative;overflow:hidden}
+.entry a.salon{background:linear-gradient(140deg,#8a6a45,#5f4630)}
+.entry a.school{background:linear-gradient(140deg,#4c3a33,#2e2320)}
+.entry h3{font-size:22px;margin-bottom:8px}
+.entry p{font-size:13px;opacity:.88}
+.entry .go{margin-top:16px;font-weight:700;font-size:13px}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media(max-width:760px){.grid4{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card h3{font-size:18px;margin-bottom:10px}
+.card p{font-size:14px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:16px 18px;text-align:left;font-size:14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#f3eadf;font-family:"Shippori Mincho",serif;white-space:nowrap}
+tr:last-child td,tr:last-child th{border-bottom:none}
+.cov-wrap{overflow:hidden;padding:10px 0 4px}
+.cov{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 20px 18px;scrollbar-width:none}
+.cov::-webkit-scrollbar{display:none}
+.cov figure{flex:0 0 min(72vw,300px);scroll-snap-align:center;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px rgba(58,44,38,.16);transform:perspective(900px) rotateY(-7deg);transition:transform .4s}
+.cov figure:hover{transform:perspective(900px) rotateY(0)}
+.cov img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+@media(max-width:760px){.split{grid-template-columns:1fr}}
+.split img{border-radius:20px;aspect-ratio:4/3.2;object-fit:cover;width:100%}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:760px){.steps{grid-template-columns:1fr 1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.step b{font-family:"Shippori Mincho",serif;color:var(--gold);font-size:22px;display:block}
+.step h3{font-size:15px;margin:6px 0}
+.step p{font-size:13px;color:var(--sub)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q. ";color:var(--gold-d);font-family:"Shippori Mincho",serif}
+details p{margin-top:10px;font-size:14px;color:var(--sub)}
+.dark{background:var(--dark);color:#f2e9dc}
+.dark .sec-head p{color:#c9b8a6}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+.info table{background:transparent;border-color:#4a3a33;color:#f2e9dc}
+.info th{background:#3a2c26;color:#e9dcc9}
+.info td,.info th{border-color:#4a3a33}
+.map{border-radius:18px;overflow:hidden;min-height:300px;background:#3a2c26;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px}
+.map a{color:#e9dcc9;font-weight:700;border:1.5px solid var(--gold);border-radius:999px;padding:12px 24px}
+footer{background:#241b18;color:#b8a693;padding:44px 0 110px;font-size:12px;text-align:center}
+footer .fl{font-family:"Shippori Mincho",serif;color:#f2e9dc;font-size:17px;margin-bottom:10px}
+.fnav{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(46,35,32,.96);display:flex}
+.fnav a{flex:1;text-align:center;color:#f2e9dc;padding:13px 4px;font-size:12px;font-weight:700}
+.fnav a+a{border-left:1px solid #4a3a33}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div{animation:none}html{scroll-behavior:auto}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NailSalon","name":"NAILS ON salon&school","address":{"@type":"PostalAddress","addressRegion":"東京都","addressLocality":"国分寺市","streetAddress":"光町1-38-7 1991Kunitachi 2a"},"openingHours":"Mo-Su 09:30-17:00"}
+</script>
 </head>
 <body>
-<header>
-  <div class="wrap nav">
-    <div class="logo">NAILS <span>ON</span> salon&amp;school</div>
-    <nav>
-      <a href="#about">サロンについて</a>
-      <a href="#menu">メニュー</a>
-      <a href="#school">スクール</a>
-      <a href="#access">アクセス</a>
-    </nav>
-    <a class="btn" href="#access">ご予約・お問い合わせ</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
-  <div class="wrap">
-    <div class="badge">JNA認定校 0567-01 ／ JNA認定ネイルサロン</div>
-    <h1>指先から、<br><span class="hl">毎日をもっと楽しく。</span></h1>
-    <p class="lead">JR国立駅北口から徒歩5分。NAILS ONは、ネイルサロンとネイルスクールがひとつになったお店です。認定校の技術で、あなたの「なりたい」を叶えます。English speaker available.</p>
-    <div class="cta">
-      <a class="btn" href="#access">サロンのご予約</a>
-      <a class="btn sub" href="#school">スクール個別説明会</a>
-    </div>
-    <div class="points">
-      <div class="point"><div class="ic">🏅</div><h3>JNA認定校・認定サロン</h3><p>日本ネイリスト協会の認定校（認定校番号0567-1）であり、認定ネイルサロンでもあります。</p></div>
-      <div class="point"><div class="ic">💅</div><h3>サロン＆スクール</h3><p>施術を受ける側も、技術を学ぶ側も。同じ場所で、プロの現場を感じられます。</p></div>
-      <div class="point"><div class="ic">🌏</div><h3>英語対応スタッフ在籍</h3><p>English speaker available. Please feel free to contact us!</p></div>
-      <div class="point"><div class="ic">🚃</div><h3>国立駅北口 徒歩5分</h3><p>完全予約制で、ゆったりとした時間をお過ごしいただけます。</p></div>
-    </div>
-  </div>
+<header><div class="hd">
+<a class="logo" href="#top">NAILS ON<small>SALON &amp; SCHOOL</small></a>
+<nav class="gn">
+<a href="#about">選ばれる理由</a><a href="#menu">メニュー</a><a href="#gallery">デザイン</a><a href="#school">スクール</a><a href="#faq">よくある質問</a><a href="#access">店舗情報</a>
+</nav>
+</div></header>
+<div class="hero" id="top"><div class="hero-in">
+<div>
+<p class="kicker">KOKUBUNJI ・ KUNITACHI STATION</p>
+<h1>指先から、毎日を<br>もっと好きになる。</h1>
+<p class="lead">国立駅北口から徒歩5分、サロンとスクールが一緒になったネイルの場所。JNA認定校であり、JNA認定ネイルサロンでもある NAILS ON salon&amp;school。「きれいにしたい」も「学んでみたい」も、まずは気軽にご相談ください。英語対応スタッフも在籍しています。</p>
+<div class="cta-row">
+<a class="btn btn-gold" href="#contact">サロンのご予約・ご相談</a>
+<a class="btn btn-line" href="#school">スクール個別説明会</a>
 </div>
-
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head"><div class="en">ABOUT</div><h2>NAILS ONについて</h2></div>
-    <div class="cards">
-      <div class="card"><div class="thumb t1">💅</div><div class="body"><h3>認定サロンの安心感</h3><p>JNA認定ネイルサロンとして、衛生管理と技術基準を守った施術を行います。はじめての方も安心してお越しください。</p></div></div>
-      <div class="card"><div class="thumb t2">🎓</div><div class="body"><h3>学べるサロン</h3><p>スクール併設だからこそ、常に最新の技術と知識が集まります。巻き爪ケアやKOKOISTセミナーなど、専門的な学びの場でもあります。</p></div></div>
-      <div class="card"><div class="thumb t3">💬</div><div class="body"><h3>ご相談はLINEで気軽に</h3><p>サロン・スクールそれぞれに公式LINEがあります。デザインのご相談や説明会のお申し込みも、メッセージひとつで。</p></div></div>
-    </div>
-  </div>
+</div>
+<div>
+<div class="hero-img"><img src="img/hero.webp" alt="赤のワンカラーネイルのイメージ写真"></div>
+<p class="note">※写真はイメージです。ご契約後、お店の写真に差し替えます。</p>
+</div>
+</div></div>
+<div class="mq" aria-hidden="true"><div>NAILS ON salon&amp;school　・　JNA認定校　・　JNA認定ネイルサロン　・　国立駅北口 徒歩5分　・　完全予約制　・　English speaker available　・　NAILS ON salon&amp;school　・　JNA認定校　・　JNA認定ネイルサロン　・　国立駅北口 徒歩5分　・　完全予約制　・　English speaker available　・　</div></div>
+<div class="badges">
+<div class="badge rv"><b>JNA認定校</b><span>認定校番号 0567-1</span></div>
+<div class="badge rv"><b>JNA認定サロン</b><span>認定ネイルサロン</span></div>
+<div class="badge rv"><b>徒歩5分</b><span>JR国立駅北口から</span></div>
+<div class="badge rv"><b>English OK</b><span>英語対応スタッフ在籍</span></div>
+</div>
+<section style="padding-top:24px"><div class="wrap">
+<div class="entry">
+<a class="salon rv" href="#menu"><h3>サロンをご利用の方へ</h3><p>ジェルネイルからネイルケア、巻き爪のご相談まで。完全予約制で、落ち着いた時間の中でゆっくりご相談いただけます。</p><p class="go">メニューを見る →</p></a>
+<a class="school rv" href="#school"><h3>スクールで学びたい方へ</h3><p>JNA認定校のレッスンと個別説明会。ネイリストを目指す方も、まずは体験から始めたい方もご相談ください。</p><p class="go">スクール案内を見る →</p></a>
+</div>
+</div></section>
+<section id="about"><div class="wrap">
+<div class="sec-head rv"><p class="en">01 / ABOUT</p><h2>NAILS ON が選ばれる理由</h2></div>
+<div class="grid4">
+<div class="card rv"><p class="num">01</p><h3>JNA認定校 × JNA認定ネイルサロン</h3><p>日本ネイリスト協会（JNA）の認定校であり、認定ネイルサロンでもあります。学ぶ場所と施術を受ける場所が同じだからこそ、技術へのこだわりを日常のサロンワークにもレッスンにも活かしています。</p></div>
+<div class="card rv"><p class="num">02</p><h3>サロンとスクールが併設</h3><p>ネイルを楽しみたいお客様も、ネイリストを目指して学びたい方も、同じ場所でご相談いただけます。「まずはサロンで体験してみたい」「将来は資格を取りたい」といったご希望にも、状況に合わせてご案内します。</p></div>
+<div class="card rv"><p class="num">03</p><h3>英語対応スタッフ在籍</h3><p>English speaker available. 英語でのご相談・ご予約も可能です。日本語が不安な方も、お気軽にお問い合わせください。</p></div>
+<div class="card rv"><p class="num">04</p><h3>国立駅北口から徒歩5分、完全予約制</h3><p>JR国立駅北口から徒歩5分の場所にあります。完全予約制のため、ご来店の際は事前のご予約をお願いいたします。</p></div>
+</div>
+</div></section>
+<section id="menu" style="background:#f3eadf"><div class="wrap">
+<div class="sec-head rv"><p class="en">02 / MENU</p><h2>メニュー</h2><p>お爪の状態やご希望のデザインに合わせてご相談いただけます。初めての方も、まずはお気軽にお問い合わせください。</p></div>
+<table class="rv">
+<tr><th>ジェルネイル</th><td>日常に取り入れやすいデザインから、特別な日のためのデザインまで、ご希望に合わせてご相談いただけます。</td></tr>
+<tr><th>ネイルケア</th><td>爪まわりを整え、指先をすっきり見せたい方へ。</td></tr>
+<tr><th>巻き爪ケア</th><td>巻き爪でお悩みの方のご相談も受け付けています。状態を確認しながら、無理のないケアをご案内します。</td></tr>
+<tr><th>アート・デザイン相談</th><td>「こんな雰囲気にしたい」というイメージからでも大丈夫です。参考画像をお持ちの場合は、ご予約時にお知らせください。</td></tr>
+</table>
+<p class="note">※メニュー内容・料金は表示例です。最新の内容はご予約時にご確認ください。</p>
+</div></section>
+<section id="gallery"><div class="wrap">
+<div class="sec-head rv"><p class="en">03 / GALLERY</p><h2>デザインのイメージ</h2><p>ワンカラーからアートまで。気になる雰囲気があれば、ご予約時にお知らせください。</p></div>
+</div>
+<div class="cov-wrap"><div class="cov" id="coverflow">
+<figure><img src="img/g-leaf.webp" alt="深緑ワンカラーと葉っぱアートのネイルイメージ写真"></figure>
+<figure><img src="img/g-chips.webp" alt="ピンク系カラーチップを選ぶ手元のイメージ写真"></figure>
+<figure><img src="img/g-french.webp" alt="青フレンチネイルのイメージ写真"></figure>
+<figure><img src="img/pastel.webp" alt="パステルカラーのポリッシュ瓶のイメージ写真"></figure>
+<figure><img src="img/g-yellow.webp" alt="黄色ネイルとラメ入りポリッシュ瓶のイメージ写真"></figure>
+<figure><img src="img/shelf.webp" alt="カラージェルが並ぶ棚のイメージ写真"></figure>
+</div></div>
+<div class="wrap"><p class="note">※写真はイメージです。ご契約後、お店の写真に差し替えます。</p></div>
 </section>
-
-<section id="menu" style="background:#fff">
-  <div class="wrap">
-    <div class="sec-head"><div class="en">MENU</div><h2>サロンメニュー</h2></div>
-    <div class="cards">
-      <div class="card"><div class="thumb t1">✨</div><div class="body"><h3>ジェルネイル</h3><p>シンプルなワンカラーから、季節のアートまで。お仕事やライフスタイルに合わせたデザインをご提案します。</p></div></div>
-      <div class="card"><div class="thumb t2">🌸</div><div class="body"><h3>ネイルケア</h3><p>甘皮ケアや爪の形整えなど、自爪を健やかに保つための基本ケア。素爪をきれいに見せたい方にも。</p></div></div>
-      <div class="card"><div class="thumb t3">🦶</div><div class="body"><h3>巻き爪ケア</h3><p>話題の巻き爪ケアジェルを取り扱っています。お悩みの方はお気軽にご相談ください。</p></div></div>
-      <div class="card"><div class="thumb t4">🎨</div><div class="body"><h3>アート・デザイン相談</h3><p>持ち込みデザインのご相談も歓迎です。公式LINEからイメージをお送りください。</p></div></div>
-    </div>
-    <p class="demo-note">※こちらはデモサイトです。メニュー・料金の詳細は、実際の店舗情報に合わせて差し替え可能です。</p>
-  </div>
-</section>
-
-<section id="school">
-  <div class="wrap">
-    <div class="school">
-      <div class="en">SCHOOL</div>
-      <h2>NAILS ON スクール<br>新規受講生募集中</h2>
-      <ul>
-        <li>🎓 JNA認定校（認定校番号0567-1）</li>
-        <li>🖌️ 個別説明会はアート1本体験レッスン付き（約40分）</li>
-        <li>📅 開催日：月・水・土（祝日休校）受付9:30〜16:30</li>
-        <li>📱 公式LINEから24時間お申し込みOK</li>
-        <li>✉️ 24時間以内に返信いたします</li>
-        <li>🌟 KOKOISTセミナーはご希望により随時開催</li>
-      </ul>
-      <a class="btn" href="#access">個別説明会に申し込む</a>
-    </div>
-  </div>
-</section>
-
-<section class="faq">
-  <div class="wrap">
-    <div class="sec-head"><div class="en">FAQ</div><h2>よくあるご質問</h2></div>
-    <details><summary>予約は必要ですか？</summary><p>完全予約制です。サロン公式LINE（@taq3091j）またはメールからご予約ください。</p></details>
-    <details><summary>英語での対応はできますか？</summary><p>はい、英語対応スタッフが在籍しています。English speaker available. Please feel free to contact us!</p></details>
-    <details><summary>スクールの説明会はどう申し込みますか？</summary><p>スクール公式LINE（@678rtsak）へ、氏名・電話番号・希望日時をお送りください。24時間以内に返信いたします（返信は9:00〜19:00がメインです）。</p></details>
-    <details><summary>営業時間を教えてください</summary><p>9:30〜17:00、完全予約制・不定休です。都合により変更する場合がございます。</p></details>
-  </div>
-</section>
-
-<section id="access" style="background:#fff">
-  <div class="wrap">
-    <div class="sec-head"><div class="en">ACCESS</div><h2>アクセス・ご予約</h2></div>
-    <div class="access">
-      <div class="info">
-        <table>
-          <tr><th>店名</th><td>NAILS ON salon&amp;school</td></tr>
-          <tr><th>住所</th><td>東京都国分寺市光町1-38-7 1991Kunitachi 2a</td></tr>
-          <tr><th>アクセス</th><td>JR国立駅北口 徒歩5分</td></tr>
-          <tr><th>営業時間</th><td>9:30〜17:00（完全予約制・不定休）</td></tr>
-          <tr><th>サロンLINE</th><td>@taq3091j</td></tr>
-          <tr><th>スクールLINE</th><td>@678rtsak</td></tr>
-          <tr><th>メール</th><td>nailsonjapan@gmail.com</td></tr>
-          <tr><th>Instagram</th><td>サロン nailson.2020 ／ スクール nailson.lesson</td></tr>
-        </table>
-      </div>
-      <div class="map">
-        <div class="pin">📍</div>
-        <p><strong>JR国立駅北口から徒歩5分</strong><br>東京都国分寺市光町1-38-7</p>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON" target="_blank" rel="noopener">Googleマップで見る</a>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section id="school" style="background:#f3eadf"><div class="wrap">
+<div class="sec-head rv"><p class="en">04 / SCHOOL</p><h2>NAILS ON スクール</h2><p>JNA認定校（認定校番号 0567-1）のスクールです。個別説明会では、コース内容や学び方についてご相談いただけます。</p></div>
+<div class="split">
+<div class="rv"><img src="img/school-apply.webp" alt="ポリッシュを爪に塗る手元のイメージ写真"><p class="note">※写真はイメージです。ご契約後、お店の写真に差し替えます。</p></div>
+<div class="rv">
+<table>
+<tr><th>個別説明会</th><td>月・水・土に開催（祝日休校）。受付時間 9:30〜16:30。※表示例です。開催日はお問い合わせ時にご確認ください。</td></tr>
+<tr><th>体験レッスン</th><td>アート1本体験レッスン（40分程度）など、まずは体験から始められます。※表示例です。</td></tr>
+<tr><th>コース相談</th><td>目指す資格や通い方に合わせて、コースの選び方をご案内します。詳細は説明会でご確認ください。</td></tr>
+</table>
+<div class="cta-row" style="margin-top:22px"><a class="btn btn-gold" href="#contact">個別説明会のお申し込み</a></div>
+</div>
+</div>
+<div class="split" style="margin-top:44px">
+<div class="rv"><h3 class="mincho" style="font-size:20px;margin-bottom:10px">カラーも道具も、学びの現場で</h3><p style="color:var(--sub);font-size:14px">カラー見本や道具に触れながら学べる環境です。サロン併設だからこそ、現場の空気感も感じていただけます。</p></div>
+<div class="rv" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+<img src="img/sticks.webp" alt="カラースティック見本のイメージ写真" style="aspect-ratio:4/5">
+<img src="img/tools.webp" alt="ネイル道具立てのイメージ写真" style="aspect-ratio:4/5">
+</div>
+</div>
+</div></section>
+<section id="flow"><div class="wrap">
+<div class="sec-head rv"><p class="en">05 / FLOW</p><h2>はじめての方の流れ</h2></div>
+<div class="steps">
+<div class="step rv"><b>01</b><h3>ご予約・ご相談</h3><p>完全予約制です。ご希望のメニューやデザインのイメージをお知らせください。</p></div>
+<div class="step rv"><b>02</b><h3>ご来店・カウンセリング</h3><p>お爪の状態を確認しながら、デザインやケアの進め方をご相談します。</p></div>
+<div class="step rv"><b>03</b><h3>施術</h3><p>落ち着いた時間の中で、丁寧に施術いたします。</p></div>
+<div class="step rv"><b>04</b><h3>アフターケアのご案内</h3><p>長持ちさせるためのケアや、次回のご来店目安をご案内します。</p></div>
+</div>
+</div></section>
+<section id="faq" style="background:#f3eadf"><div class="wrap">
+<div class="sec-head rv"><p class="en">06 / FAQ</p><h2>よくある質問</h2></div>
+<details class="rv"><summary>予約は必要ですか？</summary><p>完全予約制のため、事前のご予約をお願いいたします。営業時間は9:30〜17:00、不定休です。</p></details>
+<details class="rv"><summary>英語でも相談できますか？</summary><p>はい、英語対応スタッフが在籍しています。English speaker available.</p></details>
+<details class="rv"><summary>スクールの説明会だけでも参加できますか？</summary><p>はい、個別説明会でコース内容や学び方をご相談いただけます。開催日はお問い合わせ時にご確認ください。</p></details>
+<details class="rv"><summary>巻き爪の相談もできますか？</summary><p>はい、状態を確認しながら無理のないケアをご案内します。対応範囲はご予約時にご確認ください。</p></details>
+</div></section>
+<section id="access" class="dark"><div class="wrap">
+<div class="sec-head rv"><p class="en">07 / ACCESS</p><h2>店舗情報・アクセス</h2></div>
+<div class="info">
+<table class="rv">
+<tr><th>店名</th><td>NAILS ON salon&amp;school</td></tr>
+<tr><th>住所</th><td>東京都国分寺市光町1-38-7 1991Kunitachi 2a</td></tr>
+<tr><th>アクセス</th><td>JR国立駅北口から徒歩5分</td></tr>
+<tr><th>営業時間</th><td>9:30〜17:00（完全予約制）</td></tr>
+<tr><th>定休日</th><td>不定休</td></tr>
+<tr><th>認定</th><td>JNA認定校（認定校番号 0567-1）／ JNA認定ネイルサロン</td></tr>
+</table>
+<div class="map rv"><div><p style="margin-bottom:16px;color:#c9b8a6;font-size:13px">JR国立駅北口から徒歩5分</p><a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON" target="_blank" rel="noopener">Googleマップで見る</a></div></div>
+</div>
+</div></section>
+<section id="contact"><div class="wrap" style="text-align:center">
+<div class="sec-head rv" style="margin-bottom:22px"><p class="en">08 / CONTACT</p><h2>ご予約・ご相談</h2><p style="margin:10px auto 0">サロンのご予約も、スクール個別説明会のお申し込みも、こちらからどうぞ。</p></div>
+<div class="cta-row rv" style="justify-content:center">
+<a class="btn btn-gold" href="#access">店舗情報を見る</a>
+<a class="btn btn-line" href="#school">スクール案内を見る</a>
+</div>
+<p class="note" style="margin-top:16px">※お問い合わせ先は店舗確認後に差し替えます。</p>
+</div></section>
 <footer>
-  <div class="wrap">
-    <div class="flogo">NAILS <span>ON</span> salon&amp;school</div>
-    <p>JNA認定校 0567-01 ／ JNA認定ネイルサロン<br>東京都国分寺市光町1-38-7 1991Kunitachi 2a</p>
-    <small>© NAILS ON salon&amp;school ／ 本ページはデモサイトです（MISERU+）</small>
-  </div>
+<p class="fl">NAILS ON salon&school</p>
+<p>東京都国分寺市光町1-38-7 1991Kunitachi 2a ／ JR国立駅北口 徒歩5分 ／ 9:30〜17:00 完全予約制・不定休</p>
+<p style="margin-top:14px">このページは株式会社DCが制作したサンプルです。</p>
 </footer>
+<nav class="fnav">
+<a href="#menu">メニュー</a><a href="#school">スクール</a><a href="#access">アクセス</a><a href="#contact">ご予約・相談</a>
+</nav>
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
 </body>
 </html>

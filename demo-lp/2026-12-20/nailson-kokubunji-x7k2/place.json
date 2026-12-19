@@ -1,1 +1,115 @@
-{"access":"JR国立駅北口徒歩5分","address":"東京都国分寺市光町1-38-7 1991Kunitachi 2a","area":"国立・国分寺","category":"エステ・ネイル","demo_note":"デモサイト。メニュー詳細・料金は店舗確認後に差し替え。旧プラン料金表示なし。AIボットなし。","google_maps_url":"https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON","grade":"A","hours":"9:30〜17:00（完全予約制・不定休）","kata":{"label":"ポップ・EC","name":"popec"},"menu":["ジェルネイル","ネイルケア","巻き爪ケア","アート・デザイン相談","スクール個別説明会"],"name":"NAILS ON salon&school","phone":null,"plan":"プロ（10万円）","score":80,"score_reasons":["無料ビルダー/SNSが公式サイト+30","業種+8","電話あり+7","メール送信可+35"],"sources":["https://nailson.amebaownd.com/（住所・営業時間・LINE・メール・認定情報、2026-12-20確認）","auto-sales-board shops.json（見込みスコア80・A、メール送信可、公式サイト掲載メール）"],"strengths":["JNA認定校（認定校番号0567-1）かつJNA認定ネイルサロン","サロンとスクールの併設","英語対応スタッフ在籍","JR国立駅北口徒歩5分"],"website":"https://nailson.amebaownd.com/"}
+{
+ "access": "JR国立駅北口徒歩5分",
+ "address": "東京都国分寺市光町1-38-7 1991Kunitachi 2a",
+ "area": "国立・国分寺",
+ "category": "エステ・ネイル",
+ "demo_note": "デモサイト（2026-12-20一から作り直し）。メニュー詳細・料金は店舗確認後に差し替え。料金・プラン表示なし。AIボットなし。写真はイメージ。",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON",
+ "grade": "A",
+ "hours": "9:30〜17:00（完全予約制・不定休）",
+ "kata": {
+  "name": "corporate",
+  "label": "コーポレート（骨格）× beauty-nail意匠",
+  "reason": "JNA認定校・認定サロンの公的信頼とサロン客／スクール生の2目的を1ページでさばくため、番号付き骨格・バッジ帯・表組みのコーポレート型を骨格に、生成り×濃茶×ゴールド・明朝見出しのbeauty-nail 10万円プラン意匠を組み合わせた。LP含む全型から選定（2026-12-20新ルール）"
+ },
+ "menu": [
+  "ジェルネイル",
+  "ネイルケア",
+  "巻き爪ケア",
+  "アート・デザイン相談",
+  "スクール個別説明会"
+ ],
+ "name": "NAILS ON salon&school",
+ "phone": null,
+ "plan": "プロ（10万円）デザイン土台",
+ "score": 80,
+ "score_reasons": [
+  "無料ビルダー/SNSが公式サイト+30",
+  "業種+8",
+  "電話あり+7",
+  "メール送信可+35"
+ ],
+ "sources": [
+  "https://nailson.amebaownd.com/（住所・営業時間・LINE・メール・認定情報、2026-12-20確認）",
+  "auto-sales-board shops.json（見込みスコア80・A、メール送信可、公式サイト掲載メール）"
+ ],
+ "strengths": [
+  "JNA認定校（認定校番号0567-1）かつJNA認定ネイルサロン",
+  "サロンとスクールの併設",
+  "英語対応スタッフ在籍",
+  "JR国立駅北口徒歩5分"
+ ],
+ "website": "https://nailson.amebaownd.com/",
+ "images": [
+  {
+   "use": "ヒーロー",
+   "url": "img/hero.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3997386/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー",
+   "url": "img/g-leaf.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/704815/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー",
+   "url": "img/g-chips.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー",
+   "url": "img/g-french.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/12653044/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー",
+   "url": "img/pastel.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7256105/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ギャラリー",
+   "url": "img/g-yellow.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/10609757/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "店内イメージ",
+   "url": "img/shelf.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7690982/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "スクール",
+   "url": "img/school-apply.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5238012/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "スクール",
+   "url": "img/sticks.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/3735624/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "スクール",
+   "url": "img/tools.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/7755655/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ]
+}
