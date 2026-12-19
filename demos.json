@@ -1,6 +1,96 @@
 {
- "count": 131,
+ "count": 142,
  "demos": [
+  {
+   "date": "2026-12-20",
+   "slug": "nailson-kokubunji-x7k2",
+   "name": "NAILS ON salon&school",
+   "category": "ネイルサロン・スクール",
+   "area": "国立・国分寺",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nailson-kokubunji-x7k2/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "morita-chiro-b5n3",
+   "name": "森田カイロプラクティック",
+   "category": "整体・カイロプラクティック",
+   "area": "八王子市・西八王子",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/morita-chiro-b5n3/",
+   "google_maps_url": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "asai-auto-k7f5",
+   "name": "株式会社浅井自動車工業",
+   "category": "自動車整備・鈑金（トラック）",
+   "area": "越谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/asai-auto-k7f5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "matsushima-auto-q8d6",
+   "name": "有限会社松島自動車工業",
+   "category": "自動車整備・板金塗装",
+   "area": "江東区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/matsushima-auto-q8d6/",
+   "google_maps_url": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "tosho-giken-h2v7",
+   "name": "有限会社東匠技建",
+   "category": "工務店・大工工事・リフォーム",
+   "area": "朝霞市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/tosho-giken-h2v7/",
+   "google_maps_url": ""
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "kouchi-koumuten-r6w2",
+   "name": "小内工務店",
+   "category": "工務店",
+   "area": "西東京市向台町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/kouchi-koumuten-r6w2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "tenhide-w3j6",
+   "name": "天ぷら 天秀",
+   "category": "天ぷら専門店",
+   "area": "新宿・西新宿",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/tenhide-w3j6/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF7-12-21+%E5%A4%A9%E3%81%B7%E3%82%89+%E5%A4%A9%E7%A7%80"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "rosemary-esthe-g4m9",
+   "name": "ローズマリー",
+   "category": "エステサロン",
+   "area": "川口・東川口",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/rosemary-esthe-g4m9/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%B7%9D%E5%8F%A3%E5%B8%82%E6%88%B8%E5%A1%9A2-4-1+%E3%83%92%E3%83%AB%E3%83%88%E3%83%83%E3%83%97%E6%9D%B1%E5%B7%9D%E5%8F%A3"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "seino-ah-p3k8",
+   "name": "セイノ動物病院",
+   "category": "動物病院",
+   "area": "さいたま市緑区原山",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/seino-ah-p3k8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "john-ishibashi-t9m4",
+   "name": "ジョン石橋ビルダーズ",
+   "category": "工務店",
+   "area": "世田谷区喜多見",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/john-ishibashi-t9m4/",
+   "google_maps_url": null
+  },
   {
    "date": "2026-12-18",
    "slug": "alpha-pro-m5r8",
@@ -18,6 +108,15 @@
    "area": "所沢・新所沢",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/alpha-shintokorozawa-h7k2/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E6%89%80%E6%B2%A2%E5%B8%82%E7%B7%91%E7%94%BA2-7-17+alpha"
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "sleep-nail-e2x6",
+   "name": "Sleep",
+   "category": "ネイルサロン",
+   "area": "自由が丘・中目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-18/sleep-nail-e2x6/",
+   "google_maps_url": null
   },
   {
    "date": "2026-12-14",

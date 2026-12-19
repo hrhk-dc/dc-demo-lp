@@ -2,15 +2,44 @@
  "access": "JR国立駅北口徒歩5分",
  "address": "東京都国分寺市光町1-38-7 1991Kunitachi 2a",
  "area": "国立・国分寺",
- "category": "エステ・ネイル",
+ "category": "ネイルサロン・スクール",
  "demo_note": "デモサイト（2026-12-20一から作り直し）。メニュー詳細・料金は店舗確認後に差し替え。料金・プラン表示なし。AIボットなし。写真はイメージ。",
  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON",
  "grade": "A",
- "hours": "9:30〜17:00（完全予約制・不定休）",
+ "hours": [
+  {
+   "day": "月",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "火",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "水",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "木",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "金",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "土",
+   "text": "9:30〜17:00"
+  },
+  {
+   "day": "日",
+   "text": "9:30〜17:00"
+  }
+ ],
  "kata": {
-  "name": "corporate",
-  "label": "コーポレート（骨格）× beauty-nail意匠",
-  "reason": "JNA認定校・認定サロンの公的信頼とサロン客／スクール生の2目的を1ページでさばくため、番号付き骨格・バッジ帯・表組みのコーポレート型を骨格に、生成り×濃茶×ゴールド・明朝見出しのbeauty-nail 10万円プラン意匠を組み合わせた。LP含む全型から選定（2026-12-20新ルール）"
+  "name": "beauty-nail+corporate",
+  "label": "beauty-nail 10万円プラン（土台）× コーポレート型の骨格",
+  "reason": "LP含む全型から選定。業種お手本beauty-nail plan-10manの全セクション・部品（流れる文字帯、場面別カード、デザインシミュレーター、強み、料金表、はじめての流れ、ごあいさつ、店内、評判、予約UI、FAQ、アクセス、固定ナビ、出現アニメ・パララックス）を土台に、コーポレート型の番号付き見出し・信頼バッジ・表組みでJNA認定校/認定サロンの公的信頼とサロン客/スクール生の2目的をさばく。写真10枚（Pexels）入り。日時依存のお知らせ/カレンダーは規則によりスクール案内に置換。"
  },
  "menu": [
   "ジェルネイル",
@@ -21,7 +50,6 @@
  ],
  "name": "NAILS ON salon&school",
  "phone": null,
- "plan": "プロ（10万円）デザイン土台",
  "score": 80,
  "score_reasons": [
   "無料ビルダー/SNSが公式サイト+30",
@@ -43,7 +71,7 @@
  "images": [
   {
    "use": "ヒーロー",
-   "url": "img/hero.webp",
+   "url": "img/hero-wide.webp / img/hero-tall.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/3997386/",
    "license": "Pexels License（商用利用可・クレジット不要）"
@@ -111,5 +139,7 @@
    "page": "https://www.pexels.com/photo/7755655/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   }
- ]
+ ],
+ "closed_days": "不定休（完全予約制）",
+ "template_slug": "beauty-nail"
 }
