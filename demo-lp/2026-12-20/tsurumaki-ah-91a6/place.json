@@ -1,0 +1,31 @@
+{
+ "name": "つるまき動物病院",
+ "industry": "ペットサロン・動物病院",
+ "area": "東京都世田谷区・弦巻",
+ "address": "東京都世田谷区弦巻2-8-16 ウエリナ弦巻1F",
+ "phone": "03-6413-5781",
+ "email": "tsurumakiah@icloud.com",
+ "type": "動物病院",
+ "slug": "tsurumaki-ah-91a6",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tsurumaki-ah-91a6/",
+ "sources": [
+  "https://www.tsurumaki-ah.com/"
+ ],
+ "unconfirmed": [
+  "診療料金は未確認"
+ ],
+ "photos": [
+  6816847,
+  6816836,
+  6816846,
+  6557017,
+  16401016,
+  5722876,
+  3362698,
+  3714064,
+  6816844,
+  7470633,
+  7468979
+ ],
+ "kodawari": "犬・猫だけでなく小動物や大型犬まで診療し、予防接種・健康診断・手術・再生医療からトリミング・ペットホテルまで対応する点"
+}
