@@ -1,0 +1,31 @@
+{
+ "name": "株式会社吉田自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県所沢市",
+ "address": "埼玉県所沢市小手指南1-1-59",
+ "phone": "04-2922-2553",
+ "email": "mailadm@lotas-yoshida.com",
+ "type": "corp",
+ "slug": "lotas-yoshida-rhhy",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/lotas-yoshida-rhhy/",
+ "sources": [
+  "https://www.lotas-yoshida.com/"
+ ],
+ "unconfirmed": [
+  "車検・整備の具体料金は公式サイトで確認できず見積案内とした（持込取付の最安表記のみ掲載）"
+ ],
+ "photos": [
+  8986145,
+  3806249,
+  4116224,
+  4489749,
+  3807277,
+  3806280,
+  6870313,
+  6870321,
+  6870323,
+  6870325,
+  6870330
+ ],
+ "kodawari": "公式サイトで、創業70年以上の歴史と年間346日営業、持込パーツ取付への対応を打ち出されている点"
+}
