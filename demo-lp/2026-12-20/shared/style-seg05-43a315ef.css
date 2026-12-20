@@ -1,0 +1,5 @@
+
+.gs-p { margin: 0px 0px 12px; }
+.gs-photo { display: flex; align-items: center; justify-content: center; text-align: center; border-radius: 12px; min-height: 150px; padding: 14px; color: var(--gs-main-text); font-weight: 800; font-size: 13px; letter-spacing: 0.05em; background: var(--gs-main); }
+.gs-photo small { display: block; font-weight: 600; font-size: 11px; opacity: 0.85; letter-spacing: 0.02em; }
+.gs-photo.wide { min-height: 210px; }

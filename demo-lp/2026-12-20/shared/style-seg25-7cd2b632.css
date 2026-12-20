@@ -1,0 +1,13 @@
+
+.smp-gen-site.cx3 .cx-wk.cf { --cfh: calc(var(--wkc)*1.25 + 64px); overflow: hidden; padding: 0px; cursor: grab; touch-action: pan-y; scroll-snap-type: none; outline: none; }
+.smp-gen-site.cx3 .cx-wk.cf:focus-visible .cx-wk-card[aria-current="true"] .cx-wk-img { box-shadow: rgb(127, 162, 255) 0px 0px 0px 2px, rgba(0, 0, 0, 0.7) 0px 40px 80px -30px; }
+.smp-gen-site.cx3 .cx-wk.cf.drag { cursor: grabbing; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-track { position: relative; display: block; width: auto; height: var(--cfh); margin: 0px auto; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card { position: absolute; left: 50%; top: 0px; will-change: transform; backface-visibility: hidden; margin: 0px !important; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card::after { content: ""; position: absolute; left: 0px; right: 0px; top: 0px; aspect-ratio: 4 / 5; border-radius: 18px; background: rgb(7, 11, 20); opacity: var(--cf-sh,0); pointer-events: none; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-img { box-shadow: rgba(0, 0, 0, 0.7) 0px 40px 80px -30px; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card figcaption { justify-content: center; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card:not([aria-current="true"]) figcaption { visibility: hidden; }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card .cx-wk-img img { transition: transform 1.8s var(--cx-ease); }
+.smp-gen-site.cx3 .cx-wk.cf .cx-wk-card[aria-current="true"] .cx-wk-img img { transform: scale(1.02); }
+.smp-gen-site.cx3 .cx-wk-bar i { transition: transform .6s var(--cx-ease); }

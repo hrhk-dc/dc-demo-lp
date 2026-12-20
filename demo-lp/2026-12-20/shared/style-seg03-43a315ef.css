@@ -1,0 +1,46 @@
+
+footer { background-blend-mode: normal, normal; background-color: rgb(26, 111, 201) !important; background-image: var(--netd),linear-gradient(120deg,#1a6fc9 0%,#2a84dc 100%) !important; background-size: var(--netsz),auto !important; background-position: center top, 0px 0px !important; background-repeat: repeat, no-repeat !important; }
+@keyframes cur-drift { 
+  0% { transform: translate3d(-3%, -2%, 0px) scale(1); }
+  100% { transform: translate3d(3%, 2%, 0px) scale(1.08); }
+}
+@keyframes pill-sheen { 
+  0% { left: -60%; opacity: 1; }
+  100% { left: 130%; opacity: 1; }
+}
+@keyframes rp-out { 
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes det-in { 
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes op-grid { 
+  0% { transform: scale(1); }
+  100% { transform: scale(1.35); }
+}
+@keyframes op-orb { 
+  100% { transform: translate(var(--dx,4vmax),var(--dy,3vmax)) scale(1.18); }
+}
+@keyframes op-sweep { 
+  100% { transform: translateX(110%); }
+}
+@keyframes op-brand { 
+  100% { opacity: 1; transform: none; filter: none; }
+}
+@keyframes op-core { 
+  55% { opacity: 0.7; transform: scale(1.2); }
+  100% { transform: scale(1.7); opacity: 0.35; }
+}
+@keyframes op-copy-out { 
+  100% { opacity: 0; transform: translateY(-10px); filter: none; }
+}
+@keyframes hero-in2 { 
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: none; }
+}
+html.op-played .dc header { animation-delay: 0s !important; animation-duration: 0.6s !important; }
+.gs-photo { position: relative; overflow: hidden; }
+.gs-photo img.gs-img { position: absolute; inset: 0px; width: 100%; height: 100%; object-fit: cover; display: block; }
+.gs-photo .gs-photo-cap { position: absolute; left: 0px; right: 0px; bottom: 0px; padding: 12px 8px 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.03em; color: rgb(255, 255, 255); background: linear-gradient(rgba(10, 20, 35, 0), rgba(10, 20, 35, 0.55)); text-align: center; z-index: 1; }
+.gs-photo .gs-photo-fb { display: none; }

@@ -1,0 +1,10 @@
+
+.gs-marquee { overflow: hidden; white-space: nowrap; line-height: 1; }
+.gs-marquee-track { display: inline-flex; align-items: center; will-change: transform; animation: 30s linear 0s infinite normal none running gsMarquee; }
+.gs-marquee-track .mq-w, .gs-marquee-track .mq-s { flex: 0 0 auto; }
+@keyframes gsMarquee { 
+  100% { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+.gs-marquee-track { animation: auto ease 0s 1 normal none running none; }
+}

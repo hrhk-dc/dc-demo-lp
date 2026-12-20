@@ -1,0 +1,4 @@
+
+.smp-gen-site.gnb-warm.glv3.wk .wk-stk { display: grid; gap: max(22px, 62svh); }
+.smp-gen-site.gnb-warm.glv3.wk .wk-stk::after { content: ""; display: block; height: 1px; margin-top: -16svh; }
+.smp-gen-site.gnb-warm.glv3.wk .wk-card { position: sticky; top: calc(84px + var(--i)*16px); height: min(calc(100svh - 108px - var(--i)*16px),680px); min-height: 0px; }
