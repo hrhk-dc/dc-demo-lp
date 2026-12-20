@@ -1,0 +1,33 @@
+{
+ "name": "株式会社 前澤工務店",
+ "industry": "工務店・リフォーム",
+ "area": "東京都新宿区",
+ "address": "東京都新宿区新宿7-15-11",
+ "phone": "03-3202-1331",
+ "email": "info@maezawa-koumuten.com",
+ "type": "corp",
+ "slug": "maezawa-koumuten-am8j",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/maezawa-koumuten-am8j/",
+ "sources": [
+  "https://www.maezawa-koumuten.com/"
+ ],
+ "unconfirmed": [
+  "料金",
+  "営業時間の公式サイトでの明記",
+  "アクセス詳細（最寄り駅からの所要時間）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/8134847/pexels-photo-8134847.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/1571458/pexels-photo-1571458.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5089178/pexels-photo-5089178.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6933853/pexels-photo-6933853.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/1743226/pexels-photo-1743226.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/1571467/pexels-photo-1571467.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5974301/pexels-photo-5974301.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7031595/pexels-photo-7031595.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6058444/pexels-photo-6058444.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7214451/pexels-photo-7214451.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5711890/pexels-photo-5711890.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "一棟ごとに違う表情の家を精魂込めて作る姿勢と、住宅建築賞の受賞や建築誌への掲載実績"
+}
