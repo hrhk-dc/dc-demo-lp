@@ -1,0 +1,139 @@
+{
+  "name": "阿部自動車工業株式会社",
+  "industry": "自動車整備・車検・板金",
+  "area": "東京都大田区",
+  "address": "東京都大田区東糀谷5-7-13",
+  "phone": "03-3744-3633",
+  "email": "go@k-carnet.com",
+  "type": "corp",
+  "slug": "abe-jidousya-dke2",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/abe-jidousya-dke2/",
+  "sources": [
+    {
+      "url": "http://www.abe-jidousya.co.jp/about.html",
+      "checked": "2026-12-20",
+      "facts": "社名、所在地〒144-0033東京都大田区東糀谷5-7-13、TEL 03-3744-3633、営業時間9:00-18:00／日曜日・祝祭日定休、設立昭和51年12月、スタッフ11名、国土交通省認証番号1-11182、サービス6種（板金塗装・キズヘコミ修理・車検・メンテナンス・コーティング・ボディレストア）、保険提携指定修理工場4社、本社工場設備（フレーム修正機2機・塗装ブース2機等）、整備工場（車検・整備フロア・検査ライン）"
+    },
+    {
+      "url": "http://www.abe-jidousya.co.jp/",
+      "checked": "2026-12-20",
+      "facts": "仕上がりへのこだわり、対応エリア（大田区・品川区・世田谷区・目黒区・川崎市・横浜市・その他）、取扱い業務"
+    },
+    {
+      "url": "https://www.mapion.co.jp/phonebook/M08008/13111/21331388210/",
+      "checked": "2026-12-20",
+      "facts": "住所・電話の照合、最寄り駅は整備場駅"
+    }
+  ],
+  "unconfirmed": [
+    "各サービスの料金（公式に料金表を確認できなかったためデモではお見積り案内とした）",
+    "最寄り駅からの徒歩分数",
+    "駐車場の有無・台数",
+    "支払い方法",
+    "代車の有無",
+    "予約方法の詳細",
+    "送信先メールアドレスgo@k-carnet.comと公式掲載メールアドレスの関係"
+  ],
+  "photos": [
+    {
+      "slot": "hero_image",
+      "pexels_id": 40649187,
+      "url": "https://images.pexels.com/photos/40649187/pexels-photo-40649187.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_02",
+      "pexels_id": 4489760,
+      "url": "https://images.pexels.com/photos/4489760/pexels-photo-4489760.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_03",
+      "pexels_id": 6870314,
+      "url": "https://images.pexels.com/photos/6870314/pexels-photo-6870314.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_04",
+      "pexels_id": 3806249,
+      "url": "https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_05",
+      "pexels_id": 4315574,
+      "url": "https://images.pexels.com/photos/4315574/pexels-photo-4315574.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_06",
+      "pexels_id": 14615263,
+      "url": "https://images.pexels.com/photos/14615263/pexels-photo-14615263.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_07",
+      "pexels_id": 30250199,
+      "url": "https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_08",
+      "pexels_id": 17992463,
+      "url": "https://images.pexels.com/photos/17992463/pexels-photo-17992463.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_09",
+      "pexels_id": 3807386,
+      "url": "https://images.pexels.com/photos/3807386/pexels-photo-3807386.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_10",
+      "pexels_id": 4489770,
+      "url": "https://images.pexels.com/photos/4489770/pexels-photo-4489770.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    },
+    {
+      "slot": "image_11",
+      "pexels_id": 29960489,
+      "url": "https://images.pexels.com/photos/29960489/pexels-photo-29960489.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "source": "Pexels",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_or_plate_readable": false
+    }
+  ],
+  "kodawari": "昭和51年12月設立で、本社工場にフレーム修正機2機と塗装ブース2機、整備工場に車検・整備フロアと検査ラインを備え、板金塗装から車検、コーティング、ボディレストアまで一貫して手がけている点"
+}

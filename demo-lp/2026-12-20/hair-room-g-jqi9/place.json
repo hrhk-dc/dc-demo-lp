@@ -1,0 +1,139 @@
+{
+  "name": "Hair Room G",
+  "industry": "美容室・理容室",
+  "area": "東京都練馬区田柄",
+  "address": "〒179-0073 東京都練馬区田柄4-12-7",
+  "phone": "03-5934-3553",
+  "email": "info@hair-room-g.com",
+  "type": "sekai",
+  "slug": "hair-room-g-jqi9",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hair-room-g-jqi9/",
+  "sources": [
+    {
+      "url": "https://www.hair-room-g.com/",
+      "note": "公式トップ。光が丘駅徒歩11分、秋の陽公園前、アットホーム、小さなお子様から大人、シェービング対応、カウンセリング重視、営業時間・定休日・住所・電話・駐車場1台を確認"
+    },
+    {
+      "url": "https://www.hair-room-g.com/concept",
+      "note": "公式Concept。ご家族利用、レディースシェービング、白を基調にした清潔感のあるサロンを確認"
+    },
+    {
+      "url": "https://www.hair-room-g.com/price",
+      "note": "公式Price。カット4,400円、カラー（カット込）8,800円〜、パーマ（カット込）9,350円〜、レディースシェーブ4,400円等を確認"
+    },
+    {
+      "url": "https://www.hair-room-g.com/salon",
+      "note": "公式Salon。代表者名、所在地、営業時間、定休日、メール、支払いは現金、席数4台、駐車場1台、アクセスを確認"
+    }
+  ],
+  "unconfirmed": [
+    "掲載料金が税込か税別か",
+    "最終受付時間",
+    "子どもカットの料金",
+    "スタッフ数・指名可否",
+    "公式SNSアカウント",
+    "現金以外の支払い方法の有無（公式は現金と記載）"
+  ],
+  "photos": [
+    {
+      "pexels_id": 13138476,
+      "url": "https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "サロンの椅子が並ぶ店内",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 1319460,
+      "url": "https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "壁に掛かったシザー",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 3993141,
+      "url": "https://images.pexels.com/photos/3993141/pexels-photo-3993141.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "カラー剤を混ぜる手元",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 3993134,
+      "url": "https://images.pexels.com/photos/3993134/pexels-photo-3993134.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "カラーブラシ類",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 973401,
+      "url": "https://images.pexels.com/photos/973401/pexels-photo-973401.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "後ろ姿のロングヘア",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 3993133,
+      "url": "https://images.pexels.com/photos/3993133/pexels-photo-3993133.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "サロン店内",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 8467982,
+      "url": "https://images.pexels.com/photos/8467982/pexels-photo-8467982.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "後ろ姿のパーマヘア",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 3993460,
+      "url": "https://images.pexels.com/photos/3993460/pexels-photo-3993460.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "シザーを持つ手元（背景ぼかし）",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 8218487,
+      "url": "https://images.pexels.com/photos/8218487/pexels-photo-8218487.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "サロン店内",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 3737594,
+      "url": "https://images.pexels.com/photos/3737594/pexels-photo-3737594.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "フェイシャルケア用品と手元",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 7691043,
+      "url": "https://images.pexels.com/photos/7691043/pexels-photo-7691043.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "subject": "化粧品カウンター",
+      "license": "Pexels License",
+      "visually_checked": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    }
+  ],
+  "kodawari": "秋の陽公園の向かいという立地と、白を基調にしたアットホームな店内で、小さなお子様から大人の方までご家族で通えること、カウンセリングに時間をかけて希望や髪の悩みを丁寧に聞く姿勢、そしてレディースシェービングにも対応している点"
+}
