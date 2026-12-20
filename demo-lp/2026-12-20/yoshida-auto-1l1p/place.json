@@ -1,0 +1,32 @@
+{
+ "name": "ヨシダオートセンター",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県和光市",
+ "address": "埼玉県和光市下新倉3-11-45",
+ "phone": "048-463-0860",
+ "email": "yoshidaauto@gmail.com",
+ "type": "corp",
+ "slug": "yoshida-auto-1l1p",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yoshida-auto-1l1p/",
+ "sources": [
+  "https://www.yoshida-auto.co.jp/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日（公式サイトで確認できず、お問い合わせ案内として表示）",
+  "修理・コーティングの具体的な料金"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/4489721/pexels-photo-4489721.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8470688/pexels-photo-8470688.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8985618/pexels-photo-8985618.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10490623/pexels-photo-10490623.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116221/pexels-photo-4116221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986119/pexels-photo-8986119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6872570/pexels-photo-6872570.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "和光市で国産車・輸入車を問わず板金塗装の修理事例を数多く公開し、各損害保険会社の協力指定工場として車検やボディーコーティングまで幅広く対応している点"
+}

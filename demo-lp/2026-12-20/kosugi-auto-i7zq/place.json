@@ -1,0 +1,31 @@
+{
+ "name": "小杉自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "東京都八王子市",
+ "address": "東京都八王子市小比企町1050",
+ "phone": "042-632-7417",
+ "email": "kosugi.auto@gmail.com",
+ "type": "corp",
+ "slug": "kosugi-auto-i7zq",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kosugi-auto-i7zq/",
+ "sources": [
+  "https://www.kosugi-auto.com/"
+ ],
+ "unconfirmed": [
+  "車検・整備の具体的な料金（見積もり無料のため見積もり案内として表示）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/4116221/pexels-photo-4116221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986119/pexels-photo-8986119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6872570/pexels-photo-6872570.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489721/pexels-photo-4489721.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8470688/pexels-photo-8470688.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8985618/pexels-photo-8985618.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10490623/pexels-photo-10490623.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "八王子市で車検・整備・修理から板金塗装・廃車手続きまで扱い、運輸局認証工場として無料見積もりやご予算に応じた整備提案、レッカーサービスを行っている点"
+}
