@@ -1,0 +1,36 @@
+{
+ "name": "HAIR SALON Lilyetto",
+ "industry": "美容室・理容室",
+ "area": "石神井町",
+ "address": "東京都練馬区石神井町4-28-12",
+ "phone": "03-5393-5590",
+ "email": "info@lilyetto.com",
+ "type": "ヘアサロン",
+ "slug": "lilyetto-9e92",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/lilyetto-9e92/",
+ "sources": [
+  "https://lilyetto.com/"
+ ],
+ "unconfirmed": [
+  "メニュー料金（公式トップで未確認）"
+ ],
+ "photos": [
+  1319460,
+  3993141,
+  3993134,
+  973401,
+  3993133,
+  8467982,
+  3993460,
+  8218487,
+  3737594,
+  7691043,
+  13138476
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "レンガ調の外観と落ち着いた内観で、リラックスして過ごせる空間づくり",
+ "email_source_url": "https://lilyetto.com/privacy",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

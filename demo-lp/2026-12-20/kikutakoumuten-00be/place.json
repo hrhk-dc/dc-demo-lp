@@ -1,0 +1,39 @@
+{
+ "name": "有限会社菊田工務店",
+ "industry": "工務店・リフォーム",
+ "area": "埼玉県戸田市",
+ "address": "埼玉県戸田市川岸2-7-18",
+ "phone": "048-446-1122",
+ "email": "1973@kikutakoumuten.com",
+ "type": "工務店・リフォーム",
+ "slug": "kikutakoumuten-00be",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kikutakoumuten-00be/",
+ "sources": [
+  "http://www.kikutakoumuten.com/",
+  "http://www.kikutakoumuten.com/about.html",
+  "https://www.biz.ne.jp/corporation/28124/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は未確認（お見積り・要確認）"
+ ],
+ "photos": [
+  7214451,
+  5711890,
+  8134848,
+  7546648,
+  6438762,
+  6958146,
+  8134847,
+  1571458,
+  5089178,
+  6933853,
+  1743226
+ ],
+ "photo_source": "Pexels（前回使用済み業種別プール再利用）",
+ "kodawari": "昭和48年設立以来、設計デザインから現場施工まで一括管理し、分離発注やバリアフリー住宅改修にも対応する体制",
+ "email_source_url": "http://www.kikutakoumuten.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:04:54+09:00",
+ "finished_at": "2026-12-20T20:04:54+09:00"
+}

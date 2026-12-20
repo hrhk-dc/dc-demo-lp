@@ -1,0 +1,39 @@
+{
+ "name": "株式会社かつみ自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県熊谷市",
+ "address": "埼玉県熊谷市大原2-3-50",
+ "phone": "048-521-5657",
+ "email": "katumijidousya@wonder.ocn.ne.jp",
+ "type": "自動車整備・鈑金塗装",
+ "slug": "katsumi-jidousha-5253",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/katsumi-jidousha-5253/",
+ "sources": [
+  "https://katsumi-jidousha.com/会社案内/",
+  "https://katsumi-jidousha.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は未確認（お見積り・要確認）",
+  "メールはISPドメインだが公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  8986119,
+  6872570,
+  4116224,
+  4489721,
+  8470688,
+  8985618,
+  10490623,
+  4489703,
+  7564871,
+  4489760,
+  4116221
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "昭和35年創業・創立60年、大手ディーラー指定販売工場として鈑金塗装から整備、コーティングまで対応する点",
+ "email_source_url": "https://katsumi-jidousha.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:55 JST",
+ "finished_at": "2026-12-20 21:17:55 JST"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "まきの接骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "新座市・志木駅",
+ "address": "埼玉県新座市東北2-35-9-102",
+ "phone": "048-487-1832",
+ "email": "makinosekkotsuinn@hotmail.co.jp",
+ "type": "接骨院",
+ "slug": "makino-sekkotsu-04dd",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/makino-sekkotsu-04dd/",
+ "sources": [
+  "https://makino-sekkotsu.com/",
+  "https://makino-sekkotsu.com/about"
+ ],
+ "unconfirmed": [
+  "施術料金（公式トップで未確認、EMS初回体験1,650円のみ確認）"
+ ],
+ "photos": [
+  1926811,
+  6076104,
+  8313427,
+  6193360,
+  23913799,
+  6076105,
+  32398302,
+  4974504,
+  6193364,
+  8313243,
+  4353249
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "20年以上の経験を持つ院長がすべての施術を担当し、症状に合わせて組み立てる施術",
+ "email_source_url": "https://makino-sekkotsu.com/about",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:42:18 JST",
+ "finished_at": "2026-12-20 21:42:18 JST"
+}

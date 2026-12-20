@@ -1,0 +1,38 @@
+{
+ "name": "小野鍼灸院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "東京都練馬区・桜台",
+ "address": "東京都練馬区豊玉上2-6-9 レインボーヒル桜台1階",
+ "phone": "03-3948-2913",
+ "email": "hatiku-89@kkd.biglobe.ne.jp",
+ "type": "鍼灸院",
+ "slug": "harikyu-ono-b953",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/harikyu-ono-b953/",
+ "sources": [
+  "http://www7a.biglobe.ne.jp/~harikyu-ono/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は未確認（お見積り・要確認）",
+  "メールはISPドメインだが鍼灸関連のローカル部で公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  4506109,
+  4506169,
+  5473223,
+  5473215,
+  4506076,
+  20860604,
+  6628656,
+  30483061,
+  6560303,
+  5240643,
+  4506161
+ ],
+ "photo_source": "Pexels（前回使用済み業種別プール再利用）",
+ "kodawari": "国家資格を持つ院長が1時間に1人の予約制で、日本製ディスポーザブル鍼を用い鍼・灸・マッサージを組み合わせる点",
+ "email_source_url": "http://www7a.biglobe.ne.jp/~harikyu-ono/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:04:55+09:00",
+ "finished_at": "2026-12-20T20:04:55+09:00"
+}

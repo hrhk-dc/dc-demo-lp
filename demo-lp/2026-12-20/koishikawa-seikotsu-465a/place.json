@@ -1,0 +1,37 @@
+{
+ "name": "小石川整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "東京都文京区・小石川",
+ "address": "東京都文京区小石川1-9-3",
+ "phone": "03-3814-7760",
+ "email": "info@koishikawa-bw.jp",
+ "type": "整骨院",
+ "slug": "koishikawa-seikotsu-465a",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/koishikawa-seikotsu-465a/",
+ "sources": [
+  "https://koishikawa-bw.jp/"
+ ],
+ "unconfirmed": [
+  "施術料金は未確認",
+  "小伝馬町院も運営する2院体制"
+ ],
+ "photos": [
+  9336026,
+  20860604,
+  20860598,
+  20860603,
+  20860611,
+  20860612,
+  20860608,
+  20860613,
+  8312859,
+  8312870,
+  8313243
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "完全予約制・半個室で根本施術による再発防止を目指し、赤ちゃん連れや施術用の服の貸出など通いやすさに配慮する点",
+ "email_source_url": "https://koishikawa-bw.jp/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:16+09:00"
+}

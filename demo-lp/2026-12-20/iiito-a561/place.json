@@ -1,0 +1,37 @@
+{
+ "name": "Nail Salon iiito（イイト）",
+ "industry": "エステ・ネイル",
+ "area": "久喜市鷲宮",
+ "address": "埼玉県久喜市西大輪2034-3",
+ "phone": "070-8908-2131",
+ "email": "nailsalon.iiito@gmail.com",
+ "type": "ネイルサロン",
+ "slug": "iiito-a561",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/iiito-a561/",
+ "sources": [
+  "https://iiito.crayonsite.info/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日・料金（公式で要確認）",
+  "営業電話は不可と明記、連絡は問い合わせフォーム・mail指定"
+ ],
+ "photos": [
+  34835283,
+  36207029,
+  3997379,
+  939834,
+  28712961,
+  3631691,
+  17010954,
+  36876030,
+  34997560,
+  41062012,
+  17056220
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "完全個室のプライベート空間で、自分のための特別な時間を過ごせる隠れ家サロン",
+ "email_source_url": "https://iiito.crayonsite.info/p/3/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

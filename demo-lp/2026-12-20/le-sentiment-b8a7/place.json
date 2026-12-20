@@ -1,0 +1,36 @@
+{
+ "name": "Le Sentiment",
+ "industry": "飲食・高単価",
+ "area": "埼玉県上尾市",
+ "address": "埼玉県上尾市小敷谷1183-8",
+ "phone": "048-627-2130",
+ "email": "info@le-sentiment.com",
+ "type": "フレンチレストラン",
+ "slug": "le-sentiment-b8a7",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/le-sentiment-b8a7/",
+ "sources": [
+  "http://le-sentiment.com/contact/"
+ ],
+ "unconfirmed": [
+  "公式サイトに接続できず営業時間・定休日・メニュー・料金は未確認"
+ ],
+ "photos": [
+  11213749,
+  32399760,
+  4669299,
+  10445929,
+  11906270,
+  15201953,
+  15790861,
+  31064139,
+  14701402,
+  1327393,
+  12846022
+ ],
+ "photo_source": "Pexels（2026-12-20監査NG修正時にフレンチ写真を目視選別）",
+ "kodawari": "上尾市小敷谷でフレンチレストランとして営業する点",
+ "email_source_url": "http://le-sentiment.com/contact/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:40+09:00",
+ "finished_at": "2026-12-20T21:19:40+09:00"
+}

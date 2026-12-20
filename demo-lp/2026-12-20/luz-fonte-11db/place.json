@@ -1,0 +1,37 @@
+{
+ "name": "Luz fonte（ルースフォンチ）",
+ "industry": "美容室・理容室",
+ "area": "埼玉県春日部市",
+ "address": "埼玉県春日部市南1-17-10 中田第一ハイツ105号室",
+ "phone": "048-733-3233",
+ "email": "info@luz-fonte.com",
+ "type": "美容室",
+ "slug": "luz-fonte-11db",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/luz-fonte-11db/",
+ "sources": [
+  "http://www.luz-fonte.com/salonstaff.html"
+ ],
+ "unconfirmed": [
+  "メニュー料金は未確認",
+  "割当リストの電話050-3752-2515と公式掲載048-733-3233が異なるため公式を採用"
+ ],
+ "photos": [
+  3993134,
+  973401,
+  3993133,
+  8467982,
+  3993460,
+  8218487,
+  3737594,
+  7691043,
+  13138476,
+  1319460,
+  3993141
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "光と泉を意味する店名のとおり、髪を輝かせ泉のように潤いをもたせることにこだわる点",
+ "email_source_url": "http://www.luz-fonte.com/salonstaff.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:40+09:00",
+ "finished_at": "2026-12-20T21:19:40+09:00"
+}

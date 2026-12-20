@@ -1,0 +1,36 @@
+{
+ "name": "リビングスタイル学習塾 リアン",
+ "industry": "学習塾・習い事",
+ "area": "久喜",
+ "address": "埼玉県久喜市桜田3-9-11 パークサイドリリアック2F",
+ "phone": "0480-44-9436",
+ "email": "school@ls-lien.com",
+ "type": "個別指導学習塾",
+ "slug": "ls-lien-b199",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ls-lien-b199/",
+ "sources": [
+  "https://www.ls-lien.com/"
+ ],
+ "unconfirmed": [
+  "授業料（公式トップで未確認）"
+ ],
+ "photos": [
+  6913313,
+  6203310,
+  12168815,
+  5124881,
+  5212341,
+  7657606,
+  768474,
+  7510780,
+  2675050,
+  6192336,
+  8500630
+ ],
+ "photo_source": "Pexels（2026-12-20 image-searchで目視選別、業種適合・手元/料理中心）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "先生1人に生徒2名までの個別指導と、その子に合わせたテイラーメイドの学習計画",
+ "email_source_url": "https://www.ls-lien.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:32 JST",
+ "finished_at": "2026-12-20 21:19:32 JST"
+}
