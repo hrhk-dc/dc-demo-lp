@@ -1,0 +1,36 @@
+{
+ "name": "エステサロン凛・リン（与野）",
+ "industry": "エステ・ネイル",
+ "area": "与野",
+ "address": "埼玉県さいたま市中央区下落合1034 グランメディオ与野302",
+ "phone": "",
+ "email": "info@salonrin.com",
+ "type": "エステサロン",
+ "slug": "salonrin-6bb0",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salonrin-6bb0/",
+ "sources": [
+  "https://www.salonrin.com/"
+ ],
+ "unconfirmed": [
+  "電話番号・定休日（公式未確認）"
+ ],
+ "photos": [
+  7031704,
+  6628520,
+  5240677,
+  7796167,
+  5240675,
+  6621328,
+  6560292,
+  1926811,
+  6621327,
+  3737594,
+  7755462
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "与野駅すぐの完全予約制で、フェイシャルからブライダルまで幅広く対応するメニュー",
+ "email_source_url": "https://www.salonrin.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 19:52:53 JST",
+ "finished_at": "2026-12-20 19:52:53 JST"
+}

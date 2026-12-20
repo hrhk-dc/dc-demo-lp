@@ -1,0 +1,38 @@
+{
+ "name": "Romy（ロミー）",
+ "industry": "美容室・理容室",
+ "area": "東京都杉並区・高円寺",
+ "address": "東京都杉並区高円寺北3-22-15 ミカドビル2F",
+ "phone": "03-5356-9155",
+ "email": "c.s.mannou@gmail.com",
+ "type": "理容室",
+ "slug": "romy-kouenji-d6c6",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/romy-kouenji-d6c6/",
+ "sources": [
+  "https://www.kouenji.or.jp/shop/service/romy.html"
+ ],
+ "unconfirmed": [
+  "メニュー料金は未確認",
+  "営業情報は商店街公式サイト掲載情報",
+  "割当リストの電話050-1881-3776と掲載03-5356-9155が異なるため掲載を採用"
+ ],
+ "photos": [
+  3993448,
+  3993141,
+  3993134,
+  705255,
+  973401,
+  3993133,
+  3993323,
+  8467982,
+  7691043,
+  1319460,
+  8218487
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "高円寺駅徒歩1分のこだわりの空間で、技術力と接客の丁寧さに定評があり、前髪カット無料や着付まで対応する点",
+ "email_source_url": "https://www.kouenji.or.jp/shop/service/romy.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:40+09:00",
+ "finished_at": "2026-12-20T21:19:40+09:00"
+}

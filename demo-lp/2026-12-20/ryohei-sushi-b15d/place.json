@@ -1,0 +1,37 @@
+{
+ "name": "銀座 量平寿司",
+ "industry": "飲食・高単価",
+ "area": "東京都中央区・銀座",
+ "address": "東京都中央区銀座1-14-5 銀座ウイングビルB1",
+ "phone": "03-6228-6311",
+ "email": "office@ahiru-p.com",
+ "type": "江戸前寿司店",
+ "slug": "ryohei-sushi-b15d",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ryohei-sushi-b15d/",
+ "sources": [
+  "https://www.ryoheisushi.com/"
+ ],
+ "unconfirmed": [
+  "土曜夜は17:30〜21:00（LO20:30）",
+  "水曜夜は前週土曜までの4名様以上予約のみ"
+ ],
+ "photos": [
+  12464910,
+  32482531,
+  8518854,
+  32330101,
+  30682753,
+  30682794,
+  16388601,
+  8951245,
+  31302044,
+  36292354,
+  8672036
+ ],
+ "photo_source": "Pexels（2026-12-20監査NG修正時に寿司写真を目視選別）",
+ "kodawari": "江戸前寿司一筋の職人が、豊富で新鮮な魚介類と季節の食材を使ったにぎりとコース料理を、カウンターと個室で提供する点",
+ "email_source_url": "https://www.ryoheisushi.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:43+09:00",
+ "finished_at": "2026-12-20T21:19:43+09:00"
+}

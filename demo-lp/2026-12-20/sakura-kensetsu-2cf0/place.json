@@ -1,0 +1,39 @@
+{
+ "name": "株式会社櫻建設",
+ "industry": "工務店・リフォーム",
+ "area": "東京都武蔵村山市",
+ "address": "東京都武蔵村山市伊奈平3-34-3",
+ "phone": "0120-39-6880",
+ "email": "sakura@kensetsu.co.jp",
+ "type": "工務店",
+ "slug": "sakura-kensetsu-2cf0",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sakura-kensetsu-2cf0/",
+ "sources": [
+  "https://sakurakensetu.jp/",
+  "https://sakurakensetu.jp/contact.html"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は未確認（お見積り・要確認）",
+  "メールは会社名と異なるドメインだが公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  8134847,
+  1571458,
+  5089178,
+  6933853,
+  1743226,
+  7214451,
+  5711890,
+  8134848,
+  7546648,
+  6438762,
+  6958146
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "専属の大工7名と自社工場を持ち、外注に丸投げせず設計からお引渡しまで一貫して施工する点と、猫と暮らす家づくりへの取り組み",
+ "email_source_url": "https://sakurakensetu.jp/contact.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:55 JST",
+ "finished_at": "2026-12-20 21:17:55 JST"
+}

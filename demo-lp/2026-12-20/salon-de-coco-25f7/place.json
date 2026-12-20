@@ -1,0 +1,37 @@
+{
+ "name": "サロンドココ（Salon de CoCo）川口",
+ "industry": "エステ・ネイル",
+ "area": "埼玉県川口市",
+ "address": "〒332-0016 埼玉県川口市幸町3-9-31 メゾン･ド･ボヌール404",
+ "phone": "050-3637-3336",
+ "email": "info@coco15.com",
+ "type": "美爪育成ネイルサロン",
+ "slug": "salon-de-coco-25f7",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salon-de-coco-25f7/",
+ "sources": [
+  "https://coco15.com/",
+  "https://coco15.com/shop/sctl.html"
+ ],
+ "unconfirmed": [
+  "メニュー料金は未確認"
+ ],
+ "photos": [
+  41062012,
+  17010954,
+  34997560,
+  3631691,
+  36876030,
+  14814957,
+  28712961,
+  939834,
+  4677845,
+  36207029,
+  3997397
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "美爪育成ケア専門として爪に合わせたプログラムを作成し、パラジェルや巻き爪補正まで対応する点",
+ "email_source_url": "https://coco15.com/shop/sctl.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:55 JST",
+ "finished_at": "2026-12-20 21:17:55 JST"
+}

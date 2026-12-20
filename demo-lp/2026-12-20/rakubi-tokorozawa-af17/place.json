@@ -1,0 +1,36 @@
+{
+ "name": "らく美（所沢）",
+ "industry": "エステ・ネイル",
+ "area": "埼玉県所沢市",
+ "address": "埼玉県所沢市泉町914-7",
+ "phone": "04-2922-4144",
+ "email": "info@rakubi.com",
+ "type": "エステティックサロン",
+ "slug": "rakubi-tokorozawa-af17",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/rakubi-tokorozawa-af17/",
+ "sources": [
+  "https://www.rakubi.com/"
+ ],
+ "unconfirmed": [
+  "メニュー料金は未確認"
+ ],
+ "photos": [
+  5240677,
+  6628612,
+  5240675,
+  6628586,
+  3997985,
+  6621328,
+  6621327,
+  1926811,
+  7795754,
+  7755462,
+  3737594
+ ],
+ "photo_source": "Pexels（既存目視選別済みプール＋2026-12-20監査NG修正時に目視選別: 6628612,6628586,3997985,1926811,7795754）",
+ "kodawari": "1998年創業で個人サロン最優秀賞を受賞し、コアヒートや美針、フルオーダーメイドプランで一人ひとりの悩みに合わせる点",
+ "email_source_url": "https://www.rakubi.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:42+09:00",
+ "finished_at": "2026-12-20T21:19:42+09:00"
+}

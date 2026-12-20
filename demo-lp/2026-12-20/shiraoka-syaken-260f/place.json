@@ -1,0 +1,36 @@
+{
+ "name": "白岡車検.com",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県白岡市",
+ "address": "埼玉県白岡市西4-12-5",
+ "phone": "0480-92-5519",
+ "email": "misumi@canus.jp",
+ "type": "車検・自動車整備",
+ "slug": "shiraoka-syaken-260f",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/shiraoka-syaken-260f/",
+ "sources": [
+  "https://shiraoka-syaken.com/"
+ ],
+ "unconfirmed": [
+  "料金表は公式掲載だが適用時期の記載が古いため金額は掲載せずお見積り表記"
+ ],
+ "photos": [
+  4489721,
+  8470688,
+  8985618,
+  10490623,
+  4489703,
+  7564871,
+  30250199,
+  4116221,
+  8986119,
+  6872570,
+  4116224
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "国の認可を受けた認定整備工場でメカニック全員が国家2級を持ち、見積り無料・代車無料・駅送迎・車検後半年間の整備保証に対応する点",
+ "email_source_url": "https://shiraoka-syaken.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}
