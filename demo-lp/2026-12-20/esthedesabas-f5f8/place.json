@@ -1,0 +1,36 @@
+{
+ "name": "エステ・ド・サバス",
+ "industry": "エステ・ネイル",
+ "area": "築地・東銀座",
+ "address": "東京都中央区築地1-4-3 ファミール東銀座 グランスイートタワー406号",
+ "phone": "03-3546-1237",
+ "email": "info@esthedesabas.com",
+ "type": "エステサロン",
+ "slug": "esthedesabas-f5f8",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/esthedesabas-f5f8/",
+ "sources": [
+  "http://esthedesabas.com/"
+ ],
+ "unconfirmed": [
+  "コース料金（公式トップで未確認）"
+ ],
+ "photos": [
+  5240677,
+  7031704,
+  5240675,
+  6621328,
+  6628520,
+  7796167,
+  6621327,
+  3737594,
+  7755462,
+  6560292,
+  1926811
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "認定エステティシャンのハンドマッサージと、一人ひとりに親身な対応",
+ "email_source_url": "http://esthedesabas.com/legal.html?p=privacypolicy",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

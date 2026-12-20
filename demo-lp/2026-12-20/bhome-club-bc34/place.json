@@ -1,0 +1,39 @@
+{
+ "name": "有限会社美Home倶楽部",
+ "industry": "工務店・リフォーム",
+ "area": "東京都町田市",
+ "address": "東京都町田市本町田3599-15",
+ "phone": "042-728-8841",
+ "email": "info@bhome.co.jp",
+ "type": "住宅リフォーム専門店",
+ "slug": "bhome-club-bc34",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bhome-club-bc34/",
+ "sources": [
+  "http://bhome.co.jp/",
+  "http://bhome.co.jp/pp.html"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は工事内容により異なるためお見積り",
+  "公式サイトの詳細情報が限られるため対応工事の詳細は要確認"
+ ],
+ "photos": [
+  7214451,
+  5711890,
+  8134848,
+  7546648,
+  6438762,
+  6958146,
+  8134847,
+  1571458,
+  5089178,
+  6933853,
+  1743226
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "仕上がりの美しい家をつくることとお客様との繋がりを掲げる、町田市の住宅リフォーム専門店である点",
+ "email_source_url": "http://bhome.co.jp/pp.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:40+09:00",
+ "finished_at": "2026-12-20T21:19:41+09:00"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "あずきざわ美容室",
+ "industry": "美容室・理容室",
+ "area": "駒込",
+ "address": "東京都北区中里2-7-5",
+ "phone": "",
+ "email": "info@azukizawa-salon.com",
+ "type": "美容室",
+ "slug": "azukizawa-62ac",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/azukizawa-62ac/",
+ "sources": [
+  "https://azukizawa-salon.com/"
+ ],
+ "unconfirmed": [
+  "電話番号（公式で未確認）",
+  "メニュー料金（公式トップで未確認）"
+ ],
+ "photos": [
+  973401,
+  3993133,
+  8467982,
+  3993460,
+  8218487,
+  3737594,
+  7691043,
+  13138476,
+  1319460,
+  3993141,
+  3993134
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "女性専用1席のプライベート空間で、オーナーが最初から最後まで担当する丁寧な施術",
+ "email_source_url": "https://azukizawa-salon.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:42:18 JST",
+ "finished_at": "2026-12-20 21:42:18 JST"
+}

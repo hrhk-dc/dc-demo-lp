@@ -1,0 +1,36 @@
+{
+ "name": "智泉学院",
+ "industry": "学習塾・習い事",
+ "area": "上尾",
+ "address": "埼玉県上尾市大字上76-6",
+ "phone": "048-646-5051",
+ "email": "chisengakuin2020@gmail.com",
+ "type": "学習塾",
+ "slug": "chisen-gakuin-b405",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/chisen-gakuin-b405/",
+ "sources": [
+  "https://chisen-gakuin.net/"
+ ],
+ "unconfirmed": [
+  "授業料（公式で要確認）"
+ ],
+ "photos": [
+  12168815,
+  5124881,
+  5212341,
+  6913313,
+  6203310,
+  2675050,
+  6192336,
+  8500630,
+  7657606,
+  768474,
+  7510780
+ ],
+ "photo_source": "Pexels（2026-12-20 image-searchで目視選別、教室・机上）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "少人数と個別指導で一人ひとりに寄り添い、入塾金・教材費不要で通いやすい環境",
+ "email_source_url": "https://chisen-gakuin.net/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 19:52:53 JST",
+ "finished_at": "2026-12-20 19:52:53 JST"
+}

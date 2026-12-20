@@ -1,0 +1,38 @@
+{
+ "name": "エコー自動車株式会社",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県さいたま市大宮区",
+ "address": "埼玉県さいたま市大宮区大成町3丁目492",
+ "phone": "048-663-0861",
+ "email": "echoauto@plum.plala.or.jp",
+ "type": "自動車整備・車検・鈑金",
+ "slug": "echo-auto-172b",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/echo-auto-172b/",
+ "sources": [
+  "https://echo-auto.jp/",
+  "https://echo-auto.jp/privacy.html"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は車両・状態により異なるためお見積り"
+ ],
+ "photos": [
+  30250199,
+  4116221,
+  8986119,
+  6872570,
+  4116224,
+  4489721,
+  8470688,
+  8985618,
+  10490623,
+  4489703,
+  7564871
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "リース会社や近隣企業から個人のお客様まで対応し、国産コンパクトカーや営業車を中心に輸入車の車検まで承る点",
+ "email_source_url": "https://echo-auto.jp/privacy.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}

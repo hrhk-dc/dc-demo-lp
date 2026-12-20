@@ -1,0 +1,37 @@
+{
+ "name": "大学前整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "埼玉県草加市",
+ "address": "埼玉県草加市松原1-1-6 ハーモネスタワーB棟112",
+ "phone": "048-954-5575",
+ "email": "daigakumaeseikotuin@gmail.com",
+ "type": "整骨院・整体",
+ "slug": "daigakumae-17d1",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/daigakumae-17d1/",
+ "sources": [
+  "https://daigakumae.net/",
+  "https://daigakumae.net/contact/"
+ ],
+ "unconfirmed": [
+  "定休日・施術料金は未確認"
+ ],
+ "photos": [
+  1926811,
+  6076104,
+  8313427,
+  6193360,
+  23913799,
+  6076105,
+  32398302,
+  4974504,
+  6193364,
+  8313243,
+  4353249
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "姿勢解析で歪みを確認してから施術を提案し、痛みを取るだけでなく姿勢や身体の使い方を正して再発防止まで支援する点",
+ "email_source_url": "https://daigakumae.net/contact/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:41+09:00",
+ "finished_at": "2026-12-20T21:19:41+09:00"
+}

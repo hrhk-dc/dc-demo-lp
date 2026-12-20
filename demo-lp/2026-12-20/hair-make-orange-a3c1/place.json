@@ -1,0 +1,38 @@
+{
+ "name": "HAIR & MAKE orange(ヘアメイク オレンジ)",
+ "industry": "美容室・理容室",
+ "area": "東京都渋谷区・原宿",
+ "address": "東京都渋谷区神宮前2-18-7 外苑ビル3階",
+ "phone": "03-6909-7050",
+ "email": "wani@orange.name",
+ "type": "ヘアサロン",
+ "slug": "hair-make-orange-a3c1",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hair-make-orange-a3c1/",
+ "sources": [
+  "http://orange-ltd.jp/top/access/"
+ ],
+ "unconfirmed": [
+  "メニュー料金は未確認",
+  "電話番号は公式サイト掲載（03-6909-7050）を採用。リスト掲載は050-1868-4627",
+  "定休日はスタイリストにより異なる（公式掲載）"
+ ],
+ "photos": [
+  3993141,
+  3993134,
+  973401,
+  3993133,
+  8467982,
+  3993460,
+  8218487,
+  3737594,
+  7691043,
+  13138476,
+  1319460
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "原宿の隠れ家として完全予約制で、ヘアとメイクの両面から一人ひとりの魅力を引き出す点",
+ "email_source_url": "http://orange-ltd.jp/top/access/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:54 JST",
+ "finished_at": "2026-12-20 21:17:54 JST"
+}

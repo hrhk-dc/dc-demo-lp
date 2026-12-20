@@ -1,0 +1,36 @@
+{
+ "name": "アマヌマ動物病院",
+ "industry": "ペットサロン・動物病院",
+ "area": "大宮",
+ "address": "埼玉県さいたま市大宮区天沼町2-236-1",
+ "phone": "048-778-9951",
+ "email": "amanuma-ah@orchid.plala.or.jp",
+ "type": "動物病院",
+ "slug": "amanuma-ah-ac69",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/amanuma-ah-ac69/",
+ "sources": [
+  "https://www.amanuma-ah.com/"
+ ],
+ "unconfirmed": [
+  "診療料金（公式トップで未確認）"
+ ],
+ "photos": [
+  6816846,
+  6557017,
+  16401016,
+  5722876,
+  3362698,
+  3714064,
+  6816844,
+  6235654,
+  18781242,
+  6816847,
+  6816836
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "予約優先の診療と完全予約制トリミングで、待ち時間に配慮した運営",
+ "email_source_url": "https://www.amanuma-ah.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:32 JST",
+ "finished_at": "2026-12-20 21:19:32 JST"
+}

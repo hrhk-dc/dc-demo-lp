@@ -1,0 +1,38 @@
+{
+ "name": "ケルブオート",
+ "industry": "自動車整備・車検・板金",
+ "area": "東京都青梅市",
+ "address": "東京都青梅市長渕",
+ "phone": "0428-78-4970",
+ "email": "bankin@cherub-auto.com",
+ "type": "自動車整備・板金・車検",
+ "slug": "cherub-auto-7c22",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/cherub-auto-7c22/",
+ "sources": [
+  "http://cherub-auto.com/"
+ ],
+ "unconfirmed": [
+  "住所の番地は未確認",
+  "電話番号は第三者掲載情報のため要確認",
+  "営業時間・定休日は未確認"
+ ],
+ "photos": [
+  8985618,
+  10490623,
+  4489703,
+  7564871,
+  30250199,
+  4116221,
+  8986119,
+  6872570,
+  4116224,
+  4489721,
+  8470688
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "見積り無料・代車無料で、車検・整備から新車・中古車販売、中古パーツの取り扱いまで対応する点",
+ "email_source_url": "http://cherub-auto.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}

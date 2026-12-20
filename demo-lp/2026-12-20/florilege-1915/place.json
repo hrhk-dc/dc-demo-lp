@@ -1,0 +1,40 @@
+{
+ "name": "Restaurant Florilège",
+ "industry": "飲食・高単価",
+ "area": "麻布台",
+ "address": "東京都港区虎ノ門5-10-7 麻布台ヒルズ ガーデンプラザD 2F",
+ "phone": "03-6435-8018",
+ "email": "florilege@aoyama-florilege.jp",
+ "type": "フレンチレストラン",
+ "slug": "florilege-1915",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/florilege-1915/",
+ "sources": [
+  "https://www.aoyama-florilege.jp/",
+  "https://www.aoyama-florilege.jp/recruit.html",
+  "https://www.aoyama-florilege.jp/en/reservations.html"
+ ],
+ "unconfirmed": [
+  "コース料金（公式で未確認）",
+  "住所は公式表記ガーデンプラザD 2Fを採用（hunt-deepはガーデンプラザA）",
+  "採用ページ掲載アドレスだが、公式予約ページで受付（reception）の一般問い合わせ先としても公開を確認"
+ ],
+ "photos": [
+  7474378,
+  19748945,
+  12181763,
+  3655916,
+  8697542,
+  3437689,
+  299351,
+  33033812,
+  11808194,
+  8251363,
+  20007666
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査修正で差し替え分もPexels・目視確認済み（顔特定不可/ジャンル適合）: 14930724->19748945,31779531->3655916,6213740->3437689,14930728->20007666",
+ "kodawari": "「To Balance A with B」という考え方と、野菜を中心に組み立てるコース",
+ "email_source_url": "https://www.aoyama-florilege.jp/en/reservations.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:42:18 JST",
+ "finished_at": "2026-12-20 21:42:18 JST"
+}

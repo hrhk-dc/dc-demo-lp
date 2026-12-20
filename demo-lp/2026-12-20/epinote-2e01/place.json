@@ -1,0 +1,38 @@
+{
+ "name": "エピノート",
+ "industry": "エステ・ネイル",
+ "area": "東池袋",
+ "address": "東京都豊島区東池袋3-1-4 メゾンサンシャイン1241号室",
+ "phone": "03-6909-8402",
+ "email": "epinote.salon@gmail.com",
+ "type": "エステサロン",
+ "slug": "epinote-2e01",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/epinote-2e01/",
+ "sources": [
+  "https://epi-note.jp/"
+ ],
+ "unconfirmed": [
+  "コース料金（公式トップで未確認）",
+  "移転案内あり（池袋駅西口エリア、詳細要確認）",
+  "住所は公式フッターの東池袋を採用（割当住所と相違）"
+ ],
+ "photos": [
+  5240675,
+  6621328,
+  6628520,
+  7796167,
+  6621327,
+  7755462,
+  3737594,
+  6560292,
+  5240677,
+  1926811,
+  7031704
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "コース契約なしの都度払いと、フェイシャルからブライダルまで幅広いメニュー",
+ "email_source_url": "https://epi-note.jp/contact2/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:32 JST",
+ "finished_at": "2026-12-20 21:19:32 JST"
+}

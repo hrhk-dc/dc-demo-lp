@@ -1,0 +1,39 @@
+{
+ "name": "Garden(ガーデン)",
+ "industry": "美容室・理容室",
+ "area": "埼玉県狭山市",
+ "address": "350-1306埼玉県狭山市富士見1-14-6 速玉テラス401",
+ "phone": "050-1867-3636",
+ "email": "gardenayur@yahoo.co.jp",
+ "type": "プライベートヘアサロン",
+ "slug": "garden-sayama-e1a8",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/garden-sayama-e1a8/",
+ "sources": [
+  "https://gardenkokukoen.com/",
+  "https://gardenkokukoen.com/menu/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "メニュー料金は未確認",
+  "メールはYahoo!メールで公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  705255,
+  973401,
+  13138476,
+  3993141,
+  3993323,
+  3993450,
+  3993448,
+  1319460,
+  3993134,
+  3737594,
+  8467982
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査修正で差し替え分もPexels・目視確認済み（顔特定不可/ジャンル適合）: 3993324->973401,3993444->8467982,3993449->13138476,3993451->1319460,8468010->3993134,8468036->3993141",
+ "kodawari": "沖縄産ヘナやハーブを使い髪本来の美しさを大切にする姿勢と、シロダーラ認定店としてのヘッドスパへのこだわり",
+ "email_source_url": "https://gardenkokukoen.com/menu/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:54 JST",
+ "finished_at": "2026-12-20 21:17:54 JST"
+}
