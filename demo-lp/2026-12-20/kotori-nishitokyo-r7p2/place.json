@@ -1,0 +1,143 @@
+{
+ "name": "プライベートサロン KOTORI",
+ "shop": "プライベートサロン KOTORI 西東京市",
+ "slug": "kotori-nishitokyo-r7p2",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "西東京市",
+ "email": "and_kotori@yahoo.co.jp",
+ "score": 58,
+ "grade": "B",
+ "kodawari": "ジェルを行わず、おもてなしケア®認定サロンとして爪の土台を整えるケアと、福祉ネイルの出張まで手がけられている点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kotori-nishitokyo-r7p2/",
+ "sources": [
+  "公式 https://andkotori.wixsite.com/kotori-nailcare-priv （住所はひばりが丘3丁目まで・営業時間・LINE @096xpsoe・おもてなしケア®認定・ジェル不実施・福祉ネイル出張、2026-12-20確認）"
+ ],
+ "unconfirmed": [
+  "番地",
+  "電話番号（非公開）",
+  "メニュー料金（全て表示例）",
+  "定休日"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドネイルケア",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットペディキュア",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ホットストーントリートメント",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:角質ケア",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:福祉ネイル（出張）",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "プライベートサロン KOTORI",
+  "住所": "東京都西東京市ひばりが丘3丁目<br>（詳細はご予約時にご案内）",
+  "アクセス": "ひばりヶ丘駅と田無駅の間<br>駐輪スペース・駐車場あり",
+  "営業時間": "月・水・木 10:00〜18:00<br>火・金 15:00〜18:00／土日祝はご相談ください",
+  "予約": "公式LINE @096xpsoe"
+ }
+}
