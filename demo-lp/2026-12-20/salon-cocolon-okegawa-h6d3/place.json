@@ -1,0 +1,151 @@
+{
+ "name": "Nail Salon cocolon",
+ "shop": "Salon cocolon 桶川市",
+ "slug": "salon-cocolon-okegawa-h6d3",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "桶川市",
+ "email": "nailsalon_cocolon@yahoo.co.jp",
+ "score": 58,
+ "grade": "B",
+ "kodawari": "アセトンを使わないフィルインと専用ベースで爪を痛めず、通常3時間かけてケアから丁寧に行う、完全予約制・午前午後各1名のプライベートサロンである点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salon-cocolon-okegawa-h6d3/",
+ "sources": [
+  "公式 https://cocolon.crayonsite.net/ （住所は桶川市東まで・営業時間・LINE @xzl6338b・フィルイン・完全予約制・確認できた料金、2026-12-20確認）",
+  "ネイルブック https://nailbook.jp/nail-salon/25316/ （価格帯6,000〜6,999円、参考）"
+ ],
+ "unconfirmed": [
+  "番地（予約時案内）",
+  "ジェルメニュー個別料金（一部表示例）",
+  "電話番号（非公開）",
+  "最寄り駅"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:シンプルハンドケア",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:デザインネイル アート（1本）",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ジェル ワンカラー",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ジェル デザイン",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットジェル",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:持ち込みデザイン",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "Nail Salon cocolon",
+  "住所": "埼玉県桶川市東<br>（詳細はご予約時にご案内）",
+  "アクセス": "駐車場2台<br>上尾・北本・鴻巣などからもご来店",
+  "営業時間": "9:00〜17:45<br>土曜・日曜・祝日定休／完全予約制",
+  "予約": "公式LINE @xzl6338b<br>メール nailsalon_cocolon@yahoo.co.jp"
+ }
+}
