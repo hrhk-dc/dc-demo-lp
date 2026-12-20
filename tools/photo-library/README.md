@@ -28,6 +28,12 @@ tools/photo-library/
 | `checked_at` | ライセンス・出典を確認した日（YYYY-MM-DD） |
 | `visually_selected` | 目視選別済みか（true / false） |
 | `notes` | 補足（向き・解像度・使いどころ等、任意） |
+| `banned` / `banned_reason` | 使用禁止かと理由。true は再使用禁止（生成側・プリフライトで弾く） |
+| `brand_readable` | ブランド名・ロゴ・店名が読めるか。目視確認済みのみ `false`（未確認は書かない） |
+| `face_identifiable` | 顔が特定できるか。目視確認済みのみ `false` |
+| `brightness` | 明度タグ `dark` / `mid` / `bright`（目視で付ける） |
+| `overlay_text` | `white_ok`（白文字可）/ `dark_ok` / `none`。白文字章は white_ok かつ dark・mid のみ |
+| `pexels_id` | 再取得用ID。webp実体はGitHubに無くローカル保持（下記） |
 
 ## 採用ルール（全部満たすものだけ登録する）
 
@@ -52,6 +58,17 @@ tools/photo-library/
    `hero_image` / `image_02`〜`image_11` に入れる。
 3. 業種の素材が足りない場合は、先にこのルールで素材を集めて登録してから使う。
    その場しのぎで低クオリティな写真を使わない。
+
+## 素材実体の配布・配置
+
+webp実体はGitHubに無く、`index.json`（台帳）だけがリポジトリにある。
+実体は作業リポジトリ内 `tools/photo-library/<業種>/`（世界観型は
+`tools/sekai-demo/assets/<業種>/`）にローカル保持する（git管理外）。
+新規環境・欠落時は index の `pexels_id` から
+`python3 tools/fetch_pexels.py <一時dir> <名前> <PexelsID> <横幅> [縦横比]`
+で再取得し、上記場所へ配置してから使う。再取得後も目視選別・タグ付け
+済みか確認する。選定時は `tools/demo_preflight.py --photo-index ... --use ... --overlay ...`
+で使用禁止・未確認タグ・明度を機械チェックする。
 
 ## 現在の状態
 

@@ -1,0 +1,47 @@
+{
+  "description": "10万円プランサンプル5型の原本出典とプレースホルダ型のハッシュ。制作前に demo_preflight.py で照合し、不一致なら制作を開始しない。サンプル更新時は型を再生成・往復検証してから --update-manifest する。",
+  "types": {
+    "sekai": {
+      "source": "hrhk-dc/dc-demo-templates miseru-samples/sekai-100000-photo.html",
+      "fields_source": "sekai-100000-photo.html",
+      "template_sha256": "9e0583b4791ab15264aa9c4fb5ba97c1410d7f0c190b394b48b3aa3f7ea61f7e",
+      "fields_sha256": "030dcfc3f80ca4d403ec930e8eae16a9ccaf6b7c5aca16751dc011320ddaec5f"
+    },
+    "corp": {
+      "source": "hrhk-dc/dc-demo-templates miseru-samples/corp-100000-photo.html",
+      "fields_source": "corp-100000-photo.html",
+      "template_sha256": "ae594c430dc21b845a59697d4fec7a9e8bc648f037e373b3c0c3e190fd9d88b5",
+      "fields_sha256": "cf5ce1c6b457d307520e62dff664be63a2dadc3a8950759def76ef63f985f11b"
+    },
+    "lp": {
+      "source": "hrhk-dc/dc-demo-templates miseru-samples/lp-100000-photo.html",
+      "fields_source": "lp-100000-photo.html",
+      "template_sha256": "95ab29abd176d28d98c955571163f64773cbcb6d44ada179bab1bd728653281e",
+      "fields_sha256": "8c79a1970dacbe0c6439447764989c91701e2833d9933b0517a37f4403a8a3d0"
+    },
+    "wa": {
+      "source": "hrhk-dc/dc-demo-templates miseru-samples/wa-100000-photo.html",
+      "fields_source": "wa-100000-photo.html",
+      "template_sha256": "9ee1997d04d407fee2c5c1e6a213f2859a6f20e89712155c499cde1f33be4d60",
+      "fields_sha256": "64ef144a803561448e917aeb7fead03033e011f7cbf514796f87c14cd56bdfe2"
+    },
+    "pop": {
+      "source": "hrhk-dc/dc-demo-templates miseru-samples/pop-100000-photo.html",
+      "fields_source": "pop-100000-photo.html",
+      "template_sha256": "447a837e0b2421989454af41a1e07039cf56ed4d1af4a0206370f2ef59ae835f",
+      "fields_sha256": "dfebd247ae1b1ee5b194ed195c5ee209682e1b197e4207029e79fe943aba3414"
+    }
+  },
+  "sekai_original": {
+    "source": "https://dc-demo-templates.pages.dev/miseru-samples/sekai-100000-photo",
+    "path": "tools/sekai-demo/sample-original.html",
+    "sha256": "8a16dfe3a8a1986d825ab34b2d9eebfb3a106eff7d4c557a51962df7bd5b97d9",
+    "template_path": "tools/sekai-demo/template.html",
+    "template_sha256": "fe73f77bd94afff57262dacb220e3eb0a6af12a374dee50ebe8e64e2195ccdf8"
+  },
+  "upstream": {
+    "repo": "hrhk-dc/dc-demo-templates",
+    "commit": null,
+    "note": "上流コミットは未固定（2026-12-20時点で取得できず）。固定できる環境で取得したらここへ記録する。それまでは各型 template/fields と sekai原本の sha256 照合が正で、不一致なら制作開始禁止。"
+  }
+}

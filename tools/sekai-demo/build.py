@@ -64,7 +64,19 @@ def build(shop: dict) -> str:
 
     def img_uri(rel):
         p = HERE / 'assets' / rel
-        assert p.exists(), f'画像なし: {p}'
+        # 使用禁止素材（ブランド名可読等）は生成側でも弾く。index.json が台帳。
+        idx_path = p.parent / 'index.json'
+        if idx_path.exists():
+            idx = json.loads(idx_path.read_text(encoding='utf-8'))
+            for item in idx.get('images', []):
+                if item.get('file') == p.name and (
+                        item.get('banned') or '使用禁止' in str(item.get('note', ''))):
+                    sys.exit(f"使用禁止素材は使えない: {rel} "
+                             f"({item.get('banned_reason') or item.get('note')})")
+        if not p.exists():
+            sys.exit(f'画像なし: {p}（webp実体はGitHubに無くローカル保持。'
+                     f'{idx_path} の pexels_id から tools/fetch_pexels.py で再取得し、'
+                     f'この場所へ配置してから再実行する）')
         return 'data:image/webp;base64,' + base64.b64encode(p.read_bytes()).decode()
 
     for slot, rel in shop['images'].items():
