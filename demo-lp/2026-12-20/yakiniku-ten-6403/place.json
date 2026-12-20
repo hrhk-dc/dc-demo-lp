@@ -1,0 +1,36 @@
+{
+ "name": "西麻布 焼肉 X〜TEN〜",
+ "industry": "飲食・高単価",
+ "area": "西麻布",
+ "address": "東京都港区西麻布1-4-46 カーサスプレンディッド西麻布 B1F",
+ "phone": "03-5786-1129",
+ "email": "info@nishiazabu-yakiniku-ten.com",
+ "type": "焼肉店",
+ "slug": "yakiniku-ten-6403",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yakiniku-ten-6403/",
+ "sources": [
+  "https://nishiazabu-yakiniku-ten.com/"
+ ],
+ "unconfirmed": [
+  "コース料金（公式トップで未確認）"
+ ],
+ "photos": [
+  31325739,
+  8914623,
+  8934875,
+  18426527,
+  8935365,
+  18426522,
+  18426526,
+  20036082,
+  18936010,
+  37687659,
+  19679954
+ ],
+ "photo_source": "Pexels（2026-12-20 image-searchで目視選別、業種適合・手元/料理中心）",
+ "kodawari": "西麻布の完全予約制で、夜のひとときをゆったり楽しめる焼肉店",
+ "email_source_url": "https://nishiazabu-yakiniku-ten.com/privacy.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:32 JST",
+ "finished_at": "2026-12-20 21:19:32 JST"
+}

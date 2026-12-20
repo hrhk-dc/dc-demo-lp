@@ -1,0 +1,38 @@
+{
+ "name": "STUDIO-21",
+ "industry": "美容室・理容室",
+ "area": "目黒",
+ "address": "東京都目黒区目黒1-4-6 弥生ビル3F",
+ "phone": "03-3493-8075",
+ "email": "info@studio21.jp",
+ "type": "ヘアサロン",
+ "slug": "studio21-ee66",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/studio21-ee66/",
+ "sources": [
+  "https://www.studio21.jp/"
+ ],
+ "unconfirmed": [
+  "メニュー料金（公式トップで未確認）",
+  "電話は公式掲載の03-3493-8075を採用（割当050番号と相違）",
+  "姉妹店ASIA（鷺ノ宮）あり"
+ ],
+ "photos": [
+  3993450,
+  3993448,
+  7750124,
+  7195807,
+  3737594,
+  3356170,
+  705255,
+  6502174,
+  8867162,
+  3992862,
+  3993323
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "目黒駅徒歩1分の立地と、テレビでも放送された炭酸泉ヘッドスパへのこだわり",
+ "email_source_url": "https://www.studio21.jp/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

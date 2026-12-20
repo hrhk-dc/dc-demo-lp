@@ -1,0 +1,39 @@
+{
+ "name": "有限会社トミタカ",
+ "industry": "工務店・リフォーム",
+ "area": "東京都福生市",
+ "address": "東京都福生市武蔵野台2-11-9 ヴェルデビア1F",
+ "phone": "042-552-5566",
+ "email": "info@e-tomitaka.com",
+ "type": "屋根・外壁・水回りリフォーム",
+ "slug": "tomitaka-b5c7",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tomitaka-b5c7/",
+ "sources": [
+  "http://www.e-tomitaka.com/",
+  "http://www.e-tomitaka.com/privacy.html"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は工事内容により異なるためお見積り",
+  "八王子市南大沢に営業所あり"
+ ],
+ "photos": [
+  6933853,
+  1743226,
+  1571467,
+  5974301,
+  7031595,
+  6058444,
+  7214451,
+  5711890,
+  8134847,
+  1571458,
+  5089178
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "創業30周年で建築士や屋根診断士などの有資格者が在籍し、屋根・外壁から水回りまで「和む住まいづくり」を目指す点",
+ "email_source_url": "http://www.e-tomitaka.com/privacy.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:40+09:00",
+ "finished_at": "2026-12-20T21:19:40+09:00"
+}

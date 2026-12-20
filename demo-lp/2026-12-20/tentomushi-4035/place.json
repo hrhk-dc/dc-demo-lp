@@ -1,0 +1,37 @@
+{
+ "name": "髪工房てんとう虫",
+ "industry": "美容室・理容室",
+ "area": "用賀",
+ "address": "東京都世田谷区用賀2-41-16 鈴章ビル2F",
+ "phone": "03-3707-3915",
+ "email": "info@tenntoumushi.com",
+ "type": "ヘアサロン",
+ "slug": "tentomushi-4035",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tentomushi-4035/",
+ "sources": [
+  "http://tenntoumushi.com/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日（公式トップで未確認）",
+  "電話は公式掲載の03-3707-3915を採用（割当050番号と相違）"
+ ],
+ "photos": [
+  7750124,
+  7195807,
+  3993323,
+  3993450,
+  3993448,
+  3356170,
+  6502174,
+  3737594,
+  8867162,
+  705255,
+  3992862
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "1984年開業の歴史と、ヘナやノンジアミン米カラーなど髪と頭皮にやさしい施術へのこだわり",
+ "email_source_url": "http://tenntoumushi.com/contact/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

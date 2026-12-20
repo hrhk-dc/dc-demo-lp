@@ -1,0 +1,37 @@
+{
+ "name": "うな鐵 浅草駅前本店",
+ "industry": "飲食・高単価",
+ "area": "浅草",
+ "address": "東京都台東区浅草1-43-7",
+ "phone": "03-3841-1360",
+ "email": "info@hitsumabushi.com",
+ "type": "うなぎ料理店",
+ "slug": "unatetsu-c576",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/unatetsu-c576/",
+ "sources": [
+  "https://www.hitsumabushi.com/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日・料金（公式トップで未確認）",
+  "国際通り店・グループ会社あり"
+ ],
+ "photos": [
+  14658970,
+  34992219,
+  19679954,
+  20802562,
+  20802555,
+  41276699,
+  20802559,
+  31214058,
+  20802564,
+  28701160,
+  14658970
+ ],
+ "photo_source": "Pexels（2026-12-20 image-searchで目視選別、業種適合・手元/料理中心）",
+ "kodawari": "1988年創業以来、活きの良いうなぎをその日のうちに捌いて焼き上げる徹底したこだわり",
+ "email_source_url": "https://www.hitsumabushi.com/contact/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:32 JST"
+}

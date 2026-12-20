@@ -1,0 +1,36 @@
+{
+ "name": "ビストロやま",
+ "industry": "飲食・高単価",
+ "area": "浦和",
+ "address": "埼玉県さいたま市浦和区高砂3-1-4 埼玉会館1F",
+ "phone": "048-711-4119",
+ "email": "info@yamapepe.jp",
+ "type": "フランス料理店",
+ "slug": "yamapepe-d72f",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yamapepe-d72f/",
+ "sources": [
+  "https://yamapepe.jp/"
+ ],
+ "unconfirmed": [
+  "定休日・コース料金（公式で要確認）"
+ ],
+ "photos": [
+  8251363,
+  18015000,
+  7474378,
+  4253318,
+  12181763,
+  8697538,
+  7593465,
+  32083440,
+  299351,
+  33033812,
+  11808194
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)",
+ "kodawari": "安全・安心・地産地消を大切に、すべて手作りで届けるフランス料理",
+ "email_source_url": "https://www.pref.saitama.lg.jp/a0507/eco-gourmet-bistroyama.html",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 19:52:53 JST",
+ "finished_at": "2026-12-20 19:52:53 JST"
+}

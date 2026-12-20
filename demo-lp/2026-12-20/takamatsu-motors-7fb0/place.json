@@ -1,0 +1,38 @@
+{
+ "name": "株式会社高松自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県蕨市",
+ "address": "埼玉県蕨市北町3-1-28",
+ "phone": "048-443-3056",
+ "email": "info@takamatsu-motors.com",
+ "type": "自動車整備・車検・鈑金",
+ "slug": "takamatsu-motors-7fb0",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/takamatsu-motors-7fb0/",
+ "sources": [
+  "https://takamatsu-motors.com/",
+  "https://takamatsu-motors.com/company/"
+ ],
+ "unconfirmed": [
+  "営業時間の詳細・定休日は未確認",
+  "料金は車両・状態により異なるためお見積り"
+ ],
+ "photos": [
+  6872570,
+  4116224,
+  4489721,
+  8470688,
+  8985618,
+  10490623,
+  4489703,
+  7564871,
+  30250199,
+  4116221,
+  8986119
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "蕨市で60年、国認可の指定整備工場として立会い型の短時間車検や自社鈑金、代車貸出、引取り・お届けまで対応する点",
+ "email_source_url": "https://takamatsu-motors.com/company/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}

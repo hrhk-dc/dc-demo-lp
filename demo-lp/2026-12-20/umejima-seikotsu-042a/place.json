@@ -1,0 +1,36 @@
+{
+ "name": "梅島整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "東京都足立区・梅島",
+ "address": "東京都足立区梅田8-3-9 石井サニービル5F",
+ "phone": "03-3880-1329",
+ "email": "umejima.seikotsuin@gmail.com",
+ "type": "整骨院",
+ "slug": "umejima-seikotsu-042a",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/umejima-seikotsu-042a/",
+ "sources": [
+  "https://www.ensen-ado.com/umejima-seikotsuin/"
+ ],
+ "unconfirmed": [
+  "施術料金の詳細は未確認"
+ ],
+ "photos": [
+  6193364,
+  8313243,
+  4353249,
+  1926811,
+  6076104,
+  8313427,
+  6193360,
+  23913799,
+  6076105,
+  32398302,
+  4974504
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "梅島駅前で平日夜20時まで受付し、健康保険・交通事故・労災から往診、提携医でのX線撮影まで対応する点",
+ "email_source_url": "https://www.ensen-ado.com/umejima-seikotsuin/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:41+09:00",
+ "finished_at": "2026-12-20T21:19:41+09:00"
+}

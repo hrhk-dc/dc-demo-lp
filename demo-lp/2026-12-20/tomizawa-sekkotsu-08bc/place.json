@@ -1,0 +1,39 @@
+{
+ "name": "とみざわ鍼灸・接骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "埼玉県春日部市",
+ "address": "埼玉県春日部市梅田3-175",
+ "phone": "048-741-8253",
+ "email": "onayami@seitai.com",
+ "type": "鍼灸・接骨院",
+ "slug": "tomizawa-sekkotsu-08bc",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tomizawa-sekkotsu-08bc/",
+ "sources": [
+  "https://tomizawa-sk.com/",
+  "https://tomizawa-sk.com/contact"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は症状により変動（公式掲載）",
+  "メールは院名と異なるドメインだが公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  6193364,
+  8313243,
+  4353249,
+  1926811,
+  6076104,
+  8313427,
+  6193360,
+  23913799,
+  6076105,
+  32398302,
+  4974504
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "羽田野式ハイボルトや衝撃波治療などの先進機器で痛みの根本原因を究明し、交通事故治療にも幅広く対応する点",
+ "email_source_url": "https://tomizawa-sk.com/contact",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:17:55 JST",
+ "finished_at": "2026-12-20 21:17:55 JST"
+}
