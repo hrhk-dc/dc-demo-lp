@@ -1,0 +1,33 @@
+{
+  "name": "有限会社柳沢自動車商会",
+  "industry": "自動車整備・車検・板金",
+  "area": "川越市",
+  "address": "埼玉県川越市東田町9-3",
+  "phone": "049-243-3151",
+  "email": "yanagisawa-j@kxd.biglobe.ne.jp",
+  "type": "corp",
+  "slug": "yanagisawa-j-qcme",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yanagisawa-j-qcme/",
+  "sources": [
+    "https://www.yanagisawa-j.co.jp/company.html"
+  ],
+  "unconfirmed": [
+    "車検・整備・鈑金の具体的な料金",
+    "支払い方法",
+    "代車の有無"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489721/pexels-photo-4489721.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870314/pexels-photo-6870314.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/17716299/pexels-photo-17716299.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489719/pexels-photo-4489719.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/8985668/pexels-photo-8985668.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/12765661/pexels-photo-12765661.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/18383583/pexels-photo-18383583.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489715/pexels-photo-4489715.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/2244746/pexels-photo-2244746.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4488639/pexels-photo-4488639.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "国土交通省指定整備工場（民間車検場）として、日帰りの通勤車検や最短60分のお買い物車検に対応され、川越駅から徒歩8分という通いやすさ"
+}

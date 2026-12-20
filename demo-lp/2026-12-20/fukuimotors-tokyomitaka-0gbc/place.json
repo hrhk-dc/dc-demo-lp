@@ -1,0 +1,33 @@
+{
+  "name": "有限会社福井モータース",
+  "industry": "自動車整備・車検・板金",
+  "area": "三鷹市",
+  "address": "東京都三鷹市井口3丁目11-34",
+  "phone": "0422-32-6391",
+  "email": "f_motors@amber.plala.or.jp",
+  "type": "corp",
+  "slug": "fukuimotors-tokyomitaka-0gbc",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/fukuimotors-tokyomitaka-0gbc/",
+  "sources": [
+    "https://www.fukuimotors-tokyomitaka.com/"
+  ],
+  "unconfirmed": [
+    "車検・整備・鈑金の具体的な料金",
+    "支払い方法",
+    "最寄り駅からの所要時間"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/8986148/pexels-photo-8986148.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489707/pexels-photo-4489707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870316/pexels-photo-6870316.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7367864/pexels-photo-7367864.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489735/pexels-photo-4489735.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/13972229/pexels-photo-13972229.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3007436/pexels-photo-3007436.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7394802/pexels-photo-7394802.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/32797861/pexels-photo-32797861.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4732635/pexels-photo-4732635.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3076820/pexels-photo-3076820.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "1952年創業の関東運輸局指定・民間車検工場として、代車の無料貸出や故障車の救出・レッカー、部品持込やリビルト部品への対応まで幅広く支えておられる点"
+}
