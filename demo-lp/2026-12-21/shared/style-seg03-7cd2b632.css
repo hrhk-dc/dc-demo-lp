@@ -1,0 +1,41 @@
+
+@keyframes cur-drift { 
+  0% { transform: translate3d(-3%, -2%, 0px) scale(1); }
+  100% { transform: translate3d(3%, 2%, 0px) scale(1.08); }
+}
+@keyframes pill-sheen { 
+  0% { left: -60%; opacity: 1; }
+  100% { left: 130%; opacity: 1; }
+}
+@keyframes rp-out { 
+  100% { transform: scale(1); opacity: 0; }
+}
+@keyframes det-in { 
+  0% { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes op-grid { 
+  0% { transform: scale(1); }
+  100% { transform: scale(1.35); }
+}
+@keyframes op-orb { 
+  100% { transform: translate(var(--dx,4vmax),var(--dy,3vmax)) scale(1.18); }
+}
+@keyframes op-sweep { 
+  100% { transform: translateX(110%); }
+}
+@keyframes op-brand { 
+  100% { opacity: 1; transform: none; filter: none; }
+}
+@keyframes op-core { 
+  55% { opacity: 0.7; transform: scale(1.2); }
+  100% { transform: scale(1.7); opacity: 0.35; }
+}
+@keyframes op-copy-out { 
+  100% { opacity: 0; transform: translateY(-10px); filter: none; }
+}
+@keyframes hero-in2 { 
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: none; }
+}
+html.op-played .dc header { animation-delay: 0s !important; animation-duration: 0.6s !important; }

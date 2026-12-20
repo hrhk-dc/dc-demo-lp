@@ -1,0 +1,30 @@
+
+@keyframes hs-slide { 
+  0% { opacity: 1; clip-path: inset(0px 0px 0px 100%); transform: scale(1); z-index: 2; }
+  5% { clip-path: inset(0px); }
+  25% { opacity: 1; z-index: 2; }
+  25.01% { z-index: 1; }
+  31% { opacity: 1; transform: scale(1.14); }
+  31.01% { opacity: 0; }
+  100% { opacity: 0; clip-path: inset(0px); transform: scale(1.14); z-index: 1; }
+}
+@keyframes hs-dot { 
+  0%, 4% { background: rgba(255, 255, 255, 0.4); }
+  5%, 25% { background: rgb(255, 255, 255); }
+  26%, 100% { background: rgba(255, 255, 255, 0.4); }
+}
+@keyframes hero-in { 
+  100% { opacity: 1; transform: none; filter: none; }
+}
+@keyframes hero-zoom { 
+  0% { transform: scale(1.12); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes shade-in { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+header { animation: 0.8s ease 1.8s 1 normal backwards running head-in; }
+@media (min-width: 0px) {
+.dc.scrolled header { pointer-events: none; animation: 0.9s ease 0s 1 normal forwards running hd-out !important; }
+}

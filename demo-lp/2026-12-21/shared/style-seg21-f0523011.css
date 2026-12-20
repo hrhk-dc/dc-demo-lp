@@ -1,0 +1,4 @@
+
+.smp-gen-site.cx3 .cx-grid { position: absolute; inset: 0px; z-index: 1; display: grid; grid-template-columns: repeat(12, 1fr); padding: 0 var(--cx-pad); max-width: 1400px; margin: 0px auto; pointer-events: none; }
+.smp-gen-site.cx3 .cx-grid i { border-left: 1px solid rgba(255, 255, 255, 0.05); }
+.smp-gen-site.cx3 .cx-grid i:last-child { border-right: 1px solid rgba(255, 255, 255, 0.05); }
