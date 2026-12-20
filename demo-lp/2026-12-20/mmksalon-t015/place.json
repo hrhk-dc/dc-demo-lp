@@ -1,0 +1,41 @@
+{
+  "name": "プライベートサロンMMK",
+  "industry": "美容室・理容室",
+  "area": "埼玉県川口市本町",
+  "address": "埼玉県川口市本町2-5-15 メイツ川口805",
+  "phone": "090-1832-1118",
+  "email": "mmk222salon@gmail.com",
+  "type": "sekai",
+  "slug": "mmksalon-t015",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/mmksalon-t015/",
+  "sources": [
+    {
+      "url": "https://mmksalon.my.canva.site/",
+      "note": "公式サイト（Canva）。エイジングケア特化、完全貸切、オーナー大戸麻実子、VERUNAハーブピーリング・幹細胞上清液エクソソーム・スカルプ棘ケア等のメニューと料金、住所、電話090-1832-1118、メールを確認"
+    },
+    {
+      "url": "https://mmksalon.my.canva.site/",
+      "note": "検索結果の店舗情報で営業時間（月・火・木・金10:00-19:00、土10:00-18:00）を確認。水曜・日曜は掲載がなく定休と推定"
+    }
+  ],
+  "unconfirmed": [
+    "営業時間・定休日は公式サイトに記載がなく、検索結果の店舗情報に基づく（月・火・木・金10:00-19:00、土10:00-18:00、水曜・日曜定休と推定）。送信前に要確認",
+    "検索結果の店舗情報では電話番号が048-224-9822と表示されていたが、公式サイト掲載の090-1832-1118を採用した",
+    "公式サイトの内容は美容室・理容室というよりエイジングケア中心のエステサロン。デモ文言は公式サイトの実内容に合わせた",
+    "駐車場、支払い方法、最寄り駅からの徒歩分数、予約方法の詳細は未確認のためデモに記載していない"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3737575/pexels-photo-3737575.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3762879/pexels-photo-3762879.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3737590/pexels-photo-3737590.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6621336/pexels-photo-6621336.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7797749/pexels-photo-7797749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4041394/pexels-photo-4041394.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6621327/pexels-photo-6621327.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3737576/pexels-photo-3737576.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7797747/pexels-photo-7797747.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7797750/pexels-photo-7797750.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "エイジングケアに特化し、完全貸切の空間で、肌質に合わせてブレンドする処方式のVERUNAハーブピーリングや幹細胞上清液エクソソームなど、ひとりひとりの肌悩みに寄り添うオーダーメイド施術を行っている点"
+}

@@ -1,0 +1,100 @@
+{
+  "name": "ぽっかぽか整骨院 赤羽院",
+  "industry": "整体・整骨院・鍼灸",
+  "area": "東京都北区赤羽",
+  "address": "東京都北区赤羽西1丁目37-11 ウイング21 1F",
+  "phone": "03-5963-3181",
+  "email": "info-pokka@pokkapoka2.net",
+  "type": "wa",
+  "slug": "pokkapoka2-jlqa",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pokkapoka2-jlqa/",
+  "sources": [
+    "http://www.pokkapoka2.net/",
+    "https://www.navitime.co.jp/around/category/poi?spt=01127-00000976426&category=0503022"
+  ],
+  "unconfirmed": [
+    "施術料金の詳細（公式サイトに料金表のテキスト確認できず、デモでは表示例・要相談と記載。交通事故治療の窓口負担0円は公式サイト記載）",
+    "平日診療時間の内訳（公式サイトは画像表記でテキスト未確認。平日8:30-12:00/15:00-20:00はNAVITIME掲載情報、土曜8:30-12:00と休診日日曜・祝祭日、平日夜20時まで受付は公式サイトで確認）",
+    "子育てママ応援タイムの実施時間帯（公式サイトは画像表記でテキスト未確認）"
+  ],
+  "photos": [
+    {
+      "pexels_id": 9336026,
+      "url": "https://images.pexels.com/photos/9336026/pexels-photo-9336026.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860604,
+      "url": "https://images.pexels.com/photos/20860604/pexels-photo-20860604.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860598,
+      "url": "https://images.pexels.com/photos/20860598/pexels-photo-20860598.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860603,
+      "url": "https://images.pexels.com/photos/20860603/pexels-photo-20860603.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860611,
+      "url": "https://images.pexels.com/photos/20860611/pexels-photo-20860611.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860612,
+      "url": "https://images.pexels.com/photos/20860612/pexels-photo-20860612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860608,
+      "url": "https://images.pexels.com/photos/20860608/pexels-photo-20860608.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860613,
+      "url": "https://images.pexels.com/photos/20860613/pexels-photo-20860613.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 8312859,
+      "url": "https://images.pexels.com/photos/8312859/pexels-photo-8312859.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 8312870,
+      "url": "https://images.pexels.com/photos/8312870/pexels-photo-8312870.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    },
+    {
+      "pexels_id": 20860586,
+      "url": "https://images.pexels.com/photos/20860586/pexels-photo-20860586.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "visually_selected": true,
+      "face_identifiable": false,
+      "brand_readable": false
+    }
+  ],
+  "kodawari": "筋肉調整・背骨と骨盤の矯正・自律神経調整を組み合わせて痛みの根本にアプローチする施術、赤羽駅徒歩3分・駐車場完備・平日夜20時までと土曜受付の通いやすさ、予約優先制で待ち時間0分を目指す点、子育てママ応援タイム、交通事故・むちうち治療（自賠責適用で窓口負担は基本0円）"
+}
