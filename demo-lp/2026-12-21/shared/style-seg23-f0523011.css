@@ -1,0 +1,7 @@
+
+.smp-gen-site.cx3 .cx-scroll i { display: block; width: 1px; height: 44px; background: rgba(255, 255, 255, 0.2); position: relative; overflow: hidden; }
+.smp-gen-site.cx3 .cx-scroll i::after { content: ""; position: absolute; left: 0px; right: 0px; top: 0px; height: 50%; background: var(--cx-grad); animation: cxDrop 2s var(--cx-ease) infinite; }
+@keyframes cxDrop { 
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
