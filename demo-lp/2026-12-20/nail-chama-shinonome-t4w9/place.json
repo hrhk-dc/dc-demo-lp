@@ -1,0 +1,143 @@
+{
+ "name": "NAIL chama",
+ "shop": "NAIL chama 東雲",
+ "slug": "nail-chama-shinonome-t4w9",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "東雲",
+ "email": "nail.chama@gmail.com",
+ "score": 58,
+ "grade": "B",
+ "kodawari": "ネイリスト歴20年・JNEC1級のネイリストが、パラジェルやOPIジェルで爪に優しく長持ちする施術を、ハンド1席・フット1席のプライベート空間で丁寧に行われている点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-chama-shinonome-t4w9/",
+ "sources": [
+  "公式 https://nail-chama.amebaownd.com/ （住所は東雲1丁目まで・アクセス・営業時間・LINE @sdr0385z・資格・パラジェル/OPI・支払い、2026-12-20確認）"
+ ],
+ "unconfirmed": [
+  "番地（予約確定後案内）",
+  "月曜・火曜の営業有無",
+  "メニュー料金（全て表示例）",
+  "電話番号（非公開）"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドジェル ワンカラー",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドジェル デザイン",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットジェル",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ネイルケア",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:巻き爪ケア",
+   "file": "m-frenchtip.webp",
+   "pexels_id": 13038494,
+   "page": "https://www.pexels.com/photo/hand-with-french-tip-nails-13038494/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "東雲ネイルサロン NAIL chama",
+  "住所": "東京都江東区東雲1丁目<br>（詳細はご予約確定後にご案内）",
+  "アクセス": "有楽町線 辰巳駅／りんかい線 東雲駅<br>ともに徒歩10分以内",
+  "営業時間": "水〜土営業 9:00〜17:00<br>日曜・祝日定休",
+  "予約": "公式LINE @sdr0385z<br>メール nail.chama@gmail.com"
+ }
+}
