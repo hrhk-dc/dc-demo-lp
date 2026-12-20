@@ -1,0 +1,32 @@
+{
+ "name": "Ristorante Aroma-fresca（アロマ フレスカ）",
+ "industry": "飲食・高単価",
+ "area": "東京都中央区・銀座",
+ "address": "東京都中央区銀座2-6-5 Ginza Trecious 12F",
+ "phone": "03-3535-6667",
+ "email": "afg@aromafresca-afsa.com",
+ "type": "イタリアンレストラン",
+ "slug": "afg-31f5",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/afg-31f5/",
+ "sources": [
+  "http://www.aromafresca-afsa.com/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日・コース料金は要確認",
+  "店名はShin Haradaへ変更済み（旧アロマフレスカ）"
+ ],
+ "photos": [
+  8251363,
+  14930728,
+  7474378,
+  14930724,
+  12181763,
+  31779531,
+  8697542,
+  6213740,
+  299351,
+  33033812,
+  11808194
+ ],
+ "kodawari": "シェフ原田慎次が、香り・盛り付け・味わいの三位一体と素材の持ち味を最大限に引き出す一皿にこだわり、店名をShin Haradaへ改めて進化を続ける点"
+}
