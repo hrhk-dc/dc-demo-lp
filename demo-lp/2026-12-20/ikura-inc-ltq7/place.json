@@ -1,0 +1,32 @@
+{
+  "name": "有限会社伊倉鈑金塗装工業",
+  "industry": "自動車整備・車検・板金",
+  "area": "目黒区下目黒",
+  "address": "東京都目黒区下目黒3-8-7",
+  "phone": "03-3713-7520",
+  "email": "support@ikura-inc.com",
+  "type": "corp",
+  "slug": "ikura-inc-ltq7",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ikura-inc-ltq7/",
+  "sources": [
+    "https://ikura-inc.com/company.html"
+  ],
+  "unconfirmed": [
+    "修理・板金塗装等の料金（公式サイトで確認できず、見積案内として表示）",
+    "祝日の営業（他祝日は不定休のため要確認）"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/4489716/pexels-photo-4489716.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870314/pexels-photo-6870314.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489770/pexels-photo-4489770.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489737/pexels-photo-4489737.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870300/pexels-photo-6870300.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870312/pexels-photo-6870312.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6873180/pexels-photo-6873180.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489731/pexels-photo-4489731.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3807277/pexels-photo-3807277.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489719/pexels-photo-4489719.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489749/pexels-photo-4489749.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "1972年創業で年間修理700台超、入庫の約7割が輸入車という実績と、修理しない選択も含めて正直に伝える姿勢"
+}

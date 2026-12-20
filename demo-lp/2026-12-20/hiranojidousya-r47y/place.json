@@ -1,0 +1,32 @@
+{
+  "name": "有限会社平野自動車整備",
+  "industry": "自動車整備・車検・板金",
+  "area": "さいたま市西区",
+  "address": "埼玉県さいたま市西区大字西遊馬1414",
+  "phone": "048-622-2977",
+  "email": "hiranojidousya_seibi@yahoo.co.jp",
+  "type": "corp",
+  "slug": "hiranojidousya-r47y",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hiranojidousya-r47y/",
+  "sources": [
+    "https://www.hiranojidousya.com/"
+  ],
+  "unconfirmed": [
+    "営業時間・定休日（公式サイトのトップで確認できず、お電話での確認案内として表示）",
+    "車検・整備・鈑金塗装等の料金（公式サイトで確認できず、見積案内として表示）"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/4489707/pexels-photo-4489707.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870295/pexels-photo-6870295.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489746/pexels-photo-4489746.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489758/pexels-photo-4489758.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489767/pexels-photo-4489767.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489776/pexels-photo-4489776.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870316/pexels-photo-6870316.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870322/pexels-photo-6870322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870331/pexels-photo-6870331.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870304/pexels-photo-6870304.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "車検・整備・鈑金塗装から新車・中古車販売、保険までを一つの窓口で支えるトータルなカーライフサポートと、塗装ブース完備、引き取り・代車・時間外相談にも応じる柔軟さ"
+}
