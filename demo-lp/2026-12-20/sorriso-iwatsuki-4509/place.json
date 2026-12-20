@@ -1,0 +1,187 @@
+{
+ "access": "岩槻駅から車10分／蓮田駅から車15分",
+ "address": "〒339-0078 埼玉県さいたま市岩槻区掛194-5",
+ "area": "岩槻",
+ "category": "ネイルサロン",
+ "closed_days": "平日営業（土日祝は公式サイトに記載なし・要確認）",
+ "demo_note": "デモサイト（2026-12-20、世界観型10万円プラン写真版を土台に、tools/sekai-demo のプレースホルダ型＋店JSON流し込みで生成。差分チェック全OK）。メニュー・料金はミニモ/ホットペッパービューティーの公開情報に基づく表示例（注記あり）。営業時間は公式Wix記載（平日10:00〜17:00・1日2名限定・受付10:00〜/14:00〜）を採用。掲載サイトにより10:00〜20:00表記もあり店舗確認が必要。料金・プラン表示なし。AIボットなし。写真はイメージ（Pexels商用可・顔の分かる人物なし・目視選別済み素材集から使用）。",
+ "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%B2%A9%E6%A7%BB%E5%8C%BA%E6%8E%9B194-5+Sorriso",
+ "grade": "A",
+ "hours": [
+  {
+   "day": "月",
+   "text": "10:00〜17:00"
+  },
+  {
+   "day": "火",
+   "text": "10:00〜17:00"
+  },
+  {
+   "day": "水",
+   "text": "10:00〜17:00"
+  },
+  {
+   "day": "木",
+   "text": "10:00〜17:00"
+  },
+  {
+   "day": "金",
+   "text": "10:00〜17:00"
+  }
+ ],
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "選定済み（ネイルは見た目の世界観で選ばれるため）。世界観型10万円プラン写真版（sekai-100000-photo）をプレースホルダ化した型 tools/sekai-demo/template.html に店JSONを流し込み、デザイン・動き・部品はサンプルと完全同一（diff_check.pyで機械確認）。"
+ },
+ "menu": [
+  "ワンカラー／グラデーション ¥4,900",
+  "シンプルデザイン ¥5,900",
+  "マグネットネイル ¥5,900",
+  "キャンペーンデザイン ¥6,000",
+  "持ち込みデザイン120分 ¥8,500",
+  "フット ワンカラー／グラデーション ¥4,900"
+ ],
+ "name": "ネイルサロン Sorriso",
+ "phone": "050-6876-5007",
+ "score": 63,
+ "score_reasons": [
+  "無料ビルダーWixのみで独自HPなし",
+  "メール取得済み・送信可",
+  "新スコア最上位タイ"
+ ],
+ "sources": [
+  "https://nailsalonsorriso.wixsite.com/nailsalon-sorriso/contact （住所・電話・完全予約制・営業時間・公式LINE @379teeip、2026-12-20確認）",
+  "ミニモ KOYAMA KIMIE（Nailsalon Sorriso）メニュー・料金・アクセス",
+  "ホットペッパービューティー ソーリッソ（Sorriso）フィルイン・完全個室・お直し無料"
+ ],
+ "strengths": [
+  "完全予約制プライベートサロン・1日2名限定",
+  "フィルイン施術（アセトン不使用）で爪に優しい",
+  "定額メニュー中心・15日間お直し無料",
+  "上品・大人かわいい・うるツヤ系が得意"
+ ],
+ "website": "https://nailsalonsorriso.wixsite.com/nailsalon-sorriso/contact",
+ "images": [
+  {
+   "use": "hero_wide/og",
+   "url": "tools/sekai-demo/assets/nail/hero-wide.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "hero_tall",
+   "url": "tools/sekai-demo/assets/nail/hero-tall.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "slide2",
+   "url": "tools/sekai-demo/assets/nail/slide-manicure.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/woman-getting-a-manicure-16041438/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "slide3",
+   "url": "tools/sekai-demo/assets/nail/slide-gold.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu1",
+   "url": "tools/sekai-demo/assets/nail/m-onecolor.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu2",
+   "url": "tools/sekai-demo/assets/nail/m-simple.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu3",
+   "url": "tools/sekai-demo/assets/nail/m-magnet.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu4",
+   "url": "tools/sekai-demo/assets/nail/m-french.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu5",
+   "url": "tools/sekai-demo/assets/nail/m-frenchtip.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/hand-with-french-tip-nails-13038494/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "menu6",
+   "url": "tools/sekai-demo/assets/nail/m-foot.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "craft1",
+   "url": "tools/sekai-demo/assets/nail/c-fillin.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/doing-manicure-with-nail-polish-6954964/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "craft2",
+   "url": "tools/sekai-demo/assets/nail/c-session.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "craft3",
+   "url": "tools/sekai-demo/assets/nail/c-teigaku.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/a-person-applying-nail-polish-6446793/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "photo1",
+   "url": "tools/sekai-demo/assets/nail/p-color.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/three-assorted-color-nail-polish-bottles-on-surface-1328379/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "photo2",
+   "url": "tools/sekai-demo/assets/nail/p-bottles.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/a-person-holding-a-bottle-of-nail-polish-6446797/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "photo3",
+   "url": "tools/sekai-demo/assets/nail/p-hand.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "photo4",
+   "url": "tools/sekai-demo/assets/nail/p-nude.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  }
+ ],
+ "template_slug": "types/sekai/plan-10man"
+}

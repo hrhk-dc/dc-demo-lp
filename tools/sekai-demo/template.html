@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{meta_description}}">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{og_description}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{img:og}}">
+<script type="application/ld+json">
+{{json_ld}}
+</script>
+<style>
+:root{--ink:#1E1A16;--ivory:#F8F4EC;--gold:#B8903A;--gold-d:#8a6a24;--gold-l:#D9BE86;--mute:#5F574D;--line:#d9cfbd;--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--serif);font-size:16px;line-height:1.8;letter-spacing:.04em;overflow-x:hidden;overflow-wrap:anywhere;font-feature-settings:"palt" 1;padding-bottom:0}
+p{margin:0 0 1.1em;text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit}
+.pc{display:inline}
+.badge{text-align:center;font-size:12px;letter-spacing:.2em;padding:8px 12px;background:var(--ink);color:var(--gold-l)}
+.back{display:inline-block;margin:12px 20px 0;font-size:14px;min-height:44px;line-height:44px}
+
+
+.sec{position:relative;padding:64px 20px}
+.sec-in{max-width:1100px;margin:0 auto}
+@media (min-width:641px){.sec{padding:120px 96px}}
+
+.sec-label{font-size:13px;letter-spacing:.3em;color:var(--gold-d);margin:0 0 12px}
+
+.sec-title{font-weight:400;font-size:32px;line-height:1.5;letter-spacing:.12em;margin:0 0 24px}
+.sec-lead{font-size:16px;color:var(--mute);margin:0 0 48px}
+@media (min-width:641px){.sec-title{font-size:40px;margin-bottom:32px}.sec-lead{margin-bottom:64px}}
+.band{background:var(--ink);color:#EDE6D8}
+.band .sec-label{color:var(--gold-l)}
+.band .sec-title{color:#F4EEE0}
+.band .sec-lead{color:#cfc5b0}
+.rule{display:block;width:56px;height:1px;background:var(--gold);margin:0 0 28px}
+
+
+.ph{position:relative;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(160deg,#6b5a43 0%,#3a2f24 60%,#1E1A16 100%)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,16,12,.5))}
+.p1{background:radial-gradient(circle at 32% 28%,#f1e3b4,transparent 42%),linear-gradient(160deg,#7d9052,#3b4927)}
+.p2{background:radial-gradient(circle at 68% 30%,#f5cd92,transparent 44%),linear-gradient(170deg,#9b5d35,#3d2315)}
+.p3{background:radial-gradient(circle at 50% 42%,#e3e9c9,transparent 50%),linear-gradient(200deg,#5d7749,#252d1b)}
+.p4{background:radial-gradient(circle at 62% 60%,#f2e4c4,transparent 40%),linear-gradient(150deg,#8f6c48,#2a2017)}
+.p5{background:radial-gradient(circle at 40% 35%,#e8c8a0,transparent 46%),linear-gradient(180deg,#5b4632,#211a13)}
+.p6{background:radial-gradient(circle at 55% 35%,#efe2c0,transparent 44%),linear-gradient(165deg,#6e7c57,#2c3420)}
+.cap{font-size:13px;letter-spacing:.04em;color:var(--mute);margin:14px 0 0;line-height:1.7}
+.cap b{font-weight:400;color:var(--ink)}
+.band .cap{color:#cfc5b0}
+.band .cap b{color:#F4EEE0}
+
+
+.site-head{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--ivory);position:relative;z-index:5}
+@media (min-width:641px){.site-head{flex-direction:row;justify-content:space-between;align-items:center;padding:0 56px;min-height:64px;gap:16px}}
+.logo{font-size:15px;letter-spacing:.2em;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;gap:2px;font-size:13px;letter-spacing:.06em}
+.links a{display:inline-block;min-height:40px;line-height:40px;padding:0 8px;text-decoration:none}
+.links a:hover{text-decoration:underline;text-decoration-color:var(--gold)}
+.hdr-cta{font-size:13px;letter-spacing:.08em;border:1px solid var(--gold);padding:0 14px;min-height:40px;line-height:40px;text-decoration:none;white-space:nowrap}
+
+
+.btn{display:inline-block;min-height:50px;line-height:50px;padding:0 30px;background:var(--gold);color:var(--ink);text-decoration:none;letter-spacing:.12em;font-size:15px;border:1px solid var(--gold);transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .35s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.22);background:#c9a255}
+.textlink{display:inline-block;margin-left:20px;font-size:15px;letter-spacing:.08em;text-decoration:none;border-bottom:1px solid var(--gold-l);padding-bottom:2px}
+
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#F4EEE0;background:var(--ink);overflow:hidden}
+.hero-slides{position:absolute;inset:0}
+
+.slide{position:absolute;inset:0;opacity:0;animation:heroSlide 18s ease-in-out infinite}
+.slide:nth-child(1){background:radial-gradient(ellipse 52% 44% at 74% 26%,rgba(241,227,180,.5),transparent 70%),linear-gradient(180deg,#3b3020 0%,#1E1A16 85%)}
+.slide:nth-child(2){animation-delay:6s;background:radial-gradient(ellipse 52% 44% at 30% 30%,rgba(245,205,146,.45),transparent 70%),linear-gradient(170deg,#4a2f1d 0%,#1E1A16 85%)}
+.slide:nth-child(3){animation-delay:12s;background:radial-gradient(ellipse 52% 44% at 60% 40%,rgba(227,233,201,.35),transparent 70%),linear-gradient(200deg,#2c3a22 0%,#1E1A16 85%)}
+@keyframes heroSlide{0%{opacity:0}6%{opacity:1}33%{opacity:1}39%{opacity:0}100%{opacity:0}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,26,22,.1) 0%,rgba(30,26,22,.5) 55%,rgba(30,26,22,.92) 100%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:1200px;margin:0 auto;padding:0 20px 72px}
+@media (min-width:641px){.hero-inner{padding:0 96px 120px}}
+.hero-en{font-size:13px;letter-spacing:.3em;color:var(--gold-l);margin:0 0 20px}
+.hero-title{font-weight:300;font-size:clamp(40px,7.6vw,112px);line-height:1.34;letter-spacing:.12em;margin:0 0 20px}
+.hero-lead{font-size:16px;letter-spacing:.12em;color:#d8cdb8;margin:0 0 32px}
+.hero-cap{position:absolute;z-index:1;right:96px;bottom:120px;font-size:12px;letter-spacing:.12em;color:#bfb29a;writing-mode:vertical-rl;margin:0}
+.hero-rule{position:absolute;z-index:1;right:96px;top:0;width:1px;height:clamp(120px,22vh,220px);background:linear-gradient(var(--gold),transparent)}
+
+
+.menu-grid{display:grid;grid-template-columns:1fr;gap:56px 32px}
+@media (min-width:641px){.menu-grid{grid-template-columns:1fr 1fr;gap:72px 64px}}
+.dish{border-top:1px solid var(--gold);padding-top:20px}
+.dish-body{padding-top:16px}
+.dish-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:0 0 6px}
+.dish h3{font-weight:400;font-size:19px;letter-spacing:.06em;margin:0}
+.dish .pr{font-size:18px;color:var(--gold-d);white-space:nowrap}
+.dish-meta{font-size:13px;color:var(--mute);margin:0 0 8px;letter-spacing:.04em}
+.dish-txt{font-size:15px;color:var(--mute);margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;font-size:12px;letter-spacing:.06em}
+.tags li{border:1px solid var(--line);padding:2px 10px;border-radius:999px}
+
+
+.story{font-size:17px;line-height:1.9;letter-spacing:.04em;max-width:36em;margin:0 0 56px}
+.craft{display:grid;grid-template-columns:1fr;gap:48px;margin:0 0 72px}
+.craft-item{display:grid;grid-template-columns:1fr;gap:20px;align-items:center}
+.craft-item .no{font-size:13px;letter-spacing:.3em;color:var(--gold-d);margin:0 0 10px}
+.craft-item h3{font-weight:400;font-size:21px;line-height:1.5;letter-spacing:.06em;margin:0 0 12px}
+@media (min-width:641px){
+  .craft-item{grid-template-columns:1fr 1fr;gap:64px}
+  .craft-item.rev .ph{order:2}
+  .craft-item h3{font-size:26px}
+}
+.figs{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid rgba(217,190,134,.35)}
+.fig{padding:32px 12px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fig:nth-child(2n){border-right:0}
+.fig .n{font-size:36px;line-height:1.1;color:var(--gold-d);margin:0 0 8px;font-weight:400}
+.fig .l{font-size:13px;letter-spacing:.06em;margin:0;color:var(--mute)}
+@media (min-width:641px){.figs{grid-template-columns:repeat(5,1fr)}.fig{border-bottom:0;border-right:1px solid var(--line);padding:40px 16px}.fig:nth-child(2n){border-right:1px solid var(--line)}.fig:last-child{border-right:0}.fig .n{font-size:52px}}
+
+
+.photo-grid{display:grid;grid-template-columns:1fr;gap:48px 28px}
+@media (min-width:641px){.photo-grid{grid-template-columns:1fr 1fr;gap:72px 64px}.photo-grid figure:nth-child(2){margin-top:96px}}
+
+
+.voices{display:grid;grid-template-columns:1fr;gap:20px}
+@media (min-width:641px){.voices{grid-template-columns:repeat(3,1fr);gap:28px}}
+.voice{margin:0;padding:28px 24px;border:1px solid var(--line);background:#fff8ea}
+.voice blockquote{margin:0 0 20px;font-size:16px;line-height:1.8}
+.voice figcaption{font-size:13px;color:var(--mute);letter-spacing:.04em}
+.sample-note{font-size:12px;color:var(--mute);margin:24px 0 0}
+
+
+.faq{max-width:840px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:17px;letter-spacing:.04em;padding:12px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--gold-d);flex:none}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 24px;color:var(--mute);margin:0;max-width:40em}
+
+
+.shop-card{display:grid;grid-template-columns:1fr;gap:32px;border:1px solid rgba(217,190,134,.4);padding:24px}
+@media (min-width:641px){.shop-card{grid-template-columns:1fr 1fr;gap:56px;padding:48px}}
+.access-map{aspect-ratio:4/3;background:linear-gradient(135deg,#e6dcc6,#cdbd98);position:relative;overflow:hidden}
+.access-map::before{content:"";position:absolute;left:-10%;right:-10%;top:52%;height:3px;background:rgba(184,144,58,.55);transform:rotate(-8deg)}
+.access-map::after{content:"";position:absolute;top:-10%;bottom:-10%;left:38%;width:3px;background:rgba(184,144,58,.55);transform:rotate(12deg)}
+.access-map span{position:absolute;left:52%;top:44%;width:16px;height:16px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 10px rgba(184,144,58,.3);z-index:1}
+.info dl{margin:0 0 28px}
+.info .row{display:grid;grid-template-columns:6.5em 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(217,190,134,.35)}
+.info dt{color:#cfc5b0;letter-spacing:.06em;font-size:14px}
+.info dd{margin:0}
+.info dd a{text-decoration:none;border-bottom:1px solid var(--gold-l)}
+.info .btn{display:inline-block}
+.end-cta{text-align:center;padding:72px 20px 0;max-width:none}
+.end-cta p{font-size:17px;letter-spacing:.08em;margin:0 0 24px}
+
+.note{font-size:12px;color:var(--mute);text-align:center;padding:40px 24px 0;margin:0}
+footer.site-foot{background:var(--ink);color:#cfc5b0;text-align:center;padding:48px 24px 56px;font-size:12px;letter-spacing:.04em}
+footer.site-foot p{margin:0}
+.site-foot .brand{font-size:15px;letter-spacing:.3em;color:var(--gold-l);margin:0 0 16px}
+
+
+.sp-bar{display:none}
+@media (max-width:640px){
+  .pc{display:none}
+  .hero-cap,.hero-rule{display:none}
+  .hero-inner{padding-bottom:120px}
+  .textlink{margin-left:0;display:block;margin-top:16px}
+  body{padding-bottom:76px}
+  .sp-bar.is-on{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:var(--ink)}
+  .sp-bar a{flex:1;display:block;text-align:center;min-height:50px;line-height:50px;background:var(--gold);color:var(--ink);text-decoration:none;letter-spacing:.08em;font-size:15px}
+  .hdr-cta{display:none}
+}
+
+
+
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.js .reveal.is-in{opacity:1;transform:none}
+.js .reveal.d1{transition-delay:.12s}
+.js .reveal.d2{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important;animation:none!important}
+  .slide{opacity:0}
+  .slide:first-child{opacity:1}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* 写真差し替え用（型の枠・比率・動きは不変） */
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide picture,.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.slide img{filter:brightness(.70) saturate(.95)}
+.hero-title .shop-name{display:block;font-size:clamp(15px,2.2vw,20px);letter-spacing:.34em;color:var(--gold-l);margin:0 0 18px;font-weight:400}
+.status-line{font-size:13px;letter-spacing:.1em;color:#d8cdb8;margin:0 0 28px}
+.access-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.sns-row{display:flex;justify-content:center;gap:14px;margin:22px 0 14px}
+.sns-i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff}
+.sns-i svg{width:21px;height:21px;display:block}
+.nb{white-space:nowrap}
+body{word-break:keep-all;overflow-wrap:break-word}
+.access-map iframe{opacity:0;transition:opacity .6s var(--ease);z-index:2}
+.access-map.is-loaded iframe{opacity:1}
+.map-ph{position:absolute;left:0;right:0;top:56%;z-index:1;text-align:center;margin:0;color:var(--ink);font-size:15px;letter-spacing:.08em;line-height:1.7}
+.map-ph small{display:block;font-size:12px;color:var(--mute);letter-spacing:.04em}
+.addr{letter-spacing:0}
+.craft-item>*,.menu-grid>*,.photo-grid>*,.voices>*,.shop-card>*,.fig{min-width:0}
+@media (max-width:640px){
+  .hero-en .nb{display:block}
+  .hero-en .sep{display:none}
+  .info .row{grid-template-columns:4.8em 1fr}
+  .info dd{font-size:15px}
+  .addr{font-size:14px}
+  .fig .n{white-space:nowrap}
+}
+@media (max-width:640px){.hero-en{letter-spacing:.2em}.hero-lead{letter-spacing:.06em}.status-line{letter-spacing:.06em}}
+.share-btn{font:inherit;font-size:13px;letter-spacing:.12em;background:none;border:1px solid var(--gold);color:var(--gold-l);min-height:44px;padding:0 22px;cursor:pointer;margin:6px 0 18px}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <a class="logo" href="#top">{{shop_name}}</a>
+  <nav class="links" aria-label="ページ内リンク">
+    <a href="#menu">メニュー</a>
+    <a href="#craft">こだわり</a>
+    <a href="#photo">写真</a>
+    <a href="#voice">お客様の声</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#info">店舗情報</a>
+  </nav>
+  <a class="hdr-cta" href="#info">ご予約・ご相談</a>
+</header>
+
+<main>
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-slides" aria-hidden="true">
+      <div class="slide"><picture class="fv-bg"><source media="(max-width:640px)" srcset="{{img:hero_tall}}"><img src="{{img:hero_wide}}" alt="{{alt_hero}}" width="1600" height="1000" fetchpriority="high"></picture></div>
+      <div class="slide"><img src="{{img:slide2}}" alt="{{alt_slide2}}" width="1600" height="1000" loading="lazy"></div>
+      <div class="slide"><img src="{{img:slide3}}" alt="{{alt_slide3}}" width="1600" height="1000" loading="lazy"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="hero-en"><span class="nb">{{hero_en1}}</span><span class="sep"> ／ </span><span class="nb">{{hero_en2}}</span></p>
+      <h1 class="hero-title" id="hero-title"><span class="shop-name">{{shop_name}}</span><span class="nb">{{hero_title1}}</span><br><span class="nb">{{hero_title2}}</span><span class="nb">{{hero_title3}}</span></h1>
+      <p class="hero-lead"><span class="nb">{{hero_lead1}}</span><span class="nb">{{hero_lead2}}</span><span class="nb">{{hero_lead3}}</span></p>
+      <p class="status-line" id="status"><span class="nb">{{status_line1}}</span><span class="nb">{{status_line2}}</span></p>
+      <div>
+        <a class="btn" href="#info">ご予約・ご相談はこちら</a>
+        <a class="textlink" href="#menu">メニューを見る</a>
+      </div>
+    </div>
+    <span class="hero-rule" aria-hidden="true"></span>
+    <p class="hero-cap" aria-hidden="true">{{hero_cap}}</p>
+  </section>
+
+  <section class="sec" id="menu" aria-labelledby="menu-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">01 ― MENU</p>
+      <h2 class="sec-title reveal" id="menu-title">メニュー</h2>
+      <p class="sec-lead reveal">{{menu_lead}}</p>
+      <div class="menu-grid">
+        <article class="dish reveal">
+          <div class="ph p1"><img src="{{img:menu1}}" alt="{{alt_menu1}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu1_name}}</h3><span class="pr">{{menu1_price}}</span></div>
+            <p class="dish-meta">{{menu1_meta}}</p>
+            <p class="dish-txt">{{menu1_text}}</p>
+            {{menu1_tags}}
+          </div>
+        </article>
+        <article class="dish reveal d1">
+          <div class="ph p2"><img src="{{img:menu2}}" alt="{{alt_menu2}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu2_name}}</h3><span class="pr">{{menu2_price}}</span></div>
+            <p class="dish-meta">{{menu2_meta}}</p>
+            <p class="dish-txt">{{menu2_text}}</p>
+            {{menu2_tags}}
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph p3"><img src="{{img:menu3}}" alt="{{alt_menu3}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu3_name}}</h3><span class="pr">{{menu3_price}}</span></div>
+            <p class="dish-meta">{{menu3_meta}}</p>
+            <p class="dish-txt">{{menu3_text}}</p>
+            {{menu3_tags}}
+          </div>
+        </article>
+        <article class="dish reveal d1">
+          <div class="ph p4"><img src="{{img:menu4}}" alt="{{alt_menu4}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu4_name}}</h3><span class="pr">{{menu4_price}}</span></div>
+            <p class="dish-meta">{{menu4_meta}}</p>
+            <p class="dish-txt">{{menu4_text}}</p>
+            {{menu4_tags}}
+          </div>
+        </article>
+        <article class="dish reveal">
+          <div class="ph p5"><img src="{{img:menu5}}" alt="{{alt_menu5}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu5_name}}</h3><span class="pr">{{menu5_price}}</span></div>
+            <p class="dish-meta">{{menu5_meta}}</p>
+            <p class="dish-txt">{{menu5_text}}</p>
+            {{menu5_tags}}
+          </div>
+        </article>
+        <article class="dish reveal d1">
+          <div class="ph p6"><img src="{{img:menu6}}" alt="{{alt_menu6}}" width="900" height="1125" loading="lazy"></div>
+          <div class="dish-body">
+            <div class="dish-head"><h3>{{menu6_name}}</h3><span class="pr">{{menu6_price}}</span></div>
+            <p class="dish-meta">{{menu6_meta}}</p>
+            <p class="dish-txt">{{menu6_text}}</p>
+            {{menu6_tags}}
+          </div>
+        </article>
+      </div>
+      <p class="sample-note">{{menu_note}}</p>
+    </div>
+  </section>
+
+  <section class="sec" id="craft" aria-labelledby="craft-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">02 ― CRAFT</p>
+      <h2 class="sec-title reveal" id="craft-title">こだわり</h2>
+      <p class="story reveal">{{story}}</p>
+      <div class="craft">
+        <div class="craft-item reveal">
+          <div class="ph p3"><img src="{{img:craft1}}" alt="{{alt_craft1}}" width="900" height="1125" loading="lazy"></div>
+          <div>
+            <p class="no">{{craft1_no}}</p>
+            <h3>{{craft1_title}}</h3>
+            <p>{{craft1_text}}</p>
+          </div>
+        </div>
+        <div class="craft-item rev reveal">
+          <div class="ph p5"><img src="{{img:craft2}}" alt="{{alt_craft2}}" width="900" height="1125" loading="lazy"></div>
+          <div>
+            <p class="no">{{craft2_no}}</p>
+            <h3>{{craft2_title}}</h3>
+            <p>{{craft2_text}}</p>
+          </div>
+        </div>
+        <div class="craft-item reveal">
+          <div class="ph p2"><img src="{{img:craft3}}" alt="{{alt_craft3}}" width="900" height="1125" loading="lazy"></div>
+          <div>
+            <p class="no">{{craft3_no}}</p>
+            <h3>{{craft3_title}}</h3>
+            <p>{{craft3_text}}</p>
+          </div>
+        </div>
+      </div>
+      <div class="figs reveal" aria-label="店内の数字">
+        <div class="fig"><p class="n">{{fig1_n}}</p><p class="l">{{fig1_l}}</p></div>
+        <div class="fig"><p class="n">{{fig2_n}}</p><p class="l">{{fig2_l}}</p></div>
+        <div class="fig"><p class="n">{{fig3_n}}</p><p class="l">{{fig3_l}}</p></div>
+        <div class="fig"><p class="n">{{fig4_n}}</p><p class="l">{{fig4_l}}</p></div>
+        <div class="fig"><p class="n">{{fig5_n}}</p><p class="l">{{fig5_l}}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="photo" aria-labelledby="photo-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">03 ― PHOTO</p>
+      <h2 class="sec-title reveal" id="photo-title">店と手元と、デザイン</h2>
+      <div class="photo-grid">
+        <figure class="reveal" style="margin:0">
+          <div class="ph p4"><img src="{{img:photo1}}" alt="{{alt_photo1}}" width="900" height="1125" loading="lazy"></div>
+          <figcaption class="cap"><b>{{photo1_label}}</b>　{{photo1_cap}}</figcaption>
+        </figure>
+        <figure class="reveal d1" style="margin:0">
+          <div class="ph p3"><img src="{{img:photo2}}" alt="{{alt_photo2}}" width="900" height="1125" loading="lazy"></div>
+          <figcaption class="cap"><b>{{photo2_label}}</b>　{{photo2_cap}}</figcaption>
+        </figure>
+        <figure class="reveal" style="margin:0">
+          <div class="ph p5"><img src="{{img:photo3}}" alt="{{alt_photo3}}" width="900" height="1125" loading="lazy"></div>
+          <figcaption class="cap"><b>{{photo3_label}}</b>　{{photo3_cap}}</figcaption>
+        </figure>
+        <figure class="reveal d1" style="margin:0">
+          <div class="ph p1"><img src="{{img:photo4}}" alt="{{alt_photo4}}" width="1600" height="1000" loading="lazy"></div>
+          <figcaption class="cap"><b>{{photo4_label}}</b>　{{photo4_cap}}</figcaption>
+        </figure>
+      </div>
+      <p class="sample-note" style="color:#cfc5b0">※写真はイメージです。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="voice" aria-labelledby="voice-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">04 ― VOICE</p>
+      <h2 class="sec-title reveal" id="voice-title">お客様の声</h2>
+      <div class="voices">
+        <figure class="voice reveal">
+          <blockquote>{{voice1}}</blockquote>
+          <figcaption>{{voice1_by}}</figcaption>
+        </figure>
+        <figure class="voice reveal d1">
+          <blockquote>{{voice2}}</blockquote>
+          <figcaption>{{voice2_by}}</figcaption>
+        </figure>
+        <figure class="voice reveal d2">
+          <blockquote>{{voice3}}</blockquote>
+          <figcaption>{{voice3_by}}</figcaption>
+        </figure>
+      </div>
+      <p class="sample-note">※お客様の声は架空のサンプルです。本採用時は許可を得た実際の声に差し替えます。</p>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">05 ― FAQ</p>
+      <h2 class="sec-title reveal" id="faq-title">よくある質問</h2>
+      <div class="faq reveal">
+        <details>
+          <summary>{{faq1_q}}</summary>
+          <p>{{faq1_a}}</p>
+        </details>
+        <details>
+          <summary>{{faq2_q}}</summary>
+          <p>{{faq2_a}}</p>
+        </details>
+        <details>
+          <summary>{{faq3_q}}</summary>
+          <p>{{faq3_a}}</p>
+        </details>
+        <details>
+          <summary>{{faq4_q}}</summary>
+          <p>{{faq4_a}}</p>
+        </details>
+        <details>
+          <summary>{{faq5_q}}</summary>
+          <p>{{faq5_a}}</p>
+        </details>
+        <details>
+          <summary>{{faq6_q}}</summary>
+          <p>{{faq6_a}}</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="info" aria-labelledby="info-title">
+    <div class="sec-in">
+      <p class="sec-label reveal">06 ― INFORMATION</p>
+      <h2 class="sec-title reveal" id="info-title">店舗情報・予約</h2>
+      <div class="shop-card info reveal">
+        <div>
+          <div class="access-map"><span aria-hidden="true"></span><p class="map-ph">{{shop_name}}<small>{{address_short}}</small></p><iframe title="{{shop_name}} 周辺の地図" src="https://www.google.com/maps?q={{maps_query}}&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" onload="this.parentNode.classList.add('is-loaded')"></iframe></div>
+          <p class="cap"><span class="nb">※地図が表示されない場合は、</span><span class="nb">下のリンクから開けます。</span><br><a class="nb" href="https://www.google.com/maps/search/?api=1&amp;query={{maps_query}}" target="_blank" rel="noopener">Googleマップで開く</a></p>
+        </div>
+        <div>
+          <dl>
+            <div class="row"><dt>{{info1_dt}}</dt><dd>{{info1_dd}}</dd></div>
+            <div class="row"><dt>{{info2_dt}}</dt><dd class="addr">{{info2_dd}}</dd></div>
+            <div class="row"><dt>{{info3_dt}}</dt><dd>{{info3_dd}}</dd></div>
+            <div class="row"><dt>{{info4_dt}}</dt><dd>{{info4_dd}}</dd></div>
+            <div class="row"><dt>{{info5_dt}}</dt><dd>{{info5_dd}}</dd></div>
+            <div class="row"><dt>{{info6_dt}}</dt><dd>{{info6_dd}}</dd></div>
+            <div class="row"><dt>{{info7_dt}}</dt><dd>{{info7_dd}}</dd></div>
+            <div class="row"><dt>{{info8_dt}}</dt><dd>{{info8_dd}}</dd></div>
+          </dl>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query={{maps_query}}" target="_blank" rel="noopener">Googleマップで場所を確認</a>
+        </div>
+      </div>
+      <div class="end-cta reveal">
+        <p><span class="nb">ご予約・ご相談は、</span><span class="nb">まずはお気軽にどうぞ。</span></p>
+        <a class="btn" href="#faq">よくある質問を見る</a>
+        <p class="sample-note" style="color:#cfc5b0">{{info_note}}</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<p class="note">※写真はイメージです。</p>
+<footer class="site-foot">
+  <p class="brand">{{shop_name}}</p>
+  <div class="sns-row"><span class="sns-i" role="img" aria-label="Instagram（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1E1A16" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span class="sns-i" role="img" aria-label="LINE（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1E1A16" d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></span><span class="sns-i" role="img" aria-label="X（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000000" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></span><span class="sns-i" role="img" aria-label="Facebook（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1E1A16" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><span class="sns-i" role="img" aria-label="TikTok（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#000000" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span class="sns-i" role="img" aria-label="YouTube（連携イメージ）" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1E1A16" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span></div>
+  <p>SNSは連携イメージです。</p>
+  <button class="share-btn" id="share" type="button">友だちに送る</button>
+  <p>※このページは株式会社DCが制作したサンプルです。メニュー・料金等は表示例を含み、店舗確認後に差し替えます。</p>
+</footer>
+
+<div class="sp-bar" aria-label="予約">
+  <a href="#info">ご予約・ご相談はこちら</a>
+</div>
+
+<script>
+(function () {
+  document.documentElement.classList.add('js');
+  var items = document.querySelectorAll('.reveal');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || reduce) {
+    for (var i = 0; i < items.length; i++) items[i].classList.add('is-in');
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-in');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+  for (var j = 0; j < items.length; j++) io.observe(items[j]);
+})();
+
+(function () {
+  var bar = document.querySelector('.sp-bar');
+  if (!bar) return;
+  function upd() { bar.classList.toggle('is-on', window.scrollY > 480); }
+  window.addEventListener('scroll', upd, { passive: true });
+  upd();
+})();
+
+(function () {
+  var el = document.getElementById('status');
+  if (!el) return;
+  try {
+    var now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Tokyo' }));
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var open = mins >= {{open_mins}} && mins < {{close_mins}};
+    el.innerHTML = '<span class="nb">' + (open ? '営業時間内です' : '営業時間外です') + '</span>　<span class="nb">{{status_line1}}</span><span class="nb">{{status_line2}}</span>';
+  } catch (e) {}
+})();
+
+document.getElementById('share').addEventListener('click', function () {
+  var u = location.href, t = '{{share_title}}';
+  if (navigator.share) { navigator.share({ title: t, url: u }).catch(function () {}); }
+  else { window.open('https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(u), '_blank', 'noopener'); }
+});
+</script>
+</body>
+</html>
