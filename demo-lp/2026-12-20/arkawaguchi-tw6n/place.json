@@ -1,0 +1,33 @@
+{
+  "name": "有限会社オートリペア・川口",
+  "industry": "自動車整備・車検・板金",
+  "area": "川口市",
+  "address": "埼玉県川口市前川3-7-7",
+  "phone": "048-265-4600",
+  "email": "info@arkawaguchi.net",
+  "type": "corp",
+  "slug": "arkawaguchi-tw6n",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/arkawaguchi-tw6n/",
+  "sources": [
+    "https://www.arkawaguchi.net/"
+  ],
+  "unconfirmed": [
+    "整備・車検・鈑金等の料金（要見積として表示）",
+    "最寄り駅・詳しいアクセス経路",
+    "代車・送迎の有無"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/3807133/pexels-photo-3807133.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7564866/pexels-photo-7564866.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6870299/pexels-photo-6870299.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/5233279/pexels-photo-5233279.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6026083/pexels-photo-6026083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/14615262/pexels-photo-14615262.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/4692086/pexels-photo-4692086.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7248658/pexels-photo-7248658.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/17420988/pexels-photo-17420988.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "鈑金塗装・車検整備から販売買取、各種保険、コーティング・フィルム、社外部品やナビ・ETCの取付まで幅広く、全メーカー全車種（一部を除く）に対応している点"
+}

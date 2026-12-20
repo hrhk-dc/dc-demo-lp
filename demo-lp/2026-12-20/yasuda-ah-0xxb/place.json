@@ -1,0 +1,33 @@
+{
+  "name": "有限会社やすだ動物病院",
+  "industry": "ペットサロン・動物病院",
+  "area": "さいたま市南区・武蔵浦和",
+  "address": "埼玉県さいたま市南区沼影1-26-1",
+  "phone": "048-844-1818",
+  "email": "yasudaah@aa.alles.or.jp",
+  "type": "pop",
+  "slug": "yasuda-ah-0xxb",
+  "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yasuda-ah-0xxb/",
+  "sources": [
+    "https://yasuda-ah.info/"
+  ],
+  "unconfirmed": [
+    "診療料金（要相談・見積案内として表示）",
+    "休診日（公式サイトでご確認くださいと表示）",
+    "ペットサロンの具体的なメニュー・料金"
+  ],
+  "photos": [
+    "https://images.pexels.com/photos/6816847/pexels-photo-6816847.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6816836/pexels-photo-6816836.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6816846/pexels-photo-6816846.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6557017/pexels-photo-6557017.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/16401016/pexels-photo-16401016.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/5722876/pexels-photo-5722876.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3362698/pexels-photo-3362698.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/3714064/pexels-photo-3714064.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/6816844/pexels-photo-6816844.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "https://images.pexels.com/photos/7468979/pexels-photo-7468979.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  ],
+  "kodawari": "武蔵浦和駅から徒歩7分・駐車場完備で土日祝も診療し、犬・猫に加えてウサギ・モルモット・ハムスターまで診る点と、ペットホテル・入院設備を備えている点"
+}
