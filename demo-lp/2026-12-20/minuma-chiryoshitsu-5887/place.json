@@ -1,0 +1,37 @@
+{
+ "name": "みぬま治療室",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "埼玉県さいたま市見沼区",
+ "address": "埼玉県さいたま市見沼区大和田町2丁目1691番地",
+ "phone": "048-797-8141",
+ "email": "hosonumaikuo@gmail.com",
+ "type": "鍼灸治療室",
+ "slug": "minuma-chiryoshitsu-5887",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minuma-chiryoshitsu-5887/",
+ "sources": [
+  "https://minumachiryoshitsu.com/"
+ ],
+ "unconfirmed": [
+  "営業時間は公式サイト内に「8時〜15時最終受付」と「8:30〜17:00」の両表記があり要確認",
+  "住所は公式ページ内の表記を採用（リストは住所記載なし）"
+ ],
+ "photos": [
+  5473215,
+  4506076,
+  20860604,
+  6628656,
+  30483061,
+  6560303,
+  5240643,
+  4506161,
+  4506109,
+  4506169,
+  5473223
+ ],
+ "photo_source": "Pexels（前回使用済み業種別プール再利用）",
+ "kodawari": "少ないツボで効果を出す痛くない鍼と、脈やツボの反応を見ながら微調整する相談型の治療",
+ "email_source_url": "https://minumachiryoshitsu.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:04:55+09:00",
+ "finished_at": "2026-12-20T20:04:55+09:00"
+}

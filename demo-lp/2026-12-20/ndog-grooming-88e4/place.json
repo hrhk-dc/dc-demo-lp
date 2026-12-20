@@ -1,0 +1,36 @@
+{
+ "name": "N.dog grooming salon",
+ "industry": "ペットサロン・動物病院",
+ "area": "埼玉県春日部市",
+ "address": "埼玉県春日部市米島1133-30",
+ "phone": "070-8365-0463",
+ "email": "ndoggroomingsalon@gmail.com",
+ "type": "トリミングサロン",
+ "slug": "ndog-grooming-88e4",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ndog-grooming-88e4/",
+ "sources": [
+  "https://n-dog-groomingsalon.com/"
+ ],
+ "unconfirmed": [
+  "定休日・メニュー料金は未確認"
+ ],
+ "photos": [
+  6816847,
+  6816836,
+  6816846,
+  6557017,
+  16401016,
+  5722876,
+  3362698,
+  3714064,
+  6816844,
+  19145881,
+  1436139
+ ],
+ "photo_source": "Pexels（既存目視選別済みプール＋2026-12-20監査NG修正時に目視選別: 19145881,1436139）",
+ "kodawari": "ワンちゃんの本当の美しさを引き出し、日々の健康と長生きをお手伝いするトリミングを目指す点",
+ "email_source_url": "https://n-dog-groomingsalon.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:42+09:00",
+ "finished_at": "2026-12-20T21:19:42+09:00"
+}

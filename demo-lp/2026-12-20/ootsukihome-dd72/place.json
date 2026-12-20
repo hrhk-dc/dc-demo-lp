@@ -1,0 +1,39 @@
+{
+ "name": "株式会社大槻ホーム",
+ "industry": "工務店・リフォーム",
+ "area": "東京都世田谷区",
+ "address": "東京都世田谷区喜多見1-1-1",
+ "phone": "03-3417-1345",
+ "email": "watanabe@ootuki.co.jp",
+ "type": "工務店・リフォーム",
+ "slug": "ootsukihome-dd72",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ootsukihome-dd72/",
+ "sources": [
+  "http://www.ootsukihome.com/index.htm",
+  "https://www.biz.ne.jp/corporation/38127/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日は未確認",
+  "料金は未確認（お見積り・要確認）",
+  "メールは会社ドメインの個人名アドレスで公式掲載のため公開窓口として採用"
+ ],
+ "photos": [
+  5974301,
+  7031595,
+  6058444,
+  7214451,
+  5711890,
+  8134847,
+  1571458,
+  5089178,
+  6933853,
+  1743226,
+  1571467
+ ],
+ "photo_source": "Pexels（前回使用済み業種別プール再利用）",
+ "kodawari": "「技と心」をモットーに地域社会へ貢献し、人と環境に優しい家づくりを目指す姿勢",
+ "email_source_url": "http://www.ootsukihome.com/index.htm",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:04:54+09:00",
+ "finished_at": "2026-12-20T20:04:55+09:00"
+}

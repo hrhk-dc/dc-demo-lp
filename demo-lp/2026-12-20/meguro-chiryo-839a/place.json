@@ -1,0 +1,37 @@
+{
+ "name": "目黒治療室",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "東京都品川区・目黒",
+ "address": "東京都品川区上大崎3-3-9 秀和目黒駅前レジデンス911",
+ "phone": "080-7950-9109",
+ "email": "megurochiryo@jewel.ocn.ne.jp",
+ "type": "鍼灸治療室",
+ "slug": "meguro-chiryo-839a",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/meguro-chiryo-839a/",
+ "sources": [
+  "https://megurochiryo.com/"
+ ],
+ "unconfirmed": [
+  "施術料金は未確認",
+  "割当リストの住所207号・電話03-6277-1219と公式掲載911号・080-7950-9109が異なるため公式を採用"
+ ],
+ "photos": [
+  20860598,
+  20860603,
+  20860611,
+  20860612,
+  20860608,
+  20860613,
+  8312859,
+  8312870,
+  4353249,
+  9336026,
+  20860604
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "天津中医薬大学方式とトリガーポイント理論を基礎に結果を追求し、改善困難な場合は速やかに伝え、予約の強要や物品販売を行わない点",
+ "email_source_url": "https://megurochiryo.com/%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:42+09:00",
+ "finished_at": "2026-12-20T21:19:42+09:00"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "有限会社岡野自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "上尾",
+ "address": "埼玉県上尾市本町1丁目3-17",
+ "phone": "048-771-1213",
+ "email": "okanojidousyabankin@fine.ocn.ne.jp",
+ "type": "自動車整備工場",
+ "slug": "okano-jidousya-d8b1",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/okano-jidousya-d8b1/",
+ "sources": [
+  "https://okano-jidousya.com/"
+ ],
+ "unconfirmed": [
+  "フラット7上尾本町・伊奈支店併設（自社拠点）"
+ ],
+ "photos": [
+  6870314,
+  3806249,
+  4315574,
+  14615263,
+  30250199,
+  17992463,
+  3807386,
+  4489770,
+  29960489,
+  40649187,
+  4489760
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "創業59年の信頼と実績、クルマのことをワンストップで任せられる体制",
+ "email_source_url": "https://okano-jidousya.com/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 20:00:02 JST",
+ "finished_at": "2026-12-20 20:00:02 JST"
+}

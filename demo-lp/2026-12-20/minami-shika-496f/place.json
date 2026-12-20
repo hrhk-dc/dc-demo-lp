@@ -1,0 +1,36 @@
+{
+ "name": "ミナミ歯科クリニック",
+ "industry": "歯科・クリニック",
+ "area": "所沢",
+ "address": "埼玉県所沢市南住吉21-7",
+ "phone": "04-2922-0080",
+ "email": "minamisika@minamisika.com",
+ "type": "歯科クリニック",
+ "slug": "minami-shika-496f",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minami-shika-496f/",
+ "sources": [
+  "https://www.minamisika.com/"
+ ],
+ "unconfirmed": [
+  "診療時間・休診日・料金（公式トップで未確認）"
+ ],
+ "photos": [
+  287237,
+  6809634,
+  4269362,
+  6627691,
+  6812479,
+  9062527,
+  5355863,
+  4269365,
+  6627715,
+  3845129,
+  6809638
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）／2026-12-20監査NG修正で一部差し替え(Pexels、目視選別・顔特定不可)／2026-12-20再監査NG修正でimage_05を患者顔特定可の旧写真から6812479(無人の診療ユニット・内観、顔なし・読めるブランド名/文字なし、目視確認済み)へ差し替え(Pexels)",
+ "kodawari": "インプラントやマウスピース矯正など、審美と機能の両面を考えた丁寧な治療",
+ "email_source_url": "https://www.minamisika.com/inquiry/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:32 JST",
+ "finished_at": "2026-12-20 21:19:33 JST"
+}

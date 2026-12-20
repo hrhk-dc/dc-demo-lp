@@ -1,0 +1,36 @@
+{
+ "name": "有限会社中台モータース",
+ "industry": "自動車整備・車検・板金",
+ "area": "川越",
+ "address": "埼玉県川越市下赤坂734-1",
+ "phone": "049-261-4797",
+ "email": "nakadai.mz7@nifty.com",
+ "type": "自動車整備工場",
+ "slug": "nakadai-motors-86a4",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nakadai-motors-86a4/",
+ "sources": [
+  "http://nakadai-motors.com/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日（公式トップで未確認）"
+ ],
+ "photos": [
+  3806249,
+  4315574,
+  14615263,
+  30250199,
+  17992463,
+  3807386,
+  4489770,
+  29960489,
+  40649187,
+  4489760,
+  6870314
+ ],
+ "photo_source": "Pexels（前回使用済みプール再利用、業種適合・目視選別済み）",
+ "kodawari": "車検から板金塗装、車両販売まで一貫対応し、お客様との絆を大切にする姿勢",
+ "email_source_url": "https://www.1saito.biz/company/nakadai",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20 21:19:31 JST",
+ "finished_at": "2026-12-20 21:19:31 JST"
+}

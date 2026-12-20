@@ -1,0 +1,38 @@
+{
+ "name": "大和田筋整復院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "東京都墨田区・押上",
+ "address": "東京都墨田区横川5-10-1 プリメール柳島109号",
+ "phone": "03-3625-6776",
+ "email": "takehiko.owada@gmail.com",
+ "type": "筋整復院",
+ "slug": "owada-4278",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/owada-4278/",
+ "sources": [
+  "https://owada.work/",
+  "https://owada.work/contact/"
+ ],
+ "unconfirmed": [
+  "料金は未確認（第三者掲載情報のため掲載しない）",
+  "木曜・土曜・祝日は13:00までの受付"
+ ],
+ "photos": [
+  6193364,
+  8313243,
+  4353249,
+  1926811,
+  6076104,
+  8313427,
+  6193360,
+  23913799,
+  6076105,
+  32398302,
+  4974504
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "柔道整復師の院長が、ストレッチに近いPNF筋整復法を中心に器具を使わない手技で施術する点",
+ "email_source_url": "https://owada.work/contact/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}

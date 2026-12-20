@@ -1,0 +1,37 @@
+{
+ "name": "練馬自動車整備協業組合",
+ "industry": "自動車整備・車検・板金",
+ "area": "東京都練馬区",
+ "address": "東京都練馬区東大泉2-14-8",
+ "phone": "03-3924-8886",
+ "email": "toiawase@t-car.jp",
+ "type": "自動車整備・車検・鈑金塗装",
+ "slug": "nerima-jidousya-7468",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nerima-jidousya-7468/",
+ "sources": [
+  "https://nerimazidousya.com/",
+  "https://nerimazidousya.com/privacy/"
+ ],
+ "unconfirmed": [
+  "料金は車両・状態により異なるためお見積り"
+ ],
+ "photos": [
+  8986119,
+  6872570,
+  4116224,
+  4489721,
+  8470688,
+  8985618,
+  10490623,
+  4489703,
+  7564871,
+  30250199,
+  4116221
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "1976年設立の指定工場として車検・整備・修理をワンストップで対応し、OBD車検や鈑金塗装、新車・中古車の相談まで承る点",
+ "email_source_url": "https://nerimazidousya.com/privacy/",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T20:00:15+09:00",
+ "finished_at": "2026-12-20T20:00:15+09:00"
+}

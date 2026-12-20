@@ -1,0 +1,38 @@
+{
+ "name": "MIN NANO // POLICY",
+ "industry": "美容室・理容室",
+ "area": "東京都目黒区・学芸大学",
+ "address": "東京都目黒区鷹番2-5-23 サンシティ鷹番1F",
+ "phone": "03-6303-4417",
+ "email": "minnano.saiyou@gmail.com",
+ "type": "美容室・バーバー",
+ "slug": "minnano-policy-44bb",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minnano-policy-44bb/",
+ "sources": [
+  "https://minnano.tokyo/",
+  "https://minnano.tokyo/privacy"
+ ],
+ "unconfirmed": [
+  "割当リストの電話050-1860-3459と公式掲載03-6303-4417が異なるため公式を採用",
+  "メールは採用窓口表記のアドレス"
+ ],
+ "photos": [
+  705255,
+  13138476,
+  3993323,
+  1319460,
+  3993450,
+  3993141,
+  3993448,
+  973401,
+  8467982,
+  8218487,
+  7691043
+ ],
+ "photo_source": "Pexels（前回目視選別済みプール再利用）",
+ "kodawari": "レディース美容室とメンズバーバーをワンフロアに融合し、創業84年の理容室の品格と現代のデザインを両立させる点",
+ "email_source_url": "https://minnano.tokyo/privacy",
+ "email_checked_at": "2026-12-20",
+ "started_at": "2026-12-20T21:19:39+09:00",
+ "finished_at": "2026-12-20T21:19:40+09:00"
+}
