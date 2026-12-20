@@ -1,0 +1,33 @@
+{
+ "name": "虎ノ門タニーチャ",
+ "industry": "飲食・高単価",
+ "area": "東京都港区・虎ノ門／西新橋",
+ "address": "東京都港区西新橋3-5-1 橋場ビル1F",
+ "phone": "03-6435-7942",
+ "email": "tanicha@r6.dion.ne.jp",
+ "type": "イタリアンレストラン",
+ "slug": "tanicha-toranomon-g9r2",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tanicha-toranomon-g9r2/",
+ "sources": [
+  "https://tanicha.com/",
+  "https://tabelog.com/en/tokyo/A1314/A131401/13095677/"
+ ],
+ "unconfirmed": [
+  "対象データではサイトなしとされていたが公式サイトtanicha.comを確認",
+  "コース料金は時期により変わるため要確認"
+ ],
+ "photos": [
+  299348,
+  1279330,
+  769289,
+  262978,
+  1126728,
+  1437267,
+  842142,
+  1640777,
+  2097090,
+  784633,
+  803963
+ ],
+ "kodawari": "トリュフの名産地で修業したシェフによるトリュフ料理、日本各地の希少な国産牛への情熱、八寸をイメージした前菜盛合わせと有田焼の器、ソムリエのマダムのペアリング"
+}
