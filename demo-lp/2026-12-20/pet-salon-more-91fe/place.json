@@ -1,0 +1,31 @@
+{
+ "name": "Pet salon More",
+ "industry": "ペットサロン・動物病院",
+ "area": "東京都世田谷区・南烏山",
+ "address": "東京都世田谷区南烏山1-15-25 クープル南原1F",
+ "phone": "070-2290-3605",
+ "email": "info@pet-salon-more.com",
+ "type": "ペットサロン",
+ "slug": "pet-salon-more-91fe",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pet-salon-more-91fe/",
+ "sources": [
+  "https://www.pet-salon-more.com/"
+ ],
+ "unconfirmed": [
+  "トリミング料金は要確認"
+ ],
+ "photos": [
+  6816847,
+  6816836,
+  6816846,
+  6557017,
+  16401016,
+  5722876,
+  3362698,
+  3714064,
+  6816844,
+  7470633,
+  7468979
+ ],
+ "kodawari": "店名の由来である「もっと」をワンちゃん・ネコちゃんと飼い主様に提供できるよう、コミュニケーションを大事にして安心して来店できるサロンを目指す点"
+}
