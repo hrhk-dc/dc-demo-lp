@@ -1,0 +1,150 @@
+{
+ "name": "pur nail",
+ "shop": "pur nail 町田市",
+ "slug": "pur-nail-m3k8",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "町田市",
+ "email": "meguk42430@gmail.com",
+ "score": 63,
+ "grade": "A",
+ "kodawari": "ジェルを使わない爪の育成や巻き爪補正まで、有資格のネイリストが完全予約制のプライベートサロンで一人ひとり丁寧に施術されている点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pur-nail-m3k8/",
+ "sources": [
+  "公式 https://ug1hv.crayonsite.info/ （住所・電話・受付時間・完全予約制・資格・施術内容、2026-12-20確認）",
+  "ホットペッパービューティー https://beauty.hotpepper.jp/kr/slnH000428906/ （クーポン料金・個室等の条件、2026-12-20確認）"
+ ],
+ "unconfirmed": [
+  "読み仮名（ピュア／ピュール）",
+  "公式の通常メニュー料金表（ジェルワンカラー・巻き爪補正は表示例）",
+  "LINE ID"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:オフィスネイル 4本デザイン（ウォーターケア込）",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フット 大人ワンカラー（オフ＆フットバスケア付）",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドマシンエステ",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:最強ネイルケア 3ヶ月集中（全10回）",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ジェルネイル ワンカラー",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:巻き爪補正",
+   "file": "m-frenchtip.webp",
+   "pexels_id": 13038494,
+   "page": "https://www.pexels.com/photo/hand-with-french-tip-nails-13038494/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "pur nail",
+  "住所": "東京都町田市小山町715-5",
+  "アクセス": "JR相模原駅北口から車で5分・徒歩20分<br>サロン前駐車場1台",
+  "営業時間": "受付 9:00〜18:00（営業20:00まで）<br>完全予約制・不定休",
+  "予約": "電話 090-5763-9761<br>Instagram pur_nail"
+ }
+}
