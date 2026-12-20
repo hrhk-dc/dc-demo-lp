@@ -1,0 +1,33 @@
+{
+ "name": "有限会社鈴木自動車",
+ "industry": "自動車整備・車検・板金",
+ "area": "東京都板橋区",
+ "address": "東京都板橋区大谷口北町90-9",
+ "phone": "03-3972-0337",
+ "email": "bp@suzuki-car.co.jp",
+ "type": "corp",
+ "slug": "suzuki-car-hjyz",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/suzuki-car-hjyz/",
+ "sources": [
+  "https://www.suzuki-car.co.jp/company.html"
+ ],
+ "unconfirmed": [
+  "料金",
+  "創業年・実績数値",
+  "アクセス詳細（最寄り駅からの所要時間）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5260115/pexels-photo-5260115.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986040/pexels-photo-8986040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8478241/pexels-photo-8478241.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5276374/pexels-photo-5276374.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7367864/pexels-photo-7367864.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489717/pexels-photo-4489717.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986133/pexels-photo-8986133.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "板橋区で鈑金・塗装に加え、カスタム塗装やエアロパーツまで扱っている専門性"
+}

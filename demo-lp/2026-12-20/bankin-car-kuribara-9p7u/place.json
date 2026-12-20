@@ -1,0 +1,33 @@
+{
+ "name": "栗原自動車鈑金塗装",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県東松山市",
+ "address": "埼玉県東松山市大字柏崎223",
+ "phone": "0493-23-5022",
+ "email": "cec35630@hkg.odn.ne.jp",
+ "type": "corp",
+ "slug": "bankin-car-kuribara-9p7u",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bankin-car-kuribara-9p7u/",
+ "sources": [
+  "https://www.bankin-car-kuribara.com/"
+ ],
+ "unconfirmed": [
+  "料金",
+  "創業年・実績数値",
+  "アクセス詳細（最寄り駅からの所要時間）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986040/pexels-photo-8986040.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8478241/pexels-photo-8478241.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5276374/pexels-photo-5276374.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7367864/pexels-photo-7367864.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489717/pexels-photo-4489717.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/3806249/pexels-photo-3806249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986133/pexels-photo-8986133.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/5260115/pexels-photo-5260115.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "小さなキズから事故車の保険修理まで対応し、リサイクルパーツでの修理やヘッドライトの黄ばみ取りまで行っている点"
+}
