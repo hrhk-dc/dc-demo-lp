@@ -1,0 +1,70 @@
+
+@keyframes mcbx-breath { 
+  0%, 100% { scale: 1; }
+  50% { scale: 1.016 1.024; }
+}
+@keyframes mcbx-breath-base { 
+  0%, 100% { scale: 1; }
+  50% { scale: 1.006 1.01; }
+}
+@keyframes mcbx-tilt { 
+  0%, 57%, 100% { rotate: 0deg; }
+  65%, 79% { rotate: 2.6deg; }
+  87% { rotate: 0deg; }
+}
+@keyframes mcbx-sway-h { 
+  0%, 100% { rotate: 2.2deg; }
+  50% { rotate: -2.2deg; }
+}
+@keyframes mcbx-wave { 
+  0% { rotate: 2deg; }
+  29% { rotate: -2deg; }
+  58% { rotate: 2deg; }
+  63% { rotate: -11deg; }
+  68% { rotate: 9deg; }
+  73% { rotate: -11deg; }
+  78% { rotate: 9deg; }
+  83% { rotate: 0deg; }
+  100% { rotate: 2deg; }
+}
+@keyframes mcbx-blink { 
+  0%, 91%, 100% { opacity: 1; }
+  94.5% { opacity: 0; }
+  97% { opacity: 1; }
+}
+@keyframes mcbx-walkbob { 
+  0%, 100% { translate: 0px; rotate: -1.6deg; }
+  25% { translate: 0px -3px; rotate: 0deg; }
+  50% { translate: 0px; rotate: 1.6deg; }
+  75% { translate: 0px -3px; rotate: 0deg; }
+}
+@keyframes mcbx-swing { 
+  0%, 100% { rotate: 11deg; }
+  50% { rotate: -11deg; }
+}
+@keyframes mcbx-headbob { 
+  0%, 100% { rotate: -1.3deg; }
+  50% { rotate: 1.3deg; }
+}
+@keyframes mcbx-dangle { 
+  0%, 100% { rotate: 3deg; }
+  50% { rotate: -3deg; }
+}
+@keyframes mcbx-flap-h { 
+  0%, 100% { rotate: -17deg; }
+  50% { rotate: 13deg; }
+}
+@keyframes mcbx-flap-w { 
+  0%, 100% { rotate: 15deg; }
+  50% { rotate: -18deg; }
+}
+@keyframes mcb-walk-bob { 
+  0% { translate: 0px; rotate: -1.8deg; }
+  25% { translate: 0px -3px; rotate: 0deg; }
+  50% { translate: 0px; rotate: 1.8deg; }
+  75% { translate: 0px -3px; rotate: 0deg; }
+  100% { translate: 0px; rotate: -1.8deg; }
+}
+.dc p, .dc dd, .dc li, .dc h1, .dc h2, .dc h3 { word-break: auto-phrase; overflow-wrap: break-word; }
+.dc p, .dc dd, .dc li { text-wrap: pretty; }
+.dc h1, .dc h2 { text-wrap: balance; }

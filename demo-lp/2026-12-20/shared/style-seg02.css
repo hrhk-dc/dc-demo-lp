@@ -1,0 +1,120 @@
+
+@keyframes hd-out { 
+  0% { opacity: 1; visibility: visible; }
+  60% { opacity: 1; }
+  99% { opacity: 0; visibility: visible; }
+  100% { opacity: 0; visibility: hidden; }
+}
+@keyframes hd-absorb { 
+  0% { opacity: 1; transform: none; }
+  30% { opacity: 0; transform: translate(calc(var(--dx,60px)*.25),calc(var(--dy,-20px)*.25)) scale(.82); }
+  100% { opacity: 0; transform: translate(var(--dx,60px),var(--dy,-20px)) scale(.08); }
+}
+@keyframes hd-up { 
+  0% { opacity: 1; transform: none; }
+  100% { opacity: 0; transform: translateY(-26px); }
+}
+@keyframes hd-back { 
+  0% { opacity: 0; transform: translateY(-16px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes mm-in { 
+  0% { opacity: 0; transform: scale(0.55); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes head-in { 
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes op-fly { 
+  100% { opacity: 1; transform: none; filter: none; }
+}
+@keyframes fade-up2 { 
+  0% { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes op-breathe { 
+  0% { transform: scale(1); }
+  100% { transform: scale(1.05); }
+}
+@keyframes op-dive { 
+  0% { transform: scale(1) rotate(0deg); filter: blur(0px); }
+  70% { filter: blur(0px); }
+  100% { transform: scale(2.1) rotate(7deg); filter: blur(2.5px); }
+}
+@keyframes op-tunnel { 
+  0% { transform: scale(0.46); }
+  100% { transform: scale(0.25); }
+}
+@keyframes op-ring { 
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.6); }
+  40% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(1.25); }
+}
+@keyframes op-bar { 
+  100% { transform: scaleX(1); }
+}
+@keyframes op-copy-out { 
+  100% { opacity: 0; transform: scale(1.14); filter: blur(4px); }
+}
+@keyframes op-out { 
+  100% { opacity: 0; visibility: hidden; }
+}
+@keyframes mq-scroll { 
+  0% { transform: translateX(0px); }
+  100% { transform: translateX(calc(-50% - 11px)); }
+}
+@keyframes splash-logo { 
+  0% { opacity: 0; transform: translateY(16px); }
+  35% { opacity: 1; transform: none; }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes splash-out { 
+  100% { opacity: 0; visibility: hidden; }
+}
+@keyframes orb-float { 
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-16px) scale(1.03); }
+}
+@keyframes orb-hue { 
+  0% { filter: hue-rotate(0deg); }
+  50% { filter: hue-rotate(-90deg) saturate(1.2); }
+  100% { filter: hue-rotate(0deg); }
+}
+@keyframes orb-pulse { 
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.06); opacity: 0.5; }
+}
+@keyframes fade-up { 
+  100% { opacity: 1; transform: none; }
+}
+@keyframes big-move { 
+  0% { transform: translateX(0px); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes fill-text { 
+  0% { background-position: 100% 0px; }
+  100% { background-position: 0% 0px; }
+}
+@keyframes orb-shift { 
+  0% { filter: hue-rotate(0deg); transform: scale(0.88); }
+  50% { filter: hue-rotate(-40deg); transform: scale(1); }
+  100% { filter: hue-rotate(-95deg) saturate(1.2); transform: scale(0.94); }
+}
+@keyframes rv-up { 
+  0% { opacity: 0; transform: translateY(42px); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes big-scroll { 
+  0% { transform: translateX(0px); }
+  100% { transform: translateX(-40%); }
+}
+@media (prefers-reduced-motion: reduce) {
+#top .hs, .hero-shade, header { animation: auto ease 0s 1 normal none running none !important; }
+}
+.dc h1, .dc h2, .dc h3 { text-wrap: balance; }
+@keyframes cf-in { 
+  0% { opacity: 0; transform: translateY(14px); }
+  100% { opacity: 1; transform: none; }
+}
