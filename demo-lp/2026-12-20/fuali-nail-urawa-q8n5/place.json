@@ -1,0 +1,150 @@
+{
+ "name": "Fuali Nail",
+ "shop": "Fuali Nail さいたま市浦和区",
+ "slug": "fuali-nail-urawa-q8n5",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "浦和",
+ "email": "fualinail@gmail.com",
+ "score": 63,
+ "grade": "A",
+ "kodawari": "ウォーターケアとパーフェクトフィルインで自爪を育てながら楽しむ、完全予約制・女性専用のプライベートサロンである点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/fuali-nail-urawa-q8n5/",
+ "sources": [
+  "公式ブログ https://ameblo.jp/fuali/ （店名・浦和区前地の自宅サロン・メニュー料金・パーフェクトフィルイン・資格、2026-12-20確認）",
+  "公式記事 https://ameblo.jp/fuali/entry-12617235426.html （営業時間・定休日、2023年記事のため最新性未確認）"
+ ],
+ "unconfirmed": [
+  "現住所の番地（公式内で前地／東仲町の表記が食い違うため市区町村・町名まで）",
+  "現行LINE ID（公式内で食い違うため未掲載）",
+  "営業時間の最新性"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドジェル 一色塗り（ウォーターケア付）",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ラメグラデーション",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:シンプルフレンチ",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:カラーグラデーション",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットジェル ワンカラー",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンドケア 60分",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "Fuali Nail（フアリネイル）",
+  "住所": "埼玉県さいたま市浦和区前地<br>（自宅サロン・詳細はご予約時にご案内）",
+  "アクセス": "浦和駅東口から徒歩圏内<br>車は近隣パーキングをご利用ください",
+  "営業時間": "月〜金 9:00〜16:30<br>土曜（隔週）9:30〜16:30／日曜・祝日定休",
+  "予約": "電話 070-6405-0281<br>公式LINE・メールでも受付"
+ }
+}
