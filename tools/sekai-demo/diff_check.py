@@ -14,6 +14,8 @@
      件数が変わるメニュー行・序章の文字span・強み見出し行を除く）
   5. 店JSONからの再生成と完全一致（手作業の混入なし）
   6. 禁止文字列（サンプル店名・ダミー連絡先・DC料金/プラン・AIボット等）の残存なし
+  7. 背景写真インラインstyleの url(&quot;...&quot;) 形式（閉じ引用符欠けは
+     ブラウザで ERR_INVALID_URL となり背景が描画されないため機械検出する）
 """
 import re
 import subprocess
@@ -91,6 +93,18 @@ def main():
     check('禁止文字列の残存なし', not bad, ', '.join(bad))
     check('未置換プレースホルダなし', '{{' not in out)
     check('原本写真URLの残存なし', 'images.pexels.com' not in out)
+    # 背景写真 url(&quot;data:...&quot;) の閉じ引用符チェック。
+    # 候補（data:/http(s):// で始まる背景url）全件が &quot;) で閉じていること。
+    # JS内の文字列連結（url(&quot;' + esc(...) + '&quot;)）は候補に含めない。
+    bg_candidates = len(re.findall(
+        r'background-image:\s*url\(&quot;(?:data:|https?://)', out))
+    bg_valid = len(re.findall(
+        r'background-image:\s*url\(&quot;'
+        r'(?:data:image/[a-z0-9.+-]+;base64,[A-Za-z0-9+/=]+'
+        r'|https?://(?:(?!&quot;)[^"\')\s])+)&quot;\)', out))
+    check('背景url形式（閉じ引用符あり・ERR_INVALID_URLなし）',
+          bg_candidates > 0 and bg_valid == bg_candidates,
+          f'正常{bg_valid}/{bg_candidates}件')
     print('RESULT', 'ALL OK' if ok else 'NGあり')
     sys.exit(0 if ok else 1)
 

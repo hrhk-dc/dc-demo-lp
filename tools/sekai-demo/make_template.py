@@ -73,9 +73,19 @@ def make_template(original: str) -> str:
 
     # --- 写真URL → 画像スロット ---
     for pid, slot in PHOTO_SLOTS.items():
-        h, n = re.subn(r'https://images\.pexels\.com/photos/' + pid + r'/[^"\')\s]*',
+        # 背景写真は style="background-image:url(&quot;<URL>&quot;)" 形式。
+        # URL末尾の &quot;（閉じ引用符）まで食うと生成物の背景が
+        # ERR_INVALID_URL で描画されなくなるため、&quot; の手前で止める。
+        h, n = re.subn(r'https://images\.pexels\.com/photos/' + pid
+                       + r'/(?:(?!&quot;)[^"\')\s])*',
                        '{{img:' + slot + '}}', h)
         assert n >= 1, f'写真 {pid} が見つからない'
+    # 背景写真の url(&quot;...&quot;) が閉じ引用符まで揃っていること
+    bg_open = len(re.findall(r'background-image:\s*url\(&quot;\{\{img:', h))
+    bg_closed = len(re.findall(
+        r'background-image:\s*url\(&quot;\{\{img:[^}]+\}\}&quot;\)', h))
+    assert bg_open == bg_closed and bg_open > 0, \
+        f'背景url閉じ引用符 {bg_closed}/{bg_open}'
     assert 'images.pexels.com' not in h.split('<script>')[0], '本文に原本写真URLが残存'
 
     # --- メニュー行（原本4行のli形式をbuild.py側で件数分生成） ---
