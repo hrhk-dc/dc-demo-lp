@@ -4,7 +4,7 @@
  "area": "岩槻",
  "category": "ネイルサロン",
  "closed_days": "平日営業（土日祝は公式サイトに記載なし・要確認）",
- "demo_note": "デモサイト（2026-12-20、世界観型10万円プラン写真版を土台に、tools/sekai-demo のプレースホルダ型＋店JSON流し込みで生成。差分チェック全OK）。メニュー・料金はミニモ/ホットペッパービューティーの公開情報に基づく表示例（注記あり）。営業時間は公式Wix記載（平日10:00〜17:00・1日2名限定・受付10:00〜/14:00〜）を採用。掲載サイトにより10:00〜20:00表記もあり店舗確認が必要。料金・プラン表示なし。AIボットなし。写真はイメージ（Pexels商用可・顔の分かる人物なし・目視選別済み素材集から使用）。",
+ "demo_note": "デモサイト（2026-12-20監査差し戻し対応で作り直し）。お手本サンプル https://dc-demo-templates.pages.dev/miseru-samples/sekai-100000-photo の原本HTMLを直接取得し、tools/sekai-demo（sample-original.html→make_template.py→template.html→build.py）でコンテンツだけ差し替え。diff_check.pyで原本との差分がコンテンツのみであることを機械確認（style完全一致・script一致・タグ構造一致）。DC側要素（生成器/AIチャットボットscript・標準装備ブロック・Produced byリンク）は除去。メニュー6件・料金はミニモ/ホットペッパービューティーの公開情報に基づく表示例（注記あり）。営業時間は公式Wix記載（平日10:00〜17:00・1日2名限定・受付10:00〜/14:00〜・完全予約制・公式LINE @379teeip）を採用。掲載サイトにより10:00〜20:00表記もあり、土日祝の営業可否とあわせ店舗確認が必要。原本に枠が無いお客様の声は未掲載。写真はイメージ（Pexels商用可・顔特定なし・目視選別済み素材集 assets/nail/ から使用、注記あり）。",
  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%B2%A9%E6%A7%BB%E5%8C%BA%E6%8E%9B194-5+Sorriso",
  "grade": "A",
  "hours": [
@@ -32,7 +32,7 @@
  "kata": {
   "name": "sekai",
   "label": "世界観",
-  "reason": "選定済み（ネイルは見た目の世界観で選ばれるため）。世界観型10万円プラン写真版（sekai-100000-photo）をプレースホルダ化した型 tools/sekai-demo/template.html に店JSONを流し込み、デザイン・動き・部品はサンプルと完全同一（diff_check.pyで機械確認）。"
+  "reason": "選定済み（ネイルは見た目の世界観で選ばれるため）。世界観型10万円プラン写真版サンプル原本（sekai-100000-photo）を土台に、デザイン・フレーム・構成・動きは原本のまま、コンテンツだけ差し替え（tools/sekai-demo、diff_check.pyで機械確認）。"
  },
  "menu": [
   "ワンカラー／グラデーション ¥4,900",
@@ -64,31 +64,17 @@
  "website": "https://nailsalonsorriso.wixsite.com/nailsalon-sorriso/contact",
  "images": [
   {
-   "use": "hero_wide/og",
+   "use": "hero",
    "url": "tools/sekai-demo/assets/nail/hero-wide.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "hero_tall",
-   "url": "tools/sekai-demo/assets/nail/hero-tall.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "slide2",
+   "use": "atmosphere",
    "url": "tools/sekai-demo/assets/nail/slide-manicure.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/woman-getting-a-manicure-16041438/",
-   "license": "Pexels License（商用利用可・クレジット不要）"
-  },
-  {
-   "use": "slide3",
-   "url": "tools/sekai-demo/assets/nail/slide-gold.webp",
-   "source": "Pexels",
-   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
@@ -106,14 +92,14 @@
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "menu3",
+   "use": "menu_photo/menu3",
    "url": "tools/sekai-demo/assets/nail/m-magnet.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "menu4",
+   "use": "gal5/menu4",
    "url": "tools/sekai-demo/assets/nail/m-french.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
@@ -155,28 +141,28 @@
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "photo1",
+   "use": "gal4",
    "url": "tools/sekai-demo/assets/nail/p-color.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/three-assorted-color-nail-polish-bottles-on-surface-1328379/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "photo2",
+   "use": "gal1",
    "url": "tools/sekai-demo/assets/nail/p-bottles.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/a-person-holding-a-bottle-of-nail-polish-6446797/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "photo3",
+   "use": "gal2",
    "url": "tools/sekai-demo/assets/nail/p-hand.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
    "license": "Pexels License（商用利用可・クレジット不要）"
   },
   {
-   "use": "photo4",
+   "use": "gal3",
    "url": "tools/sekai-demo/assets/nail/p-nude.webp",
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
