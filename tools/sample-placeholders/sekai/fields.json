@@ -1,0 +1,2333 @@
+{
+  "type": "sekai",
+  "source": "sekai-100000-photo.html",
+  "placeholder_format": "{{key}}",
+  "note": "defaultはサンプルの初期値。content.jsonではこの値を店の内容に書き換える。値はHTMLにそのまま挿入される (URL中の & は &amp;、改行は <br> と書く)。",
+  "field_count": 250,
+  "fields": [
+    {
+      "key": "page_title",
+      "label": "ページタイトル (<title>)",
+      "default": "sample",
+      "occurrences": 1,
+      "contexts": [
+        "html > head > title [text]"
+      ]
+    },
+    {
+      "key": "shop_initial",
+      "label": "ロゴの頭文字 (店名の頭文字など1文字)",
+      "default": "家",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > span > b [text]",
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "shop_name",
+      "label": "店名",
+      "default": "家庭料理の店 ひだまり",
+      "occurrences": 15,
+      "contexts": [
+        "div > div > div > span [text]",
+        "div > div > div > p [text]",
+        "div > section > div > p [text]",
+        "div > div > section > p [text]",
+        "section > div > p > span [text]",
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_001",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "強み",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > nav > a [text]"
+      ]
+    },
+    {
+      "key": "text_002",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "メニュー",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > nav > a [text]",
+        "body > div > div > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "text_003",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ギャラリー",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > nav > a [text]",
+        "div > nav > a > span [text]"
+      ]
+    },
+    {
+      "key": "text_004",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "アクセス",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > nav > a [text]",
+        "div > dl > div > dt [text]"
+      ]
+    },
+    {
+      "key": "text_005",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "FAQ",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > nav > a [text]"
+      ]
+    },
+    {
+      "key": "phone_href",
+      "label": "電話リンク (tel:番号。ハイフンなし推奨)",
+      "default": "tel:0120000000",
+      "occurrences": 9,
+      "contexts": [
+        "body > div > div > div [@href]",
+        "div > div > div > div [@href]",
+        "div > section > div > p [@href]",
+        "div > section > div > div [@href]",
+        "section > div > div > p [@href]",
+        "div > div > div > p [@href]"
+      ]
+    },
+    {
+      "key": "phone",
+      "label": "電話番号 (表示)",
+      "default": "0120-000-000",
+      "occurrences": 8,
+      "contexts": [
+        "div > div > a > span [text]",
+        "div > div > div > a [text]",
+        "div > p > a > span [text]",
+        "section > div > div > a [text]",
+        "div > div > p > a [text]",
+        "html > body [script内ドロワー]"
+      ]
+    },
+    {
+      "key": "hero_image",
+      "label": "ヒーロー画像URL (最初に現れる写真。同じURLの再利用箇所も一括で変わる)",
+      "default": "https://images.pexels.com/photos/858496/pexels-photo-858496.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > div > div [@style背景]",
+        "div > div > section > figure [@src]",
+        "body > div > div > section [@style背景]"
+      ]
+    },
+    {
+      "key": "text_006",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "サイト内メニュー",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "text_007",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "II",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_008",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Philosophy",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > header > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_009",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "強み・こだわり",
+      "occurrences": 1,
+      "contexts": [
+        "div > nav > a > span [text]"
+      ]
+    },
+    {
+      "key": "text_010",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "IV",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_011",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Menu",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > header > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_012",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "メニュー・料金表",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_001",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "V",
+      "occurrences": 1,
+      "contexts": [
+        "div > nav > a > span [text]"
+      ]
+    },
+    {
+      "key": "text_013",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Gallery",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > header > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_014",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "VI",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_015",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Visit",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > header > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_016",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "店舗情報・アクセス",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_017",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "VII",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_018",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Q&amp;A",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > header > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_019",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "よくある質問",
+      "occurrences": 2,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_020",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "VIII",
+      "occurrences": 3,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > div > div > b [text]",
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_021",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Reservation",
+      "occurrences": 3,
+      "contexts": [
+        "div > nav > a > em [text]",
+        "div > div > div > em [text]",
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_022",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ご予約・お問い合わせ",
+      "occurrences": 7,
+      "contexts": [
+        "div > nav > a > span [text]",
+        "div > div > a > span [text]",
+        "div > p > a > span [text]",
+        "div > div > p > span [text]",
+        "div > div > div > a [text]"
+      ]
+    },
+    {
+      "key": "text_023",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Open",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > p > em [text]",
+        "section > div > span > em [text]"
+      ]
+    },
+    {
+      "key": "hours",
+      "label": "営業時間",
+      "default": "10:00 — 19:00",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > div > p [text]",
+        "div > section > div > span [text]",
+        "html > body [script内ドロワー]"
+      ]
+    },
+    {
+      "key": "text_024",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Closed",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > p > em [text]",
+        "section > div > span > em [text]"
+      ]
+    },
+    {
+      "key": "closed_day",
+      "label": "定休日",
+      "default": "水曜日",
+      "occurrences": 4,
+      "contexts": [
+        "div > div > div > p [text]",
+        "div > section > div > span [text]",
+        "div > dl > div > dd [text]",
+        "html > body [script内ドロワー]"
+      ]
+    },
+    {
+      "key": "text_025",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "トップ写真",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > section > figure [@alt]",
+        "div > section > figure > figcaption [text]"
+      ]
+    },
+    {
+      "key": "category",
+      "label": "業種カテゴリ表示",
+      "default": "飲食",
+      "occurrences": 2,
+      "contexts": [
+        "section > div > p > span [text]",
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_026",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Welcome",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "catch_copy_line1",
+      "label": "キャッチコピー1行目",
+      "default": "地域で愛される、",
+      "occurrences": 1,
+      "contexts": [
+        "div > h2 > span > span [text]"
+      ]
+    },
+    {
+      "key": "catch_copy_line2",
+      "label": "キャッチコピー2行目",
+      "default": "旬の味",
+      "occurrences": 1,
+      "contexts": [
+        "div > h2 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_027",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Scroll",
+      "occurrences": 1,
+      "contexts": [
+        "div > section > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_028",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "FRESH",
+      "occurrences": 12,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "decorative_mark",
+      "label": "装飾記号",
+      "default": "✦",
+      "occurrences": 60,
+      "contexts": [
+        "div > div > div > span [text]",
+        "section > p > span > i [text]"
+      ]
+    },
+    {
+      "key": "text_029",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "SEASONAL",
+      "occurrences": 12,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_030",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "HANDMADE",
+      "occurrences": 12,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_031",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "LOCAL",
+      "occurrences": 12,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_032",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "店名",
+      "occurrences": 2,
+      "contexts": [
+        "html > body > div > div [@aria-label]",
+        "div > dl > div > dt [text]"
+      ]
+    },
+    {
+      "key": "image_02",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/15998893/pexels-photo-15998893.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > section > div [@style背景]",
+        "div > div > div > figure [@src]"
+      ]
+    },
+    {
+      "key": "text_033",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Fresh",
+      "occurrences": 4,
+      "contexts": [
+        "section > p > span > b [text]"
+      ]
+    },
+    {
+      "key": "text_034",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Seasonal",
+      "occurrences": 4,
+      "contexts": [
+        "section > p > span > b [text]"
+      ]
+    },
+    {
+      "key": "text_035",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Handmade",
+      "occurrences": 4,
+      "contexts": [
+        "section > p > span > b [text]"
+      ]
+    },
+    {
+      "key": "char_002",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "I",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_036",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Prologue",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_037",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ようこそ、",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_038",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "へ。",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "char_003",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "庭",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_004",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "料",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_005",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "理",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_006",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "の",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_007",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "店",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_008",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ひ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_009",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "だ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_010",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ま",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_011",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "り",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_012",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "は",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_013",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "、",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_014",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "飲",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_015",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "食",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_016",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "と",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_017",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "し",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_018",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "て",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_019",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "、",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_020",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "地",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_021",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "域",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_022",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "の",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_023",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "皆",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_024",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "さ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_025",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ま",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_026",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "に",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_027",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ご",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_028",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "利",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_029",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "用",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_030",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "い",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_031",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "た",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_032",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "だ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_033",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "い",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_034",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "て",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_035",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "い",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_036",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ま",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_037",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "す",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_038",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "。",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_039",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "は",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_040",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "じ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_041",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "め",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_042",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "て",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_043",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "の",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_044",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "方",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_045",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "に",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_046",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "も",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_047",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "分",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_048",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "か",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_049",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "り",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_050",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "や",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_051",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "す",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_052",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "い",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_053",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ご",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_054",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "案",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_055",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "内",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_056",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "を",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_057",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "心",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_058",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "が",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_059",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "け",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_060",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "、",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_061",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ひ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_062",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "と",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_063",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "つ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_064",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ひ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_065",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "と",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_066",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "つ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_067",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "を",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_068",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "丁",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_069",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "寧",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_070",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "に",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_071",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "お",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_072",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "届",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_073",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "け",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_074",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "し",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_075",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "ま",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_076",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "す",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "char_077",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "。",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_039",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お店の強み・こだわり",
+      "occurrences": 1,
+      "contexts": [
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_040",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "選ばれる、",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_041",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "三つの理由。",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "image_03",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/1860196/pexels-photo-1860196.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > figure [@src]",
+        "div > div > div > ol [@data-gqh]"
+      ]
+    },
+    {
+      "key": "text_042",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "写真",
+      "occurrences": 14,
+      "contexts": [
+        "div > article > div > figure [@alt]",
+        "div > section > div > figure [@alt]",
+        "div > div > div > figure [@alt]",
+        "div > div > figure > figcaption [text]"
+      ]
+    },
+    {
+      "key": "text_043",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "01 / 03",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_044",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "01",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > span [text]",
+        "div > ol > li > em [text]"
+      ]
+    },
+    {
+      "key": "text_045",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Reason",
+      "occurrences": 3,
+      "contexts": [
+        "article > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_046",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "No. 01",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_047",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "地元の食材を毎朝仕入れています",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "image_04",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/8951245/pexels-photo-8951245.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > figure [@src]",
+        "div > div > div > ol [@data-gqh]"
+      ]
+    },
+    {
+      "key": "text_048",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "02 / 03",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_049",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "02",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > span [text]",
+        "div > ol > li > em [text]"
+      ]
+    },
+    {
+      "key": "text_050",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "No. 02",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_051",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "手作りにこだわる、",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_052",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "飽きのこない味",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "image_05",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/9424910/pexels-photo-9424910.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > figure [@src]",
+        "div > div > div > ol [@data-gqh]"
+      ]
+    },
+    {
+      "key": "text_053",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "03 / 03",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_054",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "03",
+      "occurrences": 2,
+      "contexts": [
+        "div > article > div > span [text]",
+        "div > ol > li > em [text]"
+      ]
+    },
+    {
+      "key": "text_055",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "No. 03",
+      "occurrences": 1,
+      "contexts": [
+        "div > article > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_056",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "落ち着いて食事ができる店内空間",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "image_06",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/4088769/pexels-photo-4088769.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 1,
+      "contexts": [
+        "div > section > div > figure [@src]"
+      ]
+    },
+    {
+      "key": "text_057",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "III — Atmosphere",
+      "occurrences": 1,
+      "contexts": [
+        "div > section > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_058",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Atmosphere",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_059",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ここで過ごす、",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_060",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "心地よい時間。",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_061",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "季節を、",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_062",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "一皿に。",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "image_07",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/8951498/pexels-photo-8951498.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > div > figure [@src]",
+        "div > div > div > ol [@data-gqh]"
+      ]
+    },
+    {
+      "key": "text_063",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "メニュー・お料理の写真",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > figure [@alt]"
+      ]
+    },
+    {
+      "key": "text_064",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Signature",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_065",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "おすすめの一皿",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_066",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "季節の御膳",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > b [text]"
+      ]
+    },
+    {
+      "key": "text_067",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "1,480円",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > span [text]"
+      ]
+    },
+    {
+      "key": "text_068",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "自家製ハンバーグ定食",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > b [text]"
+      ]
+    },
+    {
+      "key": "text_069",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "1,180円",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > span [text]"
+      ]
+    },
+    {
+      "key": "text_070",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "旬魚のお刺身盛り合わせ",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > b [text]"
+      ]
+    },
+    {
+      "key": "text_071",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "1,680円",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > span [text]"
+      ]
+    },
+    {
+      "key": "text_072",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "04",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > em [text]"
+      ]
+    },
+    {
+      "key": "text_073",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "手作りデザート",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > b [text]"
+      ]
+    },
+    {
+      "key": "text_074",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "480円",
+      "occurrences": 1,
+      "contexts": [
+        "div > ol > li > span [text]"
+      ]
+    },
+    {
+      "key": "text_075",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "※ 価格はサンプルです（税込）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "image_08",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/3298065/pexels-photo-3298065.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > section > div [@style背景]",
+        "div > div > div > figure [@src]"
+      ]
+    },
+    {
+      "key": "char_078",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "V",
+      "occurrences": 1,
+      "contexts": [
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_076",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "写真で見るお店の様子",
+      "occurrences": 1,
+      "contexts": [
+        "div > header > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_077",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "一枚ずつ、",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_078",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "めくるように。",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_079",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ギャラリー（横にスワイプ）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > section > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "image_09",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/3298057/pexels-photo-3298057.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > div > figure [@src]",
+        "div > section > div > div [@style背景]"
+      ]
+    },
+    {
+      "key": "image_10",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/8093861/pexels-photo-8093861.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > div > figure [@src]",
+        "div > div > section > div [@style背景]"
+      ]
+    },
+    {
+      "key": "image_11",
+      "label": "写真URL (同じURLの再利用箇所も一括で変わる。URL中の & は &amp; と書く)",
+      "default": "https://images.pexels.com/photos/8112424/pexels-photo-8112424.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > div > figure [@src]",
+        "div > div > div > div [@style背景]"
+      ]
+    },
+    {
+      "key": "text_080",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "前の写真",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "text_081",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "4 / 5",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_082",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "次の写真",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "text_083",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お待ちして、",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_084",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "おります。",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_085",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Hours",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_086",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "営業時間・定休日",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_087",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "10:00",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > b [text]"
+      ]
+    },
+    {
+      "key": "text_088",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "19:00",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > b [text]"
+      ]
+    },
+    {
+      "key": "text_089",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "定休日　水曜日",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_090",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "最終受付 18:30",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_091",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Shop",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_092",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "店舗・会社詳細",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_093",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "住所",
+      "occurrences": 1,
+      "contexts": [
+        "div > dl > div > dt [text]"
+      ]
+    },
+    {
+      "key": "address",
+      "label": "住所",
+      "default": "サンプル市中央1-2-3",
+      "occurrences": 3,
+      "contexts": [
+        "div > dl > div > dd [text]",
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "access_note",
+      "label": "アクセス補足 (最寄り駅・徒歩分数など)",
+      "default": "駅から徒歩5分",
+      "occurrences": 2,
+      "contexts": [
+        "div > dl > div > dd [text]",
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_094",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "営業時間",
+      "occurrences": 1,
+      "contexts": [
+        "div > dl > div > dt [text]"
+      ]
+    },
+    {
+      "key": "hours_compact",
+      "label": "営業時間 (〜表記)",
+      "default": "10:00〜19:00",
+      "occurrences": 4,
+      "contexts": [
+        "div > dl > div > dd [text]",
+        "div > div > div > p [text]",
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_095",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "定休日",
+      "occurrences": 1,
+      "contexts": [
+        "div > dl > div > dt [text]"
+      ]
+    },
+    {
+      "key": "text_096",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Tel",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_097",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "電話番号（タップで発信）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_098",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "受付 ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_099",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "（ダミーの番号です）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_100",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Map",
+      "occurrences": 2,
+      "contexts": [
+        "div > div > p > em [text]",
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_101",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "アクセス・Googleマップ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_102",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ここにGoogleマップが入ります",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > small [text]"
+      ]
+    },
+    {
+      "key": "text_103",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "（ダミーの住所です）／ ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_104",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ご来店の、",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_105",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "その前に。",
+      "occurrences": 1,
+      "contexts": [
+        "header > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_106",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Q.01",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > em [text]"
+      ]
+    },
+    {
+      "key": "text_107",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "予約は必要ですか？",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > span [text]"
+      ]
+    },
+    {
+      "key": "text_108",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "はい、スムーズなご案内のため、事前のご予約をおすすめしています。",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_109",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Q.02",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > em [text]"
+      ]
+    },
+    {
+      "key": "text_110",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "初めてでも大丈夫ですか？",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > span [text]"
+      ]
+    },
+    {
+      "key": "text_111",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "もちろんです。初めての方にも丁寧にご案内しますので、ご安心ください。",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_112",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Q.03",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > em [text]"
+      ]
+    },
+    {
+      "key": "text_113",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "支払い方法を教えてください",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > summary > span [text]"
+      ]
+    },
+    {
+      "key": "text_114",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "現金のほか、クレジットカード・電子マネーにも対応しています。",
+      "occurrences": 1,
+      "contexts": [
+        "div > details > p > span [text]"
+      ]
+    },
+    {
+      "key": "text_115",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "まずは、",
+      "occurrences": 1,
+      "contexts": [
+        "div > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_116",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お気軽に",
+      "occurrences": 1,
+      "contexts": [
+        "div > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_117",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ご相談ください。",
+      "occurrences": 1,
+      "contexts": [
+        "div > h3 > span > span [text]"
+      ]
+    },
+    {
+      "key": "text_118",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "営業時間 ",
+      "occurrences": 2,
+      "contexts": [
+        "section > div > div > p [text]",
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_119",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": " ／ 定休日 水曜日",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_120",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "電話で予約する",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > a > span [text]"
+      ]
+    },
+    {
+      "key": "text_121",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Form",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_122",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お問い合わせフォーム",
+      "occurrences": 1,
+      "contexts": [
+        "section > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_123",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お名前",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > label [text]"
+      ]
+    },
+    {
+      "key": "text_124",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "必須",
+      "occurrences": 3,
+      "contexts": [
+        "div > div > label > em [text]"
+      ]
+    },
+    {
+      "key": "text_125",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "山田 太郎",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_126",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "メールアドレス",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > label [text]"
+      ]
+    },
+    {
+      "key": "text_127",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "example@mail.com",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_128",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "お問い合わせ内容",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > label [text]"
+      ]
+    },
+    {
+      "key": "text_129",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "ご質問・ご予約のご希望をご記入ください",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_130",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "送信する",
+      "occurrences": 1,
+      "contexts": [
+        "div > p > a > span [text]"
+      ]
+    },
+    {
+      "key": "text_131",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "標準装備",
+      "occurrences": 2,
+      "contexts": [
+        "html > body > div > div [@aria-label]",
+        "div > div > div > b [text]"
+      ]
+    },
+    {
+      "key": "text_132",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "SEO対策済み",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_133",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "スマホ対応（レスポンシブ）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_134",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "高速表示に最適化",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_135",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "※写真はイメージです。ご契約後、お店の写真に差し替えます。",
+      "occurrences": 1,
+      "contexts": [
+        "body > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_136",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Thank you for visiting.",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > p > em [text]"
+      ]
+    },
+    {
+      "key": "text_137",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "またのお越しを、お待ちしております。",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_138",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "（ダミー）",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_139",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "定休日 水曜日",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_140",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "TEL",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > p [text]"
+      ]
+    },
+    {
+      "key": "text_141",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "サイトマップ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > div [@aria-label]"
+      ]
+    },
+    {
+      "key": "text_142",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Follow",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > em [text]"
+      ]
+    },
+    {
+      "key": "text_143",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Instagram",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > a [text]"
+      ]
+    },
+    {
+      "key": "char_079",
+      "label": "1文字ずつ分割表示される文言の1文字 (並び順に書き換える。文字数が変わる場合は同じ文字数に収めるか、余りを空文字にする)",
+      "default": "X",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > a [text]"
+      ]
+    },
+    {
+      "key": "text_144",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "© 2026 ",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_145",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": " — Sample site",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > span [text]"
+      ]
+    },
+    {
+      "key": "text_146",
+      "label": "表示文言 (初期値と出現箇所を見て書き換える)",
+      "default": "Produced by MISERU+",
+      "occurrences": 1,
+      "contexts": [
+        "div > div > div > a [text]"
+      ]
+    }
+  ]
+}
