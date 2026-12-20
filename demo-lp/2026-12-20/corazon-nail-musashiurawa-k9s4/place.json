@@ -1,0 +1,150 @@
+{
+ "name": "corazon nail",
+ "shop": "コラゾン ネイル 武蔵浦和",
+ "slug": "corazon-nail-musashiurawa-k9s4",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "武蔵浦和",
+ "email": "info@corazon-nail.com",
+ "score": 43,
+ "grade": "C",
+ "kodawari": "ネイリスト歴20年以上、カラージェル400色以上とフィルイン対応で、持ち込みアートOKのやり放題コースが人気のプライベートサロンである点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/corazon-nail-musashiurawa-k9s4/",
+ "sources": [
+  "公式 https://corazon-nail.com/ および https://corazon-nail.com/contact/ （住所・営業時間・電話・フィルイン・プライベートサロン、2026-12-20確認）",
+  "ホットペッパービューティー https://beauty.hotpepper.jp/kr/slnH000416619/ （徒歩7分・メニュー料金・歴20年以上・400色以上・完全予約制、2026-12-20確認）"
+ ],
+ "unconfirmed": [
+  "LINE ID（リンクのみ確認）",
+  "資格",
+  "公式サイト上のメニュー料金"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンド90分やり放題（持ち込みアートOK）",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ハンド120分やり放題（持ち込みアートOK）",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:定額 選べるデザインネイル",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:マグネットジェル ワンカラー",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:シンプル ワンカラー",
+   "file": "m-frenchtip.webp",
+   "pexels_id": 13038494,
+   "page": "https://www.pexels.com/photo/hand-with-french-tip-nails-13038494/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットネイル120分やり放題",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "corazon nail（コラゾン ネイル）",
+  "住所": "〒336-0022<br>埼玉県さいたま市南区白幡3-8-15 ステラ信光105号室",
+  "アクセス": "武蔵浦和駅東口 徒歩7分<br>コインパーキングあり",
+  "営業時間": "平日 10:00〜20:00<br>土・日曜・祝日 10:00〜19:00／不定休",
+  "予約": "電話 080-4891-7067<br>公式LINE・ネット予約可"
+ }
+}
