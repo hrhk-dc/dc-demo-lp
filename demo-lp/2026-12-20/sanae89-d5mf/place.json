@@ -1,0 +1,32 @@
+{
+ "name": "さなえ鍼灸院",
+ "industry": "整体・整骨院・鍼灸",
+ "area": "埼玉県さいたま市北区",
+ "address": "埼玉県さいたま市北区別所町1121-6",
+ "phone": "048-667-8168",
+ "email": "info@sanae89.com",
+ "type": "wa",
+ "slug": "sanae89-d5mf",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sanae89-d5mf/",
+ "sources": [
+  "https://www.sanae89.com/"
+ ],
+ "unconfirmed": [
+  "施術料金（公式サイトのトップで確認できず、要お問い合わせとして表示）",
+  "最寄り駅からの詳しいアクセス"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/6193364/pexels-photo-6193364.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8313243/pexels-photo-8313243.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4353249/pexels-photo-4353249.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/1926811/pexels-photo-1926811.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6076104/pexels-photo-6076104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8313427/pexels-photo-8313427.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6193360/pexels-photo-6193360.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/23913799/pexels-photo-23913799.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6076105/pexels-photo-6076105.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/32398302/pexels-photo-32398302.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4974504/pexels-photo-4974504.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "さいたま市の女性専門・完全予約制の鍼灸院として、肩こりや腰痛などのお疲れ症状から婦人科症状、美容鍼まで幅広く対応し、駐車場1台を用意している点"
+}

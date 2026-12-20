@@ -1,0 +1,31 @@
+{
+ "name": "Ristorantino Lubero",
+ "industry": "飲食・高単価",
+ "area": "東京都品川区（目黒）",
+ "address": "東京都品川区上大崎3-5-18",
+ "phone": "03-5421-5518",
+ "email": "lubero.meguro@gmail.com",
+ "type": "wa",
+ "slug": "ristorantino-s58f",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ristorantino-s58f/",
+ "sources": [
+  "https://ristorantino.jp/"
+ ],
+ "unconfirmed": [
+  "ディナーコースの具体的な料金（公式サイトで確認できず、要お問い合わせとして表示）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/8251363/pexels-photo-8251363.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/14930728/pexels-photo-14930728.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7474378/pexels-photo-7474378.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/14930724/pexels-photo-14930724.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/12181763/pexels-photo-12181763.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/31779531/pexels-photo-31779531.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8697542/pexels-photo-8697542.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6213740/pexels-photo-6213740.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/299351/pexels-photo-299351.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/33033812/pexels-photo-33033812.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/11808194/pexels-photo-11808194.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "目黒駅から徒歩5分の一軒家で、イタリア郷土料理を大切にしたモダンイタリアンを提供し、ソムリエが選ぶグラスワイン20種類と四季折々の食材、土日限定ランチや半個室の貸切に対応している点"
+}
