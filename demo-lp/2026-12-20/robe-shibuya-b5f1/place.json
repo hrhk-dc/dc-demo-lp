@@ -1,0 +1,143 @@
+{
+ "name": "ネイルサロン Robe",
+ "shop": "プライベートネイルサロン Robe 渋谷",
+ "slug": "robe-shibuya-b5f1",
+ "type": "世界観（sekai）",
+ "pattern": "世界観",
+ "area": "渋谷",
+ "email": "info@nailrobe.net",
+ "score": 58,
+ "grade": "B",
+ "kodawari": "マンションの一室で完全予約制、リクライニングチェアでゆったり過ごせるプライベートネイルサロンである点",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/robe-shibuya-b5f1/",
+ "sources": [
+  "公式 http://nailrobe.net/ （完全予約制・マンションの一室・リクライニングチェア・Trend nail ¥9,000税別・電話、2026-12-20確認）"
+ ],
+ "unconfirmed": [
+  "住所番地・アクセス",
+  "営業時間・定休日",
+  "Trend nail以外の料金（表示例）",
+  "LINE有無"
+ ],
+ "photos": [
+  {
+   "slot": "hero",
+   "file": "hero-wide.webp",
+   "pexels_id": 939834,
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft1",
+   "file": "c-session.webp",
+   "pexels_id": 36876030,
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft2",
+   "file": "c-gold.webp",
+   "pexels_id": 36207029,
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "craft3",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "slide-dark.webp",
+   "pexels_id": 28712961,
+   "page": "https://www.pexels.com/photo/28712961/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "m-simple.webp",
+   "pexels_id": 14814957,
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal1",
+   "file": "p-nude.webp",
+   "pexels_id": 41062012,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal2",
+   "file": "p-hand.webp",
+   "pexels_id": 17010954,
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal3",
+   "file": "p-color2.webp",
+   "pexels_id": 3631691,
+   "page": "https://www.pexels.com/photo/3631691/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal4",
+   "file": "p-swatch.webp",
+   "pexels_id": 3997379,
+   "page": "https://www.pexels.com/photo/3997379/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "gal5",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:Trend nail キャンペーン（ケア・アート込み）",
+   "file": "m-magnet.webp",
+   "pexels_id": 34835283,
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ジェル ワンカラー",
+   "file": "m-onecolor.webp",
+   "pexels_id": 3997397,
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ジェル デザイン",
+   "file": "m-french.webp",
+   "pexels_id": 34997560,
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:フットジェル",
+   "file": "m-foot.webp",
+   "pexels_id": 17056220,
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "menu:ネイルケア",
+   "file": "c-care.webp",
+   "pexels_id": 4677845,
+   "page": "https://www.pexels.com/photo/4677845/",
+   "license": "Pexels License"
+  }
+ ],
+ "info": {
+  "店名": "プライベートネイルサロン Robe",
+  "住所": "東京都渋谷区<br>（詳しい場所はご予約時にご案内）",
+  "アクセス": "渋谷エリア<br>詳細はご予約時にご案内いたします",
+  "営業時間": "完全予約制<br>営業時間はお問い合わせください",
+  "予約": "電話 03-6805-4288"
+ }
+}
