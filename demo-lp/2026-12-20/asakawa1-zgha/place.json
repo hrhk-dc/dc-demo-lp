@@ -1,0 +1,31 @@
+{
+ "name": "アサカワ自動車鈑金",
+ "industry": "自動車整備・車検・板金",
+ "area": "埼玉県越谷市",
+ "address": "埼玉県越谷市花田1-3-6",
+ "phone": "048-962-2057",
+ "email": "info@asakawa1.jp",
+ "type": "corp",
+ "slug": "asakawa1-zgha",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/asakawa1-zgha/",
+ "sources": [
+  "https://asakawa1.jp/"
+ ],
+ "unconfirmed": [
+  "修理料金の具体例（車両・損傷により異なるため見積もり案内として表示）"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116221/pexels-photo-4116221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986119/pexels-photo-8986119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/6872570/pexels-photo-6872570.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489721/pexels-photo-4489721.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8470688/pexels-photo-8470688.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8985618/pexels-photo-8985618.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10490623/pexels-photo-10490623.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "昭和39年創業、年間2,000台を超える鈑金修理実績を持ち、自動車販売店も依頼する専門工場として業者価格の修理や無料見積もり・代車無料貸出を行っている点"
+}

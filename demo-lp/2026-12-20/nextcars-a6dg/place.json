@@ -1,0 +1,32 @@
+{
+ "name": "ネクストカーズ",
+ "industry": "自動車整備・車検・板金",
+ "area": "東京都三鷹市",
+ "address": "東京都三鷹市野崎2-11-12",
+ "phone": "0422-31-9484",
+ "email": "nextcars_welcome@yahoo.co.jp",
+ "type": "corp",
+ "slug": "nextcars-a6dg",
+ "demoUrl": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nextcars-a6dg/",
+ "sources": [
+  "https://www.nextcars.biz/"
+ ],
+ "unconfirmed": [
+  "営業時間・定休日（公式サイトで確認できず、お問い合わせ案内として表示）",
+  "車検・整備の具体的な料金"
+ ],
+ "photos": [
+  "https://images.pexels.com/photos/6872570/pexels-photo-6872570.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116224/pexels-photo-4116224.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489721/pexels-photo-4489721.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8470688/pexels-photo-8470688.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8985618/pexels-photo-8985618.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/10490623/pexels-photo-10490623.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4489703/pexels-photo-4489703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/7564871/pexels-photo-7564871.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/30250199/pexels-photo-30250199.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/4116221/pexels-photo-4116221.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  "https://images.pexels.com/photos/8986119/pexels-photo-8986119.jpeg?auto=compress&cs=tinysrgb&w=1200"
+ ],
+ "kodawari": "1987年から業務を開始した関東運輸局指定整備工場で、BMWクオリティ・パートナー認定工場として国産車から輸入車までの車検・整備・鈑金塗装と販売を一貫して扱っている点"
+}
