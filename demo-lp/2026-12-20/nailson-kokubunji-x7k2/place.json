@@ -1,9 +1,9 @@
 {
  "access": "JR国立駅北口徒歩5分",
- "address": "東京都国分寺市光町1-38-7 1991Kunitachi 2a",
+ "address": "東京都国分寺市光町1-38-7 1991 Kunitachi 2a",
  "area": "国立・国分寺",
  "category": "ネイルサロン・スクール",
- "demo_note": "デモサイト（2026-12-20一から作り直し）。メニュー詳細・料金は店舗確認後に差し替え。料金・プラン表示なし。AIボットなし。写真はイメージ。",
+ "demo_note": "デモサイト（2026-12-20、型テンプレート世界観sekaiの10万円プランを土台に作り直し。ユーザー指定の型）。メニュー詳細・料金は店舗確認後に差し替え（表示例注記あり、料金の具体額なし）。料金・プラン表示なし。AIボットなし。写真はイメージ（Pexels商用可・顔の分かる人物なし）。電話番号は公式サイトで確認できなかったため未掲載で枠のみ。img/の写真は前回版のbase64テキストから同一画像のwebpバイナリへ変換。 2026-12-20監査差し戻し2回目修正：写真16枠を全て別画像化（Pexels追加6枚・顔なし・目視確認済み）、地図フォールバック（ピン＋プレースホルダ、iframe読込成功時のみ表示）、モバイル単語割れ解消、住所2行化。",
  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON",
  "grade": "A",
  "hours": [
@@ -37,9 +37,9 @@
   }
  ],
  "kata": {
-  "name": "beauty-nail+corporate",
-  "label": "beauty-nail 10万円プラン（土台）× コーポレート型の骨格",
-  "reason": "LP含む全型から選定。業種お手本beauty-nail plan-10manの全セクション・部品（流れる文字帯、場面別カード、デザインシミュレーター、強み、料金表、はじめての流れ、ごあいさつ、店内、評判、予約UI、FAQ、アクセス、固定ナビ、出現アニメ・パララックス）を土台に、コーポレート型の番号付き見出し・信頼バッジ・表組みでJNA認定校/認定サロンの公的信頼とサロン客/スクール生の2目的をさばく。写真10枚（Pexels）入り。日時依存のお知らせ/カレンダーは規則によりスクール案内に置換。"
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "ユーザー指定（2026-12-20 11:02決定）。型テンプレート一覧の世界観（sekai）の10万円プラン（templates/types/sekai/plan-10man）を土台に、デザイン・動き・部品を保ったまま店の文言とネイル写真を落とし込んだ。業種デモは土台にしていない。"
  },
  "menu": [
   "ジェルネイル",
@@ -138,8 +138,50 @@
    "source": "Pexels",
    "page": "https://www.pexels.com/photo/7755655/",
    "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "ヒーロー3枚目",
+   "url": "img/hero-red.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/14715674/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "こだわり02併設",
+   "url": "img/g-brown.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/15001874/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "メニュー巻き爪ケア",
+   "url": "img/foot-care.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/5240677/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "PHOTOカラー",
+   "url": "img/bottles-wood.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/20849460/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "PHOTO手元",
+   "url": "img/g-white.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/12653042/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
+  },
+  {
+   "use": "PHOTOデザイン",
+   "url": "img/g-glitter.webp",
+   "source": "Pexels",
+   "page": "https://www.pexels.com/photo/17280274/",
+   "license": "Pexels License（商用利用可・クレジット不要）"
   }
  ],
  "closed_days": "不定休（完全予約制）",
- "template_slug": "beauty-nail"
+ "template_slug": "types/sekai/plan-10man"
 }
