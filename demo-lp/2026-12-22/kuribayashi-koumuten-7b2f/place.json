@@ -1,0 +1,40 @@
+{
+  "name": "株式会社栗林工務店",
+  "address": "東京都板橋区小茂根五丁目5番11号",
+  "phone": "03-3958-8934",
+  "hours": "9:00〜17:00",
+  "closed": "土曜、日曜、祝日、年末年始",
+  "industry": "建設（住宅新築・リフォーム）",
+  "representative": "栗林 倫生",
+  "employees": 6,
+  "license": "東京都知事許可第79087号",
+  "area": "東京23区、埼玉県南部、千葉県北西部、神奈川県横浜市・川崎市",
+  "services": ["戸建住宅新築", "共同住宅専有部分", "共同住宅共用部分", "増築", "屋根・外壁", "水回り", "耐震改修", "省エネ改修"],
+  "features": ["住宅診断実施", "地域密着40年"],
+  "sourceUrl": "https://www.city.itabashi.tokyo.jp/tetsuduki/sumai/soudan/jigyousha/1001995.html",
+  "sourceCheckedAt": "2026-12-22",
+  "kata": {
+    "name": "wa",
+    "label": "和モダン",
+    "reason": "工務店は信頼感・落ち着いた高級感が重要。コーポレート型も候補だが、和モダン型の方が板橋区の地域密着工務店として落ち着いた雰囲気を出せる",
+    "sample_path": "miseru-samples/wa-100000-photo.html"
+  },
+  "existingWebsite": false,
+  "email": null,
+  "info_unavailable": {
+    "email": "板橋区の事業者一覧ページにメールアドレスの記載なし"
+  },
+  "images": [
+    {"slot": "hero_image", "source": "Pexels", "pexels_id": "8961251", "license": "Pexels License (商用可)"},
+    {"slot": "image_02", "source": "Pexels", "pexels_id": "5691622", "license": "Pexels License (商用可)"},
+    {"slot": "image_03", "source": "Pexels", "pexels_id": "8961438", "license": "Pexels License (商用可)"},
+    {"slot": "image_04", "source": "Pexels", "pexels_id": "5691614", "license": "Pexels License (商用可)"},
+    {"slot": "image_05", "source": "Pexels", "pexels_id": "7937892", "license": "Pexels License (商用可)"},
+    {"slot": "image_06", "source": "Pexels", "pexels_id": "7031607", "license": "Pexels License (商用可)"},
+    {"slot": "image_07", "source": "Pexels", "pexels_id": "8961068", "license": "Pexels License (商用可)"},
+    {"slot": "image_08", "source": "Pexels", "pexels_id": "8482540", "license": "Pexels License (商用可)"},
+    {"slot": "image_09", "source": "Pexels", "pexels_id": "7031607", "license": "Pexels License (商用可)"},
+    {"slot": "image_10", "source": "Pexels", "pexels_id": "8961251", "license": "Pexels License (商用可)"},
+    {"slot": "image_11", "source": "Pexels", "pexels_id": "5691622", "license": "Pexels License (商用可)"}
+  ]
+}
