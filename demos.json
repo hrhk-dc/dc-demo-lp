@@ -1,6 +1,3453 @@
 {
- "count": 142,
+ "count": 540,
  "demos": [
+  {
+   "date": "2026-12-22",
+   "slug": "yamazaki-koumuten-kasukabe-4e90",
+   "name": "yamazaki-koumuten-kasukabe-4e90",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/yamazaki-koumuten-kasukabe-4e90/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "yamamiya-kenchiku-3e71",
+   "name": "yamamiya-kenchiku-3e71",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/yamamiya-kenchiku-3e71/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "yamagiwa-kensetsu-27d5",
+   "name": "yamagiwa-kensetsu-27d5",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/yamagiwa-kensetsu-27d5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "tsubata-kensetsu-3b9e",
+   "name": "tsubata-kensetsu-3b9e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/tsubata-kensetsu-3b9e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "tomioka-koumuten-8a41",
+   "name": "tomioka-koumuten-8a41",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/tomioka-koumuten-8a41/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "tokyo-dental-office-kyobashi-5c84",
+   "name": "tokyo-dental-office-kyobashi-5c84",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/tokyo-dental-office-kyobashi-5c84/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "terrace-gakudai-6b02",
+   "name": "terrace-gakudai-6b02",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/terrace-gakudai-6b02/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "takiguchi-kodomo-8a43",
+   "name": "takiguchi-kodomo-8a43",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/takiguchi-kodomo-8a43/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "sustaina-shinkyu-0c4e",
+   "name": "sustaina-shinkyu-0c4e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/sustaina-shinkyu-0c4e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "sunday-auto-edogawa-2d71",
+   "name": "sunday-auto-edogawa-2d71",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/sunday-auto-edogawa-2d71/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "sugimura-juku-e529",
+   "name": "sugimura-juku-e529",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/sugimura-juku-e529/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "suehiro-koumuten-fuchu-6b5d",
+   "name": "suehiro-koumuten-fuchu-6b5d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/suehiro-koumuten-fuchu-6b5d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "spes-website-e982",
+   "name": "spes-website-e982",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/spes-website-e982/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "sowa-k-0f08",
+   "name": "sowa-k-0f08",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/sowa-k-0f08/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "soleil-sugito-8a3d",
+   "name": "soleil-sugito-8a3d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/soleil-sugito-8a3d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "smiletech-chofu-5c21",
+   "name": "smiletech-chofu-5c21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/smiletech-chofu-5c21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "shiro-hair-325e",
+   "name": "shiro-hair-325e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/shiro-hair-325e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "shigakukan-urawa-5d21",
+   "name": "shigakukan-urawa-5d21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/shigakukan-urawa-5d21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "shibamata-dental-katsushika-7a21",
+   "name": "shibamata-dental-katsushika-7a21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/shibamata-dental-katsushika-7a21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "seijo-assurel-91c6",
+   "name": "seijo-assurel-91c6",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/seijo-assurel-91c6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "salondemiki-3d42",
+   "name": "salondemiki-3d42",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/salondemiki-3d42/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "salon-de-room-30c0",
+   "name": "salon-de-room-30c0",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/salon-de-room-30c0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "sakuralife-2f61",
+   "name": "sakuralife-2f61",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/sakuralife-2f61/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "saito-bankin-2f84",
+   "name": "saito-bankin-2f84",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/saito-bankin-2f84/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "rstyle-pet-6c1e",
+   "name": "rstyle-pet-6c1e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/rstyle-pet-6c1e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "rokucho-azu-music-c714",
+   "name": "rokucho-azu-music-c714",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/rokucho-azu-music-c714/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "reparo-hair-design-6d2a",
+   "name": "reparo-hair-design-6d2a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/reparo-hair-design-6d2a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "reboot-hair-a6b8",
+   "name": "reboot-hair-a6b8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/reboot-hair-a6b8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "purama-engineering-4e0a",
+   "name": "purama-engineering-4e0a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/purama-engineering-4e0a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "peachpit-ranzan-4e19",
+   "name": "peachpit-ranzan-4e19",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/peachpit-ranzan-4e19/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "paraamor-roppongi-1e7b",
+   "name": "paraamor-roppongi-1e7b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/paraamor-roppongi-1e7b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "oonuma-shokai-7c3e",
+   "name": "oonuma-shokai-7c3e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/oonuma-shokai-7c3e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "onlyone-salon-23eb",
+   "name": "onlyone-salon-23eb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/onlyone-salon-23eb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "noa-medical-nishishinjuku-5d17",
+   "name": "noa-medical-nishishinjuku-5d17",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/noa-medical-nishishinjuku-5d17/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nishikasai-chuo-seikotsu-8f30",
+   "name": "nishikasai-chuo-seikotsu-8f30",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nishikasai-chuo-seikotsu-8f30/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nijiaroma-f8be",
+   "name": "nijiaroma-f8be",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nijiaroma-f8be/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nicohairspa-550b",
+   "name": "nicohairspa-550b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nicohairspa-550b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nicchu-fivestar-8b25",
+   "name": "nicchu-fivestar-8b25",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nicchu-fivestar-8b25/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nailsalon-wellbe-5958",
+   "name": "nailsalon-wellbe-5958",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nailsalon-wellbe-5958/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nailray-5e1e",
+   "name": "nailray-5e1e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nailray-5e1e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nail-fairytail-b11c",
+   "name": "nail-fairytail-b11c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nail-fairytail-b11c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "nackhome-koshigaya-d462",
+   "name": "nackhome-koshigaya-d462",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/nackhome-koshigaya-d462/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "n-dental-sakuragaoka-2540",
+   "name": "n-dental-sakuragaoka-2540",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/n-dental-sakuragaoka-2540/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "momisto-nerima-c4a0",
+   "name": "momisto-nerima-c4a0",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/momisto-nerima-c4a0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "mominoki-dental-koshigaya-5e21",
+   "name": "mominoki-dental-koshigaya-5e21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/mominoki-dental-koshigaya-5e21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "masuda-dental-higashiomiya-8b36",
+   "name": "masuda-dental-higashiomiya-8b36",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/masuda-dental-higashiomiya-8b36/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "magnolia-dogs-a92d",
+   "name": "magnolia-dogs-a92d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/magnolia-dogs-a92d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kusano-sakan-0cc2",
+   "name": "kusano-sakan-0cc2",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kusano-sakan-0cc2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kuribayashi-4549",
+   "name": "kuribayashi-4549",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kuribayashi-4549/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kukuna-togoshi-3f58",
+   "name": "kukuna-togoshi-3f58",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kukuna-togoshi-3f58/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kozue-juku-6a52",
+   "name": "kozue-juku-6a52",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kozue-juku-6a52/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "konishi-dental-nakaochiai-2e59",
+   "name": "konishi-dental-nakaochiai-2e59",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/konishi-dental-nakaochiai-2e59/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "komine-koumuten-5c98",
+   "name": "komine-koumuten-5c98",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/komine-koumuten-5c98/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kokubunji-hari-6c8f",
+   "name": "kokubunji-hari-6c8f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kokubunji-hari-6c8f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "koba-juku-4b07",
+   "name": "koba-juku-4b07",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/koba-juku-4b07/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kisenworks-b305",
+   "name": "kisenworks-b305",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kisenworks-b305/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kirefaku-akabane-58c0",
+   "name": "kirefaku-akabane-58c0",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kirefaku-akabane-58c0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kibayashi-dental-7cb4",
+   "name": "kibayashi-dental-7cb4",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kibayashi-dental-7cb4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "katagai-tosou-kawaguchi-1d5a",
+   "name": "katagai-tosou-kawaguchi-1d5a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/katagai-tosou-kawaguchi-1d5a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "karasawa-koumuten-91c6",
+   "name": "karasawa-koumuten-91c6",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/karasawa-koumuten-91c6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "kamomedo-gotanda-9a41",
+   "name": "kamomedo-gotanda-9a41",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/kamomedo-gotanda-9a41/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "jjwill-ichinoe-5a80",
+   "name": "jjwill-ichinoe-5a80",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/jjwill-ichinoe-5a80/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "izumi-chiro-meguro-c4b8",
+   "name": "izumi-chiro-meguro-c4b8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/izumi-chiro-meguro-c4b8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "ishizaka-koumuten-5b21",
+   "name": "ishizaka-koumuten-5b21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/ishizaka-koumuten-5b21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "iogi-washindo-3e71",
+   "name": "iogi-washindo-3e71",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/iogi-washindo-3e71/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "inamori-method-4f18",
+   "name": "inamori-method-4f18",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/inamori-method-4f18/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "ietoma-kamishakujii-7c21",
+   "name": "ietoma-kamishakujii-7c21",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/ietoma-kamishakujii-7c21/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hosoda-auto-62f0",
+   "name": "hosoda-auto-62f0",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hosoda-auto-62f0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "honda-seminar-5d19",
+   "name": "honda-seminar-5d19",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/honda-seminar-5d19/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hayama-koumuten-8a3c",
+   "name": "hayama-koumuten-8a3c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hayama-koumuten-8a3c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hassho-kensetsu-7e14",
+   "name": "hassho-kensetsu-7e14",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hassho-kensetsu-7e14/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hanairo-beauty-8228",
+   "name": "hanairo-beauty-8228",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hanairo-beauty-8228/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hairsalonf-4e08",
+   "name": "hairsalonf-4e08",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hairsalonf-4e08/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hair-sora-51eb",
+   "name": "hair-sora-51eb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hair-sora-51eb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hair-lapis-komae-1c47",
+   "name": "hair-lapis-komae-1c47",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hair-lapis-komae-1c47/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hair-charme-95c7",
+   "name": "hair-charme-95c7",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hair-charme-95c7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "hachioji-asahicho-dental-4f17",
+   "name": "hachioji-asahicho-dental-4f17",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/hachioji-asahicho-dental-4f17/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "gozawa-koumuten-6e14",
+   "name": "gozawa-koumuten-6e14",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/gozawa-koumuten-6e14/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "geeky2021-d210",
+   "name": "geeky2021-d210",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/geeky2021-d210/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "fukushima-tatami-kasukabe-2b68",
+   "name": "fukushima-tatami-kasukabe-2b68",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/fukushima-tatami-kasukabe-2b68/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "fujino-dental-marunouchi-3a18",
+   "name": "fujino-dental-marunouchi-3a18",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/fujino-dental-marunouchi-3a18/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "fuaremo-nail-musashimurayama-5b93",
+   "name": "fuaremo-nail-musashimurayama-5b93",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/fuaremo-nail-musashimurayama-5b93/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "estr-a7a7",
+   "name": "estr-a7a7",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/estr-a7a7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "en1119-003c",
+   "name": "en1119-003c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/en1119-003c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "dogsalon-mr-91c3",
+   "name": "dogsalon-mr-91c3",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/dogsalon-mr-91c3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "dentistry-tokyo-miyachi-91fd",
+   "name": "dentistry-tokyo-miyachi-91fd",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/dentistry-tokyo-miyachi-91fd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "daietu-koumuten-3b9d",
+   "name": "daietu-koumuten-3b9d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/daietu-koumuten-3b9d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "cuucuusalon-tachikawa-1e7d",
+   "name": "cuucuusalon-tachikawa-1e7d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/cuucuusalon-tachikawa-1e7d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "cutsalonlong-d6c6",
+   "name": "cutsalonlong-d6c6",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/cutsalonlong-d6c6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "connect-juku-higashinakano-3f8d",
+   "name": "connect-juku-higashinakano-3f8d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/connect-juku-higashinakano-3f8d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "cocorokara-3bcf",
+   "name": "cocorokara-3bcf",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/cocorokara-3bcf/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "chuseido-dental-kawagoe-0b6e",
+   "name": "chuseido-dental-kawagoe-0b6e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/chuseido-dental-kawagoe-0b6e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "bobtailshu-tokyo-d75c",
+   "name": "bobtailshu-tokyo-d75c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/bobtailshu-tokyo-d75c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "base-seikotsuin-7a62",
+   "name": "base-seikotsuin-7a62",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/base-seikotsuin-7a62/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "awazawa-dental-fukaya-4c19",
+   "name": "awazawa-dental-fukaya-4c19",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/awazawa-dental-fukaya-4c19/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "asahihome-kawaguchi-2d84",
+   "name": "asahihome-kawaguchi-2d84",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/asahihome-kawaguchi-2d84/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "ariyama-koumuten-kodaira-9f02",
+   "name": "ariyama-koumuten-kodaira-9f02",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/ariyama-koumuten-kodaira-9f02/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-22",
+   "slug": "39ra-reform-urawa-5e7a",
+   "name": "39ra-reform-urawa-5e7a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-22/39ra-reform-urawa-5e7a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "tassa-df39",
+   "name": "tassa-df39",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/tassa-df39/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "style-30ea",
+   "name": "style-30ea",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/style-30ea/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-b6ae",
+   "name": "seitai-b6ae",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-b6ae/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-a17e",
+   "name": "seitai-a17e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-a17e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-7deb",
+   "name": "seitai-7deb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-7deb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-5ada",
+   "name": "seitai-5ada",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-5ada/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-2751",
+   "name": "seitai-2751",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-2751/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "seitai-17f7",
+   "name": "seitai-17f7",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/seitai-17f7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "queennail-630a",
+   "name": "queennail-630a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/queennail-630a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "primal-hair-5926",
+   "name": "primal-hair-5926",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/primal-hair-5926/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "pet-e4a6",
+   "name": "pet-e4a6",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/pet-e4a6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "pet-7ea9",
+   "name": "pet-7ea9",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/pet-7ea9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nature-own-31da",
+   "name": "nature-own-31da",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nature-own-31da/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-salon-96b8",
+   "name": "nail-salon-96b8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-salon-96b8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-salon-4e61",
+   "name": "nail-salon-4e61",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-salon-4e61/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-eyelash-2a76",
+   "name": "nail-eyelash-2a76",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-eyelash-2a76/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-ddc5",
+   "name": "nail-esthe-ddc5",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-ddc5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-d8df",
+   "name": "nail-esthe-d8df",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-d8df/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-9449",
+   "name": "nail-esthe-9449",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-9449/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-8c72",
+   "name": "nail-esthe-8c72",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-8c72/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-7d4b",
+   "name": "nail-esthe-7d4b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-7d4b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "nail-esthe-118c",
+   "name": "nail-esthe-118c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/nail-esthe-118c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "marques-gastronomy-c25f",
+   "name": "marques-gastronomy-c25f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/marques-gastronomy-c25f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-fdae",
+   "name": "koumuten-fdae",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-fdae/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-f8ec",
+   "name": "koumuten-f8ec",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-f8ec/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-f20f",
+   "name": "koumuten-f20f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-f20f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-ec75",
+   "name": "koumuten-ec75",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-ec75/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-e9f5",
+   "name": "koumuten-e9f5",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-e9f5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-e775",
+   "name": "koumuten-e775",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-e775/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-ddb3",
+   "name": "koumuten-ddb3",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-ddb3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-d358",
+   "name": "koumuten-d358",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-d358/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-cc06",
+   "name": "koumuten-cc06",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-cc06/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-c37b",
+   "name": "koumuten-c37b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-c37b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-bc98",
+   "name": "koumuten-bc98",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-bc98/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-bbd5",
+   "name": "koumuten-bbd5",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-bbd5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-af9c",
+   "name": "koumuten-af9c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-af9c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-aceb",
+   "name": "koumuten-aceb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-aceb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-a875",
+   "name": "koumuten-a875",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-a875/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-a67c",
+   "name": "koumuten-a67c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-a67c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-9b77",
+   "name": "koumuten-9b77",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-9b77/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-854d",
+   "name": "koumuten-854d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-854d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-8052",
+   "name": "koumuten-8052",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-8052/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-6e17",
+   "name": "koumuten-6e17",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-6e17/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-683e",
+   "name": "koumuten-683e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-683e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-55d4",
+   "name": "koumuten-55d4",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-55d4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-473a",
+   "name": "koumuten-473a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-473a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-3e3f",
+   "name": "koumuten-3e3f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-3e3f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-3d6b",
+   "name": "koumuten-3d6b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-3d6b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-39cb",
+   "name": "koumuten-39cb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-39cb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-380d",
+   "name": "koumuten-380d",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-380d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-2cb9",
+   "name": "koumuten-2cb9",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-2cb9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-1acb",
+   "name": "koumuten-1acb",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-1acb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-0a09",
+   "name": "koumuten-0a09",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-0a09/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "koumuten-0925",
+   "name": "koumuten-0925",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/koumuten-0925/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "juku-6051",
+   "name": "juku-6051",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/juku-6051/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "juku-1bb7",
+   "name": "juku-1bb7",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/juku-1bb7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "hair-ff79",
+   "name": "hair-ff79",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/hair-ff79/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "hair-esthe-fea8",
+   "name": "hair-esthe-fea8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/hair-esthe-fea8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "hair-design-810f",
+   "name": "hair-design-810f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/hair-design-810f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "hair-787a",
+   "name": "hair-787a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/hair-787a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "feel-5f4f",
+   "name": "feel-5f4f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/feel-5f4f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dimple-932e",
+   "name": "dimple-932e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dimple-932e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dia-f6c6",
+   "name": "dia-f6c6",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dia-f6c6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-fc83",
+   "name": "dental-fc83",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-fc83/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-fa31",
+   "name": "dental-fa31",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-fa31/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-f71e",
+   "name": "dental-f71e",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-f71e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-f5fd",
+   "name": "dental-f5fd",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-f5fd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-f3d7",
+   "name": "dental-f3d7",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-f3d7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-f114",
+   "name": "dental-f114",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-f114/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-ecc9",
+   "name": "dental-ecc9",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-ecc9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-d3ca",
+   "name": "dental-d3ca",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-d3ca/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-abc8",
+   "name": "dental-abc8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-abc8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-ab55",
+   "name": "dental-ab55",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-ab55/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-a4d2",
+   "name": "dental-a4d2",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-a4d2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-a3c3",
+   "name": "dental-a3c3",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-a3c3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-9d88",
+   "name": "dental-9d88",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-9d88/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-9d30",
+   "name": "dental-9d30",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-9d30/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-9864",
+   "name": "dental-9864",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-9864/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-8e68",
+   "name": "dental-8e68",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-8e68/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-7431",
+   "name": "dental-7431",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-7431/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-5fcc",
+   "name": "dental-5fcc",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-5fcc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "dental-130a",
+   "name": "dental-130a",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/dental-130a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "cookies-nail-0ec8",
+   "name": "cookies-nail-0ec8",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/cookies-nail-0ec8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "cita-hair-9238",
+   "name": "cita-hair-9238",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/cita-hair-9238/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "carworksplus-a34c",
+   "name": "carworksplus-a34c",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/carworksplus-a34c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "cafem-6578",
+   "name": "cafem-6578",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/cafem-6578/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "beauty-salon-de97",
+   "name": "beauty-salon-de97",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/beauty-salon-de97/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-f009",
+   "name": "auto-f009",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-f009/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-c119",
+   "name": "auto-c119",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-c119/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-bf74",
+   "name": "auto-bf74",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-bf74/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-a4d3",
+   "name": "auto-a4d3",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-a4d3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-5a7f",
+   "name": "auto-5a7f",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-5a7f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-32af",
+   "name": "auto-32af",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-32af/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-30fd",
+   "name": "auto-30fd",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-30fd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-3018",
+   "name": "auto-3018",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-3018/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-0e7b",
+   "name": "auto-0e7b",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-0e7b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "auto-0af9",
+   "name": "auto-0af9",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/auto-0af9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "ailes-creaturedoue-3095",
+   "name": "ailes-creaturedoue-3095",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/ailes-creaturedoue-3095/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "agata-1232",
+   "name": "agata-1232",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/agata-1232/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-21",
+   "slug": "achar-6faf",
+   "name": "achar-6faf",
+   "category": "",
+   "area": "",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-21/achar-6faf/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "purity-salon-fe6b",
+   "name": "髪質改善エイジングケア美容室Purity（ピュアティ）見沼",
+   "category": "",
+   "area": "埼玉県さいたま市見沼区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/purity-salon-fe6b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tentomushi-4035",
+   "name": "髪工房てんとう虫",
+   "category": "",
+   "area": "用賀",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tentomushi-4035/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nostalgia-kakurega-vtd9",
+   "name": "隠れ家サロン ノスタルジア",
+   "category": "",
+   "area": "東京都北区・駒込／田端",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nostalgia-kakurega-vtd9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "abe-jidousya-dke2",
+   "name": "阿部自動車工業株式会社",
+   "category": "",
+   "area": "東京都大田区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/abe-jidousya-dke2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sekiguchi-koumuten-b2d1",
+   "name": "関口工務店",
+   "category": "",
+   "area": "東京都江東区・新大橋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sekiguchi-koumuten-b2d1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hospist-13dc",
+   "name": "鍼灸整骨院ホスピスト 本郷三丁目本院",
+   "category": "",
+   "area": "東京都文京区・本郷三丁目",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hospist-13dc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tida-acu-5091",
+   "name": "鍼灸Tida（ティダ）",
+   "category": "",
+   "area": "東京都大田区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tida-acu-5091/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ryohei-sushi-b15d",
+   "name": "銀座 量平寿司",
+   "category": "",
+   "area": "東京都中央区・銀座",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ryohei-sushi-b15d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kondojidousha-b99e",
+   "name": "近藤自動車",
+   "category": "",
+   "area": "東京都目黒区・大岡山",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kondojidousha-b99e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yakiniku-ten-6403",
+   "name": "西麻布 焼肉 X〜TEN〜",
+   "category": "",
+   "area": "西麻布",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yakiniku-ten-6403/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tanicha-toranomon-g9r2",
+   "name": "虎ノ門タニーチャ",
+   "category": "",
+   "area": "東京都港区・虎ノ門／西新橋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tanicha-toranomon-g9r2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "fuji-kameido-71f1",
+   "name": "藤かめいど整体院",
+   "category": "",
+   "area": "東京都江東区・亀戸",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/fuji-kameido-71f1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "soka-matsubara-d505",
+   "name": "草加まつばら整骨院",
+   "category": "",
+   "area": "埼玉県草加市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/soka-matsubara-d505/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "success-nerima-3b9e",
+   "name": "美容室サクセス",
+   "category": "",
+   "area": "東京都練馬区・練馬",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/success-nerima-3b9e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "mashup-kamata-1fc9",
+   "name": "美容室MashUp（マッシュアップ）",
+   "category": "",
+   "area": "東京都大田区・蒲田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/mashup-kamata-1fc9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nerima-jidousya-7468",
+   "name": "練馬自動車整備協業組合",
+   "category": "",
+   "area": "東京都練馬区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nerima-jidousya-7468/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "meguro-chiryo-839a",
+   "name": "目黒治療室",
+   "category": "",
+   "area": "東京都品川区・目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/meguro-chiryo-839a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "shiraoka-syaken-260f",
+   "name": "白岡車検.com",
+   "category": "",
+   "area": "埼玉県白岡市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/shiraoka-syaken-260f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "urawa-amc-9ef0",
+   "name": "浦和動物医療センター",
+   "category": "",
+   "area": "埼玉県さいたま市浦和区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/urawa-amc-9ef0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ikeda-animal-f53d",
+   "name": "池田動物病院",
+   "category": "",
+   "area": "東京都品川区・旗の台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ikeda-animal-f53d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hikawacyou-d91b",
+   "name": "氷川町整骨院",
+   "category": "",
+   "area": "埼玉県草加市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hikawacyou-d91b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "umejima-seikotsu-042a",
+   "name": "梅島整骨院",
+   "category": "",
+   "area": "東京都足立区・梅島",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/umejima-seikotsu-042a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "toriseikei-5a5d",
+   "name": "桃李成蹊株式会社",
+   "category": "",
+   "area": "東京都武蔵村山市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/toriseikei-5a5d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "takamatsu-motors-7fb0",
+   "name": "株式会社高松自動車",
+   "category": "",
+   "area": "埼玉県蕨市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/takamatsu-motors-7fb0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sekine-koumuten-a78c",
+   "name": "株式会社関根工務店",
+   "category": "",
+   "area": "埼玉県蓮田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sekine-koumuten-a78c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sekikou-f6ba",
+   "name": "株式会社関工務店",
+   "category": "",
+   "area": "東京都清瀬市・中里",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sekikou-f6ba/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sugayakomuten-7b49",
+   "name": "株式会社菅谷忠由工務店",
+   "category": "",
+   "area": "東京都狛江市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sugayakomuten-7b49/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "toshikoumuten-391d",
+   "name": "株式会社登志工務店",
+   "category": "",
+   "area": "埼玉県蓮田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/toshikoumuten-391d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sumai-fresca-9d99",
+   "name": "株式会社滝島商店",
+   "category": "",
+   "area": "東京都羽村市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sumai-fresca-9d99/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sakura-kensetsu-2cf0",
+   "name": "株式会社櫻建設",
+   "category": "",
+   "area": "東京都武蔵村山市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sakura-kensetsu-2cf0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "moritaji-y0l9",
+   "name": "株式会社森田自動車",
+   "category": "",
+   "area": "埼玉県白岡市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/moritaji-y0l9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kenchiku-koubou-c2lr",
+   "name": "株式会社建築工房",
+   "category": "",
+   "area": "埼玉県三郷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kenchiku-koubou-c2lr/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "andou-k-7a03",
+   "name": "株式会社安藤工務店",
+   "category": "",
+   "area": "埼玉県ふじみ野市・苗間",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/andou-k-7a03/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "daiyu-giken-538d",
+   "name": "株式会社大結技建",
+   "category": "",
+   "area": "東京都府中市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/daiyu-giken-538d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ootsukihome-dd72",
+   "name": "株式会社大槻ホーム",
+   "category": "",
+   "area": "東京都世田谷区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ootsukihome-dd72/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "lotas-yoshida-rhhy",
+   "name": "株式会社吉田自動車",
+   "category": "",
+   "area": "埼玉県所沢市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/lotas-yoshida-rhhy/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "uchida-b5n6",
+   "name": "株式会社内多工務店",
+   "category": "",
+   "area": "東京都板橋区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/uchida-b5n6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nakamuragiken-68ae",
+   "name": "株式会社中村技建",
+   "category": "",
+   "area": "東京都多摩市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nakamuragiken-68ae/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ys-tokyo-547a",
+   "name": "株式会社ワイズ東京",
+   "category": "",
+   "area": "東京都八王子市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ys-tokyo-547a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "royalhousetec-9djc",
+   "name": "株式会社ローヤルハウステック",
+   "category": "",
+   "area": "埼玉県八潮市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/royalhousetec-9djc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "reflet-f4f8",
+   "name": "株式会社リフレット",
+   "category": "",
+   "area": "埼玉県ふじみ野市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/reflet-f4f8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "refelio-6729",
+   "name": "株式会社リフェリオ",
+   "category": "",
+   "area": "千駄木",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/refelio-6729/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "refinehome-62b8",
+   "name": "株式会社リファインホーム",
+   "category": "",
+   "area": "埼玉県川越市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/refinehome-62b8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "life-time-support-8451",
+   "name": "株式会社ライフタイムサポート",
+   "category": "",
+   "area": "埼玉県越谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/life-time-support-8451/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yamatoya-d7fd",
+   "name": "株式会社ヤマトヤ",
+   "category": "",
+   "area": "東京都中野区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yamatoya-d7fd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hearthome-tokyo-ew8t",
+   "name": "株式会社ハートホーム",
+   "category": "",
+   "area": "東京都豊島区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hearthome-tokyo-ew8t/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "reform-miyabi-a498",
+   "name": "株式会社トータルリフォーム雅",
+   "category": "",
+   "area": "新宿",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/reform-miyabi-a498/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "takahashi-auto-wvmd",
+   "name": "株式会社タカハシ",
+   "category": "",
+   "area": "埼玉県東松山市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/takahashi-auto-wvmd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sesco-a1e3",
+   "name": "株式会社セスコ",
+   "category": "",
+   "area": "東京都足立区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sesco-a1e3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "stylekoubou-a251",
+   "name": "株式会社スタイル工房",
+   "category": "",
+   "area": "東京都杉並区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/stylekoubou-a251/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "j1484-7a1c",
+   "name": "株式会社ジョン石橋ビルダーズ",
+   "category": "",
+   "area": "東京都世田谷区・喜多見",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/j1484-7a1c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sunsei-4021",
+   "name": "株式会社サンセイ",
+   "category": "",
+   "area": "本庄",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sunsei-4021/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sakata-k-eac6",
+   "name": "株式会社サカタ",
+   "category": "",
+   "area": "埼玉県深谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sakata-k-eac6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "globalhome-03b5",
+   "name": "株式会社グローバルホーム",
+   "category": "",
+   "area": "東京都多摩市・聖蹟桜ヶ丘",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/globalhome-03b5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "craftdesign-77ef",
+   "name": "株式会社クラフト",
+   "category": "",
+   "area": "東京都港区・南青山",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/craftdesign-77ef/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "i-ohtsuki-36dr",
+   "name": "株式会社オオツキ",
+   "category": "",
+   "area": "埼玉県飯能市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/i-ohtsuki-36dr/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "s-prog-a0a4",
+   "name": "株式会社エスプログ",
+   "category": "",
+   "area": "日本橋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/s-prog-a0a4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "isawa-c8p3",
+   "name": "株式会社イサワコーポレーション",
+   "category": "",
+   "area": "東京都板橋区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/isawa-c8p3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "urban-service-12c4",
+   "name": "株式会社アーバンサービス",
+   "category": "",
+   "area": "東京都大田区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/urban-service-12c4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "aps-reform-f4af",
+   "name": "株式会社アップス",
+   "category": "",
+   "area": "東京都八王子市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/aps-reform-f4af/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ideareform-aa51",
+   "name": "株式会社アサカ施設",
+   "category": "",
+   "area": "埼玉県朝霞市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ideareform-aa51/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "katsumi-jidousha-5253",
+   "name": "株式会社かつみ自動車",
+   "category": "",
+   "area": "埼玉県熊谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/katsumi-jidousha-5253/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "a-tech-d76e",
+   "name": "株式会社a-tech",
+   "category": "",
+   "area": "上目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/a-tech-d76e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "auto-g-e4i7",
+   "name": "株式会社AutoGREEN",
+   "category": "",
+   "area": "埼玉県春日部市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/auto-g-e4i7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sakurai-koumuten-0468",
+   "name": "株式会社 櫻井工務店",
+   "category": "",
+   "area": "東京都江東区・深川",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sakurai-koumuten-0468/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kashiwaya-3caa",
+   "name": "株式会社 柏屋設計",
+   "category": "",
+   "area": "荒川区東尾久",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kashiwaya-3caa/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "maezawa-koumuten-am8j",
+   "name": "株式会社 前澤工務店",
+   "category": "",
+   "area": "東京都新宿区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/maezawa-koumuten-am8j/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kokensha-fd03",
+   "name": "株式会社 光建舎",
+   "category": "",
+   "area": "東京都港区・芝",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kokensha-fd03/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "bankin-car-kuribara-9p7u",
+   "name": "栗原自動車鈑金塗装",
+   "category": "",
+   "area": "埼玉県東松山市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bankin-car-kuribara-9p7u/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kakinokizono-d9ca",
+   "name": "柿木園鍼灸・整体院",
+   "category": "",
+   "area": "新宿",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kakinokizono-d9ca/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "matsunaka-9f23",
+   "name": "松中板金",
+   "category": "",
+   "area": "大田区城南島",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/matsunaka-9f23/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "suehirojidosya-ad98",
+   "name": "末広自動車株式会社",
+   "category": "",
+   "area": "埼玉県川口市・末広",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/suehirojidosya-ad98/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kidaauto-3501",
+   "name": "木田自動車（NEWサイト株式会社）",
+   "category": "",
+   "area": "下井草",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kidaauto-3501/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nishikiauto-tachikawa-f67b",
+   "name": "有限会社錦自動車",
+   "category": "",
+   "area": "東京都立川市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nishikiauto-tachikawa-f67b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "suzuki-car-hjyz",
+   "name": "有限会社鈴木自動車",
+   "category": "",
+   "area": "東京都板橋区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/suzuki-car-hjyz/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kikutakoumuten-00be",
+   "name": "有限会社菊田工務店",
+   "category": "",
+   "area": "埼玉県戸田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kikutakoumuten-00be/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "bhome-club-bc34",
+   "name": "有限会社美Home倶楽部",
+   "category": "",
+   "area": "東京都町田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bhome-club-bc34/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "fukuimotors-tokyomitaka-0gbc",
+   "name": "有限会社福井モータース",
+   "category": "",
+   "area": "三鷹市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/fukuimotors-tokyomitaka-0gbc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hakusan-motors-f013",
+   "name": "有限会社白山自動車",
+   "category": "",
+   "area": "埼玉県新座市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hakusan-motors-f013/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yanagisawa-j-qcme",
+   "name": "有限会社柳沢自動車商会",
+   "category": "",
+   "area": "川越市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yanagisawa-j-qcme/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hayashi-auto-990f",
+   "name": "有限会社林オートサービス",
+   "category": "",
+   "area": "東京都板橋区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hayashi-auto-990f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "motoyama-kikaku-abfc",
+   "name": "有限会社本山企画",
+   "category": "",
+   "area": "埼玉県川越市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/motoyama-kikaku-abfc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "oshikiri-koumuten-fb26",
+   "name": "有限会社押切工務店",
+   "category": "",
+   "area": "東京都町田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/oshikiri-koumuten-fb26/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hiranojidousya-r47y",
+   "name": "有限会社平野自動車整備",
+   "category": "",
+   "area": "さいたま市西区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hiranojidousya-r47y/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "okano-jidousya-d8b1",
+   "name": "有限会社岡野自動車",
+   "category": "",
+   "area": "上尾",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/okano-jidousya-d8b1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "todate-koumuten-2a85",
+   "name": "有限会社外舘工務店",
+   "category": "",
+   "area": "東京都あきる野市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/todate-koumuten-2a85/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kounan-car-4655",
+   "name": "有限会社光南",
+   "category": "",
+   "area": "埼玉県さいたま市岩槻区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kounan-car-4655/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ikura-inc-ltq7",
+   "name": "有限会社伊倉鈑金塗装工業",
+   "category": "",
+   "area": "目黒区下目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ikura-inc-ltq7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nakadai-motors-86a4",
+   "name": "有限会社中台モータース",
+   "category": "",
+   "area": "川越",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nakadai-motors-86a4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "renex-y2q8",
+   "name": "有限会社リネックス",
+   "category": "",
+   "area": "埼玉県八潮市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/renex-y2q8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tomitaka-b5c7",
+   "name": "有限会社トミタカ",
+   "category": "",
+   "area": "東京都福生市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tomitaka-b5c7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "shigeru-jidousya-01bb",
+   "name": "有限会社シゲル自動車整備工場",
+   "category": "",
+   "area": "埼玉県さいたま市桜区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/shigeru-jidousya-01bb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kaijyu-r4x9",
+   "name": "有限会社サンラック 快住リフォーム",
+   "category": "",
+   "area": "埼玉県川越市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kaijyu-r4x9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "arkawaguchi-tw6n",
+   "name": "有限会社オートリペア・川口",
+   "category": "",
+   "area": "川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/arkawaguchi-tw6n/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ishida-interior-025e",
+   "name": "有限会社イシダインテリア",
+   "category": "",
+   "area": "北葛西",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ishida-interior-025e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yasuda-ah-0xxb",
+   "name": "有限会社やすだ動物病院",
+   "category": "",
+   "area": "さいたま市南区・武蔵浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yasuda-ah-0xxb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "chisen-gakuin-b405",
+   "name": "智泉学院",
+   "category": "",
+   "area": "上尾",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/chisen-gakuin-b405/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "8044-14b3",
+   "name": "山商リフォームサービス株式会社",
+   "category": "",
+   "area": "東京都足立区・竹ノ塚",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/8044-14b3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "harikyu-ono-b953",
+   "name": "小野鍼灸院",
+   "category": "",
+   "area": "東京都練馬区・桜台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/harikyu-ono-b953/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "koishikawa-seikotsu-465a",
+   "name": "小石川整骨院",
+   "category": "",
+   "area": "東京都文京区・小石川",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/koishikawa-seikotsu-465a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kosugi-auto-i7zq",
+   "name": "小杉自動車",
+   "category": "",
+   "area": "東京都八王子市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kosugi-auto-i7zq/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "antai-acu-7802",
+   "name": "安泰漢方鍼灸院",
+   "category": "",
+   "area": "東京都葛飾区・青砥",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/antai-acu-7802/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "daigakumae-17d1",
+   "name": "大学前整骨院",
+   "category": "",
+   "area": "埼玉県草加市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/daigakumae-17d1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "owada-4278",
+   "name": "大和田筋整復院",
+   "category": "",
+   "area": "東京都墨田区・押上",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/owada-4278/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ichiryu-world-bfd9",
+   "name": "和風フレンチ ichiRyu",
+   "category": "",
+   "area": "東京都港区・麻布台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ichiryu-world-bfd9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kyoritsu-5904",
+   "name": "共立工業株式会社",
+   "category": "",
+   "area": "板橋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kyoritsu-5904/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hitotsubashi-juku-754f",
+   "name": "一ツ橋進学塾",
+   "category": "",
+   "area": "東京都杉並区・高井戸",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hitotsubashi-juku-754f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "rose-nail-omiya-82a6",
+   "name": "ローズネイルサロン（ROSE NAIL）大宮",
+   "category": "",
+   "area": "埼玉県さいたま市大宮区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/rose-nail-omiya-82a6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "rinascere-55e9",
+   "name": "レトロサイド",
+   "category": "",
+   "area": "東京都北区・赤羽",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/rinascere-55e9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "leplace-nail-598e",
+   "name": "リプレイスネイル（Leplace nail）川越",
+   "category": "",
+   "area": "埼玉県川越市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/leplace-nail-598e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ls-lien-b199",
+   "name": "リビングスタイル学習塾 リアン",
+   "category": "",
+   "area": "久喜",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ls-lien-b199/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ristorante-honda-a42c",
+   "name": "リストランテ ホンダ",
+   "category": "",
+   "area": "東京都港区・北青山",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ristorante-honda-a42c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yoshida-auto-1l1p",
+   "name": "ヨシダオートセンター",
+   "category": "",
+   "area": "埼玉県和光市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yoshida-auto-1l1p/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "minami-shika-496f",
+   "name": "ミナミ歯科クリニック",
+   "category": "",
+   "area": "所沢",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minami-shika-496f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "bonheur-nail-0ea1",
+   "name": "ボヌールネイル",
+   "category": "",
+   "area": "埼玉県さいたま市見沼区・東大宮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bonheur-nail-0ea1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "bs-kushida-f2f0",
+   "name": "ボディショップ櫛田",
+   "category": "",
+   "area": "八潮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/bs-kushida-f2f0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "plumber-setsubi-1e4b",
+   "name": "プラマー設備",
+   "category": "",
+   "area": "東京都福生市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/plumber-setsubi-1e4b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "mmksalon-t015",
+   "name": "プライベートサロンMMK",
+   "category": "",
+   "area": "埼玉県川口市本町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/mmksalon-t015/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kotori-nishitokyo-r7p2",
+   "name": "プライベートサロン KOTORI",
+   "category": "",
+   "area": "西東京市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kotori-nishitokyo-r7p2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "peace-piano-2047",
+   "name": "ピースピアノ教室",
+   "category": "",
+   "area": "練馬・吉祥寺",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/peace-piano-2047/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "yamapepe-d72f",
+   "name": "ビストロやま",
+   "category": "",
+   "area": "浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/yamapepe-d72f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nextcars-a6dg",
+   "name": "ネクストカーズ",
+   "category": "",
+   "area": "東京都三鷹市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nextcars-a6dg/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nailjuicy-8eb1",
+   "name": "ネイルジューシー（Nail Juicy）西川口",
+   "category": "",
+   "area": "埼玉県川口市・西川口",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nailjuicy-8eb1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-home-higashiomiya-vt09",
+   "name": "ネイルサロンほーむ",
+   "category": "",
+   "area": "埼玉県さいたま市・東大宮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-home-higashiomiya-vt09/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "prunelle-1ecc",
+   "name": "ネイルサロン プリュネル",
+   "category": "",
+   "area": "さいたま市見沼区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/prunelle-1ecc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-salon-piu-y616",
+   "name": "ネイルサロン piu",
+   "category": "",
+   "area": "埼玉県越谷市南越谷",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-salon-piu-y616/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sorriso-iwatsuki-4509",
+   "name": "ネイルサロン Sorriso",
+   "category": "ネイルサロン",
+   "area": "岩槻",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sorriso-iwatsuki-4509/",
+   "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9F%BC%E7%8E%89%E7%9C%8C%E3%81%95%E3%81%84%E3%81%9F%E3%81%BE%E5%B8%82%E5%B2%A9%E6%A7%BB%E5%8C%BA%E6%8E%9B194-5+Sorriso"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "robe-shibuya-b5f1",
+   "name": "ネイルサロン Robe",
+   "category": "",
+   "area": "渋谷",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/robe-shibuya-b5f1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "drivers-pit-767d",
+   "name": "ドライバーズピット",
+   "category": "",
+   "area": "埼玉県さいたま市西区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/drivers-pit-767d/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "doyouhome-k7m2",
+   "name": "ドゥーユーホーム 小森工務所",
+   "category": "",
+   "area": "埼玉県深谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/doyouhome-k7m2/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "salon-de-coco-25f7",
+   "name": "サロンドココ（Salon de CoCo）川口",
+   "category": "",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salon-de-coco-25f7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "salonn-8329",
+   "name": "サロン エヌ（後楽）文京区",
+   "category": "",
+   "area": "東京都文京区・後楽",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salonn-8329/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "cherub-auto-7c22",
+   "name": "ケルブオート",
+   "category": "",
+   "area": "東京都青梅市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/cherub-auto-7c22/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "epinote-2e01",
+   "name": "エピノート",
+   "category": "",
+   "area": "東池袋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/epinote-2e01/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "esthedesabas-f5f8",
+   "name": "エステ・ド・サバス",
+   "category": "",
+   "area": "築地・東銀座",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/esthedesabas-f5f8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "estel-kumi-d2a0",
+   "name": "エステルクミ",
+   "category": "",
+   "area": "南浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/estel-kumi-d2a0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "salonrin-6bb0",
+   "name": "エステサロン凛・リン（与野）",
+   "category": "",
+   "area": "与野",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salonrin-6bb0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "echo-auto-172b",
+   "name": "エコー自動車株式会社",
+   "category": "",
+   "area": "埼玉県さいたま市大宮区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/echo-auto-172b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "unpas-salon-09fc",
+   "name": "アンパス ビューティーサロン（Unpas）春日部",
+   "category": "",
+   "area": "埼玉県春日部市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/unpas-salon-09fc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "angenail3-uim6",
+   "name": "アンジュネイル（Angenail）",
+   "category": "",
+   "area": "東京都豊島区・池袋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/angenail3-uim6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "amanuma-ah-ac69",
+   "name": "アマヌマ動物病院",
+   "category": "",
+   "area": "大宮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/amanuma-ah-ac69/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "asakawa1-zgha",
+   "name": "アサカワ自動車鈑金",
+   "category": "",
+   "area": "埼玉県越谷市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/asakawa1-zgha/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "watanabe-seitai-98f1",
+   "name": "わたなべ整体",
+   "category": "",
+   "area": "東京都品川区・中延",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/watanabe-seitai-98f1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "rakubi-tokorozawa-af17",
+   "name": "らく美（所沢）",
+   "category": "",
+   "area": "埼玉県所沢市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/rakubi-tokorozawa-af17/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "mominoki-seikotsu-2885",
+   "name": "もみの木整骨院・鍼灸院",
+   "category": "",
+   "area": "東京都新宿区・神楽坂",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/mominoki-seikotsu-2885/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "minuma-chiryoshitsu-5887",
+   "name": "みぬま治療室",
+   "category": "",
+   "area": "埼玉県さいたま市見沼区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minuma-chiryoshitsu-5887/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "makino-sekkotsu-04dd",
+   "name": "まきの接骨院",
+   "category": "",
+   "area": "新座市・志木駅",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/makino-sekkotsu-04dd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "pokkapoka2-jlqa",
+   "name": "ぽっかぽか整骨院 赤羽院",
+   "category": "",
+   "area": "東京都北区赤羽",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pokkapoka2-jlqa/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hasuikedental-eb95",
+   "name": "はすいけ歯科医院",
+   "category": "",
+   "area": "東京都練馬区・富士見台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hasuikedental-eb95/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tomizawa-sekkotsu-08bc",
+   "name": "とみざわ鍼灸・接骨院",
+   "category": "",
+   "area": "埼玉県春日部市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tomizawa-sekkotsu-08bc/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ketouneri0330-brhx",
+   "name": "とうねり接骨院",
+   "category": "",
+   "area": "練馬区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ketouneri0330-brhx/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "tsurumaki-ah-91a6",
+   "name": "つるまき動物病院",
+   "category": "",
+   "area": "東京都世田谷区・弦巻",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/tsurumaki-ah-91a6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sanae89-d5mf",
+   "name": "さなえ鍼灸院",
+   "category": "",
+   "area": "埼玉県さいたま市北区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sanae89-d5mf/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ogu-hair-7910",
+   "name": "おぐヘアー",
+   "category": "",
+   "area": "東京都荒川区・東尾久",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ogu-hair-7910/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "unatetsu-c576",
+   "name": "うな鐵 浅草駅前本店",
+   "category": "",
+   "area": "浅草",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/unatetsu-c576/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "itsukushi-68bd",
+   "name": "いつくし(イツクシ)",
+   "category": "",
+   "area": "東京都目黒区・中目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/itsukushi-68bd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "iizuka-tiryouin-65d5",
+   "name": "いいづか鍼灸指圧整骨院",
+   "category": "",
+   "area": "東京都板橋区・板橋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/iizuka-tiryouin-65d5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ann-shinkyu-99ae",
+   "name": "あん鍼灸整骨院",
+   "category": "",
+   "area": "埼玉県さいたま市浦和区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ann-shinkyu-99ae/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "azukizawa-62ac",
+   "name": "あずきざわ美容室",
+   "category": "",
+   "area": "駒込",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/azukizawa-62ac/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "uknail-e46e",
+   "name": "uknail（ユーネイル）北越谷",
+   "category": "",
+   "area": "埼玉県越谷市・北越谷",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/uknail-e46e/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "pur-nail-m3k8",
+   "name": "pur nail",
+   "category": "",
+   "area": "町田市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pur-nail-m3k8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "pleasurenail-af8f",
+   "name": "pleasurenail（プレジャーネイル）",
+   "category": "",
+   "area": "埼玉県さいたま市見沼区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pleasurenail-af8f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-juno-9f2b",
+   "name": "nail salon ju_no（ジュノ）",
+   "category": "",
+   "area": "埼玉県飯能市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-juno-9f2b/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nailhaniel-2b20",
+   "name": "nail Haniel 一番町",
+   "category": "",
+   "area": "東京都千代田区・半蔵門",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nailhaniel-2b20/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hair-misola-5476",
+   "name": "misola（ミソラ）",
+   "category": "",
+   "area": "東京都世田谷区・三軒茶屋",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hair-misola-5476/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "illy-kyodo-1c52",
+   "name": "iLLy（イリー）経堂",
+   "category": "",
+   "area": "東京都世田谷区・経堂",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/illy-kyodo-1c52/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sanctuaryhair-3648",
+   "name": "hair make Sanctuary(サンクチュアリ)本店",
+   "category": "",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sanctuaryhair-3648/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nailroom88-772f",
+   "name": "esthetic & Nail room 88（ナイルーム88）梅島",
+   "category": "",
+   "area": "東京都足立区・梅島",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nailroom88-772f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "corazon-nail-musashiurawa-k9s4",
+   "name": "corazon nail",
+   "category": "",
+   "area": "武蔵浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/corazon-nail-musashiurawa-k9s4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "vida-omiya-aeb7",
+   "name": "VIDAカイロプラクティック大宮整体院",
+   "category": "",
+   "area": "大宮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/vida-omiya-aeb7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "sleepnail-9fdd",
+   "name": "Sleep（スリープ）中目黒店",
+   "category": "",
+   "area": "東京都目黒区・中目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/sleepnail-9fdd/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-macherie-1874",
+   "name": "Salon de Ma chérie（サロン・ド・マシェリ）緑区",
+   "category": "",
+   "area": "さいたま市緑区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-macherie-1874/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "studio21-ee66",
+   "name": "STUDIO-21",
+   "category": "",
+   "area": "目黒",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/studio21-ee66/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "romy-kouenji-d6c6",
+   "name": "Romy（ロミー）",
+   "category": "",
+   "area": "東京都杉並区・高円寺",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/romy-kouenji-d6c6/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ristorantino-s58f",
+   "name": "Ristorantino Lubero",
+   "category": "",
+   "area": "東京都品川区（目黒）",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ristorantino-s58f/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "afg-31f5",
+   "name": "Ristorante Aroma-fresca（アロマ フレスカ）",
+   "category": "",
+   "area": "東京都中央区・銀座",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/afg-31f5/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "florilege-1915",
+   "name": "Restaurant Florilège",
+   "category": "",
+   "area": "麻布台",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/florilege-1915/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "romi-nerima-iri0",
+   "name": "ROMI",
+   "category": "",
+   "area": "東京都練馬区・練馬",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/romi-nerima-iri0/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "renoveq-5544",
+   "name": "RENOVEQ",
+   "category": "",
+   "area": "川越",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/renoveq-5544/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "primage-bs-5711",
+   "name": "Primage",
+   "category": "",
+   "area": "埼玉県さいたま市大宮区",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/primage-bs-5711/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "pet-salon-more-91fe",
+   "name": "Pet salon More",
+   "category": "",
+   "area": "東京都世田谷区・南烏山",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/pet-salon-more-91fe/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "iiito-a561",
+   "name": "Nail Salon iiito（イイト）",
+   "category": "",
+   "area": "久喜市鷲宮",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/iiito-a561/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "salon-cocolon-okegawa-h6d3",
+   "name": "Nail Salon cocolon",
+   "category": "",
+   "area": "桶川市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/salon-cocolon-okegawa-h6d3/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-lino-ad2a",
+   "name": "Nail Lino（リノ）熊谷",
+   "category": "",
+   "area": "埼玉県熊谷市・佐谷田",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-lino-ad2a/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nest1967-ti7e",
+   "name": "NEST BARBER LOUNGE",
+   "category": "",
+   "area": "埼玉県越谷市・越谷",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nest1967-ti7e/",
+   "google_maps_url": null
+  },
   {
    "date": "2026-12-20",
    "slug": "nailson-kokubunji-x7k2",
@@ -9,6 +3456,141 @@
    "area": "国立・国分寺",
    "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nailson-kokubunji-x7k2/",
    "google_maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%9B%BD%E5%88%86%E5%AF%BA%E5%B8%82%E5%85%89%E7%94%BA1-38-7+NAILS+ON"
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "nail-chama-shinonome-t4w9",
+   "name": "NAIL chama",
+   "category": "",
+   "area": "東雲",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/nail-chama-shinonome-t4w9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "ndog-grooming-88e4",
+   "name": "N.dog grooming salon",
+   "category": "",
+   "area": "埼玉県春日部市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/ndog-grooming-88e4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "minnano-policy-44bb",
+   "name": "MIN NANO // POLICY",
+   "category": "",
+   "area": "東京都目黒区・学芸大学",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/minnano-policy-44bb/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "luz-fonte-11db",
+   "name": "Luz fonte（ルースフォンチ）",
+   "category": "",
+   "area": "埼玉県春日部市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/luz-fonte-11db/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "le-sentiment-b8a7",
+   "name": "Le Sentiment",
+   "category": "",
+   "area": "埼玉県上尾市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/le-sentiment-b8a7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "lavie-nail-71a4",
+   "name": "LaVie（ラヴィ）川口幸町",
+   "category": "",
+   "area": "埼玉県川口市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/lavie-nail-71a4/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "kanoanail-nishiazabu-z2x7",
+   "name": "Kanoanail",
+   "category": "",
+   "area": "西麻布",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/kanoanail-nishiazabu-z2x7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "balance-k-4149",
+   "name": "Kanamori鍼灸院・整体院",
+   "category": "",
+   "area": "東京都江戸川区・西葛西",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/balance-k-4149/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "high-nail-8b9c",
+   "name": "High-Nail（ハイネイル）新座市 出張型",
+   "category": "",
+   "area": "埼玉県新座市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/high-nail-8b9c/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "revonce-14a7",
+   "name": "Hair Salon Revonce",
+   "category": "",
+   "area": "東京都北区・駒込",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/revonce-14a7/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hair-room-g-jqi9",
+   "name": "Hair Room G",
+   "category": "",
+   "area": "東京都練馬区田柄",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hair-room-g-jqi9/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "lilyetto-9e92",
+   "name": "HAIR SALON Lilyetto",
+   "category": "",
+   "area": "石神井町",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/lilyetto-9e92/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "hair-make-orange-a3c1",
+   "name": "HAIR & MAKE orange(ヘアメイク オレンジ)",
+   "category": "",
+   "area": "東京都渋谷区・原宿",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/hair-make-orange-a3c1/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "garden-sayama-e1a8",
+   "name": "Garden(ガーデン)",
+   "category": "",
+   "area": "埼玉県狭山市",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/garden-sayama-e1a8/",
+   "google_maps_url": null
+  },
+  {
+   "date": "2026-12-20",
+   "slug": "fuali-nail-urawa-q8n5",
+   "name": "Fuali Nail",
+   "category": "",
+   "area": "浦和",
+   "url": "https://dc-demo-sites.pages.dev/demo-lp/2026-12-20/fuali-nail-urawa-q8n5/",
+   "google_maps_url": null
   },
   {
    "date": "2026-12-18",
