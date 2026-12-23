@@ -1,0 +1,16 @@
+{
+ "name": "はりきゅう小田原治療室",
+ "address": "神奈川県小田原市板橋86-6",
+ "phone": "0465-22-8033",
+ "hours": "月・金 8:30～19:00／火・水 17:00まで／木・土 12:00まで（昼休み12:00～14:00）",
+ "closed": "日曜・祝日",
+ "category": "鍼灸治療室",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

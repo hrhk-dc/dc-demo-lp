@@ -1,0 +1,16 @@
+{
+ "name": "チャンス鍼灸院",
+ "address": "東京都杉並区高円寺北2-22-6 キャニオンプラザ大須賀202",
+ "phone": "03-4400-2039",
+ "hours": "平日 11:00～21:00／土曜・祝日 10:00～18:00",
+ "closed": "日曜",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

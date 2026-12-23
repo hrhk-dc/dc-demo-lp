@@ -1,0 +1,16 @@
+{
+ "name": "カワイ治療室",
+ "address": "埼玉県草加市吉町5丁目11-27",
+ "phone": "048-922-0051",
+ "hours": "診療時間はお電話でご確認ください",
+ "closed": "金曜",
+ "category": "治療室",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

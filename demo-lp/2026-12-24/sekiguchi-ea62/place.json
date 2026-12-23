@@ -1,0 +1,16 @@
+{
+ "name": "せきぐち鍼灸院",
+ "address": "東京都小金井市本町1-3-1",
+ "phone": "042-316-4728",
+ "hours": "火～金 10:00～20:00／土日 10:00～16:00",
+ "closed": "月曜・祝日",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

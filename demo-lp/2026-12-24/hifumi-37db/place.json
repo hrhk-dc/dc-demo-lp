@@ -1,0 +1,16 @@
+{
+ "name": "はり・きゅう・あんま ひふみ堂",
+ "address": "東京都中野区中野3-15-6",
+ "phone": "080-9035-6680",
+ "hours": "開始時間は日ごとに異なります（ご予約時にご確認ください）",
+ "closed": "不定休",
+ "category": "はり・きゅう・あんま",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

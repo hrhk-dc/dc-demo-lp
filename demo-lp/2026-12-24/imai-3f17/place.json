@@ -1,0 +1,16 @@
+{
+ "name": "いまい整体院",
+ "address": "千葉県千葉市緑区おゆみ野3-17-2 GRASS SQUARE六番館307",
+ "phone": "080-4947-3843",
+ "hours": "10:00～20:30（最終受付19:00）",
+ "closed": "日曜・月曜",
+ "category": "整体院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

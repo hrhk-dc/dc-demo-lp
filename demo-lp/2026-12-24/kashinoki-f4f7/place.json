@@ -1,0 +1,16 @@
+{
+ "name": "かしの木鍼灸整骨院",
+ "address": "埼玉県川越市中原町1-5-2",
+ "phone": "0120-567-375",
+ "hours": "9:00～12:00／15:00～20:00（最終受付19:00）",
+ "closed": "木曜・日曜・祝日",
+ "category": "鍼灸整骨院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

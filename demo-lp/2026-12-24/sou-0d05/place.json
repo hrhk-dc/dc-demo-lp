@@ -1,0 +1,16 @@
+{
+ "name": "宋の鍼灸院",
+ "address": "埼玉県さいたま市大宮区吉敷町3-16-1 ルクシア102号室",
+ "phone": "048-782-9449",
+ "hours": "9:30～12:30／14:30～18:30",
+ "closed": "お電話でご確認ください",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}
