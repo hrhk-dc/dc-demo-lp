@@ -1,0 +1,65 @@
+{
+ "name": "株式会社かつみ自動車",
+ "category": "自動車整備・車検・板金",
+ "address": "埼玉県熊谷市大原2-3-50",
+ "phone": "048-521-5657",
+ "hours": "9:00〜18:00",
+ "closed": "日曜・祝日・第2土曜",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://katsumi-jidousha.com/",
+  "https://katsumi-jidousha.com/お問い合わせ/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/bankin-stock/bankin-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-21.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-07.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-12.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-05.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-36.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-15.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

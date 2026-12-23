@@ -1,0 +1,65 @@
+{
+ "name": "練馬自動車整備協業組合",
+ "category": "自動車整備・車検・板金",
+ "address": "東京都練馬区東大泉2-14-8",
+ "phone": "03-3924-8886",
+ "hours": "8:00〜17:30",
+ "closed": "日曜・祝日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://nerimazidousya.com/",
+  "https://nerimazidousya.com/privacy/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-20.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-02.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-09.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-23.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-11.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-08.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-28.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "achar（アチャラ）",
+ "category": "自動車整備・車検・板金",
+ "address": "神奈川県横浜市都筑区大熊町209-2",
+ "phone": "045-342-5777",
+ "hours": "平日 8:00〜17:00",
+ "closed": "祝祭日・平日不定休",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "http://blog.livedoor.jp/achar_saab/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/shaken-stock/shaken-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-26.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-19.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-26.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-21.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-15.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-16.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-34.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

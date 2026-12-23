@@ -1,0 +1,67 @@
+{
+ "name": "株式会社細田自動車",
+ "category": "自動車整備・車検・板金",
+ "address": "埼玉県越谷市御殿町2-39",
+ "phone": "048-982-1010",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://hosoda-auto.com/",
+  "https://hosoda-auto.com/service.html"
+ ],
+ "info_unavailable": {
+  "hours": "公式サイトに店舗の営業時間の記載なし（求人の勤務時間のみ）"
+ },
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-35.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-26.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-35.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-33.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-07.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-14.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-20.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-24.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

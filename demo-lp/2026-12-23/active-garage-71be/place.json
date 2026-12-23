@@ -1,0 +1,65 @@
+{
+ "name": "株式会社アクティブガレージ",
+ "category": "自動車整備・車検・板金",
+ "address": "東京都江戸川区本一色3-42-8",
+ "phone": "03-5661-6477",
+ "hours": "10:00〜20:00",
+ "closed": "日曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://activegarage.co.jp/",
+  "https://activegarage.co.jp/protection-film/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/bankin-stock/bankin-23.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-36.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-20.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-19.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-27.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-14.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-21.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-08.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-15.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

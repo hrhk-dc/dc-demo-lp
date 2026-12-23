@@ -1,0 +1,67 @@
+{
+ "name": "株式会社マリオットマーキーズ",
+ "category": "自動車整備・車検・板金",
+ "address": "東京都江戸川区南篠崎町2-35-11",
+ "phone": "03-6638-7870",
+ "hours": "9:30〜18:30",
+ "closed": "月曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://www.benz-seibi.jp/bankin/bankin_flow.html",
+  "https://yunyusyaseibi.com/cgi-bin/bp/index.php",
+  "https://www.benz-seibi.jp/about/company.html",
+  "https://yunyusyaseibi.com/js/address.js"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-26.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-19.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-12.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-01.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-33.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-20.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

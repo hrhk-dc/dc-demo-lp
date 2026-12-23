@@ -1,0 +1,68 @@
+{
+ "name": "株式会社ex-works",
+ "category": "自動車整備・車検・板金",
+ "address": "埼玉県さいたま市緑区南部領辻3698",
+ "phone": "048-810-1444",
+ "hours": "10:00〜20:00",
+ "closed": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://www.ex-works.co.jp/legal-notice",
+  "https://www.ex-works.co.jp/company",
+  "https://www.ex-works.co.jp/access"
+ ],
+ "info_unavailable": {
+  "closed": "会社紹介では水曜日、フッターでは年中無休と表記が分かれるため未確定"
+ },
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-30.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-32.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-26.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-15.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-27.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-11.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-25.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-19.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-33.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-23.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-06.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}
