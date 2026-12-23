@@ -22,16 +22,16 @@
   "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
   "slots": {
    "hero": "h06t.webp",
-   "craft1": "h27.webp",
-   "craft2": "h29.webp",
-   "craft3": "h37.webp",
-   "atmosphere": "h23d.webp",
+   "craft1": "h29.webp",
+   "craft2": "h13.webp",
+   "craft3": "h31.webp",
+   "atmosphere": "h30d.webp",
    "menu_photo": "h39.webp",
-   "gal1": "h33.webp",
-   "gal2": "h31.webp",
-   "gal3": "h38.webp",
-   "gal4": "h30.webp",
-   "gal5": "h34.webp"
+   "gal1": "h35.webp",
+   "gal2": "h23.webp",
+   "gal3": "h34.webp",
+   "gal4": "h06.webp",
+   "gal5": "h32.webp"
   }
  },
  "info_unavailable": {}

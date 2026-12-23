@@ -18,20 +18,18 @@
  "images": {
   "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
   "slots": {
-   "hero": "h33t.webp",
-   "craft1": "h32.webp",
-   "craft2": "b14.webp",
-   "craft3": "h28.webp",
-   "atmosphere": "h30d.webp",
-   "menu_photo": "h09.webp",
-   "gal1": "h34.webp",
-   "gal2": "h23.webp",
-   "gal3": "h39.webp",
-   "gal4": "h19.webp",
-   "gal5": "h38.webp"
+   "hero": "b00t.webp",
+   "craft1": "b06.webp",
+   "craft2": "b02.webp",
+   "craft3": "b15.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b08.webp",
+   "gal1": "b01.webp",
+   "gal2": "b11.webp",
+   "gal3": "h30.webp",
+   "gal4": "h23.webp",
+   "gal5": "b10.webp"
   }
  },
- "info_unavailable": {
-  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
- }
+ "info_unavailable": {}
 }
