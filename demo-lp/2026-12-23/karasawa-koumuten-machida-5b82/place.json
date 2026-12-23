@@ -1,0 +1,87 @@
+{
+ "name": "株式会社唐澤工務店",
+ "address": "東京都町田市大蔵町1901-3",
+ "phone": "042-810-3160",
+ "hours": "お電話にてご確認ください",
+ "closed": "お電話にてご確認ください",
+ "official_url": "https://karasawa-koumuten.wixsite.com/mysite",
+ "sourceCheckedAt": "2026-12-23",
+ "industry": "新築・リフォーム",
+ "features": [
+  "大蔵町の工務店",
+  "スーパーウォールの家",
+  "新築とリフォーム"
+ ],
+ "services": [
+  "新築",
+  "スーパーウォールの家",
+  "リフォーム",
+  "増改築"
+ ],
+ "sourceUrl": "https://karasawa-koumuten.wixsite.com/mysite",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "工務店・建築系は信頼感と落ち着いた高級感が重要。ユーザー確認済みの栗林工務店デモと同じ和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "existingWebsite": true,
+ "images": [
+  {
+   "slot": "image_02",
+   "file": "koumuten-02-living.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-21-bedroom.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-19-tools.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-06-wood-deck.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-05-entrance-doma.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-15-study.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-09-framing.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "hero_image",
+   "file": "koumuten-04-kitchen.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  }
+ ],
+ "info_unavailable": {}
+}
