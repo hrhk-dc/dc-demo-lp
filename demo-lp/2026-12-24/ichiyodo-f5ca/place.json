@@ -1,0 +1,16 @@
+{
+ "name": "一陽堂鍼灸・市川治療室",
+ "address": "千葉県市川市市川南1（詳しい場所はご予約時にお伝えします）",
+ "phone": "090-6048-6317",
+ "hours": "9:00～19:00",
+ "closed": "水曜・日曜",
+ "category": "鍼灸治療室",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

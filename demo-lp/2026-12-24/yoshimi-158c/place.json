@@ -1,0 +1,16 @@
+{
+ "name": "鎌倉よしみ鍼灸院",
+ "address": "神奈川県鎌倉市雪ノ下3-1-32 201",
+ "phone": "0467-95-9871",
+ "hours": "10:00～18:00",
+ "closed": "水曜・日曜・祝日",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

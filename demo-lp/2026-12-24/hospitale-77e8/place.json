@@ -1,0 +1,16 @@
+{
+ "name": "治療室ホスピターレ",
+ "address": "東京都立川市柴崎町3-3-3 櫻岡ビル4F",
+ "phone": "042-526-0766",
+ "hours": "月～金 10:00～20:00／土・祝 10:00～18:00",
+ "closed": "日曜日",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

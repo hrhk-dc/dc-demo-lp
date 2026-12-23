@@ -1,0 +1,16 @@
+{
+ "name": "en鍼灸Private salon",
+ "address": "神奈川県横浜市青葉区つつじが丘24-28 ペルレ青葉台201号",
+ "phone": "080-8748-8929",
+ "hours": "9:00～19:00",
+ "closed": "日曜・月曜・祝祭日",
+ "category": "女性専門鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

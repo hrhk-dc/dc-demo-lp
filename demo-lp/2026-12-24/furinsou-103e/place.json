@@ -1,0 +1,16 @@
+{
+ "name": "ふうりんそう鍼灸院",
+ "address": "埼玉県川口市大字石神1144-1",
+ "phone": "048-494-6143",
+ "hours": "9:00～19:00",
+ "closed": "水曜・日曜",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

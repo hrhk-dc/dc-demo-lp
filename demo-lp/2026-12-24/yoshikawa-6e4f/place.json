@@ -1,0 +1,16 @@
+{
+ "name": "吉川整骨院",
+ "address": "東京都杉並区本天沼2-6-1 サンベルティ1F",
+ "phone": "03-3395-2297",
+ "hours": "8:00～11:30／14:00～18:30（曜日により異なります）",
+ "closed": "お電話でご確認ください",
+ "category": "整骨院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

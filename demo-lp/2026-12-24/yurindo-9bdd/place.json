@@ -1,0 +1,16 @@
+{
+ "name": "ゆりん堂",
+ "address": "千葉県千葉市（詳しい場所はご予約時にご案内します）",
+ "phone": "043-237-3721",
+ "hours": "月～木・祝 9:00～19:00／土日 13:00～19:00（受付17:30まで）",
+ "closed": "金曜日",
+ "category": "こころの鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}
