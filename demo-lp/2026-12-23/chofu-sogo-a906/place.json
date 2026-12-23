@@ -1,0 +1,89 @@
+{
+ "name": "調布総合デンタルクリニック",
+ "address": "東京都調布市小島町1-14-3 ヒューリック調布1F",
+ "phone": "042-426-4814",
+ "hours": "月 10:00〜14:00／15:30〜18:00 ／ 火・水・木・金 10:00〜14:00／15:30〜19:30 ／ 土・日 10:00〜14:00／15:20〜18:00",
+ "closed": "祝・第2土曜（月曜は不定期休診）",
+ "industry": "歯科医院",
+ "features": [
+  "口腔外科・顎関節の専門診療",
+  "CTと全身管理の機器を完備",
+  "半個室でプライバシーに配慮"
+ ],
+ "services": [
+  "歯科口腔外科",
+  "一般歯科",
+  "訪問歯科",
+  "予防歯科",
+  "審美・ホワイトニング",
+  "小児歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3137100110&kikanKbn=3&prefCd=13",
+ "official_url": "https://gdc-ac.com",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

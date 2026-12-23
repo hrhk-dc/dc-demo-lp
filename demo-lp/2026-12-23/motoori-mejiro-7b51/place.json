@@ -1,0 +1,89 @@
+{
+ "name": "目白もとおり歯科・矯正歯科",
+ "address": "東京都豊島区目白3-4-13 大熊ビル2F",
+ "phone": "03-3954-2820",
+ "hours": "火・水・金 10:00〜13:30／15:00〜19:00 ／ 土 10:00〜13:30／15:00〜18:00",
+ "closed": "月・木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "矯正歯科を中心とした診療",
+  "目白駅から徒歩30秒",
+  "転院・セカンドオピニオン対応"
+ ],
+ "services": [
+  "矯正歯科",
+  "小児歯科",
+  "予防歯科",
+  "一般歯科",
+  "歯周病治療",
+  "歯のクリーニング"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3133700096&kikanKbn=3&prefCd=13",
+ "official_url": "http://motoori-dc.com/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687361",
+   "source": "https://www.pexels.com/photo/4687361/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/19328507",
+   "source": "https://www.pexels.com/photo/19328507/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

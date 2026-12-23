@@ -1,0 +1,89 @@
+{
+ "name": "岩永歯科医院",
+ "address": "東京都板橋区板橋1-14-6 岩永ビル1階",
+ "phone": "03-3962-0012",
+ "hours": "月・火・水・金 10:00〜13:00／14:00〜18:20 ／ 木 10:00〜13:00 ／ 土 10:00〜13:00／14:00〜17:30 ／ 日 10:00〜14:00",
+ "closed": "祝（木・日は不定期休診）",
+ "industry": "歯科医院",
+ "features": [
+  "全室個室の診療室",
+  "土日も診療、駅からすぐ",
+  "滅菌・院内感染対策を徹底"
+ ],
+ "services": [
+  "予防歯科",
+  "矯正歯科",
+  "訪問歯科",
+  "歯周病治療",
+  "小児歯科",
+  "審美・ホワイトニング"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3134316450&kikanKbn=3&prefCd=13",
+ "official_url": "http://www.iwanaga-dental.jp/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269491",
+   "source": "https://www.pexels.com/photo/4269491/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6529216",
+   "source": "https://www.pexels.com/photo/6529216/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

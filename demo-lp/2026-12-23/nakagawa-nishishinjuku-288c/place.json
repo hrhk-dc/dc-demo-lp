@@ -1,0 +1,89 @@
+{
+ "name": "中川歯科医院",
+ "address": "東京都新宿区西新宿1-12-10 八洋ビル5F",
+ "phone": "03-3346-8374",
+ "hours": "月・火・水・金・土 9:30〜12:30／14:30〜18:30",
+ "closed": "木・日・祝・第2土曜",
+ "industry": "歯科医院",
+ "features": [
+  "噛み合わせ治療のご相談",
+  "いびき治療にも対応",
+  "新宿駅から徒歩3分"
+ ],
+ "services": [
+  "一般歯科",
+  "矯正歯科",
+  "小児歯科",
+  "予防歯科",
+  "入れ歯",
+  "歯周病治療"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3131027540&kikanKbn=3&prefCd=13",
+ "official_url": "http://www.nakagawa-shikaiin.com",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687361",
+   "source": "https://www.pexels.com/photo/4687361/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/19328507",
+   "source": "https://www.pexels.com/photo/19328507/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

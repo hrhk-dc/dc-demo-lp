@@ -1,0 +1,89 @@
+{
+ "name": "白山歯科医院",
+ "address": "東京都文京区白山5-36-13 DeLCCS白山3階",
+ "phone": "03-3816-7007",
+ "hours": "月・水 9:30〜13:00／14:30〜21:00 ／ 火・木・金 9:30〜13:00／14:30〜19:30 ／ 土 10:00〜13:00／14:00〜18:00 ／ 日 14:00〜18:00",
+ "closed": "祝",
+ "industry": "歯科医院",
+ "features": [
+  "土日も診療で通いやすい",
+  "きちんとした説明を大切に",
+  "あたたかく落ち着ける雰囲気"
+ ],
+ "services": [
+  "一般歯科",
+  "予防歯科",
+  "審美・ホワイトニング",
+  "歯周病治療",
+  "小児歯科",
+  "入れ歯"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3131116170&kikanKbn=3&prefCd=13",
+ "official_url": "http://tokuwakai.com/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269491",
+   "source": "https://www.pexels.com/photo/4269491/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

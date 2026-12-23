@@ -1,0 +1,89 @@
+{
+ "name": "三宅歯科医院",
+ "address": "東京都中央区日本橋室町4-2-10 坂田ビル3F",
+ "phone": "03-3241-2037",
+ "hours": "月・火・水・木・金 10:00〜15:30／16:00〜19:00 ／ 第1・第3土 9:30〜13:30",
+ "closed": "日・祝・第2/第4/第5土曜",
+ "industry": "歯科医院",
+ "features": [
+  "開院100余年の歯科医院",
+  "保険適用の治療を優先",
+  "受け継がれる入れ歯の技術"
+ ],
+ "services": [
+  "入れ歯",
+  "一般歯科",
+  "予防歯科",
+  "審美・ホワイトニング",
+  "歯周病治療",
+  "訪問歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3130411230&kikanKbn=3&prefCd=13",
+ "official_url": "http://www.miyake-dental.or.jp",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687361",
+   "source": "https://www.pexels.com/photo/4687361/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

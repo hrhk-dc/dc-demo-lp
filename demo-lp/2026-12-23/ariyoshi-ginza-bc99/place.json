@@ -1,0 +1,89 @@
+{
+ "name": "有吉歯科医院",
+ "address": "東京都中央区銀座2-2-8 日商ビル",
+ "phone": "03-3564-6480",
+ "hours": "月・火・水・木・金 10:00〜13:00／14:00〜18:00 ／ 土（隔週） 10:00〜13:00",
+ "closed": "日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "国家資格を持つスタッフが担当",
+  "歯科技工士が在籍",
+  "歯科医師同士の連携"
+ ],
+ "services": [
+  "入れ歯",
+  "小児歯科",
+  "予防歯科",
+  "一般歯科",
+  "審美・ホワイトニング",
+  "歯周病治療"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3130315660&kikanKbn=3&prefCd=13",
+ "official_url": "https://www.ariyoshi-shika.com/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

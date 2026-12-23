@@ -1,0 +1,89 @@
+{
+ "name": "中村歯科医院",
+ "address": "東京都立川市羽衣町2-25-10",
+ "phone": "042-522-4302",
+ "hours": "月・火・水・金 9:00〜12:30／15:00〜19:30 ／ 土 9:00〜12:30／14:30〜17:30",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "インプラント・口腔外科の診療",
+  "院長の人柄が伝わる医院",
+  "西国立駅の近く"
+ ],
+ "services": [
+  "歯科口腔外科",
+  "小児歯科",
+  "審美・ホワイトニング",
+  "入れ歯",
+  "一般歯科",
+  "予防歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?prefCd=13&kikanCd=3137901310&kikanKbn=3",
+ "official_url": "http://www.nakamura-shika.jp/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269491",
+   "source": "https://www.pexels.com/photo/4269491/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

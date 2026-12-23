@@ -1,0 +1,89 @@
+{
+ "name": "おだ矯正歯科",
+ "address": "東京都町田市原町田6-15-13 町田東口駅前ビル2F201号室",
+ "phone": "042-726-9511",
+ "hours": "月・火・水・金（第1・2） 10:30〜13:00／14:30〜19:00 ／ 土（第3・4・5） 10:00〜13:00／14:00〜18:00 ／ 日（月2回・不定期） 10:30〜13:00／14:00〜17:00",
+ "closed": "木・祝",
+ "industry": "矯正歯科",
+ "features": [
+  "矯正専門のドクターが常駐",
+  "装置の急な不具合にも対応",
+  "自立支援医療の指定機関"
+ ],
+ "services": [
+  "こどもの矯正",
+  "おとなの矯正",
+  "マウスピース矯正",
+  "ワイヤー矯正",
+  "歯のクリーニング",
+  "矯正相談"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3137500037&kikanKbn=3&prefCd=13",
+ "official_url": "http://oda-ortho.com",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502294",
+   "source": "https://www.pexels.com/photo/6502294/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6529216",
+   "source": "https://www.pexels.com/photo/6529216/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

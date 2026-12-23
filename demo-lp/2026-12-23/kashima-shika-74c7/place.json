@@ -1,0 +1,89 @@
+{
+ "name": "かしま歯科医院",
+ "address": "埼玉県川口市仲町2-8サンライフ碧雲2F",
+ "phone": "048-257-4855",
+ "hours": "月・火・水・金 9:30〜13:00／14:30〜18:30 ／ 土 9:30〜13:00／14:30〜18:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "かかりつけとして長く寄り添う",
+  "専門機関と連携するチーム医療",
+  "妊娠中の歯科治療もご相談を"
+ ],
+ "services": [
+  "歯周病治療",
+  "歯科口腔外科",
+  "予防歯科",
+  "矯正歯科",
+  "小児歯科",
+  "入れ歯"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1100441000&kikanKbn=3&prefCd=11",
+ "official_url": "http://www.kashima-dc.jp",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269491",
+   "source": "https://www.pexels.com/photo/4269491/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5794073",
+   "source": "https://www.pexels.com/photo/5794073/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

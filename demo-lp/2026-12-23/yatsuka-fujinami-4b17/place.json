@@ -1,0 +1,89 @@
+{
+ "name": "谷塚藤波歯科医院",
+ "address": "埼玉県草加市谷塚1丁目1番23号 EQUiA谷塚",
+ "phone": "048-929-0034",
+ "hours": "月・火・水・木・金 9:00〜12:30／14:00〜18:30 ／ 土 9:00〜12:30／14:00〜17:00",
+ "closed": "日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "専門的な歯周病治療",
+  "マイクロスコープを使った治療",
+  "継続したメンテナンス"
+ ],
+ "services": [
+  "歯周病治療",
+  "予防歯科",
+  "一般歯科",
+  "審美・ホワイトニング",
+  "小児歯科",
+  "入れ歯"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1109512100&kikanKbn=3&prefCd=11",
+ "official_url": "http://www.fujinamishika.com/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269681",
+   "source": "https://www.pexels.com/photo/4269681/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}
