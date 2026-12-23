@@ -1,0 +1,16 @@
+{
+ "name": "たしろ鍼灸接骨院",
+ "address": "神奈川県大和市南林間1-4-4 1F",
+ "phone": "046-240-9727",
+ "hours": "平日 8:00～13:00／15:00～20:00　土曜 8:00～14:00",
+ "closed": "日曜・祝日",
+ "category": "鍼灸接骨院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "安心整体院かもめ堂",
+ "address": "東京都品川区西五反田2-18-3 グレイス五反田415",
+ "phone": "03-3779-2053",
+ "hours": "完全予約制",
+ "closed": "不定休",
+ "category": "気功整体",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

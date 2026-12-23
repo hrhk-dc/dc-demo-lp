@@ -1,0 +1,16 @@
+{
+ "name": "川口整体院",
+ "address": "埼玉県所沢市東所沢1-20-5-110",
+ "phone": "04-2935-7070",
+ "hours": "予約制（お問い合わせください）",
+ "closed": "木曜日",
+ "category": "整体",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

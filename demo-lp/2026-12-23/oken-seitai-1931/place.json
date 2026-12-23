@@ -1,0 +1,16 @@
+{
+ "name": "おお健整体院",
+ "address": "神奈川県川崎市川崎区東門前3丁目3-3 石川店舗1階",
+ "phone": "050-3748-8878",
+ "hours": "平日 11:00～20:00／土日祝 11:00～16:00",
+ "closed": "不定休",
+ "category": "整体",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

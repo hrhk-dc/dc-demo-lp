@@ -1,0 +1,16 @@
+{
+ "name": "渋谷キュア整体ルーム",
+ "address": "東京都渋谷区渋谷3-6-4 プライア渋谷9F/907",
+ "phone": "0120-940-795",
+ "hours": "10:00～21:00",
+ "closed": "月曜日",
+ "category": "整体",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

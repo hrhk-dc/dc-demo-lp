@@ -1,0 +1,16 @@
+{
+ "name": "神楽坂 東五軒町鍼灸整骨院",
+ "address": "東京都新宿区東五軒町2-11 奥村ビル1F",
+ "phone": "03-6280-8372",
+ "hours": "平日 9:00～12:30／15:00～19:00　日曜 11:00～17:00",
+ "closed": "土曜・祝日",
+ "category": "鍼灸整骨院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

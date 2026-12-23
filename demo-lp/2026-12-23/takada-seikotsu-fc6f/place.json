@@ -1,0 +1,16 @@
+{
+ "name": "高田整骨院",
+ "address": "神奈川県海老名市国分寺台2-11-18",
+ "phone": "046-233-5522",
+ "hours": "月～金 8:30～12:30／15:00～19:30　土 8:30～12:30",
+ "closed": "日曜・祝日",
+ "category": "整骨院",
+ "source": "http://takada-seikotsuin.com/",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

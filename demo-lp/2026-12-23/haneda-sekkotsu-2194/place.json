@@ -1,0 +1,16 @@
+{
+ "name": "羽根田接骨院",
+ "address": "神奈川県横浜市泉区弥生台50-15 シティ弥生台102",
+ "phone": "045-814-6357",
+ "hours": "お問い合わせください（日曜午前も受付）",
+ "closed": "お電話でご確認ください",
+ "category": "接骨院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}
