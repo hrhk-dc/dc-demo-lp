@@ -1,0 +1,37 @@
+{
+ "name": "Nail×Lani 練馬",
+ "address": "東京都練馬区練馬1-12-11-3F",
+ "tel": "080-7015-7056",
+ "hours": "9:00〜19:00（最終受付）／お休みはお問い合わせください",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/nail-lani2/entry-12876655458.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n28t.webp",
+   "craft1": "n26.webp",
+   "craft2": "n30.webp",
+   "craft3": "n19.webp",
+   "atmosphere": "n34d.webp",
+   "menu_photo": "n21.webp",
+   "gal1": "n29.webp",
+   "gal2": "n25.webp",
+   "gal3": "n24.webp",
+   "gal4": "n18.webp",
+   "gal5": "n22.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず",
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

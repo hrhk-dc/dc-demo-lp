@@ -1,0 +1,37 @@
+{
+ "name": "trip hair salon SHIN",
+ "address": "埼玉県坂戸市",
+ "tel": "080-3216-8131",
+ "hours": "9:00〜18:00（土・日曜休み）",
+ "industry": "訪問美容",
+ "sources": [
+  "https://triphairsalonshin.com/home_beauty_service1/659a63df-7b0b-4b00-ad9a-bb09f4c08ca9/",
+  "https://triphairsalonshin.com/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h35t.webp",
+   "craft1": "h24.webp",
+   "craft2": "h09.webp",
+   "craft3": "h29.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h33.webp",
+   "gal2": "h28.webp",
+   "gal3": "h38.webp",
+   "gal4": "h13.webp",
+   "gal5": "h19.webp"
+  }
+ },
+ "info_unavailable": {
+  "address": "番地は公開情報で確認できず市区町村まで表示"
+ }
+}

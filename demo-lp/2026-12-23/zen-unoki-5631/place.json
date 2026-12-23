@@ -1,0 +1,36 @@
+{
+ "name": "理容室 禅-ZEN-",
+ "address": "東京都大田区鵜の木2-10-12",
+ "tel": "03-3750-6961",
+ "hours": "9:00〜19:00／月曜・火曜定休（予約優先）",
+ "industry": "理容室",
+ "sources": [
+  "https://home.tsuku2.jp/companyProfile.php?scd=0000004028"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h15t.webp",
+   "craft1": "h18.webp",
+   "craft2": "h12.webp",
+   "craft3": "h14.webp",
+   "atmosphere": "h16d.webp",
+   "menu_photo": "h05.webp",
+   "gal1": "h07.webp",
+   "gal2": "h00.webp",
+   "gal3": "h01.webp",
+   "gal4": "h02.webp",
+   "gal5": "h08.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

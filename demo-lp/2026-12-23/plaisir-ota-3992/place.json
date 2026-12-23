@@ -1,0 +1,36 @@
+{
+ "name": "出張ネイル Plaisir",
+ "address": "東京都大田区",
+ "tel": "090-2538-9001",
+ "hours": "10:00〜17:00（予約制・日曜・祝日休み）",
+ "industry": "出張ネイル",
+ "sources": [
+  "https://www.zehitomo.com/lifestyle/health-and-beauty/nail/manicurist/tokyo/adachi-ku?BOOK_THIS_PRO=bookThisPro&page=2"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n28t.webp",
+   "craft1": "n26.webp",
+   "craft2": "n35.webp",
+   "craft3": "n30.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n21.webp",
+   "gal1": "n24.webp",
+   "gal2": "n29.webp",
+   "gal3": "n25.webp",
+   "gal4": "n31.webp",
+   "gal5": "n18.webp"
+  }
+ },
+ "info_unavailable": {
+  "address": "番地は公開情報で確認できず市区町村まで表示"
+ }
+}

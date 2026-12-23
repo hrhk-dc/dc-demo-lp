@@ -1,0 +1,37 @@
+{
+ "name": "nail note",
+ "address": "東京都渋谷区広尾5-21-1 ソーイングビル202",
+ "tel": "070-3223-8928",
+ "hours": "平日10:00〜18:00／土日10:00〜22:00／年末年始休み",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/sami-nail/",
+  "http://nailnote.info"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n25t.webp",
+   "craft1": "n34.webp",
+   "craft2": "n30.webp",
+   "craft3": "n26.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n21.webp",
+   "gal1": "n17.webp",
+   "gal2": "n18.webp",
+   "gal3": "n24.webp",
+   "gal4": "n28.webp",
+   "gal5": "n22.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

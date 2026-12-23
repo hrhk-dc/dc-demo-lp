@@ -1,0 +1,37 @@
+{
+ "name": "HAIR & MAKE Angel エンジェル",
+ "address": "埼玉県川越市岸町3-4-20",
+ "tel": "049-242-2803",
+ "hours": "8:30〜18:30／月曜・第2第3月火曜定休",
+ "industry": "美容室",
+ "sources": [
+  "http://ameblo.jp/hair-angel/",
+  "http://hair-angel.com"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h33t.webp",
+   "craft1": "h10.webp",
+   "craft2": "h27.webp",
+   "craft3": "h28.webp",
+   "atmosphere": "h31d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h23.webp",
+   "gal2": "h19.webp",
+   "gal3": "h35.webp",
+   "gal4": "h38.webp",
+   "gal5": "h30.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

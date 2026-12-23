@@ -1,0 +1,36 @@
+{
+ "name": "美容室サロン・ド・ブーケ",
+ "address": "埼玉県川口市戸塚東3-18-5",
+ "tel": "048-295-5190",
+ "hours": "9:00〜18:00／火曜・第1水曜・第3日曜定休",
+ "industry": "美容室",
+ "sources": [
+  "https://ameblo.jp/salondebouquet/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h21t.webp",
+   "craft1": "h29.webp",
+   "craft2": "h36.webp",
+   "craft3": "h22.webp",
+   "atmosphere": "h31d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h13.webp",
+   "gal2": "h23.webp",
+   "gal3": "h35.webp",
+   "gal4": "h20.webp",
+   "gal5": "h30.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

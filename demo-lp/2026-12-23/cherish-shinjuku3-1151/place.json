@@ -1,0 +1,36 @@
+{
+ "name": "ネイルサロン チェリッシュ",
+ "address": "東京都新宿区新宿3-8-8 平田ビル4F",
+ "tel": "080-9525-6984",
+ "hours": "平日12:00〜21:00／土日祝11:00〜20:00／火曜・第2第4水曜定休",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/nailsalon-cherish/entry-12880634991.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n29t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n35.webp",
+   "craft3": "n30.webp",
+   "atmosphere": "n26d.webp",
+   "menu_photo": "n28.webp",
+   "gal1": "n25.webp",
+   "gal2": "n18.webp",
+   "gal3": "n24.webp",
+   "gal4": "n21.webp",
+   "gal5": "n22.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

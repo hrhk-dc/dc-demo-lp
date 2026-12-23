@@ -1,0 +1,37 @@
+{
+ "name": "レパロヘアーデザイン",
+ "address": "埼玉県ふじみ野市駒林元町4-6-25",
+ "tel": "049-293-5938",
+ "hours": "平日16:00〜26:00／土曜・祝日16:00〜／日曜定休",
+ "industry": "美容室",
+ "sources": [
+  "https://ameblo.jp/ns-verry/",
+  "https://reparohairdesign.com"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h03t.webp",
+   "craft1": "h37.webp",
+   "craft2": "h05.webp",
+   "craft3": "h11.webp",
+   "atmosphere": "h02d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h20.webp",
+   "gal2": "h07.webp",
+   "gal3": "h00.webp",
+   "gal4": "h38.webp",
+   "gal5": "h01.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Totalcarebeautyそわか",
+ "address": "東京都北区東十条5-8-18",
+ "tel": "03-6161-5477",
+ "hours": "火〜土曜10:00〜18:00（予約で7:00〜21:00）／日・月曜定休",
+ "industry": "トータルビューティー",
+ "sources": [
+  "https://ome.mypl.net/shop/00000379985/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n31t.webp",
+   "craft1": "b14.webp",
+   "craft2": "n19.webp",
+   "craft3": "b05.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "n30.webp",
+   "gal1": "n35.webp",
+   "gal2": "n18.webp",
+   "gal3": "b01.webp",
+   "gal4": "b03.webp",
+   "gal5": "b02.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

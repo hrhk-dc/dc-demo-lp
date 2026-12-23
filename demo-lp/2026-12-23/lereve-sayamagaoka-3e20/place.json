@@ -1,0 +1,37 @@
+{
+ "name": "予防美容 lereve.（ルレーブ）",
+ "address": "埼玉県所沢市東狭山ケ丘1-39-7 1F",
+ "tel": "04-2924-6117",
+ "hours": "9:30〜19:00／火曜・水曜定休",
+ "industry": "美容室",
+ "sources": [
+  "https://home.tsuku2.jp/companyProfile.php?scd=0000101275",
+  "https://tsuku2.jp/lereve"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h22t.webp",
+   "craft1": "b14.webp",
+   "craft2": "h28.webp",
+   "craft3": "h32.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h09.webp",
+   "gal1": "h23.webp",
+   "gal2": "h38.webp",
+   "gal3": "h39.webp",
+   "gal4": "h34.webp",
+   "gal5": "h19.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

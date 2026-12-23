@@ -1,0 +1,36 @@
+{
+ "name": "ネイルサロンLupinus",
+ "address": "東京都板橋区向原3-10-39 エルパティオ向原401",
+ "tel": "03-3958-2070",
+ "hours": "10:00〜18:30（最終受付・完全予約制・不定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://daikanyamalupinus.com/link.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n24t.webp",
+   "craft1": "n19.webp",
+   "craft2": "n32.webp",
+   "craft3": "n35.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n28.webp",
+   "gal1": "n31.webp",
+   "gal2": "n29.webp",
+   "gal3": "n21.webp",
+   "gal4": "n18.webp",
+   "gal5": "n25.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

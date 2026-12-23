@@ -1,0 +1,36 @@
+{
+ "name": "中野美容室 kaos",
+ "address": "東京都中野区中野5-68-8 ライオンズマンション中野第3 203",
+ "tel": "03-6823-4262",
+ "hours": "9:30〜21:00（火曜定休）",
+ "industry": "美容室",
+ "sources": [
+  "https://www.nakano-sharesalon.com/salons/7ad585d6d568a3ad51bd0eed72a58875?page=2"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h38t.webp",
+   "craft1": "h11.webp",
+   "craft2": "h36.webp",
+   "craft3": "h10.webp",
+   "atmosphere": "h32d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h35.webp",
+   "gal2": "h33.webp",
+   "gal3": "h23.webp",
+   "gal4": "h34.webp",
+   "gal5": "h20.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

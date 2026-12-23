@@ -1,0 +1,34 @@
+{
+ "name": "美容室On-hair",
+ "address": "埼玉県鶴ヶ島市脚折町2-13-2",
+ "tel": "049-272-7939",
+ "hours": "9:30〜19:30（最終受付18:30・火曜定休）",
+ "industry": "美容室",
+ "sources": [
+  "https://c2khs3ens.wixsite.com/on-hair"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h35t.webp",
+   "craft1": "h37.webp",
+   "craft2": "h25.webp",
+   "craft3": "h10.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h33.webp",
+   "gal2": "h13.webp",
+   "gal3": "h23.webp",
+   "gal4": "h19.webp",
+   "gal5": "h31.webp"
+  }
+ },
+ "info_unavailable": {}
+}
