@@ -9828,7 +9828,7 @@ footer a { padding: 9px 0px; }
       return window;
     }
     getViewportHeight() {
-      /* 和モダン10万：毎フレーム高さを読み直すと、そのたびにページ全体の配置計算が走って重い。大きさが変わった時だけ読み直す */
+      /* 和モダン：毎フレーム高さを読み直すと、そのたびにページ全体の配置計算が走って重い。大きさが変わった時だけ読み直す */
       if (this.root.classList.contains('gnb-warm')) {
         if (!this._vhC) { this._vhC = { v: 0, dirty: true }; const f = () => { this._vhC.dirty = true; }; window.addEventListener('resize', f, { passive: true }); this.cleanups.push(() => window.removeEventListener('resize', f)); }
         if (this._vhC.dirty) { this._vhC.v = this.scrollContainer === window ? window.innerHeight : this.scrollContainer.clientHeight; this._vhC.dirty = false; }
@@ -9948,7 +9948,7 @@ footer a { padding: 9px 0px; }
     }
     setupHorizontalFlows() {
       this.root.querySelectorAll('.gs-marquee-track').forEach((track) => {
-        if (track.closest('.gq')) return; /* 世界観10万（.gq）：帯は縦スクロールに連動させず、横に一定の速さで流すだけ */
+        if (track.closest('.gq')) return; /* 世界観（.gq）：帯は縦スクロールに連動させず、横に一定の速さで流すだけ */
         const isRev = Boolean(track.closest('.rev'));
         this.items.hFlows.push({ trigger: track.parentElement || track, el: track, distance: isRev ? 140 : -140, baseOffset: isRev ? -140 : 0, current: isRev ? -140 : 0, marquee: true, rev: isRev, t0: performance.now() });
         this.cleanups.push(() => { track.style.transform = ''; });
@@ -9962,9 +9962,9 @@ footer a { padding: 9px 0px; }
     tick(immediate) {
       const vh = this.getViewportHeight();
       const cTop = this.getContainerTop();
-      /* 和モダン10万：遅れて追う補間はスクロールとずれて揺れて見えるため、スクロール位置にそのまま合わせる（滑らかさは慣性スクロール側で出す） */
+      /* 和モダン：遅れて追う補間はスクロールとずれて揺れて見えるため、スクロール位置にそのまま合わせる（滑らかさは慣性スクロール側で出す） */
       const ease = (immediate || this.root.classList.contains('gnb-warm')) ? 1 : 0.12;
-      /* 和モダン10万：縦のパララックスと写真の拡大は、JSで毎フレーム位置を書くため実機ではスクロールより1フレーム遅れて揺れて見える。和モダン10万では止めて、写真はスクロールにぴったり付いて動かす */
+      /* 和モダン：縦のパララックスと写真の拡大は、JSで毎フレーム位置を書くため実機ではスクロールより1フレーム遅れて揺れて見える。和モダンでは止めて、写真はスクロールにぴったり付いて動かす */
       const w6still = this.root.classList.contains('gnb-warm');
       for (let i = 0; !w6still && i < this.items.parallax.length; i++) {
         const item = this.items.parallax[i];
@@ -9980,7 +9980,7 @@ footer a { padding: 9px 0px; }
       const maxScale = this.isMobile ? 1.07 : 1.11;
       for (let i = 0; !w6still && i < this.items.zoom.length; i++) {
         const item = this.items.zoom[i];
-        /* 和モダン10万：強みの留まる写真はズームしない（毎フレームの書き込みがカクつきの元になるため） */
+        /* 和モダン：強みの留まる写真はズームしない（毎フレームの書き込みがカクつきの元になるため） */
         if (item.inSplit === undefined) item.inSplit = !!item.target.closest('.gnb-warm .m6-split-ph');
         if (item.inSplit) continue;
         const rect = item.frame.getBoundingClientRect();
@@ -10110,7 +10110,7 @@ footer a { padding: 9px 0px; }
       this.setupClips();
       this.setupLayers();
       this.setupFlows();
-      /* 和モダン10万：ホイールを横取りしてJSで動かす慣性スクロールは、メインスレッドが混むと止まり際に細かく揺れるため使わない（ブラウザ本来の滑らかなスクロールにする） */
+      /* 和モダン：ホイールを横取りしてJSで動かす慣性スクロールは、メインスレッドが混むと止まり際に細かく揺れるため使わない（ブラウザ本来の滑らかなスクロールにする） */
       if (!this.mob && window.matchMedia('(pointer:fine)').matches && !this.root.classList.contains('gnb-warm')) this.smoothScroll();
       this.on(window, 'resize', () => { this.mob = window.innerWidth <= 760; }, { passive: true });
       this.on(rm, 'change', (e) => { if (e.matches) this.destroy(); });
@@ -10141,9 +10141,9 @@ footer a { padding: 9px 0px; }
       const r = this.root;
       if (r.classList.contains('gcorp')) return; /* コーポレート：参考サイト（greenandhome）に合わせ、写真を画面に留める章は使わない */
       if (r.classList.contains('gnb-pop')) return; /* ポップ・EC（）はm6の左右2分割の章に置き換え */
-      const isLp = false; /* LP(10万)の写真が留まる章は m6 の左右2分割の章に置き換え */
+      const isLp = false; /* LP()の写真が留まる章は m6 の左右2分割の章に置き換え */
       if (r.classList.contains('gworld')) return; /* 世界観はm6の左右2分割の章に置き換え */
-      if (!r.classList.contains('gworld') && !r.classList.contains('gnb-warm') && !isLp) return; /* 写真が留まる章は、世界観と和モダン（10万の強みの章）。他の型は各型の構成確認後に対象を広げる */
+      if (!r.classList.contains('gworld') && !r.classList.contains('gnb-warm') && !isLp) return; /* 写真が留まる章は、世界観と和モダン（の強みの章）。他の型は各型の構成確認後に対象を広げる */
       const textSec = isLp ? r.querySelector('.lp-flow3') : r.querySelector('.gw-whysec, .gs-sec, .gc-sec, .st-sec, .lp-sec');
       const textItems = textSec ? Array.from(textSec.querySelectorAll(isLp ? '.gs-step' : '.gw-why, .gs-card, .gc-why, .gc-biz, .st-row, .lp-plate')) : [];
       const group = isLp ? r.querySelector('.lp-gallery3 .lp-plates') : r.querySelector('.gw-trio, .gs-plates, .gc-strip, .lp-plates');
@@ -10205,7 +10205,7 @@ footer a { padding: 9px 0px; }
     }
     /* 写真がマスクで拭われるように現れる */
     setupClips() {
-      if (this.root.classList.contains('wk')) return; /* 和モダン10万：写真は自前の出し方（めくれ・幕）で出す。スクロール位置で途中まで拭われたまま止まらないように */
+      if (this.root.classList.contains('wk')) return; /* 和モダン：写真は自前の出し方（めくれ・幕）で出す。スクロール位置で途中まで拭われたまま止まらないように */
       this.root.querySelectorAll('.gw-ph, .gs-photo, .gc-ph, .st-row-ph, .lp-plate').forEach((el) => {
         if (el.closest('.gw-hero, .gs-hero, .gc-hero, .st-hero, .lp-hero3') || el.classList.contains('m4-sp') || el.classList.contains('off')) return;
         if (this.root.classList.contains('gnb-pop') && el.classList.contains('gs-photo') && el.closest('.st-row-ph')) return; /* ポップ：行の写真は外枠側だけで拭う */
@@ -10423,7 +10423,7 @@ footer a { padding: 9px 0px; }
 <script>
 
 /* 和モダン（tennomeshiの作り）専用：オープニング、留まったままの場面切り替え、SKIP、店内スライダー、菱形メニュー。
-   和モダン10万（.gnb-warm.glv3）でだけ動く。reduced-motion では場面を縦に並べたまま動かさない。 */
+   和モダン（.gnb-warm.glv3）でだけ動く。reduced-motion では場面を縦に並べたまま動かさない。 */
 (() => {
   'use strict';
   const rm = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -10581,7 +10581,7 @@ footer a { padding: 9px 0px; }
 </script>
 <script>
 
-/* 和モダン10万（akx）専用の動き：ヘッダーの切り替え・予約バー・ヒーローのクロスフェード・流れる写真の帯・パララックス・穏やかな出現。ほかの型には何もしない */
+/* 和モダン（akx）専用の動き：ヘッダーの切り替え・予約バー・ヒーローのクロスフェード・流れる写真の帯・パララックス・穏やかな出現。ほかの型には何もしない */
 (function () {
   let site = null, t0 = 0, last = '', cf = null, lastMove = 0;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
@@ -10659,7 +10659,7 @@ footer a { padding: 9px 0px; }
 </script>
 <script>
 
-/* 和モダン10万（wk）専用の動き。ほかの型・ほかのプランには何もしない。
+/* 和モダン（wk）専用の動き。ほかの型・ほかのプランには何もしない。
    扉が開く／縦書きの店名が現れる／ヘッダーの出し入れ／ヒーローの奥行き・火の粉／重なるカードと紙のめくれ／留まって広がる写真／写真の帯（自動で流れ、指やマウスで動かせる）／
    お品書きの写真プレビュー／流れの進み具合。文字は画面に入ったら最後まで出きる（薄いまま止まらない）。 */
 (function () {
@@ -10968,7 +10968,7 @@ footer a { padding: 9px 0px; }
 </script>
 <script>
 
-/* 和モダン10万：強みの写真の「止めてスワイプでめくる」。この場所に来るとページのスクロールを一度止め、スワイプ（指・マウスのドラッグ・ホイール）で角折りのめくりを進める。
+/* 和モダン：強みの写真の「止めてスワイプでめくる」。この場所に来るとページのスクロールを一度止め、スワイプ（指・マウスのドラッグ・ホイール）で角折りのめくりを進める。
    3枚目まで見て、さらに先へスワイプするとスクロールが再開する。下から戻ってきた時は3枚目から逆にめくり、1枚目より前へスワイプすると上へ戻れる。 */
 window.W6Swipe = class {
   constructor(wrap, N) {
@@ -11041,15 +11041,15 @@ window.W6Swipe = class {
   destroy() { this.dead = true; this.unlock(); this.cl.forEach((f) => f()); }
 };
 
-/* 和モダン10万をページ単体で表示した時（モーダルを閉じた状態でサンプルが見えている時）も、動き（m3〜m6）を止めない */
+/* 和モダンをページ単体で表示した時（モーダルを閉じた状態でサンプルが見えている時）も、動き（m3〜m6）を止めない */
 window.__w6Busy = (function () { let t = 0, v = false; return function () { const n = performance.now(); if (n - t > 600) { t = n; const site = document.querySelector('.smp-gen-site.gnb-warm.glv3'); v = !!(site && !site.closest('[hidden]') && site.getClientRects().length); } return v; }; })();
-/* 和モダン10万：文字の出現をスクロール位置に連動させる（時間で出さない）。画面下から入ってくる量に合わせて不透明度とぼかしが決まり、
+/* 和モダン：文字の出現をスクロール位置に連動させる（時間で出さない）。画面下から入ってくる量に合わせて不透明度とぼかしが決まり、
    止まればその状態で止まり、戻せば戻る。画面に近い文字だけを毎フレーム計算し、値が変わった時だけ書き込む。 */
 (function () {
   let els = [], site = null, lastScan = 0, lastMove = 0;
   const mv = () => { lastMove = performance.now(); }; window.addEventListener('scroll', mv, true); window.addEventListener('touchmove', mv, { passive: true, capture: true }); window.addEventListener('wheel', mv, { passive: true, capture: true });
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-  function scan() { site = document.querySelector('.smp-gen-site.gnb-warm.glv3:not(.wk)'); /* 和モダン10万（wk）は独自の出現 */ els = site ? Array.from(site.querySelectorAll('.m6-f')).filter((e) => !e.closest('.m6-split-pin')) : []; if (site) site.classList.add('w6-stext'); }
+  function scan() { site = document.querySelector('.smp-gen-site.gnb-warm.glv3:not(.wk)'); /* 和モダン（wk）は独自の出現 */ els = site ? Array.from(site.querySelectorAll('.m6-f')).filter((e) => !e.closest('.m6-split-pin')) : []; if (site) site.classList.add('w6-stext'); }
   function frame() {
     requestAnimationFrame(frame);
     const now = performance.now();
@@ -11073,9 +11073,9 @@ window.__w6Busy = (function () { let t = 0, v = false; return function () { cons
   requestAnimationFrame(frame);
 })();
 window.__w6Solo = function () { const site = document.querySelector('.smp-gen-site.gnb-warm.glv3'); return !!(site && !site.closest('[hidden]') && site.getClientRects().length); };
-/* コーポレート10万もページ単体で表示した時に動き（m3〜m6・m12）を止めない（判定に1件足すだけ） */
+/* コーポレートもページ単体で表示した時に動き（m3〜m6・m12）を止めない（判定に1件足すだけ） */
 (function () { const prev = window.__w6Solo; window.__w6Solo = function () { if (prev && prev()) return true; const s = document.querySelector('.smp-gen-site.gcorp.glv3:not(.cx3)'); return !!(s && !s.closest('[hidden]') && s.getClientRects().length); }; })();
-/* 和モダン10万：強みの写真の「紙のページめくり」（Canvas 2D）。写真は画面に表示済みの img をそのまま描くので、配信元の設定（CORS）に左右されない。
+/* 和モダン：強みの写真の「紙のページめくり」（Canvas 2D）。写真は画面に表示済みの img をそのまま描くので、配信元の設定（CORS）に左右されない。
    右下の角から左上へ、紙が円筒状にしなって曲がりながらめくれる。細い帯ごとに曲がりの角度で縮め・裏返し、裏は和紙色に写真がうっすら透ける。陰影・光・下に落ちる影も帯ごとに付ける。値はスクロール位置から渡される。 */
 window.W6Curl = (function () {
   const ready = (im) => new Promise((res, rej) => { if (!im) return rej(new Error('no img')); if (im.complete && im.naturalWidth) return res(im); im.addEventListener('load', () => res(im), { once: true }); im.addEventListener('error', () => rej(new Error('load')), { once: true }); });
@@ -11160,7 +11160,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* LP 10万：ページ単体で表示した時（モーダルを閉じた状態でサンプルが見えている時）も動き（m3〜m6）を止めない。和モダンの判定はそのまま残し、LPを足すだけ */
+/* LP ：ページ単体で表示した時（モーダルを閉じた状態でサンプルが見えている時）も動き（m3〜m6）を止めない。和モダンの判定はそのまま残し、LPを足すだけ */
 (function () {
   const prev = window.__w6Solo;
   window.__w6Solo = function () {
@@ -11190,8 +11190,8 @@ window.W6Curl = (function () {
       r.classList.add('m6-active'); this.cl.push(() => r.classList.remove('m6-active'));
       this.opening(); this.fades();
       if (r.classList.contains('gworld')) { this.buildSplit(); this.buildStrip(); }
-      if (r.classList.contains('lay-lp') && r.querySelector('.lp-hero3')) this.lpEq(); /* LP(10万)：EC型LP（参考：equelle LP）の見せ方。白黒のオープニング、角丸フレームのヒーロー、下部中央に固定の楕円ボタン、文字ごとにせり上がる英字見出し */
-      if (r.classList.contains('gnb-warm')) this.bindWarm(); /* 和モダン10万：構成側で組んだ部品に、共通の動き（split／expand／strip）を結び付ける */
+      if (r.classList.contains('lay-lp') && r.querySelector('.lp-hero3')) this.lpEq(); /* LP()：EC型LP（参考：equelle LP）の見せ方。白黒のオープニング、角丸フレームのヒーロー、下部中央に固定の楕円ボタン、文字ごとにせり上がる英字見出し */
+      if (r.classList.contains('gnb-warm')) this.bindWarm(); /* 和モダン：構成側で組んだ部品に、共通の動き（split／expand／strip）を結び付ける */
       if (r.classList.contains('gcorp')) { this.buildHeroCorp(); this.buildStripCorp(); } /* コーポレート：白地に写真が散らばるコラージュのヒーロー（要素ごとに速さの違う視差）と、縦スクロールで左へ流れる写真の帯 */
       const onRm = (e) => { if (e.matches) this.destroy(); };
       rm.addEventListener('change', onRm); this.cl.push(() => rm.removeEventListener('change', onRm));
@@ -11426,7 +11426,7 @@ window.W6Curl = (function () {
       /* 横スクロール（ドラッグ・スワイプ・横ホイール）は全型共通の m13 が担当（ここで二重に付けると取り合って動かなくなるため付けない） */
       this.cl.push(() => { homes.forEach(({ k, parent }) => parent.appendChild(k)); track.remove(); cases.style.display = ''; if (strip) strip.style.display = ''; });
     }
-    /* ---- LP(10万)：EC型LPの見せ方 ---- */
+    /* ---- LP()：EC型LPの見せ方 ---- */
     lpEq() {
       const r = this.root; r.classList.add('lp-eq'); this.cl.push(() => r.classList.remove('lp-eq', 'lp-eq-sc', 'lp-eq-form'));
       const name = ((r.querySelector('.gs-logo > span:last-child') || {}).textContent || '').trim();
@@ -11514,13 +11514,13 @@ window.W6Curl = (function () {
       tgt.addEventListener('scroll', kick, { passive: true }); if (tgt !== window) window.addEventListener('scroll', kick, { passive: true }); window.addEventListener('resize', kick);
       const tIv = setInterval(kick, 400); kick();
       this.cl.push(() => { tgt.removeEventListener('scroll', kick); window.removeEventListener('scroll', kick); window.removeEventListener('resize', kick); clearInterval(tIv); cancelAnimationFrame(rq); tEls.forEach((e) => { e.style.removeProperty('--sp'); e.querySelectorAll('.lq-c').forEach((c) => c.style.removeProperty('--cp')); }); });
-                                                      this.lpLux(); /* LP(10万)：LPらしい世界水準の作り（lq3） */
+                                                      this.lpLux(); /* LP()：LPらしい世界水準の作り（lq3） */
       const onNav = (ev) => { const a = ev.target.closest('.lq-nav a, .lq-ftnav a, .lq-ftbtn, .lq-backtop'); if (!a) return; const t = r.querySelector(a.dataset.to); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
       r.addEventListener('click', onNav);
       this.cl.push(() => { tgt.removeEventListener('scroll', onSc); window.removeEventListener('scroll', onSc); r.removeEventListener('click', onNav); });
     }
     lpLux() {
-      /* LP(10万)：LPらしい世界水準の作り。明るい紙色の地に角丸のパネル、太い和文ゴシック＋Inter Tight、差し色はお客さんのメイン色。
+      /* LP()：LPらしい世界水準の作り。明るい紙色の地に角丸のパネル、太い和文ゴシック＋Inter Tight、差し色はお客さんのメイン色。
          主役＝余白つきの写真カードがスクロールで全面に広がるヒーロー。補助＝紹介文の文字の濃さ・強みカードの重なり・数字のカウントアップ・流れの進捗線（すべてスクロール位置に連動、止まれば止まる） */
       const r = this.root; r.classList.add('lq3');
       const made = []; const undo = [];
@@ -11728,14 +11728,14 @@ window.W6Curl = (function () {
         s.phs.forEach((e, i) => { e.classList.toggle('on', i === pi); e.classList.toggle('past', loopd ? i !== pi : i < pi); });
         s.whys.forEach((e, i) => e.classList.toggle('on', i === idx));
         s.bar.style.setProperty('--p', p.toFixed(4));
-        /* 和モダン10万：紙の右下の角をつまんでめくる「角折り」。斜めの折り目で角が折り返され、裏（和紙）が見え、折り目の下に影が落ち、
+        /* 和モダン：紙の右下の角をつまんでめくる「角折り」。斜めの折り目で角が折り返され、裏（和紙）が見え、折り目の下に影が落ち、
            スクロールに合わせて折り目が左上へ進んで下の写真が現れる。写真の画素は使わず、写真の切り抜き形と紙の要素の位置だけを動かすので、どの表示でも確実に動く。 */
         if (s.flip === undefined) {
-          s.flip = (this.root.classList.contains('gnb-warm') || this.root.classList.contains('gworld')) && s.phs.length > 1; /* 世界観10万も同じ角折りを使う */
+          s.flip = (this.root.classList.contains('gnb-warm') || this.root.classList.contains('gworld')) && s.phs.length > 1; /* 世界観も同じ角折りを使う */
           if (s.flip) {
             const host = s.phs[0].parentElement; s.wrap.classList.add('w6-fold');
             const mk = (c, par) => { const d = document.createElement('div'); d.className = c; d.setAttribute('aria-hidden', 'true'); (par || host).appendChild(d); return d; };
-            /* 和モダン10万：写真の面が画面に留まっている間にスクロール量でめくる。勢いよくスクロールしても通り過ぎないよう、
+            /* 和モダン：写真の面が画面に留まっている間にスクロール量でめくる。勢いよくスクロールしても通り過ぎないよう、
                「壱が出た所・弐が出た所・参が出た所」に止まり位置（スクロールスナップ、通過禁止）を置き、そこで一度スクロールが止まる */
             if (this.root.classList.contains('gnb-warm')) {
               const stops = [0.15, 1.25, 2.45].map((xv) => { const d = document.createElement('i'); d.className = 'w6-snap'; d.setAttribute('aria-hidden', 'true'); d.dataset.x = xv; s.wrap.appendChild(d); return d; });
@@ -11834,7 +11834,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* m8 世界観10万(.gworld.glv3)：固定ヘッダーと下部バーの状態、メニューボタン、章コピーの複数列、2分割の右写真と本文エリアのせり上がり
+/* m8 世界観(.gworld.glv3)：固定ヘッダーと下部バーの状態、メニューボタン、章コピーの複数列、2分割の右写真と本文エリアのせり上がり
    生成ごとに初期化・閉じたら破棄・reduced-motionでは動きを付けない（見た目の状態切替のみ） */
 (() => {
   'use strict';
@@ -12178,8 +12178,8 @@ window.W6Curl = (function () {
   const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
   function collect(site) {
     const out = [];
-    if (site.classList.contains('gq')) return out; /* 世界観10万（.gq）は独自の出現（時間で0.8秒）を使うため対象外 */
-    if (site.classList.contains('lay-lp')) return out; /* LP10万（.lay-lp）は独自の出現（画面に入ったら一度だけ出きる）を使うため対象外 */
+    if (site.classList.contains('gq')) return out; /* 世界観（.gq）は独自の出現（時間で0.8秒）を使うため対象外 */
+    if (site.classList.contains('lay-lp')) return out; /* LP（.lay-lp）は独自の出現（画面に入ったら一度だけ出きる）を使うため対象外 */
     site.querySelectorAll('*').forEach((el) => {
       if (el.closest('.m6-open, .gs-floatbar, header, .gw-header, .gw-hero, .gs-hero, .gc-hero, .lp-hero3, .st-hero, .m6-split')) return; /* 2分割の言葉は各型の2分割の処理が濃さを決める（二重に書き換えない） */
       const cs = getComputedStyle(el);
@@ -12195,11 +12195,11 @@ window.W6Curl = (function () {
   }
   function start(site) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return null; /* 動きを減らす設定では各型の通常表示のまま */
-    if (site.querySelector('.pk-stage')) return null; /* ポップ・EC 10万（.pk-stage）は独自の出現（画面に入ったら時間で出きる）を使うので対象外 */
-    if (site.classList.contains('wk')) return null; /* 和モダン10万（wk）は独自の出現（画面に入ったら出きって止まる）を使うので対象外 */
-    if (site.classList.contains('lay-lp')) return null; /* LP10万も独自の出現を使うので対象外 */
+    if (site.querySelector('.pk-stage')) return null; /* ポップ・EC （.pk-stage）は独自の出現（画面に入ったら時間で出きる）を使うので対象外 */
+    if (site.classList.contains('wk')) return null; /* 和モダン（wk）は独自の出現（画面に入ったら出きって止まる）を使うので対象外 */
+    if (site.classList.contains('lay-lp')) return null; /* LPも独自の出現を使うので対象外 */
     const items = collect(site); let raf = 0, dead = false;
-    const wd = site.classList.contains('gworld'); const end = wd ? 0.94 : END; /* 世界観：ぼかしは使わず、画面の下から6%でくっきり出きる */ /* 世界観10万：少しスクロールしたらすぐ出きる（画面の下から10%で出きる） */
+    const wd = site.classList.contains('gworld'); const end = wd ? 0.94 : END; /* 世界観：ぼかしは使わず、画面の下から6%でくっきり出きる */ /* 世界観：少しスクロールしたらすぐ出きる（画面の下から10%で出きる） */
     items.forEach((it) => { it.el.style.setProperty('transition', 'none', 'important'); if (wd) it.blur = false; });
     let fc = 0; const seen = new Set(items.map((it) => it.el));
     const loop = () => {
@@ -12243,7 +12243,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* 確認用：URLの末尾に #mdbg を付けた時だけ、世界観10万の表示サイズの実測値を画面左上に出す（普段は何もしない） */
+/* 確認用：URLの末尾に #mdbg を付けた時だけ、世界観の表示サイズの実測値を画面左上に出す（普段は何もしない） */
 (() => {
   'use strict';
   if (!/mdbg/.test(location.hash)) return;
@@ -12277,7 +12277,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* 世界観10万(.gworld.glv3)：ギャラリーのカバーフロー（和だちサンプルと同じ見た目・動き）。
+/* 世界観(.gworld.glv3)：ギャラリーのカバーフロー（和だちサンプルと同じ見た目・動き）。
    iPhone Safariで確実に動くよう、ネイティブの横スクロール(scroll-snap)には頼らず、
    ポインタ/タッチの横ドラッグをJSで直接読み取って位置(tgt)を動かす。縦スクロールはブラウザに任せる(touch-action:pan-y)。
    写真はギャラリーの写真枠を移すだけ（複製しない＝枚数は変わらない）。 */
@@ -12355,7 +12355,7 @@ window.W6Curl = (function () {
     { let last = performance.now(), hov = false;
       root.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') hov = true; }); root.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') { hov = false; stop(); } });
       const onScreen = () => { const r = root.getBoundingClientRect(), vh = window.innerHeight || document.documentElement.clientHeight; return r.height > 0 && r.bottom > 0 && r.top < vh; };
-      const AUTO = root.closest('.gq') ? 1800 : 2800; /* 世界観10万（.gq）は1.8秒ごとに次の写真へ */
+      const AUTO = root.closest('.gq') ? 1800 : 2800; /* 世界観（.gq）は1.8秒ごとに次の写真へ */
       const t = () => { if (!document.contains(root)) return; const now = performance.now(), ok = onScreen() && !hov && !drag && !document.hidden && now > hold; if (ok && now - last > AUTO) { last = now; vis = true; go(Math.round(tgt) + 1); } else if (!ok && now - last > AUTO) last = now - AUTO * 0.54; setTimeout(t, AUTO < 2000 ? 50 : 250); }; t(); }
     lay(); raf(loop);
   };
@@ -12366,7 +12366,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* 世界観10万（.gworld.glv3.gq）v3：章の見出しが行ごとに幕のように上がる／写真が拭き取るように現れる（中で視差）／
+/* 世界観（.gworld.glv3.gq）v3：章の見出しが行ごとに幕のように上がる／写真が拭き取るように現れる（中で視差）／
    背景の写真がゆっくり動く／序章の文章は画面に入ったら一文字ずつ灯る（時間で出し切る）／大きな英字が横に流れる／生成りの章が紙のように持ち上がる／
    雰囲気の章（主役）は窓の写真がスクロールで全面に開く／ヒーローの文字がスクロールで奥へ退く／
    横に流れる帯・大きな英字は縦スクロールに連動させず、一定の速さで横に流れるだけ／
@@ -12525,7 +12525,7 @@ window.W6Curl = (function () {
   window.addEventListener('scroll', fire, { passive: true, capture: true });
   window.addEventListener('resize', fire, { passive: true });
   if (window.visualViewport) window.visualViewport.addEventListener('resize', fire, { passive: true });
-  /* カーソルの輪（PCのみ・世界観10万のサンプルの上だけ） */
+  /* カーソルの輪（PCのみ・世界観のサンプルの上だけ） */
   if (FINE && !RM) {
     let ring = null;
     document.addEventListener('pointermove', (e) => {
@@ -12546,7 +12546,7 @@ window.W6Curl = (function () {
 </script>
 <script>
 
-/* 世界観10万：開いた瞬間、白い画面とヒーローを「実際に見えている範囲」ぴったりにする。
+/* 世界観：開いた瞬間、白い画面とヒーローを「実際に見えている範囲」ぴったりにする。
    アプリ内ブラウザ（上下にバー）では、画面に固定した枠(position:fixed)や100vhはバーの裏まで含んだ大きさになり、
    それに合わせると下にはみ出す。そこで visualViewport（いま見えている範囲）の高さを使う。すそ（バーの裏まで伸ばす分）は付けない。 */
 (() => {
