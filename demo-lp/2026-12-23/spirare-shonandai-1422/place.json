@@ -1,0 +1,40 @@
+{
+ "name": "おうちサロンSpirare（スピラーレ）",
+ "address": "神奈川県藤沢市",
+ "tel": "090-4943-7287",
+ "hours": "9:30〜20:00（完全予約制／営業日は水・土・日曜）",
+ "industry": "自宅エステ・リラクゼーションサロン",
+ "sources": [
+  "https://spirare.jimdofree.com/",
+  "https://spirare.jimdofree.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/",
+  "https://spirare.jimdofree.com/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AE%E6%96%B9%E3%81%AB/",
+  "https://spirare.jimdofree.com/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/",
+  "https://spirare.jimdofree.com/%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b05t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b03.webp",
+   "craft3": "b02.webp",
+   "atmosphere": "b00d.webp",
+   "menu_photo": "b01.webp",
+   "gal1": "b06.webp",
+   "gal2": "b11.webp",
+   "gal3": "b04.webp",
+   "gal4": "b07.webp",
+   "gal5": "b08.webp"
+  }
+ },
+ "info_unavailable": {
+  "address": "番地は公開情報で確認できず市区町村まで表示"
+ }
+}

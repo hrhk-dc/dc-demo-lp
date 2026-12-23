@@ -1,0 +1,38 @@
+{
+ "name": "Hair Salon Kento（ケント）",
+ "address": "神奈川県横浜市保土ケ谷区峰岡町1-18-2",
+ "tel": "045-442-5651",
+ "hours": "8:30〜18:00（完全予約制）",
+ "industry": "オーガニックヘナとカットの美容室",
+ "sources": [
+  "https://hairsalonkento.jimdofree.com/",
+  "https://hairsalonkento.jimdofree.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/",
+  "https://hairsalonkento.jimdofree.com/%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E7%B4%B9%E4%BB%8B/",
+  "https://hairsalonkento.jimdofree.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+  "https://hairsalonkento.jimdofree.com/%E7%89%B9%E5%AE%9A%E5%95%86%E5%8F%96%E5%BC%95%E6%B3%95%E8%A1%A8%E8%A8%98/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h06t.webp",
+   "craft1": "h27.webp",
+   "craft2": "h29.webp",
+   "craft3": "h37.webp",
+   "atmosphere": "h23d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h33.webp",
+   "gal2": "h31.webp",
+   "gal3": "h38.webp",
+   "gal4": "h30.webp",
+   "gal5": "h34.webp"
+  }
+ },
+ "info_unavailable": {}
+}

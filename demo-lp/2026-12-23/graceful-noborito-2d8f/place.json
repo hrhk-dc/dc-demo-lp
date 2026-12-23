@@ -1,0 +1,40 @@
+{
+ "name": "GRACEFUL ROOM（グレイスフルルーム）",
+ "address": "神奈川県川崎市多摩区登戸43-7",
+ "tel": "090-2768-4229",
+ "hours": "完全予約制。営業時間はご予約の際にご確認ください",
+ "industry": "エステサロン",
+ "sources": [
+  "https://graceful-room.jimdofree.com/",
+  "https://graceful-room.jimdofree.com/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%96%99%E9%87%91/",
+  "https://graceful-room.jimdofree.com/%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E7%B4%B9%E4%BB%8B/",
+  "https://graceful-room.jimdofree.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9/",
+  "https://graceful-room.jimdofree.com/%E3%81%94%E4%BA%88%E7%B4%84-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%81%9B/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b06t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b13.webp",
+   "craft3": "b10.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b03.webp",
+   "gal1": "b01.webp",
+   "gal2": "b08.webp",
+   "gal3": "b00.webp",
+   "gal4": "b11.webp",
+   "gal5": "b15.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず"
+ }
+}
