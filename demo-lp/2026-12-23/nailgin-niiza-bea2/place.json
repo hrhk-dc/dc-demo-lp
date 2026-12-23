@@ -1,0 +1,37 @@
+{
+ "name": "Nail'GIN ネイルジン",
+ "address": "埼玉県新座市畑中2-20-10",
+ "tel": "090-8002-2302",
+ "hours": "11:00〜20:00（不定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://visionary-agent.wixsite.com/flyingbeauty/saitama",
+  "https://beauty.rakuten.co.jp/s7000032686/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n28t.webp",
+   "craft1": "n30.webp",
+   "craft2": "n19.webp",
+   "craft3": "n32.webp",
+   "atmosphere": "n26d.webp",
+   "menu_photo": "n25.webp",
+   "gal1": "n17.webp",
+   "gal2": "n18.webp",
+   "gal3": "n31.webp",
+   "gal4": "n21.webp",
+   "gal5": "n22.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

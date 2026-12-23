@@ -1,0 +1,37 @@
+{
+ "name": "slowcafe+hairsalon 8639",
+ "address": "東京都品川区戸越6-6-1 松野ビル1F",
+ "tel": "050-3377-0561",
+ "hours": "月〜土10:00〜20:00／日祝10:00〜19:00（火曜・第一水曜ほか定休）",
+ "industry": "カフェ併設の美容室",
+ "sources": [
+  "https://beauty.rakuten.co.jp/s6000021393/",
+  "https://www.kenkou-job.com/beautician/p-tokyo/com-5198/job-25746/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h33t.webp",
+   "craft1": "h10.webp",
+   "craft2": "h29.webp",
+   "craft3": "h25.webp",
+   "atmosphere": "h23d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h35.webp",
+   "gal2": "h30.webp",
+   "gal3": "h34.webp",
+   "gal4": "h13.webp",
+   "gal5": "h20.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}
