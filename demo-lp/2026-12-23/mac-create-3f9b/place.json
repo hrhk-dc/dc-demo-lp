@@ -1,0 +1,87 @@
+{
+ "name": "株式会社マッククリエート",
+ "address": "東京都江東区東砂3-26-3 田中ビル1階",
+ "phone": "03-5677-1451",
+ "hours": "お電話にてご確認ください",
+ "closed": "お電話にてご確認ください",
+ "official_url": "",
+ "sourceCheckedAt": "2026-12-23",
+ "industry": "リフォーム・造作家具・建具",
+ "features": [
+  "家具・建具の自社工場を保有",
+  "リピーター・ご紹介が多い",
+  "葛飾・足立・江戸川周辺に対応"
+ ],
+ "services": [
+  "リフォーム工事",
+  "造作家具・建具",
+  "内装工事",
+  "省エネ改修のご相談"
+ ],
+ "sourceUrl": "",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "工務店・建築系は信頼感と落ち着いた高級感が重要。ユーザー確認済みの栗林工務店デモと同じ和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "existingWebsite": true,
+ "images": [
+  {
+   "slot": "image_02",
+   "file": "koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-08-foundation.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-24-wood-stove-living.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-22-exterior-dusk.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-04-kitchen.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-14-kids-room.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-01-exterior.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-06-wood-deck.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  },
+  {
+   "slot": "hero_image",
+   "file": "koumuten-23-hand-plane.jpg",
+   "source": "Drive ★MISERU＋／参照画像 Gemini業種別（工務店）"
+  }
+ ],
+ "info_unavailable": {}
+}
