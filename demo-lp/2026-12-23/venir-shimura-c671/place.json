@@ -1,0 +1,36 @@
+{
+ "name": "ネイルサロン・ヴェニール",
+ "address": "東京都板橋区志村2-27-1F",
+ "tel": "090-6549-1723",
+ "hours": "9:00〜17:00（受付は15:00まで）／水曜・日曜・祝日定休",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/kumaco7/entry-12987595043.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n24t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n26.webp",
+   "craft3": "n19.webp",
+   "atmosphere": "n34d.webp",
+   "menu_photo": "n18.webp",
+   "gal1": "n17.webp",
+   "gal2": "n21.webp",
+   "gal3": "n25.webp",
+   "gal4": "n22.webp",
+   "gal5": "n29.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

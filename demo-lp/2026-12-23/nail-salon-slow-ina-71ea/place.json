@@ -1,0 +1,37 @@
+{
+ "name": "Nail salon Slow",
+ "address": "埼玉県北足立郡伊奈町西小針",
+ "tel": "080-7964-3600",
+ "hours": "9:00〜17:00（受付は15:00まで）／土・日曜・祝日定休",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/itokinkin/",
+  "http://nailsalonslow.jimdo.com"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n25t.webp",
+   "craft1": "n30.webp",
+   "craft2": "n34.webp",
+   "craft3": "n26.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n22.webp",
+   "gal1": "n21.webp",
+   "gal2": "n18.webp",
+   "gal3": "n35.webp",
+   "gal4": "n29.webp",
+   "gal5": "n24.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "リンパケアサロンClear",
+ "address": "埼玉県入間市",
+ "tel": "080-1911-0188",
+ "hours": "営業時間はご予約の際にご確認ください",
+ "industry": "リンパサロン",
+ "sources": [
+  "https://kogao-agingcare-clear.hp.peraichi.com/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b00t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b02.webp",
+   "craft3": "b03.webp",
+   "atmosphere": "b06d.webp",
+   "menu_photo": "b08.webp",
+   "gal1": "b01.webp",
+   "gal2": "b04.webp",
+   "gal3": "b07.webp",
+   "gal4": "b15.webp",
+   "gal5": "b11.webp"
+  }
+ },
+ "info_unavailable": {
+  "address": "番地は公開情報で確認できず市区町村まで表示"
+ }
+}

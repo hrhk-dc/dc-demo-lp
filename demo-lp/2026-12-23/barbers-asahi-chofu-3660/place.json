@@ -1,0 +1,34 @@
+{
+ "name": "Barber’s アサヒ",
+ "address": "東京都調布市小島町1-34-17",
+ "tel": "042-482-1629",
+ "hours": "9:00〜19:30（受付は19:00まで）／月曜・第1第3火曜定休",
+ "industry": "理容室",
+ "sources": [
+  "https://riyou.jp/shop/4466/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h15t.webp",
+   "craft1": "h14.webp",
+   "craft2": "h18.webp",
+   "craft3": "h12.webp",
+   "atmosphere": "h16d.webp",
+   "menu_photo": "h05.webp",
+   "gal1": "h07.webp",
+   "gal2": "h00.webp",
+   "gal3": "h08.webp",
+   "gal4": "h01.webp",
+   "gal5": "h02.webp"
+  }
+ },
+ "info_unavailable": {}
+}

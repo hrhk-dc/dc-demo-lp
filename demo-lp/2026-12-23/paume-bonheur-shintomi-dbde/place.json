@@ -1,0 +1,35 @@
+{
+ "name": "Paume Bonheur",
+ "address": "東京都中央区新富1-7-6 Dobroビル3F",
+ "tel": "090-5554-7399",
+ "hours": "平日12:00〜21:00／土日祝10:00〜19:00／月曜定休",
+ "industry": "エステサロン",
+ "sources": [
+  "https://ne001.ncas.jp/bni_shop_cart/?shopid=bni-bonheur-itoshizuka&cat=17&rff=",
+  "http://www.paume-b.jp/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b12t.webp",
+   "craft1": "b03.webp",
+   "craft2": "b13.webp",
+   "craft3": "b04.webp",
+   "atmosphere": "b00d.webp",
+   "menu_photo": "b01.webp",
+   "gal1": "b15.webp",
+   "gal2": "b08.webp",
+   "gal3": "b07.webp",
+   "gal4": "b06.webp",
+   "gal5": "b02.webp"
+  }
+ },
+ "info_unavailable": {}
+}

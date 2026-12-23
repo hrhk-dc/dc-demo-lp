@@ -1,0 +1,36 @@
+{
+ "name": "Amuleto NaiL アムレートネイル",
+ "address": "埼玉県蕨市塚越1-5-15-602",
+ "tel": "070-2198-1605",
+ "hours": "平日13:00〜22:00（最終来店20:00）／土日祝11:00〜21:00（最終来店18:00）／不定休（主に月曜）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/amuleto-nail/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n29t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n30.webp",
+   "craft3": "n34.webp",
+   "atmosphere": "n17d.webp",
+   "menu_photo": "n24.webp",
+   "gal1": "n35.webp",
+   "gal2": "n21.webp",
+   "gal3": "n28.webp",
+   "gal4": "n18.webp",
+   "gal5": "n31.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

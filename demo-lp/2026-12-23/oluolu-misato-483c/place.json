@@ -1,0 +1,37 @@
+{
+ "name": "美容室 OLU OLU（オルオル）",
+ "address": "埼玉県三郷市早稲田2-16-1",
+ "tel": "048-957-5502",
+ "hours": "予約貸切制（営業時間はお電話でご確認ください）",
+ "industry": "美容室",
+ "sources": [
+  "https://ameblo.jp/low-iq03/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h22t.webp",
+   "craft1": "h32.webp",
+   "craft2": "h28.webp",
+   "craft3": "b14.webp",
+   "atmosphere": "h08d.webp",
+   "menu_photo": "h09.webp",
+   "gal1": "h34.webp",
+   "gal2": "h23.webp",
+   "gal3": "h39.webp",
+   "gal4": "h38.webp",
+   "gal5": "h19.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず",
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

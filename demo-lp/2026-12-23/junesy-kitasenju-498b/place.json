@@ -1,0 +1,36 @@
+{
+ "name": "Nail Salon Junesy",
+ "address": "東京都足立区千住2-44-1 ポサーダ201",
+ "tel": "080-7295-2828",
+ "hours": "9:00〜22:00（最終受付20:00・不定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://nailbook.jp/design/9018940/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n28t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n34.webp",
+   "craft3": "n26.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n18.webp",
+   "gal1": "n24.webp",
+   "gal2": "n17.webp",
+   "gal3": "n22.webp",
+   "gal4": "n29.webp",
+   "gal5": "n35.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

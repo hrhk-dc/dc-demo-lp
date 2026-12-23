@@ -1,0 +1,38 @@
+{
+ "name": "Brisk ブリスク",
+ "address": "埼玉県戸田市本町4-3-9 プランドール戸田公園101B",
+ "tel": "048-299-6939",
+ "hours": "営業時間・定休日はご予約の際にご確認ください",
+ "industry": "美容室",
+ "sources": [
+  "https://brisk-hair.com/news/",
+  "https://brisk-hair.com/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h13t.webp",
+   "craft1": "h29.webp",
+   "craft2": "h25.webp",
+   "craft3": "h10.webp",
+   "atmosphere": "h31d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h23.webp",
+   "gal2": "h20.webp",
+   "gal3": "h38.webp",
+   "gal4": "h33.webp",
+   "gal5": "h19.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず",
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

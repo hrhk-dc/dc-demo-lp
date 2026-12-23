@@ -1,0 +1,37 @@
+{
+ "name": "医療美容サロン マヴィムーン",
+ "address": "埼玉県川口市芝富士1-10-22 ハーティーヴィラ芝富士3階",
+ "tel": "090-2761-1262",
+ "hours": "完全予約制（営業時間はお電話でご確認ください）",
+ "industry": "医療美容サロン",
+ "sources": [
+  "https://ameblo.jp/maviemoon/entry-12959756086.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h35t.webp",
+   "craft1": "h30.webp",
+   "craft2": "h13.webp",
+   "craft3": "h22.webp",
+   "atmosphere": "h34d.webp",
+   "menu_photo": "h39.webp",
+   "gal1": "h13.webp",
+   "gal2": "h21.webp",
+   "gal3": "h24.webp",
+   "gal4": "h23.webp",
+   "gal5": "h19.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず",
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Nailsalon Muse",
+ "address": "東京都世田谷区宮坂2-16-2 シャルメーヌ経堂101",
+ "tel": "080-3015-3092",
+ "hours": "10:00〜21:00／水曜定休",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://nailbook.jp/design/6695852/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n29t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n26.webp",
+   "craft3": "n34.webp",
+   "atmosphere": "n17d.webp",
+   "menu_photo": "n18.webp",
+   "gal1": "n28.webp",
+   "gal2": "n22.webp",
+   "gal3": "n31.webp",
+   "gal4": "n35.webp",
+   "gal5": "n21.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}
