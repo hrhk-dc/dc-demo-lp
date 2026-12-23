@@ -1,0 +1,18 @@
+{
+ "name": "井原一級建築士事務所（株式会社井原建設）",
+ "address": "埼玉県越谷市大沢3-16-19",
+ "phone": "048-976-3604",
+ "hours": "9:00〜18:00",
+ "closed": null,
+ "industry": "建築・工務店",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

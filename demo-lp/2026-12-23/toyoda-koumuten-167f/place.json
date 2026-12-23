@@ -1,0 +1,18 @@
+{
+ "name": "株式会社豊田工務店",
+ "address": "埼玉県越谷市赤山町1-150",
+ "phone": "048-964-1611",
+ "hours": "9:00〜18:00",
+ "closed": null,
+ "industry": "総合建設",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

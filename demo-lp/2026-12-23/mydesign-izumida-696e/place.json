@@ -1,0 +1,16 @@
+{
+ "name": "MyDesign（株式会社Izumida）",
+ "address": "東京都八王子市西寺方町445-1 エニーハイツ1F",
+ "phone": "042-649-1516",
+ "hours": "9:00〜19:00",
+ "closed": "水曜日、第1・3火曜日",
+ "industry": "リノベーション",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}

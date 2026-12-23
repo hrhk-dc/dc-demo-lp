@@ -1,0 +1,19 @@
+{
+ "name": "39raリフォーム有限会社",
+ "address": "埼玉県さいたま市浦和区仲町3-13-15",
+ "phone": "048-614-1544",
+ "hours": null,
+ "closed": null,
+ "industry": "外壁塗装",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に掲載なし",
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

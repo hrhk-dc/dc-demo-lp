@@ -1,0 +1,19 @@
+{
+ "name": "山秀工務店",
+ "address": "東京都足立区興野2-31-4",
+ "phone": "03-3898-6839",
+ "hours": null,
+ "closed": null,
+ "industry": "内装工事",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に掲載なし",
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

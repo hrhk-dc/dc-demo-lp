@@ -1,0 +1,16 @@
+{
+ "name": "ietoma（株式会社コバ建設）",
+ "address": "東京都練馬区上石神井3-6-21 コバパークビル",
+ "phone": "03-3995-6343",
+ "hours": "8:30〜17:30",
+ "closed": "第2・4土曜日、日曜日、祝日",
+ "industry": "リフォーム",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}

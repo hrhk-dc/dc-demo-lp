@@ -1,0 +1,16 @@
+{
+ "name": "太豊建設株式会社",
+ "address": "東京都品川区豊町5-16-22",
+ "phone": "03-3786-3880",
+ "hours": "8:30〜18:30",
+ "closed": "日曜日・祝日",
+ "industry": "建築・リノベ",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}
