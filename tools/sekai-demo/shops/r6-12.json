@@ -1,0 +1,152 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "いつでも付け替えオフ0円、",
+    "通いやすい定額メニュー"
+   ]
+  },
+  {
+   "title_lines": [
+    "持ち込みデザインにも",
+    "できる限りお応えします"
+   ]
+  },
+  {
+   "title_lines": [
+    "ジェル・シェラック・スカルプ、",
+    "幅広い施術に対応"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "予約はどうすればよいですか？",
+   "a": "ホットペッパービューティーまたはお電話（03-6423-9265）で承ります。入口が分かりにくいため、場所はお気軽にお電話でお問い合わせください。"
+  },
+  {
+   "q": "営業時間を教えてください。",
+   "a": "10:00〜20:00です。定休日は不定休となりますので、ご来店前にご確認ください。"
+  },
+  {
+   "q": "持ち込みのデザインでもお願いできますか？",
+   "a": "はい、お好きなデザインの持ち込みにもできる限り対応いたします。まずはお気軽にご相談ください。"
+  }
+ ],
+ "images": {
+  "atmosphere": "nail/r6-atm-b.webp",
+  "craft1": "nail/drive-nail-14.webp",
+  "craft2": "nail/drive-nail-13.webp",
+  "craft3": "nail/drive-nail-15.webp",
+  "gal1": "nail/drive-nail-03.webp",
+  "gal2": "nail/drive-nail-10.webp",
+  "gal3": "nail/drive-nail-08.webp",
+  "gal4": "nail/drive-nail-09.webp",
+  "gal5": "nail/drive-nail-05.webp",
+  "hero": "nail/drive-nail-11.webp",
+  "menu_photo": "nail/drive-nail-01.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "ネイル＆アイラッシュ ミミリー（mimily）"
+  },
+  {
+   "dt": "住所",
+   "dd": "東京都大田区萩中1-6-12<br>プラザフジ201"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "京急空港線 糀谷駅から徒歩5分<br>近くに有料パーキングあり"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "10:00〜20:00<br>定休日 不定休"
+  },
+  {
+   "dt": "予約",
+   "dd": "ミミリー（mimily）<br>お電話 03-6423-9265"
+  }
+ ],
+ "menu": [
+  {
+   "image": "nail/drive-nail-01.webp",
+   "name": "ハンドジェル 定額シンプルコース",
+   "price": "¥8,000"
+  },
+  {
+   "image": "nail/drive-nail-07.webp",
+   "name": "ハンドジェル 定額アートコース",
+   "price": "¥8,500"
+  },
+  {
+   "image": "nail/drive-nail-05.webp",
+   "name": "新規平日限定 ワンカラー／ラメグラデーション",
+   "price": "¥3,800"
+  },
+  {
+   "image": "nail/drive-nail-12.webp",
+   "name": "付け替えオフ",
+   "price": "¥0"
+  }
+ ],
+ "note": "サンプル原本の枠に合わせた形式。原本に無い枠（お客様の声・数字・写真キャプション等）は作らない。旧形式の voice/figs/photo は原本に枠が無いため廃止（声の架空注記も含め未掲載）。menu は原本4行の形式のまま6件。faq は原本通り3件、info は原本通り5行。",
+ "prologue_text": "ミミリーは、京急糀谷駅から徒歩5分のネイル＆アイラッシュサロンです。ジェルやシェラック、スカルプまで幅広く、シンプルなオフィスネイルから凝ったアートまで、持ち込みデザインにもできる限りお応えします。手頃な定額メニューで、長く通いやすいサロンです。",
+ "shop": "ミミリー(mimily)",
+ "slug": "mimily-kojiya",
+ "sources": [
+  "ホットペッパービューティー ミミリー(mimily) サロン情報・メニュー・クーポン（住所・電話・営業時間・糀谷駅徒歩5分・定額コース・持ち込みOK、2026-12-23確認）",
+  "同サロンのブログ記事に予約用メール掲載（2026-12-21確認）"
+ ],
+ "values": {
+  "address": "東京都大田区萩中1-6-12 プラザフジ201",
+  "alt_hero": "ピンクのネイルを施した手元のイメージ",
+  "alt_menu": "ネイルデザインのイメージ",
+  "alt_photo": "ネイルサロンのイメージ写真",
+  "close_time": "20:00",
+  "closed_short": "不定休",
+  "contact_hours": "10:00〜20:00（不定休）",
+  "footer_contact_em": "Contact",
+  "footer_hours": "10:00〜20:00（不定休）<br>当日のご予約もお電話でご相談ください",
+  "footer_line_href": "tel:0364239265",
+  "footer_line_label": "お電話 03-6423-9265",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "カラーを選ぶ時間",
+  "gal2_caption": "手元",
+  "gal3_caption": "ヌードカラー",
+  "gal4_caption": "季節の色",
+  "gal5_caption": "フレンチ",
+  "genre": "ネイルサロン",
+  "hero_caption": "ネイルのイメージ",
+  "hero_catch1": "糀谷で、",
+  "hero_catch2": "毎日に似合う指先を。",
+  "hours_short": "10:00 — 20:00",
+  "hours_sub": "10:00〜20:00（不定休）<br>当日のご予約もお電話でご相談ください",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"BeautySalon\", \"name\": \"ネイル＆アイラッシュ ミミリー（mimily）\", \"description\": \"ミミリー（mimily）は、京急糀谷駅から徒歩5分のネイル＆アイラッシュサロン。定額のシンプル・アートコースと持ち込みデザインに対応。\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"東京都\", \"addressLocality\": \"大田区\", \"streetAddress\": \"萩中1-6-12 プラザフジ201\"}, \"telephone\": \"03-6423-9265\", \"openingHours\": [\"Mo-Su 10:00-20:00\"]}",
+  "logo_mark": "m",
+  "map_note": "東京都大田区萩中1-6-12 プラザフジ201／京急空港線 糀谷駅から徒歩5分／近くに有料パーキングあり",
+  "map_small": "プラザフジ201号室です。糀谷商店街の細い路地を入った先です",
+  "menu_caption": "おすすめのデザイン",
+  "menu_head1": "指先を、",
+  "menu_head2": "美しく。",
+  "menu_note": "※メニュー・料金は公開情報（2026年12月確認）に基づく表示例です。実際の内容はご予約時にご確認ください。",
+  "meta_description": "ミミリー（mimily）は、京急糀谷駅から徒歩5分のネイル＆アイラッシュサロン。定額のシンプル・アートコースと持ち込みデザインに対応。",
+  "mq1": "KOJIYA",
+  "mq2": "NAIL",
+  "mq3": "EYELASH",
+  "mq4": "MIMILY",
+  "og_description": "ミミリー（mimily）は、京急糀谷駅から徒歩5分のネイル＆アイラッシュサロン。定額のシンプル・アートコースと持ち込みデ",
+  "open_time": "10:00",
+  "photo_note": "※写真はイメージです。実際の店内・仕上がりとは異なる場合があります。",
+  "pro_word1": "Simple",
+  "pro_word2": "Art",
+  "pro_word3": "Lash",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "mimilyへ。",
+  "shop_name": "ネイル＆アイラッシュ ミミリー（mimily）",
+  "tel": "03-6423-9265",
+  "tel_href": "0364239265",
+  "tel_note": "入口が分かりにくいため、場所はお電話でお気軽にご確認ください",
+  "title": "ネイル＆アイラッシュ ミミリー（mimily）｜糀谷のネイルサロン"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "全メニューにパラジェル、",
+    "爪にやさしい施術"
+   ]
+  },
+  {
+   "title_lines": [
+    "400種類以上のデザインと",
+    "カラー400色以上"
+   ]
+  },
+  {
+   "title_lines": [
+    "結婚式場の協力サロン、",
+    "ブライダルにも対応"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "予約はどうすればよいですか？",
+   "a": "ご予約はホットペッパービューティーまたはお電話（03-6883-9220）で承ります。ネイルとまつげの同時施術はお電話でのご予約となります。"
+  },
+  {
+   "q": "営業時間を教えてください。",
+   "a": "9:00〜22:00（予約制のため、日によって異なる場合があります）。定休日は不定休です。"
+  },
+  {
+   "q": "ブライダルネイルや持ち込みデザインはできますか？",
+   "a": "結婚式場「アニヴェルセル表参道」の協力サロンとして、ブライダル・イベントネイルを承っています。デザインはご相談ください。"
+  }
+ ],
+ "images": {
+  "atmosphere": "nail/r6-atm-a.webp",
+  "craft1": "nail/drive-nail-01.webp",
+  "craft2": "nail/drive-nail-13.webp",
+  "craft3": "nail/drive-nail-08.webp",
+  "gal1": "nail/drive-nail-03.webp",
+  "gal2": "nail/drive-nail-07.webp",
+  "gal3": "nail/drive-nail-11.webp",
+  "gal4": "nail/drive-nail-12.webp",
+  "gal5": "nail/drive-nail-05.webp",
+  "hero": "nail/drive-nail-06.webp",
+  "menu_photo": "nail/drive-nail-09.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "Avenir 表参道"
+  },
+  {
+   "dt": "住所",
+   "dd": "東京都港区南青山5-6-9<br>表参道サウス青山マンション401"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "表参道駅B3出口からすぐ<br>1階のセレクトショップが目印"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "9:00〜22:00（予約制）<br>定休日 不定休"
+  },
+  {
+   "dt": "予約",
+   "dd": "Avenir 表参道<br>お電話 03-6883-9220"
+  }
+ ],
+ "menu": [
+  {
+   "image": "nail/drive-nail-09.webp",
+   "name": "マグネット・ミラーネイル（ハンドジェル）",
+   "price": "¥9,460"
+  },
+  {
+   "image": "nail/drive-nail-07.webp",
+   "name": "ポイントアート2本程度（初回オフ無料）",
+   "price": "¥9,900"
+  },
+  {
+   "image": "nail/drive-nail-11.webp",
+   "name": "シーズンデザイン3種限定",
+   "price": "¥9,680"
+  },
+  {
+   "image": "nail/drive-nail-05.webp",
+   "name": "【初回限定】オフ込みワンカラー＋アート2本",
+   "price": "¥8,900"
+  }
+ ],
+ "note": "サンプル原本の枠に合わせた形式。原本に無い枠（お客様の声・数字・写真キャプション等）は作らない。旧形式の voice/figs/photo は原本に枠が無いため廃止（声の架空注記も含め未掲載）。menu は原本4行の形式のまま6件。faq は原本通り3件、info は原本通り5行。",
+ "prologue_text": "Avenir 表参道は、表参道駅B3出口からすぐの大人女性向けネイルサロンです。全メニューに爪にやさしいパラジェルを使い、400種類以上のデザインと400色以上のカラーからお選びいただけます。夜22時まで営業し、ブライダルネイルにも対応しています。",
+ "shop": "Avenir 表参道",
+ "slug": "avenir-omotesando",
+ "sources": [
+  "ホットペッパービューティー Avenir 表参道 サロン情報・メニュー・クーポン（住所・電話・営業時間・パラジェル・400色以上・アニヴェルセル表参道協力サロン、2026-12-23確認）",
+  "同サロンのブログ記事に予約用メール掲載（2026-12-21確認）"
+ ],
+ "values": {
+  "address": "東京都港区南青山5-6-9 表参道サウス青山マンション401",
+  "alt_hero": "ピンクのネイルを施した手元のイメージ",
+  "alt_menu": "ネイルデザインのイメージ",
+  "alt_photo": "ネイルサロンのイメージ写真",
+  "close_time": "22:00",
+  "closed_short": "不定休",
+  "contact_hours": "9:00〜22:00（予約制・不定休）",
+  "footer_contact_em": "Contact",
+  "footer_hours": "9:00〜22:00（予約制・不定休）<br>同時施術はお電話で承ります",
+  "footer_line_href": "tel:0368839220",
+  "footer_line_label": "お電話 03-6883-9220",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "カラーを選ぶ時間",
+  "gal2_caption": "手元",
+  "gal3_caption": "ヌードカラー",
+  "gal4_caption": "季節の色",
+  "gal5_caption": "フレンチ",
+  "genre": "ネイルサロン",
+  "hero_caption": "ネイルのイメージ",
+  "hero_catch1": "表参道で、",
+  "hero_catch2": "上品な指先を。",
+  "hours_short": "9:00 — 22:00",
+  "hours_sub": "9:00〜22:00（予約制・不定休）<br>同時施術はお電話で承ります",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"BeautySalon\", \"name\": \"Avenir 表参道\", \"description\": \"Avenir 表参道は、表参道駅B3出口すぐの大人女性向けネイルサロン。全メニューパラジェル使用、400種類以上のデザイン、22時まで営業。\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"東京都\", \"addressLocality\": \"港区\", \"streetAddress\": \"南青山5-6-9 表参道サウス青山マンション401\"}, \"telephone\": \"03-6883-9220\", \"openingHours\": [\"Mo-Su 09:00-22:00\"]}",
+  "logo_mark": "A",
+  "map_note": "東京都港区南青山5-6-9 表参道サウス青山マンション401／表参道駅B3出口からすぐ／1階のセレクトショップが目印",
+  "map_small": "南青山のマンション401号室です。1階のセレクトショップが目印です",
+  "menu_caption": "おすすめのデザイン",
+  "menu_head1": "指先を、",
+  "menu_head2": "美しく。",
+  "menu_note": "※メニュー・料金は公開情報（2026年12月確認）に基づく表示例です。実際の内容はご予約時にご確認ください。",
+  "meta_description": "Avenir 表参道は、表参道駅B3出口すぐの大人女性向けネイルサロン。全メニューパラジェル使用、400種類以上のデザイン、22時まで営業。",
+  "mq1": "OMOTESANDO",
+  "mq2": "PARAGEL",
+  "mq3": "ELEGANT",
+  "mq4": "AVENIR",
+  "og_description": "Avenir 表参道は、表参道駅B3出口すぐの大人女性向けネイルサロン。全メニューパラジェル使用、400種類以上のデザイ",
+  "open_time": "9:00",
+  "photo_note": "※写真はイメージです。実際の店内・仕上がりとは異なる場合があります。",
+  "pro_word1": "Para-gel",
+  "pro_word2": "Bridal",
+  "pro_word3": "Elegant",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "Avenirへ。",
+  "shop_name": "Avenir 表参道",
+  "tel": "03-6883-9220",
+  "tel_href": "0368839220",
+  "tel_note": "ネイルとまつげの同時施術はお電話でのご予約となります",
+  "title": "Avenir 表参道｜表参道のネイルサロン"
+ }
+}
