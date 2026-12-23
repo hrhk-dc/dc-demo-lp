@@ -1,0 +1,38 @@
+{
+ "name": "GranReine",
+ "address": "埼玉県所沢市宮本町1-4-3",
+ "tel": "070-5079-1827",
+ "hours": "10:30〜18:00（月・火曜、年末年始・夏季・GW休み）",
+ "industry": "プライベートエステサロン",
+ "sources": [
+  "https://www.granreine.com/",
+  "https://www.granreine.com/salon",
+  "https://www.granreine.com/concept",
+  "https://www.granreine.com/menu",
+  "https://www.granreine.com/contact"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b00t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b02.webp",
+   "craft3": "b04.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b08.webp",
+   "gal1": "b15.webp",
+   "gal2": "b04.webp",
+   "gal3": "b11.webp",
+   "gal4": "b06.webp",
+   "gal5": "b01.webp"
+  }
+ },
+ "info_unavailable": {}
+}

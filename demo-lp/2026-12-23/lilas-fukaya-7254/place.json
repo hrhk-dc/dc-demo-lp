@@ -1,0 +1,38 @@
+{
+ "name": "Lilas",
+ "address": "埼玉県深谷市岡3655-1",
+ "tel": "080-7189-0590",
+ "hours": "月〜金9:30〜17:30（最終受付15:00）／土10:00〜16:00（最終受付14:00）／日・祝定休",
+ "industry": "深爪育成・自爪育成専門のネイルサロン",
+ "sources": [
+  "https://www.lilas-nail.info/p/5/",
+  "https://www.lilas-nail.info/p/3/",
+  "https://www.lilas-nail.info/p/2/",
+  "https://www.lilas-nail.info/blog/",
+  "https://www.lilas-nail.info/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n25t.webp",
+   "craft1": "n19.webp",
+   "craft2": "n32.webp",
+   "craft3": "n34.webp",
+   "atmosphere": "n30d.webp",
+   "menu_photo": "n22.webp",
+   "gal1": "n31.webp",
+   "gal2": "n28.webp",
+   "gal3": "n35.webp",
+   "gal4": "n17.webp",
+   "gal5": "n21.webp"
+  }
+ },
+ "info_unavailable": {}
+}

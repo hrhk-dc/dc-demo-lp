@@ -1,0 +1,35 @@
+{
+ "name": "Casita",
+ "address": "埼玉県川口市幸町1-5-21 納口ビル1F",
+ "tel": "048-235-6440",
+ "hours": "9:30〜20:00（最終受付19:00・不定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://casitanailatelier-andschool.com/",
+  "https://casitanailatelier-andschool.com/tokusho"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n18t.webp",
+   "craft1": "n19.webp",
+   "craft2": "n30.webp",
+   "craft3": "n26.webp",
+   "atmosphere": "n17d.webp",
+   "menu_photo": "n21.webp",
+   "gal1": "n31.webp",
+   "gal2": "n25.webp",
+   "gal3": "n28.webp",
+   "gal4": "n29.webp",
+   "gal5": "n35.webp"
+  }
+ },
+ "info_unavailable": {}
+}

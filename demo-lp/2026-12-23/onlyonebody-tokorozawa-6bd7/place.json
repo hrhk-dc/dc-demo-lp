@@ -1,0 +1,39 @@
+{
+ "name": "only one body",
+ "address": "埼玉県所沢市くすのき台2-16-3 エクセルハイツ301",
+ "tel": "080-5680-6408",
+ "hours": "10:00〜18:00（時間外は相談）",
+ "industry": "ボディメイクサロン",
+ "sources": [
+  "https://only-one-body.com/access/",
+  "https://only-one-body.com/about/",
+  "https://only-one-body.com/price/",
+  "https://only-one-body.com/blog/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b06t.webp",
+   "craft1": "b13.webp",
+   "craft2": "b04.webp",
+   "craft3": "b03.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b01.webp",
+   "gal1": "b08.webp",
+   "gal2": "b11.webp",
+   "gal3": "b15.webp",
+   "gal4": "b02.webp",
+   "gal5": "b00.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず"
+ }
+}

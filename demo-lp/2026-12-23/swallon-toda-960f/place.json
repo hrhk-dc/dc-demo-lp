@@ -1,0 +1,38 @@
+{
+ "name": "スワロンネイル",
+ "address": "埼玉県戸田市新曽339-1",
+ "tel": "048-430-7017",
+ "hours": "11:00〜20:00（日曜定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://swallonnail.com/",
+  "https://swallonnail.com/about/",
+  "https://swallonnail.com/menu/",
+  "https://swallonnail.com/access/",
+  "https://swallonnail.com/%e7%89%b9%e5%ae%9a%e5%95%86%e5%8f%96%e5%bc%95%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e8%a1%a8%e8%a8%98/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n28t.webp",
+   "craft1": "n30.webp",
+   "craft2": "n32.webp",
+   "craft3": "n35.webp",
+   "atmosphere": "n26d.webp",
+   "menu_photo": "n24.webp",
+   "gal1": "n22.webp",
+   "gal2": "n25.webp",
+   "gal3": "n17.webp",
+   "gal4": "n21.webp",
+   "gal5": "n31.webp"
+  }
+ },
+ "info_unavailable": {}
+}
