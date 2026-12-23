@@ -1,0 +1,34 @@
+{
+ "name": "安行吉岡のおうちサロンSORA",
+ "address": "埼玉県川口市安行吉岡1383-14",
+ "tel": "090-1788-9721",
+ "hours": "9:30〜18:00（完全予約制・日曜・祝日休み）",
+ "industry": "リラクゼーションサロン",
+ "sources": [
+  "https://wmqoj.hp.peraichi.com/"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b05t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b06.webp",
+   "craft3": "b02.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b03.webp",
+   "gal1": "b06.webp",
+   "gal2": "b01.webp",
+   "gal3": "b15.webp",
+   "gal4": "b08.webp",
+   "gal5": "b11.webp"
+  }
+ },
+ "info_unavailable": {}
+}

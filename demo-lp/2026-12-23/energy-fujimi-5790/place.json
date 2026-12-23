@@ -1,0 +1,36 @@
+{
+ "name": "ヘアークリニックサロン エナジー",
+ "address": "埼玉県富士見市上沢1-6-3",
+ "tel": "049-254-2920",
+ "hours": "9:30〜18:00（火曜・第2月曜定休）",
+ "industry": "美容室",
+ "sources": [
+  "https://bienergy12684.wixsite.com/my-site/contact"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h38t.webp",
+   "craft1": "h28.webp",
+   "craft2": "h36.webp",
+   "craft3": "b12.webp",
+   "atmosphere": "h34d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h33.webp",
+   "gal2": "h20.webp",
+   "gal3": "h31.webp",
+   "gal4": "h19.webp",
+   "gal5": "h35.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

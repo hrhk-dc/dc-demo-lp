@@ -1,0 +1,37 @@
+{
+ "name": "ネイルサロンLeward",
+ "address": "東京都町田市能ヶ谷2-14-10 701",
+ "tel": "042-814-8569",
+ "hours": "営業時間はお電話でご確認ください",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/leward87/entry-12889909831.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n18t.webp",
+   "craft1": "n19.webp",
+   "craft2": "n34.webp",
+   "craft3": "n30.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n25.webp",
+   "gal1": "n24.webp",
+   "gal2": "n35.webp",
+   "gal3": "n29.webp",
+   "gal4": "n21.webp",
+   "gal5": "n31.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず",
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}

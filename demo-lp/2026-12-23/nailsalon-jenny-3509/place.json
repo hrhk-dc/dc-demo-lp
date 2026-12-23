@@ -1,0 +1,36 @@
+{
+ "name": "Nailsalon Jenny",
+ "address": "東京都荒川区東尾久1-30-8 2F",
+ "tel": "080-5949-8452",
+ "hours": "12:00〜18:30（月・火曜定休）",
+ "industry": "ネイルサロン",
+ "sources": [
+  "https://ameblo.jp/nailsalonjennie/entry-12986979350.html"
+ ],
+ "checked": "2026-12-23",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n25t.webp",
+   "craft1": "n24.webp",
+   "craft2": "n35.webp",
+   "craft3": "n19.webp",
+   "atmosphere": "n20d.webp",
+   "menu_photo": "n18.webp",
+   "gal1": "n24.webp",
+   "gal2": "n28.webp",
+   "gal3": "n31.webp",
+   "gal4": "n29.webp",
+   "gal5": "n17.webp"
+  }
+ },
+ "info_unavailable": {
+  "menu_price": "公開情報で確認できない料金は「例」と明記した表示例"
+ }
+}
