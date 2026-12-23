@@ -1,0 +1,18 @@
+{
+ "name": "有限会社アート工務店",
+ "address": "東京都足立区鹿浜6-2-6",
+ "phone": "03-3896-8008",
+ "hours": "9:00〜20:00・土日祝も対応",
+ "closed": null,
+ "industry": "屋根・防水",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

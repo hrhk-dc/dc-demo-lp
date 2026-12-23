@@ -1,0 +1,16 @@
+{
+ "name": "株式会社REPARO",
+ "address": "東京都練馬区大泉学園町7-14-34",
+ "phone": "03-5933-1170",
+ "hours": "9:00〜17:00",
+ "closed": "日曜・祝日・第1第3水曜",
+ "industry": "補修・修復",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}
