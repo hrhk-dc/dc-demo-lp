@@ -11451,7 +11451,7 @@ window.W6Curl = (function () {
       cardsF.forEach((c, i) => { c.classList.add('lq-feat'); const h = c.querySelector('h4'); if (platesF[i]) c.insertBefore(platesF[i], h); });
       if (platesF.length) r.classList.add('lq-has-feat');
       this.cl.push(() => { cardsF.forEach((c) => c.classList.remove('lq-feat')); plBack.forEach(([p, par, nx]) => par.insertBefore(p, nx && nx.parentNode === par ? nx : null)); r.classList.remove('lq-has-feat'); });
-      /* 料金：画面幅いっぱいの写真の下に置く（全幅写真の章をメニューの直前へ） */
+      /* 掲載欄：画面幅いっぱいの写真の下に置く（全幅写真の章をメニューの直前へ） */
       const inter = r.querySelector('.lp-inter'); const menuS = r.querySelector('.lp-menusec');
       if (inter && menuS) { const ip = inter.parentElement, inx = inter.nextSibling; menuS.parentElement.insertBefore(inter, menuS); inter.classList.add('lq-menu-ph'); this.cl.push(() => { inter.classList.remove('lq-menu-ph'); if (!menuS.isConnected) return; /* 作り直した後は戻さない（古い写真が次のサイトに混ざるのを防ぐ） */ ip.insertBefore(inter, inx && inx.parentNode === ip ? inx : null); }); }
       /* フッター：画面幅いっぱいの暖色の写真の後に、ロゴ・楕円ボタン・Back to TOP を縦に */
@@ -12382,7 +12382,7 @@ window.W6Curl = (function () {
   const RN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
   const CT = ['Prologue', 'Philosophy', 'Atmosphere', 'Menu', 'Gallery', 'Visit', 'Q&A', 'Reservation'];
   /* 上のヘッダー：透過。写真を過ぎたら右上の丸いハンバーガーだけにまとめる。押すと全画面のメニューが開く（動きを減らす設定でも使える） */
-  const NAV = [['why', 'II', 'Philosophy', '強み・こだわり'], ['menu', 'IV', 'Menu', 'メニュー・料金表'], ['gallery', 'V', 'Gallery', 'ギャラリー'], ['access', 'VI', 'Visit', '店舗情報・アクセス'], ['faq', 'VII', 'Q&amp;A', 'よくある質問'], ['contact', 'VIII', 'Reservation', 'ご予約・お問い合わせ']];
+  const NAV = [['why', 'II', 'Philosophy', '強み・こだわり'], ['menu', 'IV', 'Menu', 'メニュー一覧'], ['gallery', 'V', 'Gallery', 'ギャラリー'], ['access', 'VI', 'Visit', '店舗情報・アクセス'], ['faq', 'VII', 'Q&amp;A', 'よくある質問'], ['contact', 'VIII', 'Reservation', 'ご予約・お問い合わせ']];
   const menu = (site) => {
     const hd = site.querySelector('.gw-header'); if (!hd || hd.querySelector('.gq-drawer')) return;
     const shop = ((hd.querySelector('.gw-logo-tx') || {}).textContent || '').trim();
