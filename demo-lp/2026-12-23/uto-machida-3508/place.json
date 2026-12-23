@@ -1,0 +1,89 @@
+{
+ "name": "宇藤歯科医院",
+ "address": "東京都町田市原町田6-3-3 町映ビル4F",
+ "phone": "042-721-6474",
+ "hours": "月・火・水・金 9:00〜13:00／14:00〜18:00 ／ 土 9:00〜13:00／14:00〜17:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "正確な診断とカウンセリング",
+  "プライベートを守る空間",
+  "短期集中の治療計画"
+ ],
+ "services": [
+  "予防歯科",
+  "審美・ホワイトニング",
+  "入れ歯",
+  "一般歯科",
+  "歯周病治療",
+  "歯科健診"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?prefCd=13&kikanCd=3137529860&kikanKbn=3",
+ "official_url": "http://www.utoh-dental.jp",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

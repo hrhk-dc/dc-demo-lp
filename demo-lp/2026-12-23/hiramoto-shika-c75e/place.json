@@ -1,0 +1,89 @@
+{
+ "name": "平本歯科医院",
+ "address": "東京都町田市本町田3069-2",
+ "phone": "042-726-7890",
+ "hours": "月・火・水・金 9:30〜13:00／14:30〜18:30 ／ 土 9:30〜13:00／14:30〜17:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "急な痛みに当日対応を受付",
+  "10台まで駐車可能",
+  "お子さまからご高齢の方まで"
+ ],
+ "services": [
+  "一般歯科",
+  "小児歯科",
+  "予防歯科",
+  "歯周病治療",
+  "入れ歯",
+  "歯科健診"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3137513700&kikanKbn=3&prefCd=13",
+ "official_url": "https://peraichi.com/landing_pages/view/5x89c/",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

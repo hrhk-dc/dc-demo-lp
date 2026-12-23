@@ -1,0 +1,89 @@
+{
+ "name": "白金台デンタルクリニック",
+ "address": "東京都港区白金台4-8-13 メゾンドヴィレ白金台102号室、103号室",
+ "phone": "03-6721-7259",
+ "hours": "月・火・水・金 10:00〜13:30／14:30〜19:00 ／ 土 10:00〜13:30／14:30〜18:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "補綴の専門医による診療",
+  "削る量を抑えた治療",
+  "セカンドオピニオン対応"
+ ],
+ "services": [
+  "審美・ホワイトニング",
+  "矯正歯科",
+  "一般歯科",
+  "予防歯科",
+  "歯周病治療",
+  "小児歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1335843503&kikanKbn=3&prefCd=13",
+ "official_url": "https://www.shirokanedai-st-dc.com",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/19328507",
+   "source": "https://www.pexels.com/photo/19328507/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

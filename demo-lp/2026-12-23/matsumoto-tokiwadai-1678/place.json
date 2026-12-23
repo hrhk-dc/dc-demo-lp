@@ -1,0 +1,89 @@
+{
+ "name": "松本歯科医院",
+ "address": "東京都板橋区常盤台3-29-3 パークサイド常盤台1階",
+ "phone": "03-5994-1618",
+ "hours": "月・火・水・木・金・土 9:30〜13:00／14:30〜18:00",
+ "closed": "日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "わかりやすい言葉でご説明",
+  "医科と歯科の連携を大切に",
+  "がんばりすぎない予防ケア"
+ ],
+ "services": [
+  "予防歯科",
+  "訪問歯科",
+  "歯周病治療",
+  "入れ歯",
+  "一般歯科",
+  "審美・ホワイトニング"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3134317750&kikanKbn=3&prefCd=13",
+ "official_url": "http://www.matsumoto-shika.net",
+ "sourceCheckedAt": "2026-12-23",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269681",
+   "source": "https://www.pexels.com/photo/4269681/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}
