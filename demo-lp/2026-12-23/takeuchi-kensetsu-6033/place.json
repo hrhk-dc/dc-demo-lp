@@ -1,0 +1,16 @@
+{
+ "name": "株式会社竹内建設",
+ "address": "埼玉県川口市戸塚6-11-19",
+ "phone": "048-295-6616",
+ "hours": "9:00〜19:00",
+ "closed": "水曜日・第4木曜日",
+ "industry": "工務店",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}

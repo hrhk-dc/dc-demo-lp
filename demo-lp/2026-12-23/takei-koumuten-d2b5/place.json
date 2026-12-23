@@ -1,0 +1,19 @@
+{
+ "name": "株式会社武井工務店",
+ "address": "埼玉県川口市東領家5-2-8",
+ "phone": "0120-57-4774",
+ "hours": null,
+ "closed": null,
+ "industry": "工務店",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に掲載なし",
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "ミライ産業株式会社",
+ "address": "埼玉県越谷市赤山町3丁目153-4",
+ "phone": "048-973-7290",
+ "hours": "9:00〜18:00",
+ "closed": "原則無休",
+ "industry": "内装・床工事",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {}
+}

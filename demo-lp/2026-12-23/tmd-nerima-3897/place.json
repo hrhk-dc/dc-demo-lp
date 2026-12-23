@@ -1,0 +1,19 @@
+{
+ "name": "合同会社TMD",
+ "address": "東京都練馬区練馬1-20-8日建練馬ビル2F",
+ "phone": "080-4619-0891",
+ "hours": null,
+ "closed": null,
+ "industry": "金物・内装工事",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まいと職人の仕事を落ち着いて伝えられるため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "assets/koumuten-stock・reform-stock（Gemini生成の単体画像、目視選別済み）",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に掲載なし",
+  "closed": "公式サイト・名簿に掲載なし"
+ }
+}
