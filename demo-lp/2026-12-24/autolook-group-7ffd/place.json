@@ -1,0 +1,65 @@
+{
+ "name": "有限会社オートルック",
+ "category": "自動車整備・車検・板金",
+ "address": "埼玉県所沢市城468-1",
+ "phone": "04-2944-3520",
+ "hours": "9:00〜18:00",
+ "closed": "年中無休",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://www.lotas.co.jp/shop/saitama/24103.html",
+  "https://autolook-group.com/company/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-35.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-01.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-02.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-07.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-15.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-12.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-21.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

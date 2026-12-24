@@ -1,0 +1,65 @@
+{
+ "name": "ボデーショップさとう",
+ "category": "自動車整備・車検・板金",
+ "address": "神奈川県藤沢市打戻2543",
+ "phone": "0466-48-7203",
+ "hours": "9:00〜20:00",
+ "closed": "水曜",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://www.bodyshop-sotou.com/shop",
+  "https://www.bankin-kanagawa.jp/members/fujisawa/bodyshop-sotou/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/bankin-stock/bankin-17.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-18.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-22.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-07.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-02.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-19.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-15.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-19.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

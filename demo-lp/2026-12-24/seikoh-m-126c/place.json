@@ -1,0 +1,65 @@
+{
+ "name": "株式会社盛工自動車整備工場",
+ "category": "自動車整備・車検・板金",
+ "address": "神奈川県横浜市港南区日野7-3-26",
+ "phone": "045-842-1083",
+ "hours": "8:30〜17:30",
+ "closed": "日曜・祝日・第2第4土曜",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "http://www.seikoh-m.jp/contact.html",
+  "http://www.seikoh-m.jp/"
+ ],
+ "info_unavailable": {},
+ "images": [
+  {
+   "file": "../../assets/auto-general-stock/auto-general-01.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-32.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-08.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-01.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-05.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-30.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-10.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-11.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/shaken-stock/shaken-21.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}

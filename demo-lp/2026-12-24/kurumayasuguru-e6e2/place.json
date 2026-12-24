@@ -1,0 +1,68 @@
+{
+ "name": "株式会社優流（くるま工房 優流）",
+ "category": "自動車整備・車検・板金",
+ "address": "東京都八王子市美山1321-2",
+ "phone": "042-652-1373",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "地域で長く続く整備・板金の落ち着きと信頼感に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sources": [
+  "https://kurumayasuguru.pro/company/",
+  "https://kurumayasuguru.pro/"
+ ],
+ "info_unavailable": {
+  "hours": "公式サイトで営業時間を確認できず",
+  "closed": "定休日を確認できず"
+ },
+ "images": [
+  {
+   "file": "../../assets/bankin-stock/bankin-11.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-07.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-02.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-06.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-20.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-03.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-16.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-04.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-17.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/auto-general-stock/auto-general-15.svg",
+   "note": "共有素材（イメージ）"
+  },
+  {
+   "file": "../../assets/bankin-stock/bankin-12.svg",
+   "note": "共有素材（イメージ）"
+  }
+ ]
+}
