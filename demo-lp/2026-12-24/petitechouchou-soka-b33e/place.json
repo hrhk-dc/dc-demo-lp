@@ -1,0 +1,38 @@
+{
+ "name": "petite chouchou",
+ "address": "埼玉県草加市氷川町2131-6 ヒルズコート402",
+ "tel": "080-7962-8009",
+ "hours": "営業時間はご予約の際にご確認ください（完全予約制）",
+ "industry": "プライベートネイルサロン＆スクール",
+ "sources": [
+  "https://petitechouchou.shopinfo.jp/pages/2575052/static",
+  "https://petitechouchou.shopinfo.jp/pages/7900892/static",
+  "https://petitechouchou.shopinfo.jp/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n24t.webp",
+   "craft1": "n19.webp",
+   "craft2": "n26.webp",
+   "craft3": "n34.webp",
+   "atmosphere": "n17d.webp",
+   "menu_photo": "n18.webp",
+   "gal1": "n21.webp",
+   "gal2": "n35.webp",
+   "gal3": "n22.webp",
+   "gal4": "n25.webp",
+   "gal5": "n31.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "name": "coeur",
+ "address": "埼玉県さいたま市中央区下落合1079-3-2F",
+ "tel": "048-822-8884",
+ "hours": "9:00〜16:30（予約優先）／火曜・第1第3日曜定休",
+ "industry": "ドライカットの美容室",
+ "sources": [
+  "https://h-coeur.com/contact-us/",
+  "https://h-coeur.com/",
+  "https://h-coeur.com/menu/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h06t.webp",
+   "craft1": "h29.webp",
+   "craft2": "h28.webp",
+   "craft3": "h36.webp",
+   "atmosphere": "h23d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h19.webp",
+   "gal2": "h30.webp",
+   "gal3": "h20.webp",
+   "gal4": "h31.webp",
+   "gal5": "h35.webp"
+  }
+ },
+ "info_unavailable": {}
+}

@@ -1,0 +1,38 @@
+{
+ "name": "フェイシャル・ネイルサロン実南樹",
+ "address": "千葉県柏市松葉町2-6-1",
+ "tel": "04-7108-5855",
+ "hours": "10:00〜19:00／17時以降は事前予約制／水曜・第1木曜・第3日曜定休",
+ "industry": "フェイシャル・ネイル・まつげのサロン",
+ "sources": [
+  "http://minanju.jp/",
+  "http://minanju.jp/concept/",
+  "http://minanju.jp/salon/",
+  "http://minanju.jp/information/",
+  "http://minanju.jp/%e3%83%a1%e3%83%bc%e3%83%ab%e3%81%8a%e5%95%8f%e3%81%84%e5%90%88%e3%82%8f%e3%81%9b%e5%be%a9%e6%97%a7/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n31t.webp",
+   "craft1": "b09.webp",
+   "craft2": "b06.webp",
+   "craft3": "n19.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "n30.webp",
+   "gal1": "b01.webp",
+   "gal2": "b02.webp",
+   "gal3": "n18.webp",
+   "gal4": "b03.webp",
+   "gal5": "n35.webp"
+  }
+ },
+ "info_unavailable": {}
+}

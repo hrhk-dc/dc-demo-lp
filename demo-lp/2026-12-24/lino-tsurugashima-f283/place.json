@@ -1,0 +1,36 @@
+{
+ "name": "Private Hair Salon Lino",
+ "address": "埼玉県鶴ヶ島市上新田1343-1",
+ "tel": "049-298-3956",
+ "hours": "9:00〜19:00／カット最終受付18:00／火曜定休",
+ "industry": "プライベート美容室",
+ "sources": [
+  "https://linosalon1004.wixsite.com/toppage",
+  "https://linosalon1004.wixsite.com/toppage/reservation",
+  "https://linosalon1004.wixsite.com/toppage/menu"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h35t.webp",
+   "craft1": "h28.webp",
+   "craft2": "h27.webp",
+   "craft3": "h37.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h19.webp",
+   "gal1": "h20.webp",
+   "gal2": "h23.webp",
+   "gal3": "h31.webp",
+   "gal4": "h34.webp",
+   "gal5": "h13.webp"
+  }
+ },
+ "info_unavailable": {}
+}

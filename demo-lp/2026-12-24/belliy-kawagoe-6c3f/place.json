@@ -1,0 +1,36 @@
+{
+ "name": "Belliy",
+ "address": "埼玉県川越市新富町2-2-5 マルフジビル2F",
+ "tel": "049-277-3564",
+ "hours": "10:00〜19:00／火曜・第1第3日曜定休",
+ "industry": "髪質改善の美容室",
+ "sources": [
+  "https://belliy.amebaownd.com/",
+  "https://belliy.amebaownd.com/shops/transactionLaw",
+  "https://belliy.amebaownd.com/pages/880294/menu"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h33t.webp",
+   "craft1": "h25.webp",
+   "craft2": "h27.webp",
+   "craft3": "h37.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h24.webp",
+   "gal1": "h31.webp",
+   "gal2": "h38.webp",
+   "gal3": "h23.webp",
+   "gal4": "h20.webp",
+   "gal5": "h34.webp"
+  }
+ },
+ "info_unavailable": {}
+}

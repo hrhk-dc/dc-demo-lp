@@ -1,0 +1,35 @@
+{
+ "name": "RUAN esthetic",
+ "address": "茨城県ひたちなか市笹野町3-14-41",
+ "tel": "029-212-4293",
+ "hours": "営業時間はご予約の際にご確認ください（不定休）",
+ "industry": "トータルビューティーのエステサロン",
+ "sources": [
+  "https://ruan111mm.wixsite.com/website-1",
+  "https://ruan111mm.wixsite.com/website-1/blank-6"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b13t.webp",
+   "craft1": "b06.webp",
+   "craft2": "b03.webp",
+   "craft3": "b09.webp",
+   "atmosphere": "b02d.webp",
+   "menu_photo": "b10.webp",
+   "gal1": "b00.webp",
+   "gal2": "b11.webp",
+   "gal3": "b08.webp",
+   "gal4": "b01.webp",
+   "gal5": "b15.webp"
+  }
+ },
+ "info_unavailable": {}
+}
