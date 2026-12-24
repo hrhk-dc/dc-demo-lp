@@ -1,0 +1,37 @@
+{
+ "name": "まつ毛&フェイシャル専門店 studio//M's",
+ "address": "東京都杉並区松庵3-38-3",
+ "tel": "03-3331-4823",
+ "hours": "月・土10:00〜18:00／日11:00〜19:00／木12:00〜20:00／金10:00〜21:00／火・水定休",
+ "industry": "まつげ・フェイシャル専門サロン",
+ "sources": [
+  "http://r.goope.jp/studioms/info",
+  "http://r.goope.jp/studioms/about",
+  "http://r.goope.jp/studioms/menu",
+  "http://r.goope.jp/studioms/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b13t.webp",
+   "craft1": "b01.webp",
+   "craft2": "b10.webp",
+   "craft3": "b15.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b04.webp",
+   "gal1": "b08.webp",
+   "gal2": "b02.webp",
+   "gal3": "b03.webp",
+   "gal4": "b06.webp",
+   "gal5": "b12.webp"
+  }
+ },
+ "info_unavailable": {}
+}

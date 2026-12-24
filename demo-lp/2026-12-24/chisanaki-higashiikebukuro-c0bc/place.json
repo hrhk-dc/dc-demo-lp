@@ -1,0 +1,37 @@
+{
+ "name": "美容室ちいさな木",
+ "address": "東京都豊島区東池袋2-9-13",
+ "tel": "03-5904-8211",
+ "hours": "10:00〜20:00（日曜は19:00まで・火曜定休）",
+ "industry": "貸切の一人美容室",
+ "sources": [
+  "https://biyousitsuchisanak.wixsite.com/mysite/access",
+  "https://biyousitsuchisanak.wixsite.com/mysite/salon",
+  "https://biyousitsuchisanak.wixsite.com/mysite/menu",
+  "https://biyousitsuchisanak.wixsite.com/mysite"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h38t.webp",
+   "craft1": "h22.webp",
+   "craft2": "h27.webp",
+   "craft3": "h11.webp",
+   "atmosphere": "h30d.webp",
+   "menu_photo": "h36.webp",
+   "gal1": "h34.webp",
+   "gal2": "h31.webp",
+   "gal3": "h19.webp",
+   "gal4": "h33.webp",
+   "gal5": "h20.webp"
+  }
+ },
+ "info_unavailable": {}
+}

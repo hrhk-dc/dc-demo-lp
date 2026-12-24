@@ -1,0 +1,36 @@
+{
+ "name": "Hair Style Chou-Chou",
+ "address": "神奈川県相模原市南区相模大野3-12-19 大原ビル2F",
+ "tel": "042-740-5270",
+ "hours": "10:00〜19:00（月曜は18:00まで）／火曜定休・予約制",
+ "industry": "着付け・ヘアセットもできる美容室",
+ "sources": [
+  "https://chouchousawada.jimdofree.com/",
+  "https://chouchousawada.jimdofree.com/access/",
+  "https://chouchousawada.jimdofree.com/menu/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h13t.webp",
+   "craft1": "h11.webp",
+   "craft2": "h36.webp",
+   "craft3": "h25.webp",
+   "atmosphere": "h34d.webp",
+   "menu_photo": "h19.webp",
+   "gal1": "h23.webp",
+   "gal2": "h31.webp",
+   "gal3": "h20.webp",
+   "gal4": "h30.webp",
+   "gal5": "h38.webp"
+  }
+ },
+ "info_unavailable": {}
+}

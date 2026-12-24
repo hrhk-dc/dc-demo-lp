@@ -1,0 +1,34 @@
+{
+ "name": "kaname(要) hairsalon",
+ "address": "東京都練馬区関町南4-18-19 関町プラザ103",
+ "tel": "03-5903-9953",
+ "hours": "9:00〜21:00（火曜定休・ほか不定休あり）",
+ "industry": "一人営業のヘアサロン",
+ "sources": [
+  "https://hairsalonkaname.wixsite.com/home"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h35t.webp",
+   "craft1": "h11.webp",
+   "craft2": "h10.webp",
+   "craft3": "h22.webp",
+   "atmosphere": "h23d.webp",
+   "menu_photo": "h36.webp",
+   "gal1": "h38.webp",
+   "gal2": "h31.webp",
+   "gal3": "h20.webp",
+   "gal4": "h34.webp",
+   "gal5": "h33.webp"
+  }
+ },
+ "info_unavailable": {}
+}

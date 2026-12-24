@@ -1,0 +1,37 @@
+{
+ "name": "髪質改善専門サロン PUALA",
+ "address": "神奈川県横浜市南区井土ヶ谷中町55-8 1F",
+ "tel": "045-716-0117",
+ "hours": "10:00〜20:00・完全予約制／火曜定休・ほか月2回不定休",
+ "industry": "髪質改善の美容室",
+ "sources": [
+  "https://yokohamasalon.wixsite.com/hairdoctor/%E9%9B%BB%E8%A9%B1-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B",
+  "https://yokohamasalon.wixsite.com/hairdoctor/%E3%82%B5%E3%83%AD%E3%83%B3%E6%A6%82%E8%A6%81-%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+  "https://yokohamasalon.wixsite.com/hairdoctor/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC-%E6%96%99%E9%87%91",
+  "https://yokohamasalon.wixsite.com/hairdoctor"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "h20t.webp",
+   "craft1": "h10.webp",
+   "craft2": "h28.webp",
+   "craft3": "h29.webp",
+   "atmosphere": "h31d.webp",
+   "menu_photo": "h36.webp",
+   "gal1": "h13.webp",
+   "gal2": "h38.webp",
+   "gal3": "h34.webp",
+   "gal4": "h33.webp",
+   "gal5": "h23.webp"
+  }
+ },
+ "info_unavailable": {}
+}

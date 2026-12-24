@@ -1,0 +1,37 @@
+{
+ "name": "プライベートエステティックサロン maxima's",
+ "address": "東京都品川区上大崎2-18-25 目黒三田フラワーマンション201",
+ "tel": "090-9135-3358",
+ "hours": "10:00〜22:00（不定休・完全予約制）",
+ "industry": "フェイシャルエステサロン",
+ "sources": [
+  "https://salon-maximas.jimdofree.com/reservation/",
+  "https://salon-maximas.jimdofree.com/about-access/",
+  "https://salon-maximas.jimdofree.com/menu/",
+  "https://salon-maximas.jimdofree.com/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b06t.webp",
+   "craft1": "b10.webp",
+   "craft2": "b09.webp",
+   "craft3": "b04.webp",
+   "atmosphere": "b00d.webp",
+   "menu_photo": "b03.webp",
+   "gal1": "b02.webp",
+   "gal2": "b08.webp",
+   "gal3": "b07.webp",
+   "gal4": "b11.webp",
+   "gal5": "b01.webp"
+  }
+ },
+ "info_unavailable": {}
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Eyelash & Eyebrow HANIHEI 武蔵小杉",
+ "address": "神奈川県川崎市中原区井田三舞町4-11",
+ "tel": "044-572-6688",
+ "hours": "営業時間はご予約の際にご確認ください",
+ "industry": "まつげエクステ・眉毛サロン",
+ "sources": [
+  "https://hanihei.jimdofree.com/%E3%81%94%E4%BA%88%E7%B4%84-%E3%81%8A%E5%95%8F%E5%90%88%E3%81%9B/",
+  "https://hanihei.jimdofree.com/%E3%82%B5%E3%83%AD%E3%83%B3%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/",
+  "https://hanihei.jimdofree.com/eyelash-menu/",
+  "https://hanihei.jimdofree.com/%E4%BA%88%E7%B4%84%E7%8A%B6%E6%B3%81/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "b13t.webp",
+   "craft1": "b01.webp",
+   "craft2": "b15.webp",
+   "craft3": "b10.webp",
+   "atmosphere": "b07d.webp",
+   "menu_photo": "b04.webp",
+   "gal1": "b02.webp",
+   "gal2": "b06.webp",
+   "gal3": "b08.webp",
+   "gal4": "b12.webp",
+   "gal5": "b03.webp"
+  }
+ },
+ "info_unavailable": {
+  "closed": "定休日は公開情報で確認できず"
+ }
+}

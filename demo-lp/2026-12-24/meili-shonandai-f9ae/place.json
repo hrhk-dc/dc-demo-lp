@@ -1,0 +1,37 @@
+{
+ "name": "ネイルサロン&スクール Meili",
+ "address": "神奈川県藤沢市湘南台2-9-8 エトワルブラン302",
+ "tel": "046-677-0649",
+ "hours": "10:00〜18:00（日曜定休・完全予約制）",
+ "industry": "大人女性のためのネイルサロン",
+ "sources": [
+  "https://salonmeili.com/legal/",
+  "https://salonmeili.com/access/",
+  "https://salonmeili.com/nail-salon/",
+  "https://salonmeili.com/"
+ ],
+ "checked": "2026-12-24",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気で選ばれる美容系の店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": {
+  "source": "Drive「★MISERU＋／参照画像」のGemini単体画像（業種別ストック。明るさのみ調整）",
+  "slots": {
+   "hero": "n22t.webp",
+   "craft1": "n32.webp",
+   "craft2": "n34.webp",
+   "craft3": "n26.webp",
+   "atmosphere": "n17d.webp",
+   "menu_photo": "n24.webp",
+   "gal1": "n35.webp",
+   "gal2": "n21.webp",
+   "gal3": "n25.webp",
+   "gal4": "n29.webp",
+   "gal5": "n18.webp"
+  }
+ },
+ "info_unavailable": {}
+}
