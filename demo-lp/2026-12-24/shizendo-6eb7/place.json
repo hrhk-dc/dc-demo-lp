@@ -1,0 +1,16 @@
+{
+ "name": "自然堂はりきゅう院",
+ "address": "東京都板橋区板橋1-8-8 浅野ビル1階",
+ "phone": "03-6677-1168",
+ "hours": "お電話でご確認ください",
+ "closed": "お電話でご確認ください",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

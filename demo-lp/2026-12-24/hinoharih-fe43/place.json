@@ -1,0 +1,16 @@
+{
+ "name": "陽のHarihはり灸院",
+ "address": "神奈川県横浜市都筑区富士見が丘17-5 グリーンヒル富士見が丘508",
+ "phone": "045-530-0962",
+ "hours": "10:00～18:00",
+ "closed": "水曜・日曜",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

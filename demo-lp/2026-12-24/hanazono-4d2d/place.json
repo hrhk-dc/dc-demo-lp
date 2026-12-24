@@ -1,0 +1,16 @@
+{
+ "name": "はなぞの鍼灸院",
+ "address": "千葉県千葉市花見川区幕張本郷2-8-11 一甚ビル202号",
+ "phone": "043-371-1641",
+ "hours": "10:00～20:30",
+ "closed": "火曜日",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

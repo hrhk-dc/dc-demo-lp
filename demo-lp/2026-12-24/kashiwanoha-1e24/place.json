@@ -1,0 +1,16 @@
+{
+ "name": "柏の葉鍼灸院",
+ "address": "千葉県柏市柏の葉6-2-1 千葉大学柏の葉キャンパス内",
+ "phone": "04-7189-8252",
+ "hours": "9:00～12:00／13:30～17:30（土日は14:00まで）",
+ "closed": "祝祭日など",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}

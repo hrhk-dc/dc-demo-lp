@@ -1,0 +1,16 @@
+{
+ "name": "唐木田鍼灸マッサージ院",
+ "address": "東京都多摩市鶴牧6-11-14",
+ "phone": "080-9542-9477",
+ "hours": "13:00～22:00",
+ "closed": "水・日・祝日",
+ "category": "鍼灸院",
+ "source": null,
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた和の空間表現が鍼灸・整体の業種に合うため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": "demo-lp/assets の鍼灸・整体／接骨院ストック（Gemini生成・分割済み単体画像、イメージ写真）"
+}
