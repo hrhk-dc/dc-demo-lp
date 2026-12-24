@@ -1,0 +1,89 @@
+{
+ "name": "あらい歯科クリニック",
+ "address": "埼玉県熊谷市箱田1-14-1",
+ "phone": "048-501-8113",
+ "hours": "月・火・水・木・金・土 9:00〜13:00／14:00〜18:00 ／ 日 10:00〜15:00",
+ "closed": "祝",
+ "industry": "歯科医院",
+ "features": [
+  "歯科衛生士による予防",
+  "日曜日も診療",
+  "徹底した衛生管理"
+ ],
+ "services": [
+  "予防歯科",
+  "歯周病治療",
+  "一般歯科",
+  "小児歯科",
+  "入れ歯",
+  "歯科口腔外科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123723600&kikanKbn=3&prefCd=11",
+ "official_url": "http://www.arai-shika.info",
+ "sourceCheckedAt": "2026-12-24",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4239018",
+   "source": "https://www.pexels.com/photo/4239018/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812480",
+   "source": "https://www.pexels.com/photo/6812480/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

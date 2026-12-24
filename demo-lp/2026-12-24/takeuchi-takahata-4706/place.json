@@ -1,0 +1,89 @@
+{
+ "name": "武内歯科医院",
+ "address": "東京都日野市高幡434 グリーンウエイテラス1階",
+ "phone": "042-599-7599",
+ "hours": "月・水 9:30〜13:00／14:30〜18:00 ／ 火 9:30〜13:00／15:00〜18:00 ／ 金 9:30〜13:00／15:30〜18:00 ／ 土 9:00〜13:00／14:30〜17:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "予防を重視したケア型診療",
+  "家族ぐるみの生活習慣の見直し",
+  "徹底した衛生管理"
+ ],
+ "services": [
+  "予防歯科",
+  "歯周病治療",
+  "小児歯科",
+  "入れ歯",
+  "一般歯科",
+  "審美・ホワイトニング"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3139100830&kikanKbn=3&prefCd=13",
+ "official_url": "http://takeuchidental.jp",
+ "sourceCheckedAt": "2026-12-24",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/31786503",
+   "source": "https://www.pexels.com/photo/31786503/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

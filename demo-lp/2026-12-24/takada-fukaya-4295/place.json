@@ -1,0 +1,89 @@
+{
+ "name": "高田歯科医院",
+ "address": "埼玉県深谷市人見642-1",
+ "phone": "048-571-6668",
+ "hours": "月・火・水・金 9:00〜12:30／14:30〜19:00 ／ 土 9:00〜12:30／14:30〜18:00",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "できるだけ削らない・抜かない",
+  "内容と費用を丁寧に説明",
+  "お子さまからご高齢の方まで"
+ ],
+ "services": [
+  "一般歯科",
+  "予防歯科",
+  "小児歯科",
+  "入れ歯",
+  "審美・ホワイトニング",
+  "歯科健診"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102779700&kikanKbn=3&prefCd=11",
+ "official_url": "https://takada-dc-fukaya.jp/",
+ "sourceCheckedAt": "2026-12-24",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269359",
+   "source": "https://www.pexels.com/photo/4269359/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9062527",
+   "source": "https://www.pexels.com/photo/9062527/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/13579612",
+   "source": "https://www.pexels.com/photo/13579612/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

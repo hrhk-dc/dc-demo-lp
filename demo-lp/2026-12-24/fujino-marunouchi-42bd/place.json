@@ -1,0 +1,89 @@
+{
+ "name": "藤野歯科医院",
+ "address": "東京都千代田区丸の内1-5-1 新丸の内ビルディング11F1119区",
+ "phone": "03-3213-2622",
+ "hours": "月・火・水・木・金 10:00〜13:00／14:30〜19:00 ／ 土 10:00〜13:00",
+ "closed": "日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "丸の内で創業70年以上",
+  "東京駅から通いやすい立地",
+  "第一・第三土曜も診療"
+ ],
+ "services": [
+  "一般歯科",
+  "予防歯科",
+  "審美・ホワイトニング",
+  "歯科口腔外科",
+  "小児歯科",
+  "歯周病治療"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?prefCd=13&kikanCd=3136412620&kikanKbn=3",
+ "official_url": "http://www.fujino-dental.com/",
+ "sourceCheckedAt": "2026-12-24",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/287237",
+   "source": "https://www.pexels.com/photo/287237/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/3654597",
+   "source": "https://www.pexels.com/photo/3654597/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269276",
+   "source": "https://www.pexels.com/photo/4269276/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269681",
+   "source": "https://www.pexels.com/photo/4269681/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687361",
+   "source": "https://www.pexels.com/photo/4687361/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6502557",
+   "source": "https://www.pexels.com/photo/6502557/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6627691",
+   "source": "https://www.pexels.com/photo/6627691/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7262938",
+   "source": "https://www.pexels.com/photo/7262938/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7422520",
+   "source": "https://www.pexels.com/photo/7422520/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

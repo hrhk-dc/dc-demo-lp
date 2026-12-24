@@ -1,0 +1,89 @@
+{
+ "name": "（医）真優会 荒井歯科医院",
+ "address": "埼玉県飯能市仲町6-15 1階",
+ "phone": "042-973-7611",
+ "hours": "月・水・木・金 9:00〜13:00／15:00〜19:30 ／ 土 9:00〜12:00／15:00〜18:00",
+ "closed": "火・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "開業120年以上の歴史",
+  "痛みの軽減に配慮",
+  "訪問歯科にも対応"
+ ],
+ "services": [
+  "一般歯科",
+  "訪問歯科",
+  "歯周病治療",
+  "入れ歯",
+  "小児歯科",
+  "予防歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1103726100&kikanKbn=3&prefCd=11",
+ "official_url": "https://www.araident.com/",
+ "sourceCheckedAt": "2026-12-24",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "shika-stock/4269491",
+   "source": "https://www.pexels.com/photo/4269491/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4269681",
+   "source": "https://www.pexels.com/photo/4269681/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/4687403",
+   "source": "https://www.pexels.com/photo/4687403/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/5355921",
+   "source": "https://www.pexels.com/photo/5355921/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6809634",
+   "source": "https://www.pexels.com/photo/6809634/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812453",
+   "source": "https://www.pexels.com/photo/6812453/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/6812479",
+   "source": "https://www.pexels.com/photo/6812479/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7263032",
+   "source": "https://www.pexels.com/photo/7263032/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/7787975",
+   "source": "https://www.pexels.com/photo/7787975/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/8459996",
+   "source": "https://www.pexels.com/photo/8459996/",
+   "license": "Pexels License"
+  },
+  {
+   "file": "shika-stock/9951397",
+   "source": "https://www.pexels.com/photo/9951397/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}
