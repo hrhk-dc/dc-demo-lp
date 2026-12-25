@@ -1,0 +1,24 @@
+{
+ "name": "青木歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "東京都中央区新川2-16-11 青木ビル2F",
+ "phone": "",
+ "kata": "corp",
+ "source": {
+  "esrc": "厚生労働省医療情報ネット案内用電子メール公開（2026-12-21確認）",
+  "s": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3130319990&kikanKbn=3&prefCd=13"
+ },
+ "images": [
+  "https://www.pexels.com/photo/5355921/",
+  "https://www.pexels.com/photo/6502557/",
+  "https://www.pexels.com/photo/6809634/",
+  "https://www.pexels.com/photo/31786503/",
+  "https://www.pexels.com/photo/4269491/",
+  "https://www.pexels.com/photo/3654597/",
+  "https://www.pexels.com/photo/8459996/",
+  "https://www.pexels.com/photo/4687361/",
+  "https://www.pexels.com/photo/5794073/",
+  "https://www.pexels.com/photo/7262938/",
+  "https://www.pexels.com/photo/6812453/"
+ ]
+}

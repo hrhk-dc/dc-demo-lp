@@ -1,0 +1,24 @@
+{
+ "name": "フラワーデンタルオフィス・フラワー歯科",
+ "industry": "歯科",
+ "address": "埼玉県加須市花崎1-29-23",
+ "phone": "",
+ "kata": "corp",
+ "source": {
+  "esrc": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123668000&kikanKbn=3&prefCd=11",
+  "s": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123668000&kikanKbn=3&prefCd=11"
+ },
+ "images": [
+  "https://www.pexels.com/photo/8459996/",
+  "https://www.pexels.com/photo/6812479/",
+  "https://www.pexels.com/photo/5355921/",
+  "https://www.pexels.com/photo/4269359/",
+  "https://www.pexels.com/photo/4687361/",
+  "https://www.pexels.com/photo/13579612/",
+  "https://www.pexels.com/photo/4269276/",
+  "https://www.pexels.com/photo/7787975/",
+  "https://www.pexels.com/photo/31786503/",
+  "https://www.pexels.com/photo/3654597/",
+  "https://www.pexels.com/photo/6809634/"
+ ]
+}

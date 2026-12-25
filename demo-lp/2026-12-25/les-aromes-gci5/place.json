@@ -1,0 +1,24 @@
+{
+ "name": "Les aromes（レザロム）",
+ "industry": "飲食・高単価",
+ "address": "東京都新宿区神楽坂3-1-17 ハイポイントビル1F",
+ "phone": "",
+ "kata": "sekai",
+ "source": {
+  "esrc": "食べログ店舗ページ",
+  "s": "https://tabelog.com/tokyo/A1309/A130905/13262261"
+ },
+ "images": [
+  "https://www.pexels.com/photo/2104568/",
+  "https://www.pexels.com/photo/1438672/",
+  "https://www.pexels.com/photo/370984/",
+  "https://www.pexels.com/photo/2992311/",
+  "https://www.pexels.com/photo/546945/",
+  "https://www.pexels.com/photo/12260179/",
+  "https://www.pexels.com/photo/5807020/",
+  "https://www.pexels.com/photo/8251352/",
+  "https://www.pexels.com/photo/8791276/",
+  "https://www.pexels.com/photo/16260573/",
+  "https://www.pexels.com/photo/11851422/"
+ ]
+}

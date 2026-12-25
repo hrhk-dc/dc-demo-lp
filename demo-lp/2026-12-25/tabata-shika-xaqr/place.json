@@ -1,0 +1,22 @@
+{
+ "name": "田端歯科医院",
+ "industry": "歯科",
+ "address": "埼玉県本庄市児玉町児玉131",
+ "phone": "049-572-0453",
+ "kata": "corp",
+ "source": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102344900&kikanKbn=3&prefCd=11",
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102344900&kikanKbn=3&prefCd=11",
+ "images": [
+  "https://www.pexels.com/photo/6812480/",
+  "https://www.pexels.com/photo/3654597/",
+  "https://www.pexels.com/photo/7263032/",
+  "https://www.pexels.com/photo/7262938/",
+  "https://www.pexels.com/photo/5794073/",
+  "https://www.pexels.com/photo/4269681/",
+  "https://www.pexels.com/photo/9951397/",
+  "https://www.pexels.com/photo/19328507/",
+  "https://www.pexels.com/photo/6529216/",
+  "https://www.pexels.com/photo/6502294/",
+  "https://www.pexels.com/photo/6812453/"
+ ]
+}

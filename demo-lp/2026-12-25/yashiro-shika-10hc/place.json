@@ -1,0 +1,24 @@
+{
+ "name": "やしろ歯科医院",
+ "industry": "歯科",
+ "address": "埼玉県本庄市本庄1-3-2",
+ "phone": "",
+ "kata": "corp",
+ "source": {
+  "esrc": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102337600&kikanKbn=3&prefCd=11",
+  "s": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102337600&kikanKbn=3&prefCd=11"
+ },
+ "images": [
+  "https://www.pexels.com/photo/6809634/",
+  "https://www.pexels.com/photo/287237/",
+  "https://www.pexels.com/photo/6812453/",
+  "https://www.pexels.com/photo/6627691/",
+  "https://www.pexels.com/photo/7787975/",
+  "https://www.pexels.com/photo/7263032/",
+  "https://www.pexels.com/photo/5355921/",
+  "https://www.pexels.com/photo/4269491/",
+  "https://www.pexels.com/photo/4269359/",
+  "https://www.pexels.com/photo/13579612/",
+  "https://www.pexels.com/photo/9062527/"
+ ]
+}

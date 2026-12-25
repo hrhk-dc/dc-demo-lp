@@ -1,0 +1,24 @@
+{
+ "name": "ピアシティ大利根歯科",
+ "industry": "歯科",
+ "address": "埼玉県加須市北下新井104-2 ピアシティ大利根",
+ "phone": "",
+ "kata": "corp",
+ "source": {
+  "esrc": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1124055500&kikanKbn=3&prefCd=11",
+  "s": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1124055500&kikanKbn=3&prefCd=11"
+ },
+ "images": [
+  "https://www.pexels.com/photo/7422520/",
+  "https://www.pexels.com/photo/6502557/",
+  "https://www.pexels.com/photo/6812480/",
+  "https://www.pexels.com/photo/5794073/",
+  "https://www.pexels.com/photo/4269491/",
+  "https://www.pexels.com/photo/7262938/",
+  "https://www.pexels.com/photo/9062527/",
+  "https://www.pexels.com/photo/4687361/",
+  "https://www.pexels.com/photo/4687403/",
+  "https://www.pexels.com/photo/4239018/",
+  "https://www.pexels.com/photo/4269276/"
+ ]
+}
