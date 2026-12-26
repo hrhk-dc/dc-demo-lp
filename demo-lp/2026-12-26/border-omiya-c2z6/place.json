@@ -1,0 +1,87 @@
+{
+ "name": "Bar & Restaurant BORDER",
+ "address": "埼玉県さいたま市大宮区下町1-38-2 2F",
+ "phone": "048-644-7499",
+ "hours": "19:00〜翌9:00",
+ "closed": "お問い合わせください",
+ "industry": "飲食・高単価",
+ "sourceUrl": "https://www.opendi.jp/saitama/304417.html",
+ "sources": [
+  "https://www.opendi.jp/saitama/304417.html",
+  "https://camp-fire.jp/projects/view/253967",
+  "https://tabelog.com/saitama/A1101/A110101/11043706/"
+ ],
+ "kata": {
+  "name": "pop",
+  "label": "ポップ・EC",
+  "reason": "親しみやすさと気軽さで選ばれる店のため",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "features": "2016年に仲間とDIYで作った大宮下町のバーで、朝9時まで開いています。深夜や朝でも生地から手作りするピザと創作おつまみが楽しめます。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dining-all/dining-italian-01-pizza.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dining-all/dining-italian-03-pizza-dough.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dining-all/dining-common-12-bar-counter.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dining-all/dining-common-05-kitchen-chef-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dining-all/dining-common-18-booth-seats.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dining-all/dining-italian-02-pasta-tomato.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dining-all/dining-steak-05-wine-appetizer.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dining-all/dining-italian-04-carbonara.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dining-all/dining-common-02-counter-seats.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dining-all/dining-steak-06-dessert.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dining-all/dining-common-08-server-tray.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_12",
+   "file": "dining-all/dining-common-19-interior-lighting-ikebana.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "こだわりの出典は2020年のクラウドファンディング頁と食べログ（営業時間）",
+ "info_unavailable": {
+  "closed": "掲載ページで確認できず"
+ }
+}

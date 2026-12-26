@@ -1,0 +1,78 @@
+{
+ "name": "299House",
+ "address": "埼玉県和光市白子1-1-23-409",
+ "phone": "070-5564-2956",
+ "hours": "9:00〜19:00",
+ "closed": "不定休",
+ "industry": "ペットサロン・動物病院",
+ "sourceUrl": "https://sites.google.com/view/299house/home",
+ "sources": [
+  "https://sites.google.com/view/299house/home"
+ ],
+ "kata": {
+  "name": "pop",
+  "label": "ポップ・EC",
+  "reason": "親しみやすさと気軽さで選ばれる店のため",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "features": "猫を最優先に考え、ひとりのスタッフがお宅へ伺うキャットシッターです。ご飯とトイレのお世話に遊びや爪切りを合わせ、合鍵の長期お預かりは無料です。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "pet/pet-12-hotel-cat-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "pet/pet-16-cat-grooming-brush.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels/1170986.jpg",
+   "source": "https://www.pexels.com/photo/1170986/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels/1543793.jpg",
+   "source": "https://www.pexels.com/photo/1543793/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels/2071873.jpg",
+   "source": "https://www.pexels.com/photo/2071873/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels/416160.jpg",
+   "source": "https://www.pexels.com/photo/416160/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_07",
+   "file": "pexels/1741205.jpg",
+   "source": "https://www.pexels.com/photo/1741205/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_08",
+   "file": "pexels/320014.jpg",
+   "source": "https://www.pexels.com/photo/320014/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels/1170986.jpg",
+   "source": "https://www.pexels.com/photo/1170986/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels/1543793.jpg",
+   "source": "https://www.pexels.com/photo/1543793/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels/2071873.jpg",
+   "source": "https://www.pexels.com/photo/2071873/ （Pexelsライセンス・商用可・目視確認 2026-12-26）"
+  }
+ ],
+ "note": "サービスは犬の扱いをやめキャットシッター専業（公式サイト）。料金は公式の掲載額",
+ "info_unavailable": {}
+}

@@ -1,0 +1,79 @@
+{
+ "name": "株式会社ガレージ北関東",
+ "address": "栃木県栃木市西方町金井759-1",
+ "phone": "0282-51-7851",
+ "hours": "9:00〜19:00",
+ "closed": "毎週木曜・第2水曜",
+ "industry": "自動車整備・車検・板金",
+ "sourceUrl": "https://g-kitakanto.co.jp/",
+ "sources": [
+  "https://g-kitakanto.co.jp/",
+  "https://g-kitakanto.co.jp/about_us/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "昭和63年創業以来チューニングを続けてきた栃木市西方町のガレージです。レースカー製作やサーキット走行の支援に加え、一般の修理・車検・板金塗装も受けています。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "car-inspect/shaken-22-workshop-wide.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "car-inspect/shaken-02-lift-check.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "car-inspect/shaken-01-inspection-lane.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "car-inspect/shaken-05-engine-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "car-inspect/shaken-26-staff-hands-engine.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "car-inspect/shaken-17-alignment-wheel.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "car-inspect/shaken-12-reception.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "car-inspect/shaken-10-mechanic-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "car-inspect/shaken-27-staff-polishing-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "car-inspect/shaken-11-tools.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "car-inspect/shaken-03-brake-check.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（https://g-kitakanto.co.jp/）",
+ "info_unavailable": {}
+}

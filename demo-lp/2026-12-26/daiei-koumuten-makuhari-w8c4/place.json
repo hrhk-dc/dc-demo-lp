@@ -1,0 +1,82 @@
+{
+ "name": "株式会社大栄工務店",
+ "address": "千葉県千葉市花見川区幕張町2-1018-2",
+ "phone": "043-273-7720",
+ "hours": "お電話で確認",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム",
+ "sourceUrl": "https://makuhari-reform.com/",
+ "sources": [
+  "https://makuhari-reform.com/",
+  "https://www.kensetumap.com/company/151263/profile.php"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "幕張町を拠点に、戸建て・マンション・店舗の小さなリフォームから新築・耐震まで対応する工務店です。千葉県知事許可を持ち、地域密着で仕事をされています。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten/koumuten-01-exterior.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten/koumuten-09-framing.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten/koumuten-25-staff-carpenter-framing-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten/koumuten-16-bathroom.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten/koumuten-10-carpenter.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten/koumuten-04-kitchen.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten/koumuten-11-timber-beams.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten/koumuten-02-living.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten/koumuten-06-wood-deck.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten/koumuten-13-washitsu.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten/koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（https://makuhari-reform.com/）",
+ "info_unavailable": {
+  "hours": "掲載ページで確認できず",
+  "closed": "掲載ページで確認できず"
+ }
+}

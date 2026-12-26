@@ -1,0 +1,78 @@
+{
+ "name": "Ansolence",
+ "address": "東京都品川区上大崎3-14-44 1F",
+ "phone": "03-6450-2732",
+ "hours": "12:00〜15:30／18:00〜22:30",
+ "closed": "月曜日（日曜は不定休）",
+ "industry": "飲食・高単価",
+ "sourceUrl": "https://tabelog.com/tokyo/A1316/A131601/13324937/",
+ "sources": [
+  "https://tabelog.com/tokyo/A1316/A131601/13324937/"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "歴史や落ち着いた世界観で選ばれる店のため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "features": "広尾でシェフを務めた林シェフが2026年9月に目黒で開いたフレンチで、独自の火入れのコースとソムリエのペアリングを14席で提供しています。開店3か月でミシュランガイドのセレクテッドレストランに先行公開されました。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dining-all/dining-common-07-table-setting.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dining-all/dining-common-06-chef-plate-wiping.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dining-all/dining-common-05-kitchen-chef-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dining-all/dining-common-18-booth-seats.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dining-all/dining-common-13-chef-knife-sharpening.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dining-all/dining-steak-05-wine-appetizer.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dining-all/dining-common-12-bar-counter.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dining-all/dining-common-14-fresh-vegetables.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dining-all/dining-common-15-ceramic-dishware.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dining-all/dining-common-02-counter-seats.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dining-all/dining-common-19-interior-lighting-ikebana.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "食べログの掲載（口コミ）による経歴を含む",
+ "info_unavailable": {}
+}

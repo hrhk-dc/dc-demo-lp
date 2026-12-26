@@ -1,0 +1,78 @@
+{
+ "name": "くわはら歯科医院",
+ "address": "東京都日野市高幡1001-3 プレミール高幡2F",
+ "phone": "042-592-9900",
+ "hours": "9:30〜13:00／14:00〜17:30",
+ "closed": "水曜・日曜・祝日",
+ "industry": "歯科・クリニック",
+ "sourceUrl": null,
+ "sources": [
+  "厚労省 医療情報ネット"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "高幡不動エリアのプレミール高幡2階にある、歯科と小児歯科の医院です。駐車場があり、聴覚に障がいのある方への配慮にも取り組んでいます。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-35-exterior-night.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-23-kids-space.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-26-perio-tools.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-10-kids-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-02-treatment-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-11-reception-chart-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-04-exterior.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-15-corridor.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-33-ceramic-shade.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-25-denture-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {}
+}

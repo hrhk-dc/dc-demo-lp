@@ -1,0 +1,79 @@
+{
+ "name": "藤村矯正歯科医院",
+ "address": "埼玉県所沢市緑町2-6-15 第2KIビル2F",
+ "phone": "04-2928-7022",
+ "hours": "10:00〜13:00／15:00〜19:00",
+ "closed": "木曜・日曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "http://www.fujimura-kyousei.com",
+ "sources": [
+  "http://www.fujimura-kyousei.com",
+  "厚労省 医療情報ネット"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "新所沢駅西口から徒歩3分、開業30年以上の矯正歯科専門医院です。院長はJBO認定歯科矯正医で、診断時に治療費の総額を提示し、治療期間が延びても追加費用はいただかない仕組みです。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-19-exterior-dusk.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-34-counseling-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-14-orthodontics-wire.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-10-kids-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-12-teeth-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-11-reception-chart-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-24-tablet-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-01-reception.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-05-treatment-chair.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-16-care-products-shelf.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-07-waiting-sofa.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（http://www.fujimura-kyousei.com）",
+ "info_unavailable": {}
+}

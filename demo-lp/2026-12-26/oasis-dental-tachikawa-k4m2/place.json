@@ -1,0 +1,79 @@
+{
+ "name": "オアシス歯科クリニック",
+ "address": "東京都立川市曙町2-39-3 立川高島屋S.C.7階",
+ "phone": "042-521-6480",
+ "hours": "10:00〜13:30／15:00〜20:00",
+ "closed": "水曜日",
+ "industry": "歯科・クリニック",
+ "sourceUrl": "https://oasis-dental.jp",
+ "sources": [
+  "https://oasis-dental.jp",
+  "厚労省 医療情報ネット"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "立川高島屋S.C.7階で、土日祝も20時まで診療しています。診査・診断とカウンセリングを重ね、納得してから治療に入る方針で、平日午前は保育士が在籍するキッズスペースもあります。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-01-reception.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-34-counseling-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-22-scaling-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-14-orthodontics-wire.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-05-treatment-chair.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-11-reception-chart-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-23-kids-space.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-27-wood-treatment-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-15-corridor.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-18-microscope.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-07-waiting-sofa.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（https://oasis-dental.jp）",
+ "info_unavailable": {}
+}

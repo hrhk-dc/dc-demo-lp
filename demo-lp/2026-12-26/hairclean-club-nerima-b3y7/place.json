@@ -1,0 +1,81 @@
+{
+ "name": "ヘアクリーン倶楽部",
+ "address": "東京都練馬区早宮3-12-5",
+ "phone": "03-3992-3317",
+ "hours": "お電話で確認",
+ "closed": "お問い合わせください",
+ "industry": "美容室・理容室",
+ "sourceUrl": "https://mi-care.jimdofree.com/",
+ "sources": [
+  "https://mi-care.jimdofree.com/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "平成5年から「心が動けば体も動く」をモットーに、高齢者施設や病院へ美容師を派遣しています。施設内でサロンと同様のメニューを提供し、練馬区の高齢者出張調髪利用券も使えます。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "beauty/hair-salon-03-cutting.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "beauty/hair-salon-15-blow-dry.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "beauty/hair-salon-29-staff-blow-dry-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "beauty/hair-salon-37-style-short-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "beauty/hair-salon-03-cutting.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "beauty/hair-salon-12-color-foil.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "beauty/hair-salon-10-head-spa.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "beauty/hair-salon-14-finished-bob.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "beauty/hair-salon-30-staff-shampoo-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "beauty/hair-salon-07-color-tools-flatlay.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "beauty/hair-salon-19-finished-medium.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "公式サイトの所在地は早宮3-12-5（候補データの3-12-9と相違。公式を採用）。在宅美容は休止中・移動美容車は廃止",
+ "info_unavailable": {
+  "hours": "掲載ページで確認できず",
+  "closed": "掲載ページで確認できず"
+ }
+}

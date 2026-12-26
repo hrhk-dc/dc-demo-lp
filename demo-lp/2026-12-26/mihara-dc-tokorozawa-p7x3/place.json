@@ -1,0 +1,79 @@
+{
+ "name": "美原町歯科",
+ "address": "埼玉県所沢市美原町3-2959-16",
+ "phone": "04-2942-7591",
+ "hours": "10:00〜13:00／14:30〜19:00",
+ "closed": "木曜・日曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "http://www.mihara-dc.com",
+ "sources": [
+  "http://www.mihara-dc.com",
+  "厚労省 医療情報ネット"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "所沢市美原町で、治療の方法や効果、危険性、費用まで説明して同意を得てから進める方針の歯科医院です。インプラントに力を入れ、骨の厚みで難しいと言われた方の相談にも対応しています。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-02-treatment-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-06-hygienist-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-13-implant-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-21-chair-window.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-34-counseling-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-17-ct-xray-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-28-entrance.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-36-reception-items.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-12-teeth-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-08-sterilizer-tray.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（http://www.mihara-dc.com）",
+ "info_unavailable": {}
+}

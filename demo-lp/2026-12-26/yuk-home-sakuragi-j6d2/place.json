@@ -1,0 +1,82 @@
+{
+ "name": "株式会社ユウケーホーム",
+ "address": "千葉県千葉市若葉区桜木4-12-38",
+ "phone": "043-371-8669",
+ "hours": "お電話で確認",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム",
+ "sourceUrl": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
+ "sources": [
+  "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
+  "https://esprecision.net/wakabaku-reform/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "千葉市若葉区桜木の、内装を中心にしたリフォーム店です。マンションから戸建てまで対応し、千葉市内を中心に木更津・市原・市川まで伺っています。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform/reform-01-living.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform/reform-27-staff-wallpaper-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform/reform-54-wallpaper-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform/reform-41-bathroom-reformed.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform/reform-18-flooring-carpenter.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform/reform-02-kitchen.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform/reform-53-washbasin-reformed.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform/reform-38-living-reformed.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform/reform-22-open-plan-ldk.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform/reform-50-toilet-reformed.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform/reform-56-consultation-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {
+  "hours": "掲載ページで確認できず",
+  "closed": "掲載ページで確認できず"
+ }
+}

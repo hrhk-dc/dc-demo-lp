@@ -1,0 +1,81 @@
+{
+ "name": "山口理容店",
+ "address": "神奈川県三浦郡葉山町下山口1494",
+ "phone": "046-875-3128",
+ "hours": "9:00〜18:00／夜18:00〜22:00",
+ "closed": "お問い合わせください",
+ "industry": "美容室・理容室",
+ "sourceUrl": "https://yamaguchi-barber.com/",
+ "sources": [
+  "https://yamaguchi-barber.com/",
+  "https://yamaguchi-barber.com/night-barber"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "歴史や落ち着いた世界観で選ばれる店のため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "features": "大正9年創業で4代続く葉山の理容室です。昼の営業に加えて夜はNight Barberとして、4代目が一人のお客様に最大100分をかけて向き合っています。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber/barber-04-exterior-entrance.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber/barber-03-tools-flatlay.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber/barber-15-chair-closeup.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber/barber-25-wa-modern-interior.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber/barber-27-styling-back.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber/barber-09-dark-wood-interior.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber/barber-33-scissors-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber/barber-10-razor-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber/barber-08-shaving-brush-cream.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber/barber-12-mirror-station.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber/barber-28-barber-pole.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "既存サイトあり（https://yamaguchi-barber.com/）",
+ "info_unavailable": {
+  "closed": "掲載ページで確認できず"
+ }
+}
