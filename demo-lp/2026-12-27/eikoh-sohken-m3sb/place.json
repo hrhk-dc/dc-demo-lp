@@ -1,0 +1,76 @@
+{
+ "name": "エーコー総建(株)",
+ "industry": "工務店・リフォーム",
+ "address": "東京都中野区江原町3-34-1 ｴｰｺｰ第2ﾋﾞﾙ",
+ "phone": "03-3565-0971",
+ "hours": "9:00〜18:00（平日）",
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://paint.jp/shibu/b02-nakano/",
+ "website": "http://www.eikohsohken.co.jp",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-42-exterior-paint-back.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-34-sub-waterproofing-balcony.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "reform-63-balcony-waterproof.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-25-staff-exterior-painting.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-10-balcony.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-23-exterior-roof-siding.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "reform-55-exterior-dusk-house.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-16-tools-materials.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-28-staff-measuring-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-43-blueprint-model-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "reform-15-consultation.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "closed": "掲載元に記載なし"
+ }
+}
