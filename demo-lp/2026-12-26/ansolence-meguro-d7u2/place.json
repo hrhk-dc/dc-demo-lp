@@ -19,32 +19,32 @@
  "images": [
   {
    "slot": "hero_image",
-   "file": "dining-all/dining-common-07-table-setting.jpg",
-   "source": "Drive Gemini参照画像ストック（単体・段階①）"
-  },
-  {
-   "slot": "image_02",
    "file": "dining-all/dining-common-06-chef-plate-wiping.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
+   "slot": "image_02",
+   "file": "dining-all/dining-steak-06-dessert.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
    "slot": "image_03",
-   "file": "dining-all/dining-common-05-kitchen-chef-back.jpg",
+   "file": "dining-all/dining-common-14-fresh-vegetables.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_04",
-   "file": "dining-all/dining-common-18-booth-seats.jpg",
+   "file": "dining-all/dining-common-05-kitchen-chef-back.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_05",
-   "file": "dining-all/dining-common-13-chef-knife-sharpening.jpg",
+   "file": "dining-all/dining-common-07-table-setting.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_06",
-   "file": "dining-all/dining-steak-05-wine-appetizer.jpg",
+   "file": "dining-all/dining-common-02-counter-seats.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
@@ -54,22 +54,22 @@
   },
   {
    "slot": "image_08",
-   "file": "dining-all/dining-common-14-fresh-vegetables.jpg",
+   "file": "dining-all/dining-common-18-booth-seats.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_09",
-   "file": "dining-all/dining-common-15-ceramic-dishware.jpg",
+   "file": "dining-all/dining-common-13-chef-knife-sharpening.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_10",
-   "file": "dining-all/dining-common-02-counter-seats.jpg",
+   "file": "dining-all/dining-common-15-ceramic-dishware.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   },
   {
    "slot": "image_11",
-   "file": "dining-all/dining-common-19-interior-lighting-ikebana.jpg",
+   "file": "dining-all/dining-steak-05-wine-appetizer.jpg",
    "source": "Drive Gemini参照画像ストック（単体・段階①）"
   }
  ],
