@@ -1,0 +1,77 @@
+{
+ "name": "株式会社モダンリビング",
+ "industry": "工務店・リフォーム",
+ "address": "東京都八王子市松木21-13",
+ "phone": "042-653-9511",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E5%85%AB%E7%8E%8B%E5%AD%90",
+ "website": "https://www.modern-living.co.jp",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-41-bathroom-reformed.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-02-kitchen.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "reform-50-toilet-reformed.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-53-washbasin-reformed.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-05-entrance.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-14-window-insulation.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "reform-54-wallpaper-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-38-living-reformed.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-39-kitchen-work-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-22-open-plan-ldk.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "reform-61-barrierfree-bathroom.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし"
+ }
+}
