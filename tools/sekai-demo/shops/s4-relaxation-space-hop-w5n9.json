@@ -1,0 +1,161 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "身だしなみと",
+    "くつろぎのお店"
+   ]
+  },
+  {
+   "title_lines": [
+    "ヘッドスパ・お顔そり",
+    "耳エステまで"
+   ]
+  },
+  {
+   "title_lines": [
+    "木のぬくもりと",
+    "クラシック音楽"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は9:00〜19:00です。定休日は毎週月曜日・第2第3火曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、カラー、パーマ、ヘッドスパ、エステ（顔そり込）、イヤークリーンがあります。クレジットカードも利用できます。詳細は店舗にお問い合わせください。"
+  },
+  {
+   "q": "お店のコンセプトを教えてください。",
+   "a": "「身だしなみ・くつろぎ・技術」をコンセプトに、木を基調とした店内でクラシック音楽を聴きながらお過ごしいただけます。ご予約・ご相談はお電話（047-347-3791）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "stock-barber/b09.webp",
+  "craft1": "stock-barber/b14.webp",
+  "craft2": "stock-barber/b26.webp",
+  "craft3": "stock-barber/b23.webp",
+  "atmosphere": "stock-barber/b16.webp",
+  "menu_photo": "stock-barber/b08.webp",
+  "gal1": "stock-barber/b02.webp",
+  "gal2": "stock-barber/b10.webp",
+  "gal3": "stock-barber/b12.webp",
+  "gal4": "stock-barber/b35.webp",
+  "gal5": "stock-barber/b31.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "RELAXATION SPACE HOP"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒270-0013<br>千葉県松戸市小金きよしヶ丘3-3-5"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "JR常磐線 北小金駅最寄り<br>ハワイ通り"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "9:00〜19:00<br>毎週月曜日・第2第3火曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "047-347-3791"
+  }
+ ],
+ "menu": [
+  {
+   "image": "stock-barber/b05.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "3,900円"
+  },
+  {
+   "image": "stock-barber/b13.webp",
+   "name": "カラー",
+   "price": "7,350円〜"
+  },
+  {
+   "image": "stock-barber/b19.webp",
+   "name": "パーマ",
+   "price": "8,000円〜"
+  },
+  {
+   "image": "stock-barber/b14.webp",
+   "name": "ヘッドスパ（カット込）",
+   "price": "5,520円〜"
+  },
+  {
+   "image": "stock-barber/b02.webp",
+   "name": "エステ（顔そり込）",
+   "price": "3,130円〜"
+  },
+  {
+   "image": "stock-barber/b23.webp",
+   "name": "イヤークリーン",
+   "price": "750円〜"
+  }
+ ],
+ "note": "",
+ "prologue_text": "RELAXATION SPACE HOPは、千葉県松戸市小金きよしヶ丘、ハワイ通りの理容室です。「身だしなみ・くつろぎ・技術」をコンセプトに、木を基調とした店内でクラシック音楽を聴きながら過ごせます。ヘッドスパや耳エステなどのリラクゼーションメニューも用意しています。",
+ "shop": "RELAXATION SPACE HOP",
+ "slug": "relaxation-space-hop-w5n9",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100366（住所・電話・メール・営業時間・定休日・北小金駅・メニュー料金、2026-12-26確認）／店舗公式サイト https://xn--wbttb665j.net/（コンセプト「身だしなみ|くつろぎ|技術」・ハワイ通り・木を基調とした店内・クラシック音楽・ヘッドスパ/お顔そり/耳エステ、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒270-0013 千葉県松戸市小金きよしヶ丘3-3-5",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:00",
+  "closed_short": "毎週月曜・第2第3火曜",
+  "contact_hours": "9:00〜19:00 ／ 毎週月曜日・第2第3火曜日 定休 ／ お電話 047-347-3791",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 9:00〜19:00<br>毎週月曜日・第2第3火曜日 定休",
+  "footer_line_href": "tel:0473473791",
+  "footer_line_label": "047-347-3791",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "シェービング",
+  "gal2_caption": "カミソリ",
+  "gal3_caption": "鏡台",
+  "gal4_caption": "受付カウンター",
+  "gal5_caption": "整髪料の棚",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "くつろぎの時間を、",
+  "hero_catch2": "ハワイ通りの理容室。",
+  "hours_short": "9:00 — 19:00",
+  "hours_sub": "毎週月曜日・第2第3火曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"RELAXATION SPACE HOP\", \"description\": \"千葉県松戸市の理容室。9:00〜19:00営業。\", \"telephone\": \"047-347-3791\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"千葉県\", \"addressLocality\": \"松戸市\", \"streetAddress\": \"小金きよしヶ丘3-3-5\"}, \"openingHours\": \"09:00-19:00\"}",
+  "logo_mark": "H",
+  "map_note": "〒270-0013 千葉県松戸市小金きよしヶ丘3-3-5／JR常磐線 北小金駅最寄り",
+  "map_small": "毎週月曜日・第2第3火曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "RELAXATION SPACE HOPは、千葉県松戸市の理容室。9:00〜19:00営業。ヘッドスパ・お顔そりエステ・耳エステなどのリラクゼーションメニュー。",
+  "mq1": "BARBER",
+  "mq2": "9:00 — 19:00",
+  "mq3": "KITAKOGANE",
+  "mq4": "HOP",
+  "og_description": "千葉県松戸市の理容室。9:00〜19:00営業。ヘッドスパ・お顔そりエステ・耳エステなどのリラクゼーションメニュー。",
+  "open_time": "9:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Relax",
+  "pro_word2": "Spa",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "HOPへ。",
+  "shop_name": "RELAXATION SPACE HOP",
+  "tel": "047-347-3791",
+  "tel_href": "0473473791",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（9:00〜19:00・毎週月曜日・第2第3火曜日は定休）",
+  "title": "RELAXATION SPACE HOP｜千葉県松戸市の理容室"
+ }
+}

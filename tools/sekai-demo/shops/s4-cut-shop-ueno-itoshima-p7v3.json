@@ -1,0 +1,156 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "JR波多江駅が最寄り",
+    "通いやすい立地"
+   ]
+  },
+  {
+   "title_lines": [
+    "カット・シャンプー",
+    "シェービングまで"
+   ]
+  },
+  {
+   "title_lines": [
+    "9時から夜7時まで",
+    "月曜は定休"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は9:00〜19:00です。定休日は毎週月曜日・第3火曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、メンズカット、レディスカット、シャンプー、シェービングがあります。クレジットカードも利用できます。詳細は店舗にお問い合わせください。"
+  },
+  {
+   "q": "最寄り駅はどこですか？",
+   "a": "JR波多江駅が最寄りです。ご予約・ご相談はお電話（092-322-3109）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "stock-barber/b12.webp",
+  "craft1": "stock-barber/b18.webp",
+  "craft2": "stock-barber/b19.webp",
+  "craft3": "stock-barber/b30.webp",
+  "atmosphere": "stock-barber/b35.webp",
+  "menu_photo": "stock-barber/b03.webp",
+  "gal1": "stock-barber/b01.webp",
+  "gal2": "stock-barber/b31.webp",
+  "gal3": "stock-barber/b17.webp",
+  "gal4": "stock-barber/b06.webp",
+  "gal5": "stock-barber/b36.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "カットショップ ウエノ"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒819-1107<br>福岡県糸島市波多江駅北2-13-15"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "JR波多江駅最寄り"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "9:00〜19:00<br>毎週月曜日・第3火曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "092-322-3109"
+  }
+ ],
+ "menu": [
+  {
+   "image": "stock-barber/b27.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "3,600円"
+  },
+  {
+   "image": "stock-barber/b05.webp",
+   "name": "メンズカット",
+   "price": "3,600円"
+  },
+  {
+   "image": "stock-barber/b34.webp",
+   "name": "レディスカット",
+   "price": "3,500円"
+  },
+  {
+   "image": "stock-barber/b06.webp",
+   "name": "シャンプー",
+   "price": "1,620円"
+  },
+  {
+   "image": "stock-barber/b02.webp",
+   "name": "シェービング",
+   "price": "1,620円"
+  }
+ ],
+ "note": "",
+ "prologue_text": "カットショップ ウエノは、福岡県糸島市波多江駅北の理容室です。JR波多江駅が最寄りで、朝9時から夜7時まで営業しています。カット・シャンプー・シェービングをまとめた総合調髪のほか、メンズカットやレディスカットも承っています。",
+ "shop": "カットショップ ウエノ",
+ "slug": "cut-shop-ueno-itoshima-p7v3",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100900（住所・電話・メール・営業時間9-19・定休日月曜/第3火曜・JR波多江駅・メニュー料金・クレジットカード対応、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒819-1107 福岡県糸島市波多江駅北2-13-15",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:00",
+  "closed_short": "毎週月曜・第3火曜",
+  "contact_hours": "9:00〜19:00 ／ 毎週月曜日・第3火曜日 定休 ／ お電話 092-322-3109",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 9:00〜19:00<br>毎週月曜日・第3火曜日 定休",
+  "footer_line_href": "tel:0923223109",
+  "footer_line_label": "092-322-3109",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "鏡とバーバーチェア",
+  "gal2_caption": "整髪料の棚",
+  "gal3_caption": "夕暮れの外観",
+  "gal4_caption": "シャンプー",
+  "gal5_caption": "道具の手入れ",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "波多江駅から、",
+  "hero_catch2": "通いやすい理容室。",
+  "hours_short": "9:00 — 19:00",
+  "hours_sub": "毎週月曜日・第3火曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"カットショップ ウエノ\", \"description\": \"福岡県糸島市の理容室。9:00〜19:00営業。\", \"telephone\": \"092-322-3109\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"福岡県\", \"addressLocality\": \"糸島市\", \"streetAddress\": \"波多江駅北2-13-15\"}, \"openingHours\": \"09:00-19:00\"}",
+  "logo_mark": "U",
+  "map_note": "〒819-1107 福岡県糸島市波多江駅北2-13-15／JR波多江駅最寄り",
+  "map_small": "毎週月曜日・第3火曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "カットショップ ウエノは、福岡県糸島市の理容室。9:00〜19:00営業。カット・シャンプー・シェービングの総合調髪に対応。",
+  "mq1": "BARBER",
+  "mq2": "9:00 — 19:00",
+  "mq3": "ITOSHIMA",
+  "mq4": "UENO",
+  "og_description": "福岡県糸島市の理容室。9:00〜19:00営業。カット・シャンプー・シェービングの総合調髪に対応。",
+  "open_time": "9:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cut",
+  "pro_word2": "Shave",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "ウエノへ。",
+  "shop_name": "カットショップ ウエノ",
+  "tel": "092-322-3109",
+  "tel_href": "0923223109",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（9:00〜19:00・毎週月曜日・第3火曜日は定休）",
+  "title": "カットショップ ウエノ｜福岡県糸島市の理容室"
+ }
+}

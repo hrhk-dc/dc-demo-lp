@@ -1,0 +1,161 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "朝8時から夜7時半まで",
+    "長めの営業時間"
+   ]
+  },
+  {
+   "title_lines": [
+    "カットから",
+    "シャンプー・シェービングまで"
+   ]
+  },
+  {
+   "title_lines": [
+    "定休日は",
+    "月曜と第3日曜"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は8:00〜19:30です。定休日は毎週月曜日・第3日曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、カット、シャンプー、シェービング、カット＋シャンプー、カット＋シェービングがあります。詳細は店舗にお問い合わせください。"
+  },
+  {
+   "q": "予約はできますか？",
+   "a": "ご予約・ご相談はお電話（0994-41-5073）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "stock-barber/b29.webp",
+  "craft1": "stock-barber/b05.webp",
+  "craft2": "stock-barber/b33.webp",
+  "craft3": "stock-barber/b34.webp",
+  "atmosphere": "stock-barber/b25.webp",
+  "menu_photo": "stock-barber/b10.webp",
+  "gal1": "stock-barber/b24.webp",
+  "gal2": "stock-barber/b32.webp",
+  "gal3": "stock-barber/b27.webp",
+  "gal4": "stock-barber/b03.webp",
+  "gal5": "stock-barber/b12.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "ヘアーサロン グラッチェ"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒893-0022<br>鹿児島県鹿屋市旭原町2531-6"
+  },
+  {
+   "dt": "定休日",
+   "dd": "毎週月曜日・第3日曜日"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "8:00〜19:30<br>毎週月曜日・第3日曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "0994-41-5073"
+  }
+ ],
+ "menu": [
+  {
+   "image": "stock-barber/b27.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "3,300円"
+  },
+  {
+   "image": "stock-barber/b05.webp",
+   "name": "カット",
+   "price": "2,800円"
+  },
+  {
+   "image": "stock-barber/b06.webp",
+   "name": "シャンプー",
+   "price": "1,500円"
+  },
+  {
+   "image": "stock-barber/b02.webp",
+   "name": "シェービング",
+   "price": "1,800円"
+  },
+  {
+   "image": "stock-barber/b19.webp",
+   "name": "カット＋シャンプー",
+   "price": "3,100円"
+  },
+  {
+   "image": "stock-barber/b33.webp",
+   "name": "カット＋シェービング",
+   "price": "3,000円"
+  }
+ ],
+ "note": "",
+ "prologue_text": "ヘアーサロン グラッチェは、鹿児島県鹿屋市旭原町の理容室です。朝8時から夜7時30分まで営業しています。カット・シャンプー・シェービングをまとめた総合調髪のほか、カット＋シャンプー、カット＋シェービングなどの組み合わせも選べます。",
+ "shop": "ヘアーサロン グラッチェ",
+ "slug": "hair-salon-grazie-kanoya-t4x6",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100120（住所・電話・メール・営業時間8-19:30・定休日月曜/第3日曜・メニュー料金、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒893-0022 鹿児島県鹿屋市旭原町2531-6",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:30",
+  "closed_short": "毎週月曜・第3日曜",
+  "contact_hours": "8:00〜19:30 ／ 毎週月曜日・第3日曜日 定休 ／ お電話 0994-41-5073",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 8:00〜19:30<br>毎週月曜日・第3日曜日 定休",
+  "footer_line_href": "tel:0994415073",
+  "footer_line_label": "0994-41-5073",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "道具の殺菌",
+  "gal2_caption": "夜の外観",
+  "gal3_caption": "スタイリング",
+  "gal4_caption": "鋏・コーム・バリカン",
+  "gal5_caption": "鏡台",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "朝8時から、",
+  "hero_catch2": "開いている理容室。",
+  "hours_short": "8:00 — 19:30",
+  "hours_sub": "毎週月曜日・第3日曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"ヘアーサロン グラッチェ\", \"description\": \"鹿児島県鹿屋市の理容室。8:00〜19:30営業。\", \"telephone\": \"0994-41-5073\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"鹿児島県\", \"addressLocality\": \"鹿屋市\", \"streetAddress\": \"旭原町2531-6\"}, \"openingHours\": \"08:00-19:30\"}",
+  "logo_mark": "G",
+  "map_note": "〒893-0022 鹿児島県鹿屋市旭原町2531-6",
+  "map_small": "毎週月曜日・第3日曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "ヘアーサロン グラッチェは、鹿児島県鹿屋市の理容室。8:00〜19:30営業。カット・シャンプー・シェービングの総合調髪に対応。",
+  "mq1": "BARBER",
+  "mq2": "8:00 — 19:30",
+  "mq3": "KANOYA",
+  "mq4": "GRAZIE",
+  "og_description": "鹿児島県鹿屋市の理容室。8:00〜19:30営業。カット・シャンプー・シェービングの総合調髪に対応。",
+  "open_time": "8:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cut",
+  "pro_word2": "Shave",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "グラッチェへ。",
+  "shop_name": "ヘアーサロン グラッチェ",
+  "tel": "0994-41-5073",
+  "tel_href": "0994415073",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（8:00〜19:30・毎週月曜日・第3日曜日は定休）",
+  "title": "ヘアーサロン グラッチェ｜鹿児島県鹿屋市の理容室"
+ }
+}
