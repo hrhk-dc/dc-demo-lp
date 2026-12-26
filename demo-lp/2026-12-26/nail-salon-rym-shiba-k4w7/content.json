@@ -1,0 +1,158 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "パラジェル・フィルイン",
+    "導入店"
+   ]
+  },
+  {
+   "title_lines": [
+    "600色以上から",
+    "選べるカラー"
+   ]
+  },
+  {
+   "title_lines": [
+    "お客様同士の顔が見えない",
+    "パーティション配慮"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "予約はどうすればよいですか？",
+   "a": "公式LINE（@247ydkxx）からご連絡ください。空き状況はInstagram（@nailsalon.rym）のストーリーハイライトでご確認いただけます。"
+  },
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は11:00〜19:00です。定休日は年末年始・他不定休です。"
+  },
+  {
+   "q": "どの駅から行けますか？",
+   "a": "芝公園駅から徒歩5分です。三田・大門・浜松町・田町・日の出の各駅からもアクセスできます。"
+  }
+ ],
+ "images": {
+  "atmosphere": "nail/slide-dark.webp",
+  "craft1": "nail/c-gold.webp",
+  "craft2": "nail/c-session.webp",
+  "craft3": "nail/c-care.webp",
+  "gal1": "nail/p-swatch.webp",
+  "gal2": "nail/p-hand.webp",
+  "gal3": "nail/p-nude.webp",
+  "gal4": "nail/p-color2.webp",
+  "gal5": "nail/m-french.webp",
+  "hero": "nail/hero-wide.webp",
+  "menu_photo": "nail/m-magnet.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "nail salon Rym"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒105-0014<br>東京都港区芝2-12-13 ASITIS芝401"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "芝公園駅から徒歩5分<br>三田・大門・浜松町・田町・日の出の各駅からも"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "11:00〜19:00<br>年末年始・他不定休"
+  },
+  {
+   "dt": "予約",
+   "dd": "公式LINE @247ydkxx"
+  }
+ ],
+ "menu": [
+  {
+   "image": "nail/m-onecolor.webp",
+   "name": "ワンカラー／グラデーション",
+   "price": "表示例"
+  },
+  {
+   "image": "nail/m-simple.webp",
+   "name": "シンプルデザイン",
+   "price": "表示例"
+  },
+  {
+   "image": "nail/m-french.webp",
+   "name": "フレンチ",
+   "price": "表示例"
+  },
+  {
+   "image": "nail/m-frenchtip.webp",
+   "name": "オフィスネイル",
+   "price": "表示例"
+  },
+  {
+   "image": "nail/m-foot.webp",
+   "name": "フットネイル",
+   "price": "表示例"
+  }
+ ],
+ "note": "電話は掲載なし→公式LINEへ誘導（build.pyのcontact_href）。料金は掲載が変動するため載せず「表示例」",
+ "prologue_text": "nail salon Rymは、芝公園駅から徒歩5分のアットホームなネイルサロンです。パラジェルとフィルインを導入し、600色以上のカラーからお選びいただけます。シンプルなオフィスネイルから個性派まで、お任せください。",
+ "shop": "nail salon Rym",
+ "slug": "nail-salon-rym-shiba-k4w7",
+ "sources": [
+  "nailbook https://nailbook.jp/design/8514595/ ・ /profile/1186572/（住所・営業時間11-19・不定休・LINE @247ydkxx・Instagram・芝公園駅徒歩5分・パラジェル/フィルイン導入・カラー600色以上・パーティション配慮、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒105-0014 東京都港区芝2-12-13 ASITIS芝401",
+  "alt_hero": "ピンクのネイルを施した手元のイメージ",
+  "alt_menu": "ネイルデザインのイメージ",
+  "alt_photo": "ネイルサロンのイメージ写真",
+  "close_time": "19:00",
+  "closed_short": "年末年始・他不定休",
+  "contact_hours": "11:00〜19:00 ／ 年末年始・他不定休 ／ ご予約は公式LINE @247ydkxx",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 11:00〜19:00<br>年末年始・他不定休",
+  "footer_line_href": "https://line.me/R/ti/p/%40247ydkxx",
+  "footer_line_label": "公式LINE @247ydkxx",
+  "footer_tel_label": "LINEで予約する",
+  "gal1_caption": "カラーを選ぶ時間",
+  "gal2_caption": "手元",
+  "gal3_caption": "ヌードカラー",
+  "gal4_caption": "カラー",
+  "gal5_caption": "フレンチ",
+  "genre": "ネイルサロン",
+  "hero_caption": "ネイルのイメージ",
+  "hero_catch1": "指先に、",
+  "hero_catch2": "自分らしい色を。",
+  "hours_short": "11:00 — 19:00",
+  "hours_sub": "年末年始・他不定休<br>空き状況はInstagramのストーリーハイライトをご覧ください",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"BeautySalon\", \"name\": \"nail salon Rym\", \"description\": \"芝公園駅徒歩5分のアットホームなネイルサロン。パラジェル・フィルイン導入店、カラー600色以上。\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"東京都\", \"addressLocality\": \"港区\", \"streetAddress\": \"芝2-12-13 ASITIS芝401\"}, \"openingHours\": \"11:00-19:00\"}",
+  "logo_mark": "R",
+  "map_note": "〒105-0014 東京都港区芝2-12-13 ASITIS芝401／芝公園駅から徒歩5分",
+  "map_small": "三田・大門・浜松町・田町・日の出の各駅からもアクセスできます",
+  "menu_caption": "おすすめのデザイン",
+  "menu_head1": "指先を、",
+  "menu_head2": "美しく。",
+  "menu_note": "※メニュー・料金は公開情報（2026年12月確認）に基づく表示例です。実際の内容はご予約時にご確認ください。",
+  "meta_description": "nail salon Rymは、芝公園駅から徒歩5分のアットホームなネイルサロン。パラジェル・フィルイン導入店、カラー600色以上。シンプルからオフィス、個性派まで。",
+  "mq1": "AT HOME",
+  "mq2": "600 COLORS",
+  "mq3": "PARA GEL",
+  "mq4": "RYM",
+  "og_description": "芝公園駅徒歩5分のアットホームなネイルサロン。パラジェル・フィルイン導入店。",
+  "open_time": "11:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cozy",
+  "pro_word2": "Colors",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "Rymへ。",
+  "shop_name": "nail salon Rym",
+  "tel": "LINE @247ydkxx",
+  "tel_href": "",
+  "tel_note": "ご予約は公式LINE @247ydkxx から。空き状況はInstagram @nailsalon.rym のストーリーハイライトをご覧ください",
+  "title": "nail salon Rym｜芝公園駅徒歩5分のネイルサロン",
+  "contact_href": "https://line.me/R/ti/p/%40247ydkxx",
+  "contact_label": "公式LINE（タップで開く）"
+ }
+}

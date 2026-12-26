@@ -71,7 +71,12 @@ def main():
     check('style原本と完全一致', style_block(out) == style_block(original),
           f'{len(style_block(out))} chars')
     # script: 型側プレースホルダをワイルドカード化して照合
-    tpl_scripts, out_scripts = scripts(tpl), scripts(out)
+    tpl_cmp = tpl
+    if 'contact_href' in out or (len(sys.argv) > 2 and 'contact_href' in Path(sys.argv[2]).read_text(encoding='utf-8')):
+        # build.py の contact_href 置換（電話未掲載の店）と同じ変換を型側にも適用
+        tpl_cmp = tpl.replace('href="tel:{{tel_href}}"', 'href="{{contact_href}}"')
+        tpl_cmp = tpl_cmp.replace('>電話で予約する<', '>LINEで予約する<').replace('電話でのご予約・お問い合わせ', 'LINEでのご予約・お問い合わせ')
+    tpl_scripts, out_scripts = scripts(tpl_cmp), scripts(out)
     check('script本数（原本21-生成器/ボット2=19）',
           len(out_scripts) == len(tpl_scripts) == len(scripts(original)) - 2,
           f'生成{len(out_scripts)}')

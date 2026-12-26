@@ -1,0 +1,133 @@
+{
+ "slug": "nail-salon-rym-shiba-k4w7",
+ "shop": "nail salon Rym",
+ "kata": "世界観（tools/sekai-demo）。HPなし型・指定型",
+ "pattern": "no",
+ "photoTier": "②photo-library（sekai-demo/assets/nail、Pexels・目視選別済み）",
+ "images": [
+  {
+   "file": "hero-wide.webp",
+   "license": "Pexels License",
+   "note": "ピンクマニキュア×ニット、横位置",
+   "page": "https://www.pexels.com/photo/woman-with-pink-manicure-939834/",
+   "pexels_id": 939834,
+   "slot": "hero_wide/og"
+  },
+  {
+   "file": "m-onecolor.webp",
+   "license": "Pexels License",
+   "note": "サロンテーブルと赤ワンカラー",
+   "page": "https://www.pexels.com/photo/person-with-red-manicure-3997397/",
+   "pexels_id": 3997397,
+   "slot": "menu1"
+  },
+  {
+   "file": "m-simple.webp",
+   "license": "Pexels License",
+   "note": "グレージュ系シンプル×ニット",
+   "page": "https://www.pexels.com/photo/hands-with-nail-polish-14814957/",
+   "pexels_id": 14814957,
+   "slot": "menu2"
+  },
+  {
+   "file": "m-magnet.webp",
+   "license": "Pexels License",
+   "note": "ピンクグリッターの艶感",
+   "page": "https://www.pexels.com/photo/close-up-of-artistic-pink-manicure-with-glitter-34835283/",
+   "pexels_id": 34835283,
+   "slot": "menu3"
+  },
+  {
+   "file": "m-french.webp",
+   "license": "Pexels License",
+   "note": "フレンチ×リング、上品",
+   "page": "https://www.pexels.com/photo/elegant-hand-with-french-manicure-on-red-velvet-34997560/",
+   "pexels_id": 34997560,
+   "slot": "menu4"
+  },
+  {
+   "file": "m-frenchtip.webp",
+   "license": "Pexels License",
+   "note": "白フレンチのクリーンな手元",
+   "page": "https://www.pexels.com/photo/hand-with-french-tip-nails-13038494/",
+   "pexels_id": 13038494,
+   "slot": "menu5"
+  },
+  {
+   "file": "m-foot.webp",
+   "license": "Pexels License",
+   "note": "フット施術の手元",
+   "page": "https://www.pexels.com/photo/woman-getting-pedicure-done-17056220/",
+   "pexels_id": 17056220,
+   "slot": "menu6"
+  },
+  {
+   "file": "c-session.webp",
+   "license": "Pexels License",
+   "note": "静かな施術空間、顔なし",
+   "page": "https://www.pexels.com/photo/professional-manicure-session-in-salvador-beauty-salon-36876030/",
+   "pexels_id": 36876030,
+   "slot": "craft2"
+  },
+  {
+   "file": "p-hand.webp",
+   "license": "Pexels License",
+   "note": "赤ネイルのエレガントな手元",
+   "page": "https://www.pexels.com/photo/a-hand-with-red-painted-nails-17010954/",
+   "pexels_id": 17010954,
+   "slot": "photo3"
+  },
+  {
+   "file": "p-nude.webp",
+   "license": "Pexels License",
+   "note": "ヌードカラーの上品な仕上がり",
+   "page": "https://www.pexels.com/photo/elegant-hand-with-nude-manicure-in-dubai-setting-41062012/",
+   "pexels_id": 41062012,
+   "slot": "photo4"
+  },
+  {
+   "file": "slide-dark.webp",
+   "license": "Pexels License",
+   "note": "暗い背景にグリッターアクセントの仕上がり手元、横1600x1000。Atmosphere白文字見出しの可読性確保用（明るい写真で見出しが埋もれる監査差し戻し対応、2026-12-20目視選別）。顔特定なし・ブランド名なし",
+   "page": "https://www.pexels.com/photo/28712961/",
+   "pexels_id": 28712961,
+   "slot": "atmosphere"
+  },
+  {
+   "file": "c-gold.webp",
+   "license": "Pexels License",
+   "note": "ゴールドリーフ仕上がり手元、縦900x1125切り出し。slide-gold.webpと同一出典。強み01用（2026-12-20目視選別）",
+   "page": "https://www.pexels.com/photo/elegant-nail-art-with-gold-leaf-design-36207029/",
+   "pexels_id": 36207029,
+   "slot": "craft1"
+  },
+  {
+   "file": "p-color2.webp",
+   "license": "Pexels License",
+   "note": "ブランド名の読めない無地ボトル3本、縦900x1125切り出し（focus 0）。ギャラリーgal4用（2026-12-20目視選別）",
+   "page": "https://www.pexels.com/photo/3631691/",
+   "pexels_id": 3631691,
+   "slot": "gal4"
+  },
+  {
+   "file": "c-care.webp",
+   "license": "Pexels License",
+   "note": "クリア塗布の丁寧な施術手元アップ、縦900x1125。強み03（定額・お直し）用。ブランド名・文字なし、顔特定なし（2026-12-20目視選別、候補8枚から採用）",
+   "page": "https://www.pexels.com/photo/4677845/",
+   "pexels_id": 4677845,
+   "slot": "craft3"
+  },
+  {
+   "file": "p-swatch.webp",
+   "license": "Pexels License",
+   "note": "ヌード系カラーチャートを選ぶ手元、縦900x1125。ギャラリーgal1（カラーを選ぶ時間）用。ブランド名・文字なし、顔特定なし（2026-12-20目視選別、候補8枚から採用）",
+   "page": "https://www.pexels.com/photo/3997379/",
+   "pexels_id": 3997379,
+   "slot": "gal1"
+  }
+ ],
+ "sources": [
+  "nailbook https://nailbook.jp/design/8514595/ ・ /profile/1186572/（住所・営業時間11-19・不定休・LINE @247ydkxx・Instagram・芝公園駅徒歩5分・パラジェル/フィルイン導入・カラー600色以上・パーティション配慮、2026-12-26確認）"
+ ],
+ "noindex": true
+}

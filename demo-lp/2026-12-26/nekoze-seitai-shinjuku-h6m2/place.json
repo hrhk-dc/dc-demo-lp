@@ -1,0 +1,101 @@
+{
+ "name": "ほぐし整体 猫背整体 姿勢リカバリー 新宿店",
+ "address": "東京都渋谷区代々木2-23-1 ニューステイトメナー242",
+ "phone": "050-1880-0703",
+ "hours": "10:00-22:00（最終受付21:00）",
+ "closed": "不定休",
+ "category": "整体",
+ "pattern": "no",
+ "source": [
+  "https://beauty.rakuten.co.jp/s5000056269/",
+  "https://beauty.rakuten.co.jp/s5000056269/access/"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "整体は落ち着いた和の空間表現が合う業種。指定の型。",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "photoTier": "②photo-library（Pexels・商用可）。drive-imagesに整体用が無いため",
+ "images": [
+  {
+   "slot": "hero",
+   "file": "img/hero.webp",
+   "source": "https://www.pexels.com/photo/6560303/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-6560303"
+  },
+  {
+   "slot": "i02",
+   "file": "img/i02.webp",
+   "source": "https://www.pexels.com/photo/5888099/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-5888099"
+  },
+  {
+   "slot": "i03",
+   "file": "img/i03.webp",
+   "source": "https://www.pexels.com/photo/45980/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-45980"
+  },
+  {
+   "slot": "i04",
+   "file": "img/i04.webp",
+   "source": "https://www.pexels.com/photo/6628601/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-6628601"
+  },
+  {
+   "slot": "i05",
+   "file": "img/i05.webp",
+   "source": "https://www.pexels.com/photo/5833316/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-5833316"
+  },
+  {
+   "slot": "i06",
+   "file": "img/i06.webp",
+   "source": "https://www.pexels.com/photo/17428224/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-17428224"
+  },
+  {
+   "slot": "i07",
+   "file": "img/i07.webp",
+   "source": "https://www.pexels.com/photo/6629555/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-6629555"
+  },
+  {
+   "slot": "i08",
+   "file": "img/i08.webp",
+   "source": "https://www.pexels.com/photo/282892/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-282892"
+  },
+  {
+   "slot": "i09",
+   "file": "img/i09.webp",
+   "source": "https://www.pexels.com/photo/6628649/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-6628649"
+  },
+  {
+   "slot": "i10",
+   "file": "img/i10.webp",
+   "source": "https://www.pexels.com/photo/19641818/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-19641818"
+  },
+  {
+   "slot": "i11",
+   "file": "img/i11.webp",
+   "source": "https://www.pexels.com/photo/5240643/",
+   "license": "Pexels License（商用利用可・クレジット不要）",
+   "library_id": "health-5240643"
+  }
+ ],
+ "info_unavailable": "店のHPは無し。メニュー料金は楽天ビューティ掲載の初回向け表示例のみ使用",
+ "menu_note": "料金は楽天ビューティ掲載の初回向けメニュー（2026-12-26確認）の表示例"
+}

@@ -61,6 +61,11 @@ def menu_rows(shop: dict, img_uri) -> str:
 def build(shop: dict) -> str:
     tpl = (HERE / 'template.html').read_text(encoding='utf-8')
     values = flatten(shop)
+    # 電話未掲載の店: contact_href があれば tel: リンクを公式LINE等へ置換（任意・2026-12-26追加）
+    if values.get('contact_href'):
+        tpl = tpl.replace('href="tel:{{tel_href}}"', 'href="{{contact_href}}"')
+        tpl = tpl.replace('>電話で予約する<', '>LINEで予約する<').replace('電話でのご予約・お問い合わせ', 'LINEでのご予約・お問い合わせ')
+        tpl = tpl.replace('電話番号（タップで発信）', values.get('contact_label', '公式LINE（タップで開く）'))
 
     def img_uri(rel):
         p = HERE / 'assets' / rel
