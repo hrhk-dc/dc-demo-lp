@@ -1,0 +1,86 @@
+{
+ "name": "インテリアライフ東京",
+ "address": "東京都練馬区中村北4-6-13 山崎ビル301",
+ "phone": null,
+ "hours": "9:00〜18:00",
+ "closed": "不定休",
+ "industry": "工務店・リフォーム（内装リフォーム）",
+ "official_url": "https://www.interiorlife-tokyo.com",
+ "sourceUrl": "https://www.interiorlife-tokyo.com/information",
+ "website": true,
+ "features": [
+  "職人直営店。相談から施工・アフターフォローまで自社の職人が担当",
+  "2Kを1Lにする間仕切り変更、和室から洋室への変更、ダイノックシート工事に対応",
+  "相談・見積り無料。現地調査でヒアリング・現状確認・採寸",
+  "賃貸マンションの原状回復、オフィス・店舗の内装リニューアルも対応",
+  "対応エリアは練馬区を中心に近郊"
+ ],
+ "info_unavailable": {
+  "phone": "公式サイト（トップ・事業所概要・施工の流れ・業務内容）に電話番号の掲載なし。電話枠はメール（mailto）に置き換え"
+ },
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "sample_path": "miseru-samples/lp-100000-photo.html",
+  "reason": "内装リフォームの無料相談・見積りという単一の申込みへ一直線に誘導できるため。バッチ内でLP型が未使用で型の分散にもなる"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-02-living.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-21-bedroom.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-14-kids-room.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-23-hand-plane.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-15-study.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-20-dining.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-04-kitchen.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-19-tools.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  }
+ ],
+ "photo_tier": "①Gemini参照画像ストック（工務店・単体）",
+ "removed_date_items": "該当なし（サンプルに日付入りお知らせ無し）"
+}
