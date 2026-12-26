@@ -1,0 +1,74 @@
+{
+ "name": "アイエヌ住建株式会社",
+ "address": "東京都中野区中央1-17-1",
+ "phone": "03-3366-3360",
+ "hours": null,
+ "closed": null,
+ "industry": "工務店・リフォーム",
+ "official_url": "http://www.in-juken.co.jp/",
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=%E4%B8%AD%E9%87%8E",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "見積り・相談の問い合わせへ一直線に誘導する工事業のためLP型（型は全件LP。型分散は後続で差し替え候補）"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-16-bathroom.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-17-consultation.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-14-kids-room.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}

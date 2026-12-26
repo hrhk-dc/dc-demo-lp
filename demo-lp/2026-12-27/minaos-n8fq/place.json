@@ -1,0 +1,74 @@
+{
+ "name": "株式会社Minaos",
+ "address": "東京都狛江市和泉本町1-1-20",
+ "phone": "03-3480-9502",
+ "hours": null,
+ "closed": null,
+ "industry": "工務店・リフォーム",
+ "official_url": "http://minaos.co.jp/",
+ "sourceUrl": "https://paint.jp/shibu/b05-tama/",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "見積り・相談の問い合わせへ一直線に誘導する工事業のためLP型（型は全件LP。型分散は後続で差し替え候補）"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-07-garden.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-06-wood-deck.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-17-consultation.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
