@@ -1,0 +1,24 @@
+{
+ "name": "enchante",
+ "industry": "理容室",
+ "address": "〒811-1323 福岡県福岡市南区弥永1-35-6",
+ "phone": "092-581-9397",
+ "hours": "平日9:00〜19:30／土日祝8:30〜17:00",
+ "regularHoliday": "毎週月曜日・第2第3火曜日",
+ "kata": "wa",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100890",
+ "images": [
+  "barber-04-exterior-entrance.jpg",
+  "barber-01-interior-chair.jpg",
+  "barber-05-fade-cut-back.jpg",
+  "barber-33-scissors-hands.jpg",
+  "barber-09-dark-wood-interior.jpg",
+  "barber-07-reception-waiting.jpg",
+  "barber-14-head-spa-hands.jpg",
+  "barber-26-hot-towel-hands.jpg",
+  "barber-27-styling-back.jpg",
+  "barber-03-tools-flatlay.jpg",
+  "barber-35-reception-counter.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

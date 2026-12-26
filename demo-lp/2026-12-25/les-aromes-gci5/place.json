@@ -9,16 +9,17 @@
   "s": "https://tabelog.com/tokyo/A1309/A130905/13262261"
  },
  "images": [
-  "https://www.pexels.com/photo/2104568/",
-  "https://www.pexels.com/photo/1438672/",
-  "https://www.pexels.com/photo/370984/",
-  "https://www.pexels.com/photo/2992311/",
-  "https://www.pexels.com/photo/546945/",
-  "https://www.pexels.com/photo/12260179/",
-  "https://www.pexels.com/photo/5807020/",
-  "https://www.pexels.com/photo/8251352/",
-  "https://www.pexels.com/photo/8791276/",
-  "https://www.pexels.com/photo/16260573/",
-  "https://www.pexels.com/photo/11851422/"
- ]
+  "dining-common-02-counter-seats.jpg",
+  "dining-common-07-table-setting.jpg",
+  "dining-common-05-kitchen-chef-back.jpg",
+  "dining-common-12-bar-counter.jpg",
+  "dining-common-06-chef-plate-wiping.jpg",
+  "dining-common-14-fresh-vegetables.jpg",
+  "dining-steak-05-wine-appetizer.jpg",
+  "dining-common-18-booth-seats.jpg",
+  "dining-common-13-chef-knife-sharpening.jpg",
+  "dining-common-15-ceramic-dishware.jpg",
+  "dining-common-19-interior-lighting-ikebana.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
 }

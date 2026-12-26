@@ -1,0 +1,24 @@
+{
+ "name": "北立川歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "〒190-0003 東京都立川市栄町3-43-3 たかすぎビル103",
+ "phone": "042-534-9944",
+ "hours": "9:00〜13:00／15:00〜19:00",
+ "regularHoliday": "水曜・日曜・祝日",
+ "kata": "corp",
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/",
+ "images": [
+  "dental-04-exterior.jpg",
+  "dental-01-reception.jpg",
+  "dental-02-treatment-room.jpg",
+  "dental-14-orthodontics-wire.jpg",
+  "dental-27-wood-treatment-room.jpg",
+  "dental-34-counseling-room.jpg",
+  "dental-23-kids-space.jpg",
+  "dental-31-waiting-plants.jpg",
+  "dental-07-waiting-sofa.jpg",
+  "dental-21-chair-window.jpg",
+  "dental-32-sterilization-corner.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

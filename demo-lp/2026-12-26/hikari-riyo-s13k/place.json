@@ -1,0 +1,24 @@
+{
+ "name": "ひかり理容院",
+ "industry": "理容室",
+ "address": "〒885-0086 宮崎県都城市久保原町11-2",
+ "phone": "0986-22-5213",
+ "hours": "8:30〜19:00",
+ "regularHoliday": "毎週月曜日・第3日曜日",
+ "kata": "wa",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100947",
+ "images": [
+  "barber-17-exterior-dusk.jpg",
+  "barber-25-wa-modern-interior.jpg",
+  "barber-02-shaving-hands.jpg",
+  "barber-23-ear-cut-hands.jpg",
+  "barber-12-mirror-station.jpg",
+  "barber-16-plants-sofa.jpg",
+  "barber-08-shaving-brush-cream.jpg",
+  "barber-11-towel-warmer.jpg",
+  "barber-19-blow-dry-back.jpg",
+  "barber-36-tools-care-hands.jpg",
+  "barber-15-chair-closeup.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

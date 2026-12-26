@@ -7,16 +7,17 @@
  "source": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
  "source_url": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
  "images": [
-  "https://www.pexels.com/photo/8134847/",
-  "https://www.pexels.com/photo/5089178/",
-  "https://www.pexels.com/photo/5711890/",
-  "https://www.pexels.com/photo/5974301/",
-  "https://www.pexels.com/photo/6058444/",
-  "https://www.pexels.com/photo/6438762/",
-  "https://www.pexels.com/photo/6933853/",
-  "https://www.pexels.com/photo/6958146/",
-  "https://www.pexels.com/photo/7031595/",
-  "https://www.pexels.com/photo/7045916/",
-  "https://www.pexels.com/photo/7214451/"
- ]
+  "koumuten-22-exterior-dusk.jpg",
+  "koumuten-10-carpenter.jpg",
+  "koumuten-19-tools.jpg",
+  "koumuten-23-hand-plane.jpg",
+  "koumuten-17-consultation.jpg",
+  "reform-08-measuring.jpg",
+  "koumuten-18-blueprint-model.jpg",
+  "koumuten-04-kitchen.jpg",
+  "koumuten-01-exterior.jpg",
+  "reform-22-open-plan-ldk.jpg",
+  "reform-02-kitchen.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
 }

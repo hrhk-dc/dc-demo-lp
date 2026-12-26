@@ -7,16 +7,17 @@
  "source": "エキテン公開メール（2026-12-21確認）",
  "source_url": "https://www.ekiten.jp/shop_20526103/",
  "images": [
-  "https://www.pexels.com/photo/5240643/",
-  "https://www.pexels.com/photo/5833316/",
-  "https://www.pexels.com/photo/5888099/",
-  "https://www.pexels.com/photo/6560291/",
-  "https://www.pexels.com/photo/6560303/",
-  "https://www.pexels.com/photo/6628601/",
-  "https://www.pexels.com/photo/6628611/",
-  "https://www.pexels.com/photo/6628649/",
-  "https://www.pexels.com/photo/6629555/",
-  "https://www.pexels.com/photo/17428224/",
-  "https://www.pexels.com/photo/19641818/"
- ]
+  "sekkotsu-02-treatment-beds.jpg",
+  "sekkotsu-17-towels-supplies.jpg",
+  "sekkotsu-06-neck-shoulders.jpg",
+  "sekkotsu-24-lower-back-therapy.jpg",
+  "sekkotsu-05-manual-back.jpg",
+  "sekkotsu-29-staff-back-treatment.jpg",
+  "sekkotsu-13-counseling.jpg",
+  "sekkotsu-07-stretch-guidance.jpg",
+  "sekkotsu-23-shoulder-blade-stretch.jpg",
+  "sekkotsu-18-bed-closeup.jpg",
+  "sekkotsu-08-posture-check.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
 }

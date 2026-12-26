@@ -1,0 +1,24 @@
+{
+ "name": "メンズサロン エクシア",
+ "industry": "美容室・理容室",
+ "address": "〒165-0032 東京都中野区鷺宮1-30-13",
+ "phone": "03-3330-3455",
+ "hours": "平日11:00〜20:30／土日9:00〜18:30（最終受付）",
+ "regularHoliday": "お電話でご確認ください",
+ "kata": "wa",
+ "source_url": "https://exiad.biz/",
+ "images": [
+  "barber-32-exterior-night.jpg",
+  "barber-29-private-booth.jpg",
+  "barber-05-fade-cut-back.jpg",
+  "barber-27-styling-back.jpg",
+  "barber-09-dark-wood-interior.jpg",
+  "barber-12-mirror-station.jpg",
+  "barber-19-blow-dry-back.jpg",
+  "barber-20-bottles-shelf.jpg",
+  "barber-33-scissors-hands.jpg",
+  "barber-10-razor-hands.jpg",
+  "barber-15-chair-closeup.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

@@ -1,0 +1,24 @@
+{
+ "name": "千駄木 豆の木はり灸整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "〒113-0022 東京都文京区千駄木3丁目31-9 グローリア初穂千駄木104号室",
+ "phone": "03-5809-0154",
+ "hours": "月〜土祝 9:00〜12:30／月〜金 16:00〜20:30",
+ "regularHoliday": "日曜日",
+ "kata": "wa",
+ "source_url": "https://mamenoki0801.com/access/",
+ "images": [
+  "sekkotsu-01-interior-tatami.jpg",
+  "sekkotsu-05-manual-back.jpg",
+  "sekkotsu-06-neck-shoulders.jpg",
+  "sekkotsu-24-lower-back-therapy.jpg",
+  "sekkotsu-02-treatment-beds.jpg",
+  "sekkotsu-04-waiting.jpg",
+  "sekkotsu-13-counseling.jpg",
+  "sekkotsu-18-bed-closeup.jpg",
+  "sekkotsu-07-stretch-guidance.jpg",
+  "sekkotsu-08-posture-check.jpg",
+  "sekkotsu-03-reception.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

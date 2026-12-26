@@ -1,0 +1,24 @@
+{
+ "name": "number hair",
+ "industry": "美容室・理容室",
+ "address": "〒350-0216 埼玉県坂戸市柳町7-1",
+ "phone": "070-8585-6168",
+ "hours": "9:00〜20:00",
+ "regularHoliday": "毎週月曜日",
+ "kata": "wa",
+ "source_url": "https://number-hair.com/",
+ "images": [
+  "hair-salon-05-reception.jpg",
+  "barber-21-bright-interior.jpg",
+  "hair-salon-03-cutting.jpg",
+  "barber-22-kids-chair.jpg",
+  "barber-29-private-booth.jpg",
+  "hair-salon-08-mirror-lighting.jpg",
+  "hair-salon-02-shampoo-basin.jpg",
+  "barber-24-tools-case-sterilizer.jpg",
+  "hair-salon-19-finished-medium.jpg",
+  "hair-salon-40-style-updo-arrange-back.jpg",
+  "barber-06-shampoo-hands.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

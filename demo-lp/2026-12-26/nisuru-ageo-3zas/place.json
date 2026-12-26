@@ -1,0 +1,24 @@
+{
+ "name": "NISURU 上尾店",
+ "industry": "美容室・理容室",
+ "address": "〒362-0035 埼玉県上尾市仲町1-7-27 アークエムビル2F",
+ "phone": "048-788-1920",
+ "hours": "9:00〜21:00",
+ "regularHoliday": "不定休",
+ "kata": "wa",
+ "source_url": "https://nisuru-hair.jp/salon/ageo/",
+ "images": [
+  "hair-salon-01-interior-set.jpg",
+  "hair-salon-03-cutting.jpg",
+  "hair-salon-17-counseling-color-chart.jpg",
+  "hair-salon-15-blow-dry.jpg",
+  "hair-salon-08-mirror-lighting.jpg",
+  "hair-salon-05-reception.jpg",
+  "hair-salon-02-shampoo-basin.jpg",
+  "hair-salon-07-color-tools-flatlay.jpg",
+  "hair-salon-19-finished-medium.jpg",
+  "hair-salon-14-finished-bob.jpg",
+  "hair-salon-12-color-foil.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}

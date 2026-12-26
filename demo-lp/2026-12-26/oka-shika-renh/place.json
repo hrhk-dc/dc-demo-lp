@@ -1,0 +1,24 @@
+{
+ "name": "岡歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "〒180-0013 東京都武蔵野市西久保3-2-22 イノグリーンフォレスト1階",
+ "phone": "0422-51-1184",
+ "hours": "10:00〜13:00／14:00〜19:00",
+ "regularHoliday": "水曜・木曜・日曜・祝日",
+ "kata": "corp",
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/",
+ "images": [
+  "dental-28-entrance.jpg",
+  "dental-01-reception.jpg",
+  "dental-05-treatment-chair.jpg",
+  "dental-06-hygienist-hands.jpg",
+  "dental-02-treatment-room.jpg",
+  "dental-20-powder-corner.jpg",
+  "dental-07-waiting-sofa.jpg",
+  "dental-31-waiting-plants.jpg",
+  "dental-34-counseling-room.jpg",
+  "dental-21-chair-window.jpg",
+  "dental-08-sterilizer-tray.jpg"
+ ],
+ "image_source": "Gemini Drive stock"
+}
