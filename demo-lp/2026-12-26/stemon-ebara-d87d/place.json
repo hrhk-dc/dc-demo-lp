@@ -1,0 +1,77 @@
+{
+ "name": "ステモン荏原校",
+ "address": "東京都品川区荏原6-16-12 サウスキャッスル402",
+ "phone": "070-3513-2515",
+ "hours": "平日 10:00 — 18:00",
+ "closed": "お問い合わせください",
+ "industry": "学習塾・習い事",
+ "official_url": "https://www.stemon.net/schools/ebara/",
+ "sourceUrl": "https://www.stemon.net/schools/ebara/",
+ "kata": {
+  "name": "pop",
+  "label": "ポップ",
+  "reason": "小学1〜3年生向けのものづくり教室。明るく親しみやすい雰囲気で保護者に安心感を伝えられ、学習塾の目安（ポップ・LP）にも合うためポップ型。",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "juku_17_1.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_02",
+   "file": "juku_13_1.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_03",
+   "file": "@robot-photo/robot-7869236.webp",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_04",
+   "file": "juku_17_3.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_05",
+   "file": "juku_18_1.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_06",
+   "file": "juku_13_4.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_07",
+   "file": "juku_17_4.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_08",
+   "file": "juku_13_2.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_09",
+   "file": "juku_11_4.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_10",
+   "file": "@robot-photo/robot-5665500.webp",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  },
+  {
+   "slot": "image_11",
+   "file": "juku_17_2.jpg",
+   "source": "Drive Gemini参照画像 juku（単体）＋ Pexels（robot-photo: 5665500, 7869236、人物の顔なし）"
+  }
+ ],
+ "info_unavailable": {
+  "closed_day": "公式教室ページに定休日の記載なし（営業時間は平日10:00〜18:00の記載のみ）",
+  "price": "公式教室ページに月謝の記載なし"
+ }
+}

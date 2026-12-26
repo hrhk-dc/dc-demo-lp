@@ -1,0 +1,76 @@
+{
+ "name": "和田工業株式会社",
+ "address": "栃木県宇都宮市今泉町21",
+ "phone": "028-621-0511",
+ "hours": "お電話でご確認ください",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム（設備工事）",
+ "official_url": "http://www.wadakogyo.com/",
+ "sourceUrl": "http://www.wadakogyo.com/company",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "官公庁・ビル・工場まで手がける設備工事会社で、創業年・有資格者数・ISOなど信頼と実績の見せ方が要るためコーポレート型。",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-gemini/koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-gemini/koumuten-08-foundation.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-gemini/koumuten-18-blueprint-model.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-gemini/koumuten-17-consultation.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-gemini/koumuten-15-study.jpg",
+   "source": "Drive Gemini参照画像 koumuten（単体）"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "公式サイトに営業時間・定休日の記載なし"
+ }
+}
