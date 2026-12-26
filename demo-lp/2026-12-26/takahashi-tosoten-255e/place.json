@@ -1,0 +1,84 @@
+{
+ "name": "株式会社髙橋塗装店",
+ "industry": "工務店・リフォーム",
+ "address": "東京都板橋区若木2-34-2",
+ "phone": "03-6906-8046",
+ "hours": null,
+ "closed": null,
+ "website": "http://takahashitosoten.jp/",
+ "website_status": "既存サイトあり",
+ "features": [
+  "板橋区を拠点に一都三県はもちろん茨城・群馬・長野などでも施工実績を重ね、外壁・屋根から防水、内部塗装まで幅広く手がけられている点が印象に残りました。",
+  "一級塗装技能士や外壁塗装診断士が在籍し、未経験の方にも社長自ら技術を指導される体制は、髙橋塗装店さまならではの大きな魅力だと感じております。"
+ ],
+ "sourceUrl": "http://takahashitosoten.jp/",
+ "emailSource": "https://paint.jp/shibu/b03-itabashi/",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まい・職人仕事の落ち着いた品のある見せ方が合う工務店・リフォーム会社のため（工務店をコーポレートに偏らせない分散も考慮）",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-25-staff-carpenter-framing-back.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-11-timber-beams.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-07-garden.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}

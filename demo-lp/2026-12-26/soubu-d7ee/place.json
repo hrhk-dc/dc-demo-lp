@@ -1,0 +1,84 @@
+{
+ "name": "株式会社装武",
+ "industry": "工務店・リフォーム",
+ "address": "東京都足立区六木3-19-11",
+ "phone": "03-3628-5981",
+ "hours": null,
+ "closed": null,
+ "website": "http://www.sou-bu.co.jp/",
+ "website_status": "既存サイトあり",
+ "features": [
+  "1984年の創業から40年以上外装工事やリフォームを手がけ、下地をはがさずに補修して活かす独自の「SBアートサイディング改修工法」を持たれている点が印象に残りました。",
+  "「自身が感動できる仕事」を追求する姿勢と装飾左官のデザイン提案は、装武さまならではの大きな魅力だと感じております。"
+ ],
+ "sourceUrl": "http://www.sou-bu.co.jp/",
+ "emailSource": "https://paint.jp/shibu/b04-adachi/",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まい・職人仕事の落ち着いた品のある見せ方が合う工務店・リフォーム会社のため（工務店をコーポレートに偏らせない分散も考慮）",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-23-hand-plane.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-08-foundation.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-24-wood-stove-living.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}

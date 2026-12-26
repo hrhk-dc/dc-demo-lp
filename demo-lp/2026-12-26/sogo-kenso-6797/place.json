@@ -1,0 +1,84 @@
+{
+ "name": "株式会社総合建装",
+ "industry": "工務店・リフォーム",
+ "address": "東京都豊島区南長崎5-7-9",
+ "phone": "03-3953-0880",
+ "hours": null,
+ "closed": null,
+ "website": "http://www.sogokenso.jp",
+ "website_status": "既存サイトあり",
+ "features": [
+  "「誠実な施工と工期の厳守・安全施工を第一に」を掲げ、外壁補修からシーリング・防水まで改修工事を一貫して手がけられている点が印象に残りました。",
+  "国家資格を持つベテラン社員が各現場の管理施工に責任を持つ体制は、総合建装さまならではの大きな魅力だと感じております。"
+ ],
+ "sourceUrl": "http://www.sogokenso.jp",
+ "emailSource": "https://paint.jp/shibu/b03-toshima/",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼・実績・会社らしさが要る建設・改修会社のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-09-framing.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-25-staff-carpenter-framing-back.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-08-foundation.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-11-timber-beams.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-10-carpenter.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-18-blueprint-model.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}

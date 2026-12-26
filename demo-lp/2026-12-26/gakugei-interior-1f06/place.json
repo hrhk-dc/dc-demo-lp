@@ -1,0 +1,84 @@
+{
+ "name": "有限会社学芸インテリア",
+ "industry": "工務店・リフォーム",
+ "address": "東京都目黒区中央町1-16-12",
+ "phone": "03-3713-7943",
+ "hours": null,
+ "closed": null,
+ "website": null,
+ "website_status": "掲載URLあり（k2-homes.com）だが2026-12-26時点で接続不可",
+ "features": [
+  "昭和26年の創業から目黒区中央町で住まいの工事を続け、「デザイン・スタイルより使いやすさを優先します」という方針を掲げられている点が印象に残りました。",
+  "内装や水まわりから耐震・断熱の改修まで幅広く対応されている点も、学芸インテリアさまならではの魅力だと感じております。"
+ ],
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=%E7%9B%AE%E9%BB%92",
+ "emailSource": "https://www.recaco.net/search?act=area&area_sub_id[]=%E7%9B%AE%E9%BB%92",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼・実績・会社らしさが要る建設・改修会社のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-15-study.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-21-bedroom.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-14-kids-room.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-07-garden.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}

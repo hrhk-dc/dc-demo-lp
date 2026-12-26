@@ -1,0 +1,84 @@
+{
+ "name": "株式会社ＷＩＴＨフローリング",
+ "industry": "工務店・リフォーム",
+ "address": "東京都世田谷区下馬3-8-8",
+ "phone": "03-3424-8068",
+ "hours": null,
+ "closed": null,
+ "website": "http://www.with-f.com",
+ "website_status": "既存サイトあり",
+ "features": [
+  "体育館・教室・店舗・住宅・マンションなど床施工を専門とし、本社を含めた4つの支店のネットワークで対応されている点が印象に残りました。",
+  "日本フローリング工業会などの団体に加入し、床の工事ひと筋に取り組まれている姿勢は、ＷＩＴＨフローリングさまならではの大きな魅力だと感じております。"
+ ],
+ "sourceUrl": "http://www.with-f.com",
+ "emailSource": "https://paint.jp/shibu/b02-setagaya/",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まい・職人仕事の落ち着いた品のある見せ方が合う工務店・リフォーム会社のため（工務店をコーポレートに偏らせない分散も考慮）",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-24-wood-stove-living.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-23-hand-plane.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-21-bedroom.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-15-study.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-19-tools.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}

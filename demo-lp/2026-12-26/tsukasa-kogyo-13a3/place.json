@@ -1,0 +1,84 @@
+{
+ "name": "有限会社司工業",
+ "industry": "工務店・リフォーム",
+ "address": "東京都江東区北砂5-17-48",
+ "phone": "03-3644-7521",
+ "hours": null,
+ "closed": null,
+ "website": "https://tsukasa-kougyou.jp/",
+ "website_status": "既存サイトあり",
+ "features": [
+  "創業48年、「暮らしに寄り添う、まちの工事屋さん」として内装・外装・屋根・防水工事に対応されている点が印象に残りました。",
+  "小さな工事でも伺い、住まいのお困りごとにすぐ駆けつける姿勢は、司工業さまならではの大きな魅力だと感じております。"
+ ],
+ "sourceUrl": "https://tsukasa-kougyou.jp/",
+ "emailSource": "https://www.recaco.net/search?act=area&area_sub_id[]=%E6%B1%9F%E6%9D%B1",
+ "info_unavailable": {
+  "hours": "公式サイト・名簿に記載なし（髙橋塗装店は平日8:00-17:00、富士P＆Bは平日9:00-17:00を公式サイトで確認しデモに記載）",
+  "closed": "記載なし"
+ },
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "住まい・職人仕事の落ち着いた品のある見せ方が合う工務店・リフォーム会社のため（工務店をコーポレートに偏らせない分散も考慮）",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-09-framing.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-10-carpenter.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-25-staff-carpenter-framing-back.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-08-foundation.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-18-blueprint-model.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-03-atrium.jpg",
+   "source": "Gemini参照画像ストック（drive-images/koumuten、単体画像）",
+   "tier": 1
+  }
+ ],
+ "note": "※写真はイメージ（実物ではない）注記あり"
+}
