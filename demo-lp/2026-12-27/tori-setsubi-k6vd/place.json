@@ -1,0 +1,72 @@
+{
+ "name": "トリタ設備工事株式会社",
+ "address": "栃木県栃木市大平町西水代2767番地（〒329-4423）",
+ "phone": "0282-43-5211",
+ "hours": "9:00 — 17:00",
+ "closed": "土曜・日曜・祝祭日",
+ "industry": "工務店・リフォーム（空調・給排水・電気設備工事）",
+ "official_url": "https://toritasetsubi.com/",
+ "sourceUrl": "https://toritasetsubi.com/about_us/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "昭和50年創業、建設業許可6業種、市の庁舎・学校・浄水場の元請け実績を軸にする設備工事会社で、信頼と実績を前面に出せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-32-sub-water-heater-install.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-62-electrical-lighting-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-66-kitchen-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-33-sub-electrical-lighting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-58-water-heater-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-43-blueprint-model-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-56-consultation-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-26-staff-plumbing-kitchen-pipes.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-60-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-51-insulation-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  }
+ ]
+}
