@@ -1,0 +1,117 @@
+{
+ "name": "有限会社プラマーエンジニアリング",
+ "display_name": "プラマーエンジニアリング（大きな店名表示のはみ出し防止のため表示は社名部分。title・フッター©は有限会社付き）",
+ "address": "東京都中野区中央5-38-13 メゾンドール臼井B201",
+ "phone": "03-3383-0059",
+ "hours": "09:00〜18:00",
+ "closed": "日曜・祝日",
+ "industry": "給排水・水回りリフォーム",
+ "area": "東京都中野区（営業エリア関東全域）",
+ "representative": "代表取締役 山田和弘",
+ "founded": "1990年",
+ "features": [
+  "中野区ひとすじ約30年（1990年設立）",
+  "個人向け水回り・内外装リフォーム／増改築、10年保証のアフターサービス",
+  "企業向け給水管更生（室内工事実質1日半・10年保証）・排水管更生（立て管1系統1日、即日使用可）",
+  "1級・2級管工事施工監理技士、給水装置主任技術者、各種管更生工事施工監理技士"
+ ],
+ "sourceUrl": "https://www.purama.co.jp/",
+ "official_url": "https://www.purama.co.jp/",
+ "sourceCheckedAt": "2026-12-26",
+ "existingWebsite": true,
+ "info_unavailable": {
+  "access_note": "最寄駅・徒歩分数は未確認のため載せず、対応エリア（関東全域）を表示",
+  "prices": "未取得のため工事メニューは価格なし",
+  "works_numbers": "実績件数・口コミは未取得のため不掲載"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "個人向けリフォームと法人・管理組合向けの管更生工事の2事業、有資格者・設立年など信頼と会社らしさが要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "build": {
+  "tool": "tools/sample-placeholders/apply.py corp → out-3/tools/corp_strip.py（PLANS/AIボットscript・標準装備帯・MISERU+リンク除去、noindex追加）",
+  "preflight": "ALL OK"
+ },
+ "photoTier": "①Gemini参照画像ストック（koumuten単体）",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "../../assets/koumuten-gemini/koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_02",
+   "file": "../../assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_03",
+   "file": "../../assets/koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_04",
+   "file": "../../assets/koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_05",
+   "file": "../../assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_06",
+   "file": "../../assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_07",
+   "file": "../../assets/koumuten-gemini/koumuten-02-living.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_08",
+   "file": "../../assets/koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_09",
+   "file": "../../assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_10",
+   "file": "../../assets/koumuten-gemini/koumuten-15-study.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  },
+  {
+   "slot": "image_11",
+   "file": "../../assets/koumuten-gemini/koumuten-13-washitsu.jpg",
+   "source": "Drive「★MISERU＋／参照画像」koumuten（Gemini生成・単体画像）",
+   "license": "自社生成（Gemini）",
+   "note": "実物ではないため注記あり"
+  }
+ ]
+}
