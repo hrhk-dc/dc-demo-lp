@@ -1,0 +1,74 @@
+{
+ "name": "髪工房 LEWON 1994",
+ "address": "〒225-0021 神奈川県横浜市青葉区すすき野2-7-11",
+ "phone": "045-902-5223",
+ "hours": "9:00 — 19:00",
+ "closed": "毎週月曜日、第2・3火曜日",
+ "industry": "理容室",
+ "official_url": "",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100394",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店予約へ一直線の理容室向けにLP型（型は全件LP。型分散は後チェックで差し替え候補）"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber-01-interior-chair.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber-02-shaving-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber-04-exterior-entrance.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber-07-reception-waiting.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber-06-shampoo-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber-24-tools-case-sterilizer.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber-03-tools-flatlay.jpg",
+   "source": "Gemini参照画像ストック 理容室（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
