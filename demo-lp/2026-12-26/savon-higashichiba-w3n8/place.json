@@ -1,0 +1,111 @@
+{
+ "name": "カットハウス Savon",
+ "address": "千葉県千葉市中央区東千葉2-8-14 ミサクハイツ1F",
+ "phone": "043-255-8331",
+ "industry": "美容室・理容室",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100348",
+ "sources": [
+  "https://www.japanbarbersearch.jp/ja/shop/100348"
+ ],
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "雰囲気・空間の写真で選ばれる店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "features": "カット＋シャンプーやシェービング単品など、目的に合わせて選べるメニューをそろえていらっしゃるところが印象に残りました。；JR東千葉駅が最寄りで、朝9時から夜7時まで営業されている通いやすい理容室だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "file": "hero.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-12-mirror-station.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "atm.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-21-bright-interior.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-33-scissors-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-14-head-spa-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-24-tools-case-sterilizer.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "mp.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-25-wa-modern-interior.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-23-ear-cut-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-27-styling-back.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-28-barber-pole.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-22-kids-chair.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g5.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-07-reception-waiting.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-36-tools-care-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-26-hot-towel-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-31-products-shelf.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-18-eyebrow-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  }
+ ]
+}

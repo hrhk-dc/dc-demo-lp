@@ -1,0 +1,66 @@
+{
+ "name": "蕎麦忠次郎蔵",
+ "address": "埼玉県行田市忍1丁目4-6",
+ "phone": "048-556-9988",
+ "industry": "飲食・高単価",
+ "sourceUrl": "https://chocotabi-saitama.jp/gourmet/20280/",
+ "sources": [
+  "https://chocotabi-saitama.jp/gourmet/20280/",
+  "https://chujiro.chu.jp/"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "和の落ち着いた高級感が合う飲食店のため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "features": "国登録有形文化財の足袋蔵「旧忠次郎商店」の店蔵を改装した蕎麦店でいらっしゃるところが印象に残りました。；信州戸隠産のそば粉を使った手打ち蕎麦や、行田名物のゼリーフライ、蕎麦打ち教室も魅力だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/dining-soba-02-soba-making.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/dining-common-09-entrance-hallway.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/dining-soba-01-soba-tempura.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/dining-common-04-exterior-dusk.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/dining-common-15-ceramic-dishware.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/dining-common-03-private-room.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/dining-common-13-chef-knife-sharpening.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/dining-common-07-table-setting.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/dining-common-09-entrance-hallway.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/dining-common-06-chef-plate-wiping.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/dining-common-18-booth-seats.jpg"
+  }
+ ]
+}

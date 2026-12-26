@@ -1,0 +1,112 @@
+{
+ "name": "バルビエーレ 名波",
+ "address": "千葉県千葉市中央区都町1-9-45",
+ "phone": "043-214-7800",
+ "industry": "美容室・理容室",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100350",
+ "sources": [
+  "https://www.japanbarbersearch.jp/ja/shop/100350",
+  "http://www.club78.com"
+ ],
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "雰囲気・空間の写真で選ばれる店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "features": "60年以上にわたり、お子様から年配の方まで通われてきた千葉市の床屋でいらっしゃるところが印象に残りました。；洋館風のレンガ造りの外観や、ロールカーテンで仕切る半個室、4台分の駐車場など、細やかな心配りも魅力だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "file": "hero.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-32-exterior-night.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "atm.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-07-reception-waiting.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-13-color-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-30-massage-chair-shampoo.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-35-reception-counter.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "mp.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-29-private-booth.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-05-fade-cut-back.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-13-color-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-04-exterior-entrance.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-29-private-booth.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g5.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-35-reception-counter.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-33-scissors-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-36-tools-care-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-14-head-spa-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-11-towel-warmer.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  }
+ ]
+}

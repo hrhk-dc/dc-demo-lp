@@ -1,0 +1,111 @@
+{
+ "name": "ヘアーサロンブラボン",
+ "address": "980-0804 宮城県仙台市青葉区大町2-5-10",
+ "phone": "022-225-5087",
+ "industry": "理容室",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100202",
+ "sources": [
+  "https://www.japanbarbersearch.jp/ja/shop/100202"
+ ],
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "雰囲気・空間の写真で選ばれる店のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "features": "朝9時から夕方6時半まで営業し、仙台市地下鉄東西線の大町西公園駅が最寄りの理容室でいらっしゃるところが印象に残りました。；街なかで通いやすい、地域に根ざしたお店だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "file": "hero.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-01-interior-chair.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "atm.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-25-wa-modern-interior.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-09-dark-wood-interior.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-27-styling-back.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "c3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-17-exterior-dusk.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "mp.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-15-chair-closeup.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-26-hot-towel-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-34-brushing-back.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-12-mirror-station.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-16-plants-sofa.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "g5.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-24-tools-case-sterilizer.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-02-shaving-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-03-tools-flatlay.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-06-shampoo-hands.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  },
+  {
+   "file": "m4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像・理容室）barber-31-products-shelf.jpg",
+   "tier": "①",
+   "license": "自社生成"
+  }
+ ]
+}

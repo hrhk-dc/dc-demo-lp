@@ -1,0 +1,66 @@
+{
+ "name": "お茶とお惣菜のパオ",
+ "address": "栃木県下都賀郡壬生町通町8-11",
+ "phone": "0282-82-0064",
+ "industry": "飲食・高単価",
+ "sourceUrl": "http://ocha-pao.com/",
+ "sources": [
+  "http://ocha-pao.com/",
+  "http://ocha-pao.com"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "和の落ち着いた高級感が合う飲食店のため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "features": "文久二年（1862年）に酒屋として始まり、現在はお茶とお惣菜のお店として続けてこられたところが印象に残りました。；日本茶インストラクターの店主さまが、お茶の淹れ方のご相談にも応じていらっしゃる点も魅力だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/dining-cafe-04-strawberry-cake-tea.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/dining-common-15-ceramic-dishware.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/dining-common-14-fresh-vegetables.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/dining-common-07-table-setting.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/dining-common-08-server-tray.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/dining-common-17-window-seats.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/dining-common-19-interior-lighting-ikebana.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/dining-bakery-01-bakery-shelf.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/dining-common-09-entrance-hallway.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/dining-common-21-reservation-desk.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/dining-common-02-counter-seats.jpg"
+  }
+ ]
+}

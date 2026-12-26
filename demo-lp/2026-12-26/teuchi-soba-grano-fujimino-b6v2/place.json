@@ -1,0 +1,66 @@
+{
+ "name": "手打蕎麦 ぐらの",
+ "address": "埼玉県ふじみ野市大井816番地4",
+ "phone": "049-264-0337",
+ "industry": "飲食・高単価",
+ "sourceUrl": "https://grano.jp/?page_id=19",
+ "sources": [
+  "https://grano.jp/?page_id=19",
+  "https://grano.jp/"
+ ],
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "和の落ち着いた高級感が合う飲食店のため",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "features": "昭和51年創業、川越街道の大井宿で、地元三芳町と北海道・音威子府産、二つの産地のそば粉を使われているところが印象に残りました。；冷たいそばには本枯れ節、温かいそばには鯖節と、だしも引き分けていらっしゃる点も魅力だと感じます。",
+ "photoTier": "①Gemini Drive stock（★MISERU＋／参照画像）単体。出典は各画像indexまたは下記",
+ "info_unavailable": "メニュー料金・営業時間の一部は未取得のため表示例/お問い合わせ表記",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/dining-soba-01-soba-tempura.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/dining-common-01-dining-room.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/dining-soba-02-soba-making.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/dining-common-11-terrace-garden.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/dining-common-07-table-setting.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/dining-common-17-window-seats.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/dining-common-18-booth-seats.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/dining-common-05-kitchen-chef-back.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/dining-common-11-terrace-garden.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/dining-common-13-chef-knife-sharpening.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/dining-common-15-ceramic-dishware.jpg"
+  }
+ ]
+}
