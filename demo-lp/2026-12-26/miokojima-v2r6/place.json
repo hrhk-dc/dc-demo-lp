@@ -1,0 +1,73 @@
+{
+ "name": "Mio Kojima（ミオ コジマ）",
+ "industry": "飲食・高単価",
+ "address": "東京都中央区銀座7-18-12 銀座川岐ビル1F",
+ "phone": "03-3541-2901",
+ "hours": "18:00 — 23:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "料理と空間の雰囲気で選ばれる店のため世界観型",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "source_url": "https://tabelog.com/tokyo/A1313/A131301/13292153/",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-06-chef-plate-wiping"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-01-dining-room"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-14-fresh-vegetables"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-05-wine-appetizer"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-07-table-setting"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dining-sushi-05-fish-cutting-hands"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-06-dessert"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-19-interior-lighting-ikebana"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-17-window-seats"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-21-reservation-desk"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-15-ceramic-dishware"
+  }
+ ],
+ "info_unavailable": {}
+}

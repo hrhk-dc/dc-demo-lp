@@ -1,0 +1,73 @@
+{
+ "name": "町田歯科・矯正歯科",
+ "industry": "歯科",
+ "address": "東京都町田市原町田4-6-8 Speranza町田2階",
+ "phone": "042-851-8618",
+ "hours": "9:30-13:00／14:00-18:30",
+ "closed": "祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼感と診療情報の整理が要る歯科のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://machida-shika.com/",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-32-sterilization-corner"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-28-entrance"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-09-whitening-hands"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-17-ct-xray-room"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-29-intraoral-camera"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-13-implant-model"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-20-powder-corner"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-24-tablet-hands"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-14-orthodontics-wire"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-02-treatment-room"
+  }
+ ],
+ "info_unavailable": {}
+}

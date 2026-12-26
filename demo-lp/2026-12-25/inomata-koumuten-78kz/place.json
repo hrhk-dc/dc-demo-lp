@@ -3,20 +3,74 @@
  "industry": "工務店・リフォーム",
  "address": "東京都府中市本宿町4-28-16",
  "phone": "042-364-3988",
- "kata": "corp",
- "source": "https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/mokuzotaishin.files/R8List.pdf",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る工務店のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
  "source_url": "https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/mokuzotaishin.files/R8List.pdf",
+ "checked": "2026-12-26",
  "images": [
-  "https://www.pexels.com/photo/1571467/",
-  "https://www.pexels.com/photo/1743226/",
-  "https://www.pexels.com/photo/5089178/",
-  "https://www.pexels.com/photo/5711890/",
-  "https://www.pexels.com/photo/5974301/",
-  "https://www.pexels.com/photo/6058444/",
-  "https://www.pexels.com/photo/6438762/",
-  "https://www.pexels.com/photo/6933853/",
-  "https://www.pexels.com/photo/6958146/",
-  "https://www.pexels.com/photo/7031595/",
-  "https://www.pexels.com/photo/7045916/"
- ]
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-02-living"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-09-framing"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-04-kitchen"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-16-bathroom"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-10-carpenter"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-11-timber-beams"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-23-hand-plane"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-03-atrium"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-17-consultation"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-19-tools"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-18-blueprint-model"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "公開掲載なし",
+  "closed": "公開掲載なし"
+ }
 }

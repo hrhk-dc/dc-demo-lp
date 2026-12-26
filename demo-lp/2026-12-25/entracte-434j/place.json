@@ -3,20 +3,71 @@
  "industry": "飲食・高単価",
  "address": "東京都港区北青山2-9-9 外苑いちょうの杜3F",
  "phone": "050-1792-5703",
- "kata": "sekai",
- "source": "食べログ店舗ページ",
+ "hours": "18:00 — 23:00",
+ "closed": "水・日曜（不定あり）",
+ "kata": {
+  "name": "sekai",
+  "reason": "料理と空間の雰囲気で選ばれる店のため世界観型",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
  "source_url": "https://tabelog.com/tokyo/A1306/A130603/13316526/",
+ "checked": "2026-12-26",
  "images": [
-  "https://www.pexels.com/photo/370984/",
-  "https://www.pexels.com/photo/546945/",
-  "https://www.pexels.com/photo/1438672/",
-  "https://www.pexels.com/photo/2104568/",
-  "https://www.pexels.com/photo/2992311/",
-  "https://www.pexels.com/photo/5807020/",
-  "https://www.pexels.com/photo/8251352/",
-  "https://www.pexels.com/photo/8791276/",
-  "https://www.pexels.com/photo/11851422/",
-  "https://www.pexels.com/photo/12260179/",
-  "https://www.pexels.com/photo/16260573/"
- ]
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-02-counter-seats"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-06-chef-plate-wiping"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-05-wine-appetizer"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-07-table-setting"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-03-private-room"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-14-fresh-vegetables"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-15-ceramic-dishware"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-03-sirloin"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-13-chef-knife-sharpening"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-06-dessert"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-05-kitchen-chef-back"
+  }
+ ],
+ "info_unavailable": {}
 }

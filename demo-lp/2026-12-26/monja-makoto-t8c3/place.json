@@ -1,0 +1,76 @@
+{
+ "name": "月島もんじゃ お好み焼き 誠",
+ "industry": "飲食・高単価",
+ "address": "東京都中央区月島1-22-1 114",
+ "phone": "03-5859-0044",
+ "hours": "11:30 — 24:00",
+ "closed": "お店にご確認ください",
+ "kata": {
+  "name": "sekai",
+  "reason": "料理と空間の雰囲気で選ばれる店のため世界観型",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "source_url": "https://monja-makoto.com/",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dining-steak-01-teppan-steak"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-03-wood-interior"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-06-karaage-beer"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-05-kitchen-chef-back"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-05-sake"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-18-booth-seats"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-02-counter-seats"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-01-counter-lantern"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-03-private-room"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-16-staff-greeting"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-12-bar-counter"
+  }
+ ],
+ "info_unavailable": {
+  "closed": "公式サイトの定休日表記が不明確",
+  "photo": "Geminiストックにもんじゃ・お好み焼きの料理写真がないため、鉄板焼き・和の店内・飲み物を使用"
+ }
+}

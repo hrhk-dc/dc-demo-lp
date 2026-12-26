@@ -1,0 +1,73 @@
+{
+ "name": "ヘアーサロンＮＩＷＡ",
+ "industry": "理容室",
+ "address": "〒921-8106 金沢市十一屋町14-2",
+ "phone": "076-242-2949",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日と第1・第3火曜日",
+ "kata": {
+  "name": "wa",
+  "reason": "地域の理容室の落ち着いた雰囲気に合う和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100590",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-01-interior-chair"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-33-scissors-hands"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-03-tools-flatlay"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-11-towel-warmer"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-05-fade-cut-back"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-08-shaving-brush-cream"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-07-reception-waiting"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-27-styling-back"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-20-bottles-shelf"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-10-razor-hands"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-28-barber-pole"
+  }
+ ],
+ "info_unavailable": {}
+}

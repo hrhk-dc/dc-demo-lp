@@ -1,0 +1,73 @@
+{
+ "name": "たかはしBarBer",
+ "industry": "理容室",
+ "address": "〒997-0101 山形県鶴岡市羽黒町町屋字村中18-1",
+ "phone": "0235-62-3383",
+ "hours": "8:30〜19:00",
+ "closed": "毎週月曜日と第1火曜日・第3日曜日",
+ "kata": {
+  "name": "wa",
+  "reason": "地域の理容室の落ち着いた雰囲気に合う和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/101049",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-09-dark-wood-interior"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-23-ear-cut-hands"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-15-chair-closeup"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-13-color-hands"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-34-brushing-back"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-26-hot-towel-hands"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-16-plants-sofa"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-19-blow-dry-back"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-31-products-shelf"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-36-tools-care-hands"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-12-mirror-station"
+  }
+ ],
+ "info_unavailable": {}
+}

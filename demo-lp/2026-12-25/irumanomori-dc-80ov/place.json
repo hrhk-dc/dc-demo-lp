@@ -2,23 +2,72 @@
  "name": "いるまの森デンタルクリニック",
  "industry": "歯科",
  "address": "埼玉県入間市河原町1-3入間市駅前ビル204",
- "phone": "",
- "kata": "corp",
- "source": {
-  "esrc": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108003601&kikanKbn=3&prefCd=11",
-  "s": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108003601&kikanKbn=3&prefCd=11"
+ "phone": "04-2941-3924",
+ "hours": "10:00-13:00／14:00-18:30",
+ "closed": "火・土曜、祝日、GW、お盆、年末年始",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼感と診療情報の整理が要る歯科のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
  },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108003601&kikanKbn=3&prefCd=11",
+ "checked": "2026-12-26",
  "images": [
-  "https://www.pexels.com/photo/8459996/",
-  "https://www.pexels.com/photo/287237/",
-  "https://www.pexels.com/photo/5355921/",
-  "https://www.pexels.com/photo/31786503/",
-  "https://www.pexels.com/photo/7787975/",
-  "https://www.pexels.com/photo/3654597/",
-  "https://www.pexels.com/photo/4269276/",
-  "https://www.pexels.com/photo/4269491/",
-  "https://www.pexels.com/photo/5794073/",
-  "https://www.pexels.com/photo/7262938/",
-  "https://www.pexels.com/photo/6809634/"
- ]
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-02-treatment-room"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-06-hygienist-hands"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-10-kids-room"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-23-kids-space"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-14-orthodontics-wire"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-05-treatment-chair"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-16-care-products-shelf"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-31-waiting-plants"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-27-wood-treatment-room"
+  }
+ ],
+ "info_unavailable": {}
 }

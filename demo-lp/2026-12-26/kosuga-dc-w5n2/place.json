@@ -1,0 +1,73 @@
+{
+ "name": "こすが歯科医院",
+ "industry": "歯科",
+ "address": "東京都府中市府中町1-8-13 村田ビル2F",
+ "phone": "042-352-1551",
+ "hours": "9:30-13:00／14:00-18:00（土 10:00-17:30）",
+ "closed": "木・日曜、祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼感と診療情報の整理が要る歯科のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://fuchu-tmdkosuga.com/",
+ "checked": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-05-treatment-chair"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-36-reception-items"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-26-perio-tools"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-08-sterilizer-tray"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-18-microscope"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-17-ct-xray-room"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-29-intraoral-camera"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-12-teeth-model"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-34-counseling-room"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-15-corridor"
+  }
+ ],
+ "info_unavailable": {}
+}
