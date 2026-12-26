@@ -1,0 +1,75 @@
+{
+ "name": "株式会社エムオーエフ",
+ "address": "東京都豊島区東池袋5-3-2",
+ "phone": "0120-114-434",
+ "hours": "9:00 — 17:00",
+ "closed": "土日祝日",
+ "industry": "工務店・リフォーム（建築塗装・外装内装工事）",
+ "official_url": "http://www.mof1637.com/",
+ "sourceUrl": "http://www.mof1637.com/about.html",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "昭和21年の創業以来、官公庁施設を含む改修工事の経験と許認可・加盟団体を軸にする会社で、信頼と実績を前面に出せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-23-exterior-roof-siding.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-25-staff-exterior-painting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-63-balcony-waterproof.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-35-sub-roof-painting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-65-roof-painting-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-43-blueprint-model-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-56-consultation-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-30-sub-exterior-entrance-carport.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-60-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-46-roof-work-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "料金は掲載あるが店自身のためデモには載せない。施工実績の個別内容は未取得。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
