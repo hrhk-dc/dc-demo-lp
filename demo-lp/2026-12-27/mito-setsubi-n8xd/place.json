@@ -1,0 +1,75 @@
+{
+ "name": "株式会社水戸設備工業",
+ "address": "栃木県宇都宮市御幸ヶ原町143番地47（〒321-0982）",
+ "phone": "028-662-1823",
+ "hours": "お電話・フォームで受付",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム（空調・衛生設備工事）",
+ "official_url": "https://www.mitosetsubi.com/",
+ "sourceUrl": "https://www.mitosetsubi.com/about/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "大正12年創業の設備工事会社で、官公庁取引や長い実績を前面に出すコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-gemini/reform-26-staff-plumbing-kitchen-pipes.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-gemini/reform-58-water-heater-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-gemini/reform-56-consultation-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-gemini/reform-32-sub-water-heater-install.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-gemini/reform-66-kitchen-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-gemini/reform-14-window-insulation.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-gemini/reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-gemini/reform-16-tools-materials.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-gemini/reform-51-insulation-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-gemini/reform-43-blueprint-model-hands.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
