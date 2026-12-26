@@ -1,0 +1,75 @@
+{
+ "name": "株式会社佐藤塗装",
+ "address": "群馬県安中市安中4015-5（〒379-0116）",
+ "phone": "027-395-4383",
+ "hours": "お電話でご確認ください",
+ "closed": "お電話でご確認ください",
+ "industry": "工務店・リフォーム（外壁・屋根塗装）",
+ "official_url": "https://www.sato-paint.co.jp",
+ "sourceUrl": "https://www.sato-paint.co.jp/company/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "住宅だけでなく橋などの公共事業も手がけた「信頼と実績」を軸にする塗装専門店で、会社の信頼感を前面に出せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-25-staff-exterior-painting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-09-exterior-painted.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-65-roof-painting-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-63-balcony-waterproof.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-34-sub-waterproofing-balcony.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-35-sub-roof-painting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-42-exterior-paint-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-16-tools-materials.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-30-sub-exterior-entrance-carport.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-44-entrance-approach.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "営業時間・定休日は掲載なし（お電話で確認と表示）。料金は掲載あるが店自身のためデモには載せない。メールは会社概要に掲載の個人名風Gmail（後チェックで送付可否を再確認）。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
