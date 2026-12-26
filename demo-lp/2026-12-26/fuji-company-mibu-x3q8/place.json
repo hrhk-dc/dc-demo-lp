@@ -1,0 +1,75 @@
+{
+ "name": "フジカンパニー",
+ "address": "栃木県下都賀郡壬生町駅東町9-23-3",
+ "phone": "0282-82-9393",
+ "hours": "電話受付 8:00〜20:00",
+ "closed": null,
+ "industry": "ハウスクリーニング・エアコンクリーニング",
+ "official_url": "https://www.fujicompany.info/",
+ "sourceUrl": "https://www.fujicompany.info/aboutus.html",
+ "pattern": "hp",
+ "kata": {
+  "name": "pop",
+  "label": "ポップ",
+  "reason": "家庭向けハウスクリーニングで親しみと分かりやすさが要るためポップ型。エアコン等のメニューを見せ、無料見積へ誘導する。",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "photoTier": 4,
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/hero.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/4440525/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/p02.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/7587368/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/p03.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/7168012/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/p04.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/8031914/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/p05.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/28576627/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/p06.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/4239116/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/p07.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/9462296/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/p08.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/7534571/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/p09.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/34622752/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/p10.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/10568267/ 目視選別、人物は顔なし"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/p11.webp",
+   "source": "Pexels（商用可・クレジット不要）https://www.pexels.com/photo/16592625/ 目視選別、人物は顔なし"
+  }
+ ]
+}
