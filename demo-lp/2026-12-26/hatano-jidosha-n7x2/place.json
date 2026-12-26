@@ -1,0 +1,72 @@
+{
+ "name": "畑野自動車株式会社",
+ "industry": "自動車整備・車検・板金",
+ "address": "〒340-0028 埼玉県草加市谷塚1-22-21",
+ "phone": "048-924-2581",
+ "hours": "10:00 — 18:00",
+ "closed": "火曜日",
+ "kata": {
+  "name": "corp",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.facebook.com/carshatano/posts/pfbid0KxRErVJ9UvGNaeq76yAYLYQ4hif8jEPMN65mUj2RRfsE9ATx4Y8DCTaBQdFzx2oSl",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/shaken-22-workshop-wide.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-22-workshop-wide.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/shaken-02-lift-check.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-02-lift-check.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/shaken-05-engine-room.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-05-engine-room.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/shaken-10-mechanic-hands.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-10-mechanic-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/shaken-03-brake-check.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-03-brake-check.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/shaken-08-underbody.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-08-underbody.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/shaken-11-tools.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-11-tools.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/shaken-17-alignment-wheel.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-17-alignment-wheel.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/shaken-26-staff-hands-engine.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-26-staff-hands-engine.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/shaken-12-reception.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-12-reception.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/shaken-14-factory-exterior.webp",
+   "source": "Gemini Drive stock car-inspect/shaken-14-factory-exterior.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

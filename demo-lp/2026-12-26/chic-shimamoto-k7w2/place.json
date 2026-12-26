@@ -1,0 +1,72 @@
+{
+ "name": "シックシマモト",
+ "industry": "理容室",
+ "address": "〒730-0051 広島県広島市中区大手町5-2-21",
+ "phone": "082-246-4525",
+ "hours": "9:30 — 20:00",
+ "closed": "毎週月曜日",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100733",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-09-dark-wood-interior.webp",
+   "source": "Gemini Drive stock barber/barber-09-dark-wood-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-28-barber-pole.webp",
+   "source": "Gemini Drive stock barber/barber-28-barber-pole.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-01-interior-chair.webp",
+   "source": "Gemini Drive stock barber/barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-33-scissors-hands.webp",
+   "source": "Gemini Drive stock barber/barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-12-mirror-station.webp",
+   "source": "Gemini Drive stock barber/barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-15-chair-closeup.webp",
+   "source": "Gemini Drive stock barber/barber-15-chair-closeup.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-35-reception-counter.webp",
+   "source": "Gemini Drive stock barber/barber-35-reception-counter.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-11-towel-warmer.webp",
+   "source": "Gemini Drive stock barber/barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-03-tools-flatlay.webp",
+   "source": "Gemini Drive stock barber/barber-03-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-34-brushing-back.webp",
+   "source": "Gemini Drive stock barber/barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-17-exterior-dusk.webp",
+   "source": "Gemini Drive stock barber/barber-17-exterior-dusk.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

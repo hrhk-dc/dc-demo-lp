@@ -1,0 +1,72 @@
+{
+ "name": "一デンタルパーク",
+ "industry": "歯科",
+ "address": "埼玉県川越市新宿町3-15-15",
+ "phone": "049-257-5979",
+ "hours": "平日 9:30〜13:00・14:30〜19:00（火・木は18:00まで）／土 9:30〜14:00",
+ "closed": "日曜・祝日",
+ "kata": {
+  "name": "corp",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1125297900&kikanKbn=3&prefCd=11",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/dental-02-treatment-room.webp",
+   "source": "Gemini Drive stock dental/dental-02-treatment-room.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/dental-31-waiting-plants.webp",
+   "source": "Gemini Drive stock dental/dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/dental-01-reception.webp",
+   "source": "Gemini Drive stock dental/dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/dental-06-hygienist-hands.webp",
+   "source": "Gemini Drive stock dental/dental-06-hygienist-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/dental-22-scaling-hands.webp",
+   "source": "Gemini Drive stock dental/dental-22-scaling-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/dental-12-teeth-model.webp",
+   "source": "Gemini Drive stock dental/dental-12-teeth-model.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/dental-10-kids-room.webp",
+   "source": "Gemini Drive stock dental/dental-10-kids-room.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/dental-07-waiting-sofa.webp",
+   "source": "Gemini Drive stock dental/dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/dental-32-sterilization-corner.webp",
+   "source": "Gemini Drive stock dental/dental-32-sterilization-corner.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/dental-34-counseling-room.webp",
+   "source": "Gemini Drive stock dental/dental-34-counseling-room.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/dental-04-exterior.webp",
+   "source": "Gemini Drive stock dental/dental-04-exterior.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

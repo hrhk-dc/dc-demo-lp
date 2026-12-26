@@ -1,0 +1,72 @@
+{
+ "name": "ヘアーサロンハマシマ",
+ "industry": "理容室",
+ "address": "〒349-0122 埼玉県蓮田市上2-2-19",
+ "phone": "048-768-1710",
+ "hours": "8:30 — 19:00",
+ "closed": "毎週月曜日・第2・第3火曜日",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100058",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-01-interior-chair.webp",
+   "source": "Gemini Drive stock barber/barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-32-exterior-night.webp",
+   "source": "Gemini Drive stock barber/barber-32-exterior-night.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-12-mirror-station.webp",
+   "source": "Gemini Drive stock barber/barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-33-scissors-hands.webp",
+   "source": "Gemini Drive stock barber/barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-19-blow-dry-back.webp",
+   "source": "Gemini Drive stock barber/barber-19-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-24-tools-case-sterilizer.webp",
+   "source": "Gemini Drive stock barber/barber-24-tools-case-sterilizer.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-21-bright-interior.webp",
+   "source": "Gemini Drive stock barber/barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-11-towel-warmer.webp",
+   "source": "Gemini Drive stock barber/barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-05-fade-cut-back.webp",
+   "source": "Gemini Drive stock barber/barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-08-shaving-brush-cream.webp",
+   "source": "Gemini Drive stock barber/barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-20-bottles-shelf.webp",
+   "source": "Gemini Drive stock barber/barber-20-bottles-shelf.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

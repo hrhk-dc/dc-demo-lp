@@ -1,0 +1,72 @@
+{
+ "name": "ボディライフ整体院 練馬・石神井公園店",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都練馬区石神井町3丁目20-19 グラン・シャリオ石神井701",
+ "phone": "03-6913-1578",
+ "hours": "9:00 — 20:00",
+ "closed": "水曜日・日曜日",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://bodylife-nerima-shakujii.jp/commercial-law",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/shinkyu-07-private-room-wood.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-07-private-room-wood.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/shinkyu-06-pelvis-hands-back.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-06-pelvis-hands-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/shinkyu-03-reception-waiting.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-03-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/shinkyu-29-postpartum-room.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-29-postpartum-room.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/shinkyu-13-counseling-hands-model.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-13-counseling-hands-model.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/shinkyu-22-lower-back-hands.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-22-lower-back-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/shinkyu-15-waiting-plants.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-15-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/shinkyu-08-towels-shelf.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-08-towels-shelf.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/shinkyu-31-reception-back.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-31-reception-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/shinkyu-32-bedside-tray.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-32-bedside-tray.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/shinkyu-24-corridor.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-24-corridor.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

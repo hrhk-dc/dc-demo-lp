@@ -1,0 +1,72 @@
+{
+ "name": "BONO hair",
+ "industry": "理容室",
+ "address": "〒501-3257 岐阜県関市新田12-3",
+ "phone": "0575-23-9497",
+ "hours": "9:00 — 19:00",
+ "closed": "毎週月曜日・第1火曜日・第3日曜日",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100532",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-12-mirror-station.webp",
+   "source": "Gemini Drive stock barber/barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-05-fade-cut-back.webp",
+   "source": "Gemini Drive stock barber/barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-21-bright-interior.webp",
+   "source": "Gemini Drive stock barber/barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-27-styling-back.webp",
+   "source": "Gemini Drive stock barber/barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-19-blow-dry-back.webp",
+   "source": "Gemini Drive stock barber/barber-19-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-13-color-hands.webp",
+   "source": "Gemini Drive stock barber/barber-13-color-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-01-interior-chair.webp",
+   "source": "Gemini Drive stock barber/barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-20-bottles-shelf.webp",
+   "source": "Gemini Drive stock barber/barber-20-bottles-shelf.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-33-scissors-hands.webp",
+   "source": "Gemini Drive stock barber/barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-07-reception-waiting.webp",
+   "source": "Gemini Drive stock barber/barber-07-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-28-barber-pole.webp",
+   "source": "Gemini Drive stock barber/barber-28-barber-pole.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

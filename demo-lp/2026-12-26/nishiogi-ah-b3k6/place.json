@@ -1,0 +1,72 @@
+{
+ "name": "西荻動物病院",
+ "industry": "ペットサロン・動物病院",
+ "address": "東京都杉並区西荻北4丁目9-2",
+ "phone": "03-3395-1013",
+ "hours": "9:00〜12:00・14:30〜19:00",
+ "closed": "水曜日",
+ "kata": {
+  "name": "pop",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "sourceUrl": "https://nishiogi.lifemate-vh.com/",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/pet-09-vet-reception-dog.webp",
+   "source": "Gemini Drive stock pet/pet-09-vet-reception-dog.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/pet-06-cat-vet-exam.webp",
+   "source": "Gemini Drive stock pet/pet-06-cat-vet-exam.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/pet-07-vet-consultation-room.webp",
+   "source": "Gemini Drive stock pet/pet-07-vet-consultation-room.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/pet-08-vet-treatment-room.webp",
+   "source": "Gemini Drive stock pet/pet-08-vet-treatment-room.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/pet-19-dog-dental-check.webp",
+   "source": "Gemini Drive stock pet/pet-19-dog-dental-check.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/pet-20-dog-cat-together.webp",
+   "source": "Gemini Drive stock pet/pet-20-dog-cat-together.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/pet-12-hotel-cat-room.webp",
+   "source": "Gemini Drive stock pet/pet-12-hotel-cat-room.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/pet-18-dog-nail-trim.webp",
+   "source": "Gemini Drive stock pet/pet-18-dog-nail-trim.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/pet-14-hotel-dog-beds.webp",
+   "source": "Gemini Drive stock pet/pet-14-hotel-dog-beds.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/pet-05-dog-finished-poodle.webp",
+   "source": "Gemini Drive stock pet/pet-05-dog-finished-poodle.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/pet-11-hotel-dog-playroom.webp",
+   "source": "Gemini Drive stock pet/pet-11-hotel-dog-playroom.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

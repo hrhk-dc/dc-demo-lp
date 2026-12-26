@@ -1,0 +1,72 @@
+{
+ "name": "いとう矯正歯科",
+ "industry": "歯科",
+ "address": "埼玉県狭山市祇園4-59 日佑ビル3階",
+ "phone": "04-2958-4188",
+ "hours": "10:00〜13:00・15:00〜19:30（日は異なります）",
+ "closed": "木曜日（ほか隔週の休診あり）",
+ "kata": {
+  "name": "corp",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1101759700&kikanKbn=3&prefCd=11",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/dental-14-orthodontics-wire.webp",
+   "source": "Gemini Drive stock dental/dental-14-orthodontics-wire.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/dental-21-chair-window.webp",
+   "source": "Gemini Drive stock dental/dental-21-chair-window.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/dental-01-reception.webp",
+   "source": "Gemini Drive stock dental/dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/dental-12-teeth-model.webp",
+   "source": "Gemini Drive stock dental/dental-12-teeth-model.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/dental-24-tablet-hands.webp",
+   "source": "Gemini Drive stock dental/dental-24-tablet-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/dental-34-counseling-room.webp",
+   "source": "Gemini Drive stock dental/dental-34-counseling-room.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/dental-31-waiting-plants.webp",
+   "source": "Gemini Drive stock dental/dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/dental-17-ct-xray-room.webp",
+   "source": "Gemini Drive stock dental/dental-17-ct-xray-room.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/dental-33-ceramic-shade.webp",
+   "source": "Gemini Drive stock dental/dental-33-ceramic-shade.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/dental-29-intraoral-camera.webp",
+   "source": "Gemini Drive stock dental/dental-29-intraoral-camera.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/dental-28-entrance.webp",
+   "source": "Gemini Drive stock dental/dental-28-entrance.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

@@ -1,0 +1,72 @@
+{
+ "name": "ヘア倶楽部イシガサキ",
+ "industry": "理容室",
+ "address": "〒893-1206 鹿児島県肝属郡肝付町前田869-5",
+ "phone": "0994-65-7373",
+ "hours": "8:00 — 18:30",
+ "closed": "毎週月曜日・第3日曜日",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100118",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-25-wa-modern-interior.webp",
+   "source": "Gemini Drive stock barber/barber-25-wa-modern-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-04-exterior-entrance.webp",
+   "source": "Gemini Drive stock barber/barber-04-exterior-entrance.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-27-styling-back.webp",
+   "source": "Gemini Drive stock barber/barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-10-razor-hands.webp",
+   "source": "Gemini Drive stock barber/barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-08-shaving-brush-cream.webp",
+   "source": "Gemini Drive stock barber/barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-36-tools-care-hands.webp",
+   "source": "Gemini Drive stock barber/barber-36-tools-care-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-07-reception-waiting.webp",
+   "source": "Gemini Drive stock barber/barber-07-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-26-hot-towel-hands.webp",
+   "source": "Gemini Drive stock barber/barber-26-hot-towel-hands.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-31-products-shelf.webp",
+   "source": "Gemini Drive stock barber/barber-31-products-shelf.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-34-brushing-back.webp",
+   "source": "Gemini Drive stock barber/barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-16-plants-sofa.webp",
+   "source": "Gemini Drive stock barber/barber-16-plants-sofa.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

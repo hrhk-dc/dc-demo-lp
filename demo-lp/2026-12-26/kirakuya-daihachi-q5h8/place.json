@@ -1,0 +1,72 @@
+{
+ "name": "株式会社木楽屋大八",
+ "industry": "工務店・リフォーム",
+ "address": "千葉県千葉市中央区花輪町38-22",
+ "phone": "043-488-6676",
+ "hours": "お電話にてご確認ください",
+ "closed": "お電話にてご確認ください",
+ "kata": {
+  "name": "corp",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/koumuten-10-carpenter.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-10-carpenter.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/koumuten-02-living.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-02-living.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/koumuten-04-kitchen.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-04-kitchen.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/koumuten-16-bathroom.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-16-bathroom.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/koumuten-17-consultation.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-17-consultation.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/koumuten-28-staff-blueprint-hands.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-28-staff-blueprint-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/koumuten-05-entrance-doma.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-05-entrance-doma.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/koumuten-13-washitsu.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-13-washitsu.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/koumuten-01-exterior.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-01-exterior.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/koumuten-20-dining.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-20-dining.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/koumuten-11-timber-beams.webp",
+   "source": "Gemini Drive stock koumuten/koumuten-11-timber-beams.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}

@@ -1,0 +1,72 @@
+{
+ "name": "サンメディカル鍼灸整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都中央区入船1-2-9 八丁堀MFビル1F",
+ "phone": "03-3555-7600",
+ "hours": "10:00 — 19:30",
+ "closed": "お盆・年末年始",
+ "kata": {
+  "name": "wa",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://sunmedical-seikotsuin.com/category/%e7%be%8e%e5%ae%b9%e9%8d%bc%e7%81%b8/",
+ "sourceCheckedAt": "2026-12-26",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/shinkyu-05-treatment-bed.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-05-treatment-bed.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/shinkyu-02-acupuncture-hands-back.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-02-acupuncture-hands-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/shinkyu-01-interior-bed.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-01-interior-bed.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/shinkyu-09-shiatsu-hands-shoulder.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-09-shiatsu-hands-shoulder.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/shinkyu-04-moxa-tools.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-04-moxa-tools.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/shinkyu-25-beauty-acupuncture-hands.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-25-beauty-acupuncture-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/shinkyu-03-reception-waiting.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-03-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/shinkyu-08-towels-shelf.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-08-towels-shelf.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/shinkyu-32-bedside-tray.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-32-bedside-tray.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/shinkyu-07-private-room-wood.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-07-private-room-wood.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/shinkyu-22-lower-back-hands.webp",
+   "source": "Gemini Drive stock shinkyu/shinkyu-22-lower-back-hands.jpg"
+  }
+ ],
+ "photoTier": "①Gemini Drive stock"
+}
