@@ -1,0 +1,83 @@
+{
+ "name": "馬場自動車工業",
+ "address": "〒360-0021 埼玉県熊谷市平戸1954-2",
+ "phone": "050-1724-4835",
+ "hours": "9:00〜18:00",
+ "closed": "日曜・祝日",
+ "industry": "輸入車・外車の車検整備／故障修理／鈑金塗装",
+ "areas": "熊谷市・鴻巣市・行田市・深谷市・本庄市",
+ "sourceUrl": "https://babajidoshakogyo-car-repair.jp/",
+ "sourceCheckedAt": "2026-12-26",
+ "existingWebsite": true,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "輸入車の信頼・技術説明・修理実績を見せる会社型が合う",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/自動車総合/auto-general-10-diagnostic.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "02",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-08-glossy-body.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "03",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/車検・整備/shaken-02-lift-check.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "04",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-02-spray-painting.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "05",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/車検・整備/shaken-03-brake-check.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "06",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-07-color-matching.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "07",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-18-frame-measuring.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "08",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-15-before-damage.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "09",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-16-after-repair.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "10",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-09-headlight-polish.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  },
+  {
+   "slot": "11",
+   "source": "photo-stock-gemini（Gemini生成ストック・段階①）/板金塗装/bankin-23-final-wipe.jpg",
+   "license": "自社Gemini生成ストック（Drive「★MISERU＋／参照画像」）"
+  }
+ ],
+ "info_unavailable": {
+  "founded": "公式に記載なし（載せていない）",
+  "staff": "公式に記載なし",
+  "equipment": "公式に記載なし",
+  "prices": "店の料金は載せていない"
+ },
+ "photoTier": "① Geminiストック（車検・整備／板金塗装／自動車総合の単体画像のみ。人物は後ろ姿・防護マスク・手元のみ、ロゴ・ナンバー可読なし）。車種は国産風の汎用イメージのため注記あり",
+ "reviewsNote": "お客様の声は転載せず未使用"
+}

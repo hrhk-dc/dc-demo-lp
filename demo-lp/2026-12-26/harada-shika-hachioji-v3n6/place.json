@@ -1,0 +1,75 @@
+{
+ "name": "原田歯科医院",
+ "address": "東京都八王子市川口町3411-5",
+ "phone": "042-654-1684",
+ "hours": "月・火・木・金 9:00〜11:30／14:00〜18:30、土 9:00〜11:30／14:00〜16:30、水曜は第1午前のみ・第3/5は終日（第2/4休診）、日曜は月2回診療（医院案内の表のとおり）",
+ "closed": "日曜（月2回診療）・祝日・第2/4水曜・第1水曜午後・学会参加等の不定期休診",
+ "industry": "歯科",
+ "sourceUrl": "https://haradashika.jp/",
+ "sourceCheckedAt": "2026-12-26",
+ "kata": {
+  "name": "pop",
+  "label": "ポップ",
+  "reason": "スペシャルニーズ歯科・訪問診療・麻酔下治療など、障がいのある方やご家族にも親しみやすく診療案内を並べて見せたいためポップ型。診療メニューを並べ、電話予約へ誘導する。",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "shika_01_1.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_02",
+   "file": "shika_03_1.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_03",
+   "file": "shika_07_1.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_04",
+   "file": "shika_02_2.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_05",
+   "file": "shika_01_4.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_06",
+   "file": "shika_07_2.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_07",
+   "file": "shika_09_2.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_08",
+   "file": "shika_08_2.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_09",
+   "file": "shika_03_4.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_10",
+   "file": "shika_05_1.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  },
+  {
+   "slot": "image_11",
+   "file": "shika_01_2.webp",
+   "source": "Drive Gemini参照画像ストック shika（単体、顔特定・ロゴなしを目視確認）→webp変換"
+  }
+ ],
+ "info_unavailable": "診療料金（プライスリストは画像）は未取得のためメニューは価格表記なし／診療時間の祝日・不定期休診はカレンダー確認とし断定しない／年末年始休診等の日付入りお知らせ・医師名は掲載せず",
+ "photoTier": "①Gemini参照画像ストック(shika単体)"
+}
