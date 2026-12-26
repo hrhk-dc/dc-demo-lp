@@ -1,0 +1,15 @@
+{
+ "name": "ヴォーガ ヘア デザイン",
+ "industry": "美容室・理容室",
+ "address": "〒275-0011 千葉県習志野市大久保1-17-11 YAMADAビルA号室",
+ "phone": "047-476-2272",
+ "hours": "平日12:00〜22:00・土日祝9:00〜20:00",
+ "closed": "毎週月曜日・不定火曜日",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100354",
+ "kata": {
+  "name": "corp",
+  "reason": "営業時間・料金・アクセスを分かりやすく見せたいためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}

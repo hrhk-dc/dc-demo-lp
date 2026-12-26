@@ -1,0 +1,15 @@
+{
+ "name": "ヘアサロン ミスノ",
+ "industry": "美容室・理容室",
+ "address": "〒273-0005 千葉県船橋市本町4-6-18 1F",
+ "phone": "047-422-0277",
+ "hours": "9:00〜19:00",
+ "closed": "毎週月曜日・第2第3火曜日",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100355",
+ "kata": {
+  "name": "corp",
+  "reason": "駅近・料金・店主の経歴など情報を分かりやすく見せたいためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}

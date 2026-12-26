@@ -1,0 +1,15 @@
+{
+ "name": "cafe89",
+ "industry": "飲食・高単価（カフェ）",
+ "address": "神奈川県高座郡寒川町宮山75-7",
+ "phone": "0467-73-8029",
+ "hours": "11:00〜17:00",
+ "closed": "土日祝日",
+ "source_url": "https://cafe89.hp.peraichi.com/",
+ "kata": {
+  "name": "pop",
+  "reason": "明るく親しみやすいカフェのためポップ型",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}

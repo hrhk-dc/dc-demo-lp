@@ -1,0 +1,15 @@
+{
+ "name": "S-hiroz",
+ "industry": "理容室",
+ "address": "〒933-0941 富山県高岡市内免3-1-12",
+ "phone": "0766-23-4523",
+ "hours": "9:00〜19:00",
+ "closed": "毎週月曜日・第1火曜日・第3日曜日",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100618",
+ "kata": {
+  "name": "corp",
+  "reason": "料金・カード対応など情報の分かりやすさが要る理容室のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}

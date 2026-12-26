@@ -1,0 +1,15 @@
+{
+ "name": "狭山翁",
+ "industry": "飲食・高単価（そば）",
+ "address": "埼玉県所沢市小手指南1-17-34",
+ "phone": "042-903-9940",
+ "hours": "11:30〜17:00",
+ "closed": "月曜日（祝日は営業、火曜日に振替休業）",
+ "source_url": "http://okina.annaiban.net/",
+ "kata": {
+  "name": "wa",
+  "reason": "石臼挽きのそば店の落ち着いた和の雰囲気に合う和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}

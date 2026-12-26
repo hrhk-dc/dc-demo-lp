@@ -1,0 +1,15 @@
+{
+ "name": "Hair MUSASHI",
+ "industry": "美容室・理容室",
+ "address": "〒273-0047 千葉県船橋市藤原1-4-23",
+ "phone": "047-339-2040",
+ "hours": "9:00〜19:00",
+ "closed": "毎週月曜日・第2第3火曜日",
+ "source_url": "https://www.japanbarbersearch.jp/ja/shop/100356",
+ "kata": {
+  "name": "wa",
+  "reason": "商店街の理容室らしい落ち着きと、メンズ・レディス両方を見せたいため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "checked": "2026-12-26"
+}
