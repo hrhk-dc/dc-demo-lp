@@ -1,0 +1,26 @@
+{
+ "name": "大橋理容-4B shop",
+ "address": "〒452-0942 愛知県清須市清洲1186-3",
+ "phone": "052-400-5826",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日・火曜日",
+ "industry": "理容室",
+ "sourceUrl": "全国理容生活衛生同業組合連合会 Japan barber search 掲載ページ（out-8/src/ohashi.html）。公式サイトなし",
+ "sourceCheckedAt": "2026-12-26",
+ "kata": {"name":"wa","label":"和モダン","reason":"落ち着いた理容室の雰囲気に合う和モダン型（暗色・落ち着いた配色で理容・バーバーの質感が出る）。","sample_path":"miseru-samples/wa-100000-photo.html"},
+ "images": [
+  {"slot":"hero_image","file":"img/p1319459.webp","caption":"理容の道具","source":"Pexels 1319459 (Pexels License・商用可)","photo_library":"hair-1319459"},
+  {"slot":"image_02","file":"img/p9280243.webp","caption":"サインポール","source":"Pexels 9280243","photo_library":"hair-9280243"},
+  {"slot":"image_03","file":"img/p8867166.webp","caption":"理容椅子","source":"Pexels 8867166","photo_library":"hair-8867166"},
+  {"slot":"image_04","file":"img/p6487888.webp","caption":"カットの手元","source":"Pexels 6487888","photo_library":"hair-6487888"},
+  {"slot":"image_05","file":"img/p7518728.webp","caption":"理容室の店内イメージ","source":"Pexels 7518728","photo_library":"hair-7518728"},
+  {"slot":"image_06","file":"img/p9146943.webp","caption":"落ち着いた店内","source":"Pexels 9146943","photo_library":"hair-9146943"},
+  {"slot":"image_07","file":"img/p7518736.webp","caption":"店内の様子","source":"Pexels 7518736","photo_library":"hair-7518736"},
+  {"slot":"image_08","file":"img/p4177714.webp","caption":"タオル","source":"Pexels 4177714","photo_library":"hair-4177714"},
+  {"slot":"image_09","file":"img/p3998400.webp","caption":"理容師の立ち姿","source":"Pexels 3998400","photo_library":"hair-3998400"},
+  {"slot":"image_10","file":"img/p7697196.webp","caption":"仕上げのブラシ","source":"Pexels 7697196","photo_library":"hair-7697196"},
+  {"slot":"image_11","file":"img/p7922651.webp","caption":"サインポール","source":"Pexels 7922651","photo_library":"hair-7922651"}
+ ],
+ "info_unavailable": {"創業年・店主名・設備・席数・駅からの徒歩分数・予約可否・支払方法":"掲載元に記載なし。デモには載せていない"},
+ "photoTier": "②photo-library使用可素材（Pexels・理容/バーバー被写体）。全て実物ではないため「写真はイメージです」注記あり"
+}
