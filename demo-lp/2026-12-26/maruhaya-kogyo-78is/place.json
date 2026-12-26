@@ -1,0 +1,86 @@
+{
+ "name": "有限会社 丸早工業",
+ "address": "栃木県上都賀郡西方町大字金井317番地2（公式サイト表記）",
+ "phone": "0282-92-7735",
+ "industry": "製缶・産業機械・コンベア製作・工場保全・制御盤設計製作",
+ "founded": "昭和50年（1975年）",
+ "features": [
+  "安全第一・信用第一・スピード第一",
+  "工場400坪、3t走行クレーン4台・半自動溶接機12台・アルゴン溶接機5台・200tベンダー・12tベンディングロール"
+ ],
+ "sourceUrl": "http://www.maruhaya-k.co.jp/",
+ "sourceCheckedAt": "2026-12-26",
+ "existingWebsite": true,
+ "info_unavailable": {
+  "hours": "公式に記載なし",
+  "closed": "公式に記載なし"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "製造・工場保全のBtoB。設備・創業・理念で信頼を示す会社型が合う",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "build": {
+  "tool": "tools/sample-placeholders/apply.py corp → out-3/tools/corp_strip.py",
+  "preflight": "ALL OK"
+ },
+ "photoTier": "④ 新規取得（Pexels商用可・素材集未登録）",
+ "images": [
+  {
+   "slot": "hero",
+   "source": "https://www.pexels.com/photo/29976478/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "02",
+   "source": "https://www.pexels.com/photo/29842696/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "03",
+   "source": "https://www.pexels.com/photo/36878025/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "04",
+   "source": "https://www.pexels.com/photo/40760513/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "05",
+   "source": "https://www.pexels.com/photo/31352672/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "06",
+   "source": "https://www.pexels.com/photo/34718926/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "07",
+   "source": "https://www.pexels.com/photo/28571998/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "08",
+   "source": "https://www.pexels.com/photo/37517098/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "09",
+   "source": "https://www.pexels.com/photo/38427501/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "10",
+   "source": "https://www.pexels.com/photo/12951623/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "11",
+   "source": "https://www.pexels.com/photo/29543207/",
+   "license": "Pexels License"
+  }
+ ]
+}

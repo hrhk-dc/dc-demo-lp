@@ -1,0 +1,47 @@
+{
+ "name": "メンズ脱毛サロン 東京 渋谷（e-Sugar）",
+ "address": "東京都渋谷区東1-26-32 拓新ビル6F",
+ "access": "渋谷駅JR新南口 徒歩5分",
+ "industry": "メンズ脱毛・美容室",
+ "features": [
+  "完全予約制（Twitter DM・メール）",
+  "メンズ脱毛は部位を選べる都度払い・勧誘なし"
+ ],
+ "menu_examples": "初回ヒゲ脱毛3,000円／ヒゲ脱毛全体5,000円／下半身・膝下6,000円／デザインWAX眉脱毛初回3,000円（公式メニュー、表示例）",
+ "sourceUrl": "https://e-sugar.jp/",
+ "sourceCheckedAt": "2026-12-26",
+ "existingWebsite": true,
+ "info_unavailable": {
+  "phone": "公式に記載なし",
+  "hours": "公式に記載なし",
+  "closed": "公式に記載なし"
+ },
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "完全予約制で申込み(DM・メール)へ一直線に誘導する単一動線のためLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "build": {
+  "tool": "tools/sample-placeholders/apply.py lp → dc_strip.py",
+  "preflight": "ALL OK"
+ },
+ "photoTier": "② photo-library（Pexels商用可）",
+ "images": [
+  {
+   "slot": "c01-c11",
+   "source": "https://www.pexels.com/photo/4177714/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "c01-c11",
+   "source": "https://www.pexels.com/photo/6188050/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "c01-c11",
+   "source": "https://www.pexels.com/photo/29962514/",
+   "license": "Pexels License"
+  }
+ ]
+}
