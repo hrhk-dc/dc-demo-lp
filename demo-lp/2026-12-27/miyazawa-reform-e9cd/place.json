@@ -1,0 +1,77 @@
+{
+ "name": "ミヤザワ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都小平市上水本町5-14-11",
+ "phone": "042-308-3142",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E5%BA%9C%E4%B8%AD",
+ "website": "https://www.miyazawas.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-18-flooring-carpenter.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-54-wallpaper-hands.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "reform-46-roof-work-back.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-47-flooring-sample-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-38-living-reformed.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-27-staff-wallpaper-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-26-staff-roof-exterior-siding.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-57-atrium-staircase.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-09-exterior-painted.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-03-bathroom.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "reform-56-consultation-back.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし"
+ }
+}

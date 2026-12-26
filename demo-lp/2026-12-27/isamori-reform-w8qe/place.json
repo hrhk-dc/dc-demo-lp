@@ -1,0 +1,74 @@
+{
+ "name": "有限会社勇杜",
+ "industry": "工務店・リフォーム",
+ "address": "東京都渋谷区笹塚2-30-9 シャトレー笹塚１０４－Ａ号",
+ "phone": "03-6300-0782",
+ "hours": "8:30～19:00",
+ "closed": "日曜・年末年始",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E6%B8%8B%E8%B0%B7",
+ "website": "http://www.isamori.co.jp/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-68-carport-entrance.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-44-entrance-approach.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "reform-30-sub-exterior-entrance-carport.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-52-wood-deck-garden.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-02-kitchen.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-04-washbasin.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "reform-09-exterior-painted.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-10-balcony.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-72-handover-keys-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-54-wallpaper-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "reform-56-consultation-back.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}
