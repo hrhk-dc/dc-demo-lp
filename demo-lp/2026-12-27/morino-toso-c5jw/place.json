@@ -1,0 +1,75 @@
+{
+ "name": "株式会社森野",
+ "address": "東京都江東区東砂5-9-9（〒136-0074）",
+ "phone": "03-3645-6812",
+ "hours": "お問い合わせください",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム（塗装・大規模修繕）",
+ "official_url": "http://morino-mrk.com/",
+ "sourceUrl": "http://morino-mrk.com/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "橋梁・公共工事や大規模修繕の元請実績、許可・有資格者など会社の体制と信頼で選ばれる法人向け中心の塗装会社のため、コーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "../reform-gemini/reform-09-exterior-painted.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "../reform-gemini/reform-23-exterior-roof-siding.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "../reform-gemini/reform-25-staff-exterior-painting.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "../reform-gemini/reform-17-wall-painting.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "../reform-gemini/reform-42-exterior-paint-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "../reform-gemini/reform-34-sub-waterproofing-balcony.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "../reform-gemini/reform-46-roof-work-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "../reform-gemini/reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "../reform-gemini/reform-16-tools-materials.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "../reform-gemini/reform-63-balcony-waterproof.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "../reform-gemini/reform-36-sub-site-protection.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "営業時間・定休日は未掲載。料金は載せない。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
