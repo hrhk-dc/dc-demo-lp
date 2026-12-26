@@ -1,0 +1,75 @@
+{
+ "name": "西川建設",
+ "address": "東京都清瀬市中清戸5-89-92（〒204-0012）",
+ "phone": "0120-80-2490",
+ "hours": "お問い合わせください",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム",
+ "official_url": "http://www.nisi-ken.com",
+ "sourceUrl": "http://www.nisi-ken.com",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "地域で「街の大工さん」と親しまれる工務店として、対応範囲と地域密着の姿勢を丁寧に伝える会社紹介型が合うためコーポレート型を選んだ。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-09-framing.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-23-hand-plane.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-17-consultation.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-19-tools.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-10-carpenter.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-11-timber-beams.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-05-entrance-doma.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築／リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "営業時間・定休日・料金・個別施工事例は載せない（未取得）。公式サイトは2012年開設で古い。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
