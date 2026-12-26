@@ -1,0 +1,75 @@
+{
+ "name": "株式会社野間インテリア",
+ "address": "東京都世田谷区砧2-11-13（〒157-0073）",
+ "phone": "03-6751-2533",
+ "hours": "お電話・メールで受付",
+ "closed": "お問い合わせください",
+ "industry": "工務店・リフォーム（内外装塗装）",
+ "official_url": "http://www.nomainterior.com/",
+ "sourceUrl": "http://www.nomainterior.com/contact.html",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "技能士資格・許可を備えた塗装・リフォームの専門会社として、信頼感を軸に見せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-gemini/reform-09-exterior-painted.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-gemini/reform-17-wall-painting.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-gemini/reform-25-staff-exterior-painting.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-gemini/reform-56-consultation-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-gemini/reform-42-exterior-paint-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-gemini/koumuten-13-washitsu.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-gemini/reform-55-exterior-dusk-house.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-gemini/reform-44-entrance-approach.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-gemini/reform-65-roof-painting-back.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-gemini/reform-16-tools-materials.jpg",
+   "source": "Gemini参照画像ストック 工務店・建築（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
