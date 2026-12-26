@@ -1,0 +1,86 @@
+{
+ "name": "神多野塗装工業株式会社",
+ "address": "東京都江東区白河1-4-14",
+ "phone": "03-3641-0278",
+ "hours": null,
+ "closed": null,
+ "industry": "工務店・リフォーム",
+ "sourceUrl": "https://paint.jp/shibu/b04-koutou/ ／ https://www.kamitano.co.jp/04.html",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "塗装・建築の会社で信頼と落ち着いた職人らしさが要るため和モダン型。",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-gemini/koumuten-01-exterior.jpg",
+   "caption": "住宅の外観",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "caption": "玄関まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-gemini/koumuten-19-tools.jpg",
+   "caption": "職人の道具",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "caption": "夕暮れの住宅外観",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-gemini/koumuten-12-staircase.jpg",
+   "caption": "階段まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-gemini/koumuten-13-washitsu.jpg",
+   "caption": "和室",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-gemini/koumuten-07-garden.jpg",
+   "caption": "庭まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-gemini/koumuten-03-atrium.jpg",
+   "caption": "吹き抜けのある住まい",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "caption": "ウッドデッキのある住まい",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-gemini/koumuten-02-living.jpg",
+   "caption": "明るいリビング",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-gemini/koumuten-11-timber-beams.jpg",
+   "caption": "木組みのイメージ",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "公式サイト・組合名簿に営業時間・定休日の掲載なし（お電話でのお問い合わせ表記）"
+ }
+}

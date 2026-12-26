@@ -1,0 +1,72 @@
+{
+ "name": "柏村歯科医院",
+ "address": "東京都港区南青山2-11-14 コシビル6F",
+ "phone": "03-3402-1073",
+ "hours": "平日 10:30〜19:30／土曜 11:00〜14:00",
+ "closed": "日曜・祝日",
+ "industry": "歯科",
+ "official_url": "https://www.kashiwamura-shika.com/",
+ "sourceUrl": "https://www.kashiwamura-shika.com/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "shika_07_4.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "shika_05_1.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "shika_01_4.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "shika_01_3.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "shika_07_2.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "shika_05_2.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "shika_09_2.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "shika_07_3.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "shika_02_2.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "shika_09_1.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "shika_05_3.jpg",
+   "source": "Drive Gemini参照画像 歯科（単体）"
+  }
+ ]
+}

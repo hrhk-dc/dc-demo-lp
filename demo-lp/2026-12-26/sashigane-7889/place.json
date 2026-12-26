@@ -1,0 +1,86 @@
+{
+ "name": "株式会社SASHIGANE",
+ "address": "東京都墨田区墨田4-2-4-1階",
+ "phone": "03-6231-9325",
+ "hours": null,
+ "closed": null,
+ "industry": "工務店・リフォーム",
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=墨田 ／ https://sashigane.net",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "古民家再生・日本の建材を大切にする会社のため和モダン型。",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-gemini/koumuten-13-washitsu.jpg",
+   "caption": "和室",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-gemini/koumuten-07-garden.jpg",
+   "caption": "庭まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-gemini/koumuten-11-timber-beams.jpg",
+   "caption": "木組みのイメージ",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-gemini/koumuten-24-wood-stove-living.jpg",
+   "caption": "薪ストーブのある居間",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "caption": "玄関まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-gemini/koumuten-12-staircase.jpg",
+   "caption": "階段まわり",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "caption": "ウッドデッキのある住まい",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-gemini/koumuten-03-atrium.jpg",
+   "caption": "吹き抜けのある住まい",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-gemini/koumuten-21-bedroom.jpg",
+   "caption": "寝室",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-gemini/koumuten-23-hand-plane.jpg",
+   "caption": "鉋がけの手元",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-gemini/koumuten-20-dining.jpg",
+   "caption": "ダイニング",
+   "source": "Drive Gemini参照画像 工務店（単体）"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "公式サイト・組合名簿に営業時間・定休日の掲載なし（お電話でのお問い合わせ表記）"
+ }
+}

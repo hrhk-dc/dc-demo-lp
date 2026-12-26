@@ -1,0 +1,74 @@
+{
+ "name": "武蔵野個別指導塾 武蔵境本校",
+ "address": "東京都武蔵野市境2-2-3 渡辺ビル4F",
+ "phone": "0422-27-7828",
+ "hours": "13:20〜21:30（対面授業）",
+ "closed": "第5週",
+ "industry": "学習塾",
+ "official_url": "https://www.musasinokobetu.com/",
+ "sourceUrl": "https://www.musasinokobetu.com/",
+ "kata": {
+  "name": "pop",
+  "label": "ポップ",
+  "reason": "学習塾は親しみと分かりやすさが要るためポップ型。学年別コースをメニュー欄で見せ、無料相談へ誘導する。",
+  "sample_path": "miseru-samples/pop-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "juku_16_1.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "juku_10_2.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "juku_16_2.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "juku_10_3.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "juku_16_4.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "juku_14_4.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "juku_16_3.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "juku_13_3.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "juku_12_3.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "juku_14_3.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "juku_14_2.jpg",
+   "source": "Drive Gemini参照画像 学習塾（単体）"
+  }
+ ],
+ "info_unavailable": null
+}
