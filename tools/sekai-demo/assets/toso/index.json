@@ -1,0 +1,138 @@
+{
+ "genre": "toso",
+ "note": "2026-12-26 担当4登録。塗装会社の世界観型用。目視選別済み・顔特定不可・ブランド判読不可。",
+ "images": [
+  {
+   "file": "k22-dusk.webp",
+   "note": "夕暮れの住まいの外観",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "brightness": "dark",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "k26-roof.webp",
+   "note": "屋根・外壁の作業（後ろ姿・顔なし）",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "brightness": "mid",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "k28-plan.webp",
+   "note": "図面を確認する手元",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg",
+   "brightness": "bright",
+   "overlay_text": "dark_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "k01-ext.webp",
+   "note": "木の家の外観",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "brightness": "bright",
+   "overlay_text": "none",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "k07-garden.webp",
+   "note": "庭のある住まい",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-07-garden.jpg",
+   "brightness": "mid",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "k24-living.webp",
+   "note": "薪ストーブのある居間",
+   "license": "Gemini参照画像ストック（工務店・単体）",
+   "source": "demo-lp/assets/koumuten-gemini/koumuten-24-wood-stove-living.jpg",
+   "brightness": "dark",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "p-roller-gray.webp",
+   "note": "グレーの塗料をローラーで塗る手元",
+   "license": "Pexels 994164（Pexels License・商用可）",
+   "source": "demo-lp/assets/toso-pexels/toso-roller-gray.jpg",
+   "brightness": "mid",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "p-roller-white.webp",
+   "note": "白い塗料のローラー接写",
+   "license": "Pexels 34046208（Pexels License・商用可）",
+   "source": "demo-lp/assets/toso-pexels/toso-roller-white.jpg",
+   "brightness": "mid",
+   "overlay_text": "dark_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "p-cans.webp",
+   "note": "塗料缶と刷毛・ローラー",
+   "license": "Pexels 5641684（Pexels License・商用可）",
+   "source": "demo-lp/assets/toso-pexels/toso-cans-brushes.jpg",
+   "brightness": "bright",
+   "overlay_text": "dark_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "p-roller-wall.webp",
+   "note": "グレーの壁とローラー",
+   "license": "Pexels 34046213（Pexels License・商用可）",
+   "source": "demo-lp/assets/toso-pexels/toso-roller-wall.jpg",
+   "brightness": "mid",
+   "overlay_text": "white_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  },
+  {
+   "file": "p-roller-beige.webp",
+   "note": "ベージュの壁と黄色のローラー",
+   "license": "Pexels 5583126（Pexels License・商用可）",
+   "source": "demo-lp/assets/toso-pexels/toso-roller-beige.jpg",
+   "brightness": "bright",
+   "overlay_text": "dark_ok",
+   "face_identifiable": false,
+   "brand_readable": false,
+   "visually_selected": true,
+   "checked_at": "2026-12-26"
+  }
+ ]
+}

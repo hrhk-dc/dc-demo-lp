@@ -1,0 +1,73 @@
+{
+ "name": "株式会社ビルメンテナンス",
+ "address": "東京都杉並区南荻窪4-42-8 1F",
+ "phone": "03-5941-8362",
+ "hours": "お電話にてご確認ください",
+ "closed": "お電話にてご確認ください",
+ "industry": "工務店・リフォーム",
+ "official_url": "http://www.bldg.co.jp/",
+ "sourceUrl": "http://www.bldg.co.jp/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "sample_path": "miseru-samples/corp-100000-photo.html",
+  "reason": "ビル・マンション大規模修繕の専門会社として、許可業種・資格など実績と信頼を数字で見せるコーポレート"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "koumuten-22-exterior-dusk.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-20-dining.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-19-tools.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-21-bedroom.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-18-blueprint-model.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "koumuten-08-foundation.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-03-atrium.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-13-washitsu.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-09-framing.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "name": "株式会社プロタイムズ総合研究所",
+ "brand": "ヤネカベ 府中本店",
+ "address": "東京都府中市緑町3-10-1 TSKビル",
+ "phone": "042-319-2320",
+ "hours": "お客様相談窓口 9:00〜18:00（年末年始を除く）",
+ "closed": "年末年始",
+ "industry": "工務店・リフォーム",
+ "official_url": "https://yanekabe.pro/shop/fuchu/",
+ "sourceUrl": "https://yanekabe.pro/about/company.html",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "sample_path": "miseru-samples/sekai-100000-photo.html",
+  "reason": "外壁のデザイン塗装など仕上がりの色・雰囲気で選ばれる外装専門店として、写真の世界観で仕上がりのイメージを伝えるため（同バッチの和モダン・コーポレートと型を分散）"
+ },
+ "images": [
+  {
+   "slot": "hero",
+   "file": "tools/sekai-demo/assets/toso/k22-dusk.webp",
+   "source": "Gemini参照画像ストック（工務店・単体）／demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg"
+  },
+  {
+   "slot": "craft1",
+   "file": "tools/sekai-demo/assets/toso/k26-roof.webp",
+   "source": "Gemini参照画像ストック（工務店・単体）／demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg"
+  },
+  {
+   "slot": "craft2",
+   "file": "tools/sekai-demo/assets/toso/p-roller-gray.webp",
+   "source": "Pexels 994164（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-roller-gray.jpg"
+  },
+  {
+   "slot": "craft3",
+   "file": "tools/sekai-demo/assets/toso/k28-plan.webp",
+   "source": "Gemini参照画像ストック（工務店・単体）／demo-lp/assets/koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "tools/sekai-demo/assets/toso/k07-garden.webp",
+   "source": "Gemini参照画像ストック（工務店・単体）／demo-lp/assets/koumuten-gemini/koumuten-07-garden.jpg"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "tools/sekai-demo/assets/toso/p-roller-wall.webp",
+   "source": "Pexels 34046213（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-roller-wall.jpg"
+  },
+  {
+   "slot": "gal1",
+   "file": "tools/sekai-demo/assets/toso/p-cans.webp",
+   "source": "Pexels 5641684（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-cans-brushes.jpg"
+  },
+  {
+   "slot": "gal2",
+   "file": "tools/sekai-demo/assets/toso/p-roller-gray.webp",
+   "source": "Pexels 994164（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-roller-gray.jpg"
+  },
+  {
+   "slot": "gal3",
+   "file": "tools/sekai-demo/assets/toso/p-roller-beige.webp",
+   "source": "Pexels 5583126（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-roller-beige.jpg"
+  },
+  {
+   "slot": "gal4",
+   "file": "tools/sekai-demo/assets/toso/k01-ext.webp",
+   "source": "Gemini参照画像ストック（工務店・単体）／demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg"
+  },
+  {
+   "slot": "gal5",
+   "file": "tools/sekai-demo/assets/toso/p-roller-white.webp",
+   "source": "Pexels 34046208（Pexels License・商用可）／demo-lp/assets/toso-pexels/toso-roller-white.jpg"
+  }
+ ],
+ "sources": [
+  "公式サイト https://yanekabe.pro/about/company.html（会社概要・設立1996年・8店舗・お客様相談窓口 受付9:00〜18:00、2026-12-26確認）",
+  "https://yanekabe.pro/shop/fuchu/（府中本店 住所・電話・京王線東府中駅から徒歩5分・対応エリア、2026-12-26確認）",
+  "https://yanekabe.pro/service/after_follow.html（保証の有無に関わらず点検無料・いえかるて、2026-12-26確認）",
+  "https://yanekabe.pro/service/genba_kakumei.html（正社員の職人・塗装/足場/板金/防水/シーリング対応、2026-12-26確認）",
+  "東京都塗装工業協同組合 多摩支部名簿 https://paint.jp/shibu/b05-tama/（店名・住所・電話・メール、2026-12-26確認）"
+ ],
+ "info_unavailable": {
+  "hours": "店舗の営業時間・定休日は公式サイトに記載なし（会社案内のお客様相談窓口の受付時間を表示）"
+ }
+}

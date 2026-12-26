@@ -1,0 +1,159 @@
+{
+ "shop": "株式会社プロタイムズ総合研究所",
+ "slug": "protimes-souken-f7m3",
+ "sources": [
+  "公式サイト https://yanekabe.pro/about/company.html（会社概要・設立1996年・8店舗・お客様相談窓口 受付9:00〜18:00、2026-12-26確認）",
+  "https://yanekabe.pro/shop/fuchu/（府中本店 住所・電話・京王線東府中駅から徒歩5分・対応エリア、2026-12-26確認）",
+  "https://yanekabe.pro/service/after_follow.html（保証の有無に関わらず点検無料・いえかるて、2026-12-26確認）",
+  "https://yanekabe.pro/service/genba_kakumei.html（正社員の職人・塗装/足場/板金/防水/シーリング対応、2026-12-26確認）",
+  "東京都塗装工業協同組合 多摩支部名簿 https://paint.jp/shibu/b05-tama/（店名・住所・電話・メール、2026-12-26確認）"
+ ],
+ "prologue_text": "株式会社プロタイムズ総合研究所は、府中市に本社を置く屋根リフォーム・外壁塗装の専門店「ヤネカベ」です。診断から提案、施工、アフターフォローまで、すべての工程に責任を持って対応しています。",
+ "craft": [
+  {
+   "title_lines": [
+    "正社員の職人が、",
+    "外装工事のすべてに対応"
+   ]
+  },
+  {
+   "title_lines": [
+    "工事のあとも、",
+    "点検はいつでも無料"
+   ]
+  },
+  {
+   "title_lines": [
+    "診断書から施工写真まで、",
+    "「いえかるて」に記録"
+   ]
+  }
+ ],
+ "menu": [
+  {
+   "image": "toso/p-roller-gray.webp",
+   "name": "外壁塗装",
+   "price": "お見積り"
+  },
+  {
+   "image": "toso/k26-roof.webp",
+   "name": "屋根塗装・屋根リフォーム",
+   "price": "お見積り"
+  },
+  {
+   "image": "toso/p-roller-white.webp",
+   "name": "雨漏り補修・雨樋交換",
+   "price": "お見積り"
+  },
+  {
+   "image": "toso/p-cans.webp",
+   "name": "防水工事・各種外装修繕",
+   "price": "お見積り"
+  },
+  {
+   "image": "toso/k28-plan.webp",
+   "name": "建物検査・診断",
+   "price": "お見積り"
+  }
+ ],
+ "faq": [
+  {
+   "q": "工事のあとに不安なことがあったら？",
+   "a": "工事をされたお客様は、保証の有無に関わらず点検をいつでも無料でお受けしています。台風や長雨のあとなども、お気軽にご連絡ください。"
+  },
+  {
+   "q": "工事は誰が担当しますか？",
+   "a": "正社員の職人が在籍し、塗装だけでなく足場・板金・防水・シーリングまで、外装工事のすべてに対応しています。"
+  },
+  {
+   "q": "どのエリアに対応していますか？",
+   "a": "府中本店は府中市・調布市・小金井市・国分寺市・立川市など多摩地区を中心に、川崎市多摩区にも対応しています。"
+  }
+ ],
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "株式会社プロタイムズ総合研究所<br>（ヤネカベ 府中本店）"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒183-0006<br>東京都府中市緑町3-10-1 TSKビル"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "京王線 東府中駅から徒歩5分"
+  },
+  {
+   "dt": "受付時間",
+   "dd": "お客様相談窓口 9:00〜18:00<br>（年末年始を除く）"
+  },
+  {
+   "dt": "対応エリア",
+   "dd": "府中市・調布市・小金井市・国分寺市ほか<br>多摩地区"
+  }
+ ],
+ "images": {
+  "hero": "toso/k22-dusk.webp",
+  "craft1": "toso/k26-roof.webp",
+  "craft2": "toso/p-roller-gray.webp",
+  "craft3": "toso/k28-plan.webp",
+  "atmosphere": "toso/k07-garden.webp",
+  "menu_photo": "toso/p-roller-wall.webp",
+  "gal1": "toso/p-cans.webp",
+  "gal2": "toso/p-roller-gray.webp",
+  "gal3": "toso/p-roller-beige.webp",
+  "gal4": "toso/k01-ext.webp",
+  "gal5": "toso/p-roller-white.webp"
+ },
+ "values": {
+  "address": "〒183-0006 東京都府中市緑町3-10-1 TSKビル",
+  "alt_hero": "夕暮れの住まいの外観のイメージ",
+  "alt_menu": "塗装工事のイメージ",
+  "alt_photo": "塗装工事のイメージ写真",
+  "close_time": "18:00",
+  "open_time": "9:00",
+  "closed_short": "年末年始",
+  "contact_hours": "お客様相談窓口 9:00〜18:00（年末年始を除く）",
+  "footer_contact_em": "Contact",
+  "footer_hours": "受付 9:00〜18:00<br>（お客様相談窓口・年末年始を除く）",
+  "footer_line_href": "tel:0423192320",
+  "footer_line_label": "お電話 042-319-2320",
+  "footer_tel_label": "電話で相談する",
+  "gal1_caption": "塗料と道具",
+  "gal2_caption": "緑のある住まい",
+  "gal3_caption": "色を塗り広げる",
+  "gal4_caption": "住まいの外観",
+  "gal5_caption": "ローラーでの塗装",
+  "genre": "屋根リフォーム・外壁塗装",
+  "hero_caption": "住まいの外観のイメージ",
+  "hero_catch1": "屋根と外壁を、",
+  "hero_catch2": "十年後も美しく。",
+  "hours_short": "9:00 — 18:00",
+  "hours_sub": "お客様相談窓口の受付時間（年末年始を除く）<br>府中本店へのご相談はお電話で",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HomeAndConstructionBusiness\", \"name\": \"株式会社プロタイムズ総合研究所\", \"description\": \"東京都府中市の屋根リフォーム・外壁塗装専門店「ヤネカベ」府中本店。\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"東京都\", \"addressLocality\": \"府中市\", \"streetAddress\": \"緑町3-10-1 TSKビル\", \"postalCode\": \"183-0006\"}, \"telephone\": \"042-319-2320\"}",
+  "logo_mark": "P",
+  "map_note": "〒183-0006 東京都府中市緑町3-10-1 TSKビル／京王線 東府中駅から徒歩5分",
+  "map_small": "東府中三又路すぐ。詳しい場所はお電話でもご案内します",
+  "menu_caption": "塗装工事のイメージ",
+  "menu_head1": "住まいの外まわりを、",
+  "menu_head2": "まるごと。",
+  "menu_note": "※工事内容・費用は建物の状態により異なります。診断のうえお見積りでご案内します（表示例）。",
+  "meta_description": "株式会社プロタイムズ総合研究所（ヤネカベ 府中本店）。東京都府中市の屋根リフォーム・外壁塗装。正社員の職人が外装工事のすべてに対応し、工事後の点検もいつでも無料。",
+  "mq1": "FUCHU",
+  "mq2": "ROOF",
+  "mq3": "WALL",
+  "mq4": "YANEKABE",
+  "og_description": "府中市の屋根リフォーム・外壁塗装専門店ヤネカベ 府中本店。",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。　このページは株式会社DCが制作したサンプルです",
+  "pro_word1": "Roof",
+  "pro_word2": "Wall",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "ヤネカベへ。",
+  "shop_name": "株式会社プロタイムズ総合研究所",
+  "tel": "042-319-2320",
+  "tel_href": "0423192320",
+  "tel_note": "府中本店（京王線 東府中駅から徒歩5分）へつながります",
+  "title": "株式会社プロタイムズ総合研究所｜府中市の屋根リフォーム・外壁塗装（ヤネカベ 府中本店）"
+ }
+}

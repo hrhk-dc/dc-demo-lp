@@ -3699,6 +3699,106 @@
       "file": "shika/6502301.webp",
       "banned": true,
       "banned_reason": "構図の余白が大きく小さく見える"
+    },
+    {
+      "id": "toso-994164",
+      "industry": "塗装",
+      "industries": [
+        "塗装",
+        "工務店・リフォーム"
+      ],
+      "pexels_id": 994164,
+      "source_url": "https://www.pexels.com/photo/person-holding-paint-roller-while-painting-the-wall-994164/",
+      "license": "Pexels License（商用利用可・クレジット不要）",
+      "checked_at": "2026-12-26",
+      "subject": "グレーの塗料をローラーで壁に塗る手元（顔なし）",
+      "visually_selected": true,
+      "file": "../../demo-lp/assets/toso-pexels/toso-roller-gray.jpg",
+      "face_identifiable": false,
+      "brand_readable": false,
+      "brightness": "mid",
+      "overlay_text": "white_ok",
+      "notes": "2026-12-26 担当4が目視選別して登録（写真優先順位④新規取得）。塗装会社デモ用。実体は demo-lp/assets/toso-pexels/ にコミット"
+    },
+    {
+      "id": "toso-34046208",
+      "industry": "塗装",
+      "industries": [
+        "塗装",
+        "工務店・リフォーム"
+      ],
+      "pexels_id": 34046208,
+      "source_url": "https://www.pexels.com/photo/close-up-of-paint-roller-on-a-wall-surface-34046208/",
+      "license": "Pexels License（商用利用可・クレジット不要）",
+      "checked_at": "2026-12-26",
+      "subject": "白い塗料のローラーを壁に当てた接写（人物なし）",
+      "visually_selected": true,
+      "file": "../../demo-lp/assets/toso-pexels/toso-roller-white.jpg",
+      "face_identifiable": false,
+      "brand_readable": false,
+      "brightness": "mid",
+      "overlay_text": "dark_ok",
+      "notes": "2026-12-26 担当4が目視選別して登録（写真優先順位④新規取得）。塗装会社デモ用。実体は demo-lp/assets/toso-pexels/ にコミット"
+    },
+    {
+      "id": "toso-5641684",
+      "industry": "塗装",
+      "industries": [
+        "塗装",
+        "工務店・リフォーム"
+      ],
+      "pexels_id": 5641684,
+      "source_url": "https://www.pexels.com/photo/close-up-shot-of-painting-materials-and-cans-5641684/",
+      "license": "Pexels License（商用利用可・クレジット不要）",
+      "checked_at": "2026-12-26",
+      "subject": "塗料缶・刷毛・ローラーの接写（人物なし・ラベル文字なし）",
+      "visually_selected": true,
+      "file": "../../demo-lp/assets/toso-pexels/toso-cans-brushes.jpg",
+      "face_identifiable": false,
+      "brand_readable": false,
+      "brightness": "bright",
+      "overlay_text": "dark_ok",
+      "notes": "2026-12-26 担当4が目視選別して登録（写真優先順位④新規取得）。塗装会社デモ用。実体は demo-lp/assets/toso-pexels/ にコミット"
+    },
+    {
+      "id": "toso-34046213",
+      "industry": "塗装",
+      "industries": [
+        "塗装",
+        "工務店・リフォーム"
+      ],
+      "pexels_id": 34046213,
+      "source_url": "https://www.pexels.com/photo/gray-wall-with-paint-roller-in-action-34046213/",
+      "license": "Pexels License（商用利用可・クレジット不要）",
+      "checked_at": "2026-12-26",
+      "subject": "グレーの壁とローラー（人物なし）",
+      "visually_selected": true,
+      "file": "../../demo-lp/assets/toso-pexels/toso-roller-wall.jpg",
+      "face_identifiable": false,
+      "brand_readable": false,
+      "brightness": "mid",
+      "overlay_text": "white_ok",
+      "notes": "2026-12-26 担当4が目視選別して登録（写真優先順位④新規取得）。塗装会社デモ用。実体は demo-lp/assets/toso-pexels/ にコミット"
+    },
+    {
+      "id": "toso-5583126",
+      "industry": "塗装",
+      "industries": [
+        "塗装",
+        "工務店・リフォーム"
+      ],
+      "pexels_id": 5583126,
+      "source_url": "https://www.pexels.com/photo/hand-holding-a-pain-roller-5583126/",
+      "license": "Pexels License（商用利用可・クレジット不要）",
+      "checked_at": "2026-12-26",
+      "subject": "ベージュの壁に黄色のローラーを当てる手元（顔なし）",
+      "visually_selected": true,
+      "file": "../../demo-lp/assets/toso-pexels/toso-roller-beige.jpg",
+      "face_identifiable": false,
+      "brand_readable": false,
+      "brightness": "bright",
+      "overlay_text": "dark_ok",
+      "notes": "2026-12-26 担当4が目視選別して登録（写真優先順位④新規取得）。塗装会社デモ用。実体は demo-lp/assets/toso-pexels/ にコミット"
     }
   ],
   "schema": {

@@ -1,0 +1,74 @@
+{
+ "name": "株式会社天羽塗装",
+ "address": "千葉県袖ケ浦市長浦駅前1-10-4",
+ "phone": "0438-63-0100",
+ "hours": "お電話にてご確認ください",
+ "closed": "お電話にてご確認ください",
+ "industry": "工務店・リフォーム",
+ "official_url": "https://amaha-paint.net/",
+ "sourceUrl": "https://amaha-paint.net/",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "sample_path": "miseru-samples/wa-100000-photo.html",
+  "reason": "代表自ら手がける地域密着の塗装店の誠実さを、落ち着いた和モダンで伝えるため"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "toso-pexels/toso-roller-gray.jpg",
+   "source": "④新規取得 Pexels（Pexels License・商用可、目視選別して tools/photo-library/index.json に登録済み） https://www.pexels.com/photo/994164/"
+  },
+  {
+   "slot": "image_02",
+   "file": "koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "toso-pexels/toso-cans-brushes.jpg",
+   "source": "④新規取得 Pexels（Pexels License・商用可、目視選別して tools/photo-library/index.json に登録済み） https://www.pexels.com/photo/5641684/"
+  },
+  {
+   "slot": "image_04",
+   "file": "koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "koumuten-gemini/koumuten-07-garden.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "toso-pexels/toso-roller-white.jpg",
+   "source": "④新規取得 Pexels（Pexels License・商用可、目視選別して tools/photo-library/index.json に登録済み） https://www.pexels.com/photo/34046208/"
+  },
+  {
+   "slot": "image_08",
+   "file": "koumuten-gemini/koumuten-19-tools.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "koumuten-gemini/koumuten-05-entrance-doma.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "toso-pexels/toso-roller-beige.jpg",
+   "source": "④新規取得 Pexels（Pexels License・商用可、目視選別して tools/photo-library/index.json に登録済み） https://www.pexels.com/photo/5583126/"
+  },
+  {
+   "slot": "image_11",
+   "file": "koumuten-gemini/koumuten-06-wood-deck.jpg",
+   "source": "①Gemini参照画像ストック（Drive MISERU＋/参照画像 工務店・単体）"
+  }
+ ],
+ "info_unavailable": null
+}
