@@ -1,0 +1,75 @@
+{
+ "name": "株式会社市村建装",
+ "address": "東京都大田区新蒲田1-13-7 トヨハイツ1F（〒144-0054）",
+ "phone": "03-6424-8145",
+ "hours": "9:00 — 18:00",
+ "closed": "土日祝日",
+ "industry": "工務店・リフォーム（塗装・防水工事）",
+ "official_url": "https://ichimurakenso.jp",
+ "sourceUrl": "https://ichimurakenso.jp/company/",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "戸建てからマンション・学校などの公共施設まで手がける塗装・防水の会社で、企業理念と自社施工・塗装診断士の信頼を軸にするため、会社情報を前面に出せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-42-exterior-paint-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-23-exterior-roof-siding.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-34-sub-waterproofing-balcony.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-63-balcony-waterproof.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-46-roof-work-back.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-60-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-17-wall-painting.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-37-exterior-wood-house.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-36-sub-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-09-exterior-painted.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-72-handover-keys-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "料金・施工実績件数は掲載なし。移転ニュースは日付依存のため載せない。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
