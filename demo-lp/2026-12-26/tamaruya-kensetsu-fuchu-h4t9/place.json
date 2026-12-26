@@ -1,0 +1,25 @@
+{
+ "slug": "tamaruya-kensetsu-fuchu-h4t9",
+ "name": "田丸屋建設株式会社",
+ "industry": "工務店・建築・リフォーム",
+ "address": "東京都府中市宮町2-17-2",
+ "phone": "042-361-3798",
+ "hours": null,
+ "closed": null,
+ "website": null,
+ "source": "府中市 木造住宅耐震改修助成 施工業者名簿（令和8年度）https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/mokuzotaishin.files/R8List.pdf",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "工務店は信頼・会社らしさが要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "img/tamaruya-*.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）工務店・建築 単体画像",
+   "tier": "①"
+  }
+ ],
+ "info_unavailable": "営業時間・定休日・実績は取得できず（名簿のみ）。「お電話にて確認」と表示"
+}

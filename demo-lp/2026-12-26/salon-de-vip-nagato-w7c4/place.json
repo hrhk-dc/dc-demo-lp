@@ -1,0 +1,86 @@
+{
+ "slug": "salon-de-vip-nagato-w7c4",
+ "name": "サロン・ド・VIP",
+ "industry": "理容室",
+ "address": "山口県長門市三隅中1512-5",
+ "phone": "0837-43-0309",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日・第3日曜日",
+ "website": null,
+ "source": "https://www.japanbarbersearch.jp/ja/shop/100767",
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "理容室は写真と雰囲気で選ばれるため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero",
+   "file": "barber-vip/hero.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "atmosphere",
+   "file": "barber-vip/atm.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "craft1",
+   "file": "barber-vip/c1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "craft2",
+   "file": "barber-vip/c2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "craft3",
+   "file": "barber-vip/c3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "menu_photo",
+   "file": "barber-vip/mp.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "gal1",
+   "file": "barber-vip/g1.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "gal2",
+   "file": "barber-vip/g2.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "gal3",
+   "file": "barber-vip/g3.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "gal4",
+   "file": "barber-vip/g4.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  },
+  {
+   "slot": "gal5",
+   "file": "barber-vip/g5.webp",
+   "source": "Gemini Drive stock（★MISERU＋／参照画像）理容室 単体画像（~/workspace/photo-stock-gemini/理容室/）",
+   "tier": "①"
+  }
+ ],
+ "info_unavailable": "店独自サイトでの確認は未実施。全理連掲載の店舗情報のみ"
+}

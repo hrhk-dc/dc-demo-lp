@@ -1,0 +1,151 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "アイパー・アイロンパーマ",
+    "にも対応する理容室"
+   ]
+  },
+  {
+   "title_lines": [
+    "カットからシェービング、",
+    "カラー・パーマまで"
+   ]
+  },
+  {
+   "title_lines": [
+    "鶴瀬駅が最寄り",
+    "クレジットカード対応"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は9:00〜19:30です。定休日は月曜日と第2・3火曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、カラー、パーマ、アイパー、アイロンパーマがあります。詳細は店舗にお問い合わせください。"
+  },
+  {
+   "q": "支払いはクレジットカードも使えますか？",
+   "a": "VISA・MasterCard・Diners・DISCOVERのクレジットカードに対応しています。ご予約・ご相談はお電話（049-259-5499）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "barber-naturel/hero.webp",
+  "atmosphere": "barber-naturel/atm.webp",
+  "craft1": "barber-naturel/c1.webp",
+  "craft2": "barber-naturel/c2.webp",
+  "craft3": "barber-naturel/c3.webp",
+  "menu_photo": "barber-naturel/mp.webp",
+  "gal1": "barber-naturel/g1.webp",
+  "gal2": "barber-naturel/g2.webp",
+  "gal3": "barber-naturel/g3.webp",
+  "gal4": "barber-naturel/g4.webp",
+  "gal5": "barber-naturel/g5.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "ナチュレール"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒354-0041<br>埼玉県入間郡三芳町藤久保27-5"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "東武東上線 鶴瀬駅最寄り"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "9:00〜19:30<br>月曜日・第2・3火曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "049-259-5499"
+  }
+ ],
+ "menu": [
+  {
+   "image": "barber-naturel/m1.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "4,100円"
+  },
+  {
+   "image": "barber-naturel/m2.webp",
+   "name": "カラー",
+   "price": "7,070円〜"
+  },
+  {
+   "image": "barber-naturel/m3.webp",
+   "name": "パーマ",
+   "price": "8,100円"
+  },
+  {
+   "image": "barber-naturel/m4.webp",
+   "name": "アイパー・アイロンパーマ",
+   "price": "8,100円"
+  }
+ ],
+ "note": "料金は全理連掲載の金額（表示例注記）。",
+ "prologue_text": "ナチュレールは、埼玉県入間郡三芳町藤久保の理容室です。東武東上線の鶴瀬駅が最寄りで、朝9時から夜7時半まで営業しています。総合調髪のほか、カラー、パーマ、アイパーやアイロンパーマにも対応しています。",
+ "shop": "ナチュレール",
+ "slug": "naturel-miyoshi-k3d8",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100063（住所・電話・メール・営業時間・定休日・鶴瀬駅・メニュー料金・クレジットカード対応、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒354-0041 埼玉県入間郡三芳町藤久保27-5",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:30",
+  "closed_short": "月曜・第2・3火曜",
+  "contact_hours": "9:00〜19:30 ／ 月曜日・第2・3火曜日 定休 ／ お電話 049-259-5499",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 9:00〜19:30<br>月曜日・第2・3火曜日 定休",
+  "footer_line_href": "tel:0492595499",
+  "footer_line_label": "049-259-5499",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "カット仕上げ",
+  "gal2_caption": "鋏とコーム",
+  "gal3_caption": "サインポール",
+  "gal4_caption": "バーバーチェア",
+  "gal5_caption": "シャンプー",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "朝9時から、",
+  "hero_catch2": "すっきり整う理容室。",
+  "hours_short": "9:00 — 19:30",
+  "hours_sub": "月曜日・第2・3火曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"ナチュレール\", \"description\": \"埼玉県入間郡三芳町の理容室。鶴瀬駅最寄り、9:00〜19:30営業。\", \"telephone\": \"049-259-5499\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"埼玉県\", \"addressLocality\": \"入間郡三芳町\", \"streetAddress\": \"藤久保27-5\"}, \"openingHours\": \"09:00-19:30\"}",
+  "logo_mark": "ナ",
+  "map_note": "〒354-0041 埼玉県入間郡三芳町藤久保27-5／東武東上線 鶴瀬駅最寄り",
+  "map_small": "月曜日・第2・3火曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "ナチュレールは、埼玉県入間郡三芳町の理容室。東武東上線 鶴瀬駅最寄り、9:00〜19:30営業。カット・シェービング・カラー・パーマ・アイパーに対応。",
+  "mq1": "BARBER",
+  "mq2": "9:00 — 19:30",
+  "mq3": "MIYOSHI",
+  "mq4": "NATUREL",
+  "og_description": "埼玉県入間郡三芳町の理容室。9:00〜19:30営業、鶴瀬駅最寄り。",
+  "open_time": "9:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cut",
+  "pro_word2": "Shave",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "ナチュレールへ。",
+  "shop_name": "ナチュレール",
+  "tel": "049-259-5499",
+  "tel_href": "0492595499",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（9:00〜19:30・月曜日と第2・3火曜日は定休）",
+  "title": "ナチュレール｜埼玉県三芳町の理容室"
+ }
+}

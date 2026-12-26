@@ -1,0 +1,151 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "メンズカットから",
+    "レディスカットまで"
+   ]
+  },
+  {
+   "title_lines": [
+    "朝8時から夜7時まで",
+    "通いやすい営業時間"
+   ]
+  },
+  {
+   "title_lines": [
+    "長門三隅駅が最寄り",
+    "毎週月曜は定休"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は8:00〜19:00です。定休日は毎週月曜日と第3日曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、メンズカット、レディスカット、シャンプー、シェービング、カラーがあります。"
+  },
+  {
+   "q": "最寄り駅はどこですか？",
+   "a": "JR山陰本線の長門三隅駅が最寄りです。ご予約・ご相談はお電話（0837-43-0309）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "barber-vip/hero.webp",
+  "atmosphere": "barber-vip/atm.webp",
+  "craft1": "barber-vip/c1.webp",
+  "craft2": "barber-vip/c2.webp",
+  "craft3": "barber-vip/c3.webp",
+  "menu_photo": "barber-vip/mp.webp",
+  "gal1": "barber-vip/g1.webp",
+  "gal2": "barber-vip/g2.webp",
+  "gal3": "barber-vip/g3.webp",
+  "gal4": "barber-vip/g4.webp",
+  "gal5": "barber-vip/g5.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "サロン・ド・VIP"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒759-3802<br>山口県長門市三隅中1512-5"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "JR山陰本線 長門三隅駅最寄り"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "8:00〜19:00<br>毎週月曜日・第3日曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "0837-43-0309"
+  }
+ ],
+ "menu": [
+  {
+   "image": "barber-vip/m1.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "3,400円"
+  },
+  {
+   "image": "barber-vip/m2.webp",
+   "name": "レディスカット",
+   "price": "2,400円"
+  },
+  {
+   "image": "barber-vip/m3.webp",
+   "name": "シェービング",
+   "price": "2,000円"
+  },
+  {
+   "image": "barber-vip/m4.webp",
+   "name": "カラー",
+   "price": "5,300円"
+  }
+ ],
+ "note": "料金は全理連掲載の金額（表示例注記）。",
+ "prologue_text": "サロン・ド・VIPは、山口県長門市三隅中の理容室です。JR山陰本線の長門三隅駅が最寄りで、朝8時から夜7時まで営業しています。メンズカットに加え、レディスカットやカラーにも対応しています。",
+ "shop": "サロン・ド・VIP",
+ "slug": "salon-de-vip-nagato-w7c4",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100767（住所・電話・メール・営業時間・定休日・長門三隅駅・メニュー料金、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒759-3802 山口県長門市三隅中1512-5",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:00",
+  "closed_short": "毎週月曜・第3日曜",
+  "contact_hours": "8:00〜19:00 ／ 毎週月曜日・第3日曜日 定休 ／ お電話 0837-43-0309",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 8:00〜19:00<br>毎週月曜日・第3日曜日 定休",
+  "footer_line_href": "tel:0837430309",
+  "footer_line_label": "0837-43-0309",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "店内のイメージ",
+  "gal2_caption": "鋏とコーム",
+  "gal3_caption": "スタイリング剤",
+  "gal4_caption": "鋏とコーム",
+  "gal5_caption": "ブロー仕上げ",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "朝8時から、",
+  "hero_catch2": "くつろげる理容室。",
+  "hours_short": "8:00 — 19:00",
+  "hours_sub": "毎週月曜日・第3日曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"サロン・ド・VIP\", \"description\": \"山口県長門市の理容室。長門三隅駅最寄り、8:00〜19:00営業。\", \"telephone\": \"0837-43-0309\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"山口県\", \"addressLocality\": \"長門市\", \"streetAddress\": \"三隅中1512-5\"}, \"openingHours\": \"08:00-19:00\"}",
+  "logo_mark": "V",
+  "map_note": "〒759-3802 山口県長門市三隅中1512-5／JR山陰本線 長門三隅駅最寄り",
+  "map_small": "毎週月曜日・第3日曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "サロン・ド・VIPは、山口県長門市の理容室。JR長門三隅駅最寄り、8:00〜19:00営業。総合調髪・メンズカット・レディスカット・シェービング・カラーに対応。",
+  "mq1": "BARBER",
+  "mq2": "8:00 — 19:00",
+  "mq3": "NAGATO",
+  "mq4": "SALON DE VIP",
+  "og_description": "山口県長門市の理容室。8:00〜19:00営業、長門三隅駅最寄り。",
+  "open_time": "8:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cut",
+  "pro_word2": "Shave",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "サロン・ド・VIPへ。",
+  "shop_name": "サロン・ド・VIP",
+  "tel": "0837-43-0309",
+  "tel_href": "0837430309",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（8:00〜19:00・毎週月曜日と第3日曜日は定休）",
+  "title": "サロン・ド・VIP｜山口県長門市の理容室"
+ }
+}

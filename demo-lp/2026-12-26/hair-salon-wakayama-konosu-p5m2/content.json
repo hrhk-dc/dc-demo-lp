@@ -1,0 +1,151 @@
+{
+ "craft": [
+  {
+   "title_lines": [
+    "ヘッドスパ・イヤークリーン",
+    "爆睡マッサージも"
+   ]
+  },
+  {
+   "title_lines": [
+    "朝8時から夜7時半まで",
+    "通いやすい営業時間"
+   ]
+  },
+  {
+   "title_lines": [
+    "鴻巣駅が最寄り",
+    "月曜は定休"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "営業時間と定休日を教えてください。",
+   "a": "営業時間は8:00〜19:30です。定休日は月曜日と第2・3火曜日です。"
+  },
+  {
+   "q": "どんなメニューがありますか？",
+   "a": "総合調髪（カット＋シャンプー＋シェービング＋セット）、シェービング、ヘッドスパ（30分）、イヤークリーン（30分）、爆睡マッサージ（30分）があります。"
+  },
+  {
+   "q": "最寄り駅はどこですか？",
+   "a": "JR高崎線の鴻巣駅が最寄りです。ご予約・ご相談はお電話（048-569-1011）からどうぞ。"
+  }
+ ],
+ "images": {
+  "hero": "barber-wakayama/hero.webp",
+  "atmosphere": "barber-wakayama/atm.webp",
+  "craft1": "barber-wakayama/c1.webp",
+  "craft2": "barber-wakayama/c2.webp",
+  "craft3": "barber-wakayama/c3.webp",
+  "menu_photo": "barber-wakayama/mp.webp",
+  "gal1": "barber-wakayama/g1.webp",
+  "gal2": "barber-wakayama/g2.webp",
+  "gal3": "barber-wakayama/g3.webp",
+  "gal4": "barber-wakayama/g4.webp",
+  "gal5": "barber-wakayama/g5.webp"
+ },
+ "info": [
+  {
+   "dt": "店名",
+   "dd": "HAIR SALON wakayama"
+  },
+  {
+   "dt": "住所",
+   "dd": "〒365-0014<br>埼玉県鴻巣市屈巣2391"
+  },
+  {
+   "dt": "アクセス",
+   "dd": "JR高崎線 鴻巣駅最寄り"
+  },
+  {
+   "dt": "営業時間",
+   "dd": "8:00〜19:30<br>月曜日・第2・3火曜日 定休"
+  },
+  {
+   "dt": "電話",
+   "dd": "048-569-1011"
+  }
+ ],
+ "menu": [
+  {
+   "image": "barber-wakayama/m1.webp",
+   "name": "総合調髪（カット＋シャンプー＋シェービング＋セット）",
+   "price": "4,100円"
+  },
+  {
+   "image": "barber-wakayama/m2.webp",
+   "name": "シェービング",
+   "price": "3,300円"
+  },
+  {
+   "image": "barber-wakayama/m3.webp",
+   "name": "ヘッドスパ（30分）",
+   "price": "2,700円"
+  },
+  {
+   "image": "barber-wakayama/m4.webp",
+   "name": "爆睡マッサージ（30分）",
+   "price": "2,700円"
+  }
+ ],
+ "note": "料金は全理連掲載の金額（表示例注記）。",
+ "prologue_text": "HAIR SALON wakayamaは、埼玉県鴻巣市屈巣の理容室です。JR高崎線の鴻巣駅が最寄りで、朝8時から夜7時半まで営業しています。総合調髪のほか、ヘッドスパやイヤークリーン、爆睡マッサージのメニューもあります。",
+ "shop": "HAIR SALON wakayama",
+ "slug": "hair-salon-wakayama-konosu-p5m2",
+ "sources": [
+  "全理連 Japan barber search https://www.japanbarbersearch.jp/ja/shop/100069（住所・電話・メール・営業時間・定休日・鴻巣駅・メニュー料金、2026-12-26確認）"
+ ],
+ "values": {
+  "address": "〒365-0014 埼玉県鴻巣市屈巣2391",
+  "alt_hero": "理容室の店内のイメージ",
+  "alt_menu": "理容メニューのイメージ",
+  "alt_photo": "理容室のイメージ写真",
+  "close_time": "19:30",
+  "closed_short": "月曜・第2・3火曜",
+  "contact_hours": "8:00〜19:30 ／ 月曜日・第2・3火曜日 定休 ／ お電話 048-569-1011",
+  "footer_contact_em": "Contact",
+  "footer_hours": "営業時間 8:00〜19:30<br>月曜日・第2・3火曜日 定休",
+  "footer_line_href": "tel:0485691011",
+  "footer_line_label": "048-569-1011",
+  "footer_tel_label": "電話で予約する",
+  "gal1_caption": "ボトル棚",
+  "gal2_caption": "耳まわり",
+  "gal3_caption": "鏡と照明",
+  "gal4_caption": "個室ブース",
+  "gal5_caption": "ブラッシング",
+  "genre": "理容室",
+  "hero_caption": "理容室のイメージ",
+  "hero_catch1": "朝8時から、",
+  "hero_catch2": "ほっと整う理容室。",
+  "hours_short": "8:00 — 19:30",
+  "hours_sub": "月曜日・第2・3火曜日 定休",
+  "json_ld": "{\"@context\": \"https://schema.org\", \"@type\": \"HairSalon\", \"name\": \"HAIR SALON wakayama\", \"description\": \"埼玉県鴻巣市の理容室。鴻巣駅最寄り、8:00〜19:30営業。\", \"telephone\": \"048-569-1011\", \"address\": {\"@type\": \"PostalAddress\", \"addressCountry\": \"JP\", \"addressRegion\": \"埼玉県\", \"addressLocality\": \"鴻巣市\", \"streetAddress\": \"屈巣2391\"}, \"openingHours\": \"08:00-19:30\"}",
+  "logo_mark": "W",
+  "map_note": "〒365-0014 埼玉県鴻巣市屈巣2391／JR高崎線 鴻巣駅最寄り",
+  "map_small": "月曜日・第2・3火曜日が定休日です",
+  "menu_caption": "メニューの一例",
+  "menu_head1": "身だしなみを、",
+  "menu_head2": "整える。",
+  "menu_note": "※メニュー・料金は全国理容生活衛生同業組合連合会の店舗情報（2026年12月確認）に基づく表示例です。詳細は店舗にお問い合わせください。",
+  "meta_description": "HAIR SALON wakayamaは、埼玉県鴻巣市の理容室。JR鴻巣駅最寄り、8:00〜19:30営業。総合調髪・シェービング・ヘッドスパ・イヤークリーンに対応。",
+  "mq1": "BARBER",
+  "mq2": "8:00 — 19:30",
+  "mq3": "KONOSU",
+  "mq4": "WAKAYAMA",
+  "og_description": "埼玉県鴻巣市の理容室。8:00〜19:30営業、鴻巣駅最寄り。",
+  "open_time": "8:00",
+  "photo_note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。<br>このページは株式会社DCが制作したサンプルです。",
+  "pro_word1": "Cut",
+  "pro_word2": "Spa",
+  "pro_word3": "Care",
+  "prologue_catch1": "ようこそ、",
+  "prologue_catch2": "wakayamaへ。",
+  "shop_name": "HAIR SALON wakayama",
+  "tel": "048-569-1011",
+  "tel_href": "0485691011",
+  "tel_note": "お電話でのご相談・ご予約はこちらから（8:00〜19:30・月曜日と第2・3火曜日は定休）",
+  "title": "HAIR SALON wakayama｜埼玉県鴻巣市の理容室"
+ }
+}
