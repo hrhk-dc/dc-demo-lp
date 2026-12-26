@@ -1,0 +1,75 @@
+{
+ "name": "株式会社長工業",
+ "address": "栃木県小山市羽川484-4（〒323-0820）",
+ "phone": "0285-22-4804",
+ "hours": "お電話でご確認ください",
+ "closed": "掲載なし",
+ "industry": "工務店・リフォーム（給排水・設備工事）",
+ "official_url": "https://cho-kk.com/",
+ "sourceUrl": "https://cho-kk.com/company",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "昭和22年創業・社員19名の設備会社で、給排水・土木・さく井・空調と事業が複数に分かれ、許可や沿革の信頼が決め手になるため、会社情報を前面に出せるコーポレート型が合う。"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "reform-26-staff-plumbing-kitchen-pipes.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_02",
+   "file": "reform-66-kitchen-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_03",
+   "file": "reform-58-water-heater-pipes-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_04",
+   "file": "reform-32-sub-water-heater-install.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_05",
+   "file": "reform-43-blueprint-model-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_06",
+   "file": "reform-60-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_07",
+   "file": "reform-14-window-insulation.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_08",
+   "file": "reform-44-entrance-approach.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_09",
+   "file": "reform-36-sub-site-protection.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_10",
+   "file": "reform-37-exterior-wood-house.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  },
+  {
+   "slot": "image_11",
+   "file": "reform-72-handover-keys-hands.jpg",
+   "source": "Gemini参照画像ストック リフォーム（段階1・単体）"
+  }
+ ],
+ "photoTier": 1,
+ "info_unavailable": "営業時間・定休日・料金・施工件数は掲載なし。",
+ "note": "※写真はイメージです。ご契約後、お店の写真に差し替えます。"
+}
