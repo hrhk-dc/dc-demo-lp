@@ -1,0 +1,73 @@
+{
+ "name": "ヘアーサロンオノデラ",
+ "industry": "理容室",
+ "address": "〒029-0431 岩手県一関市大東町猿沢字板倉59-1",
+ "phone": "0191-76-2030",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日・第3日曜日",
+ "kata": {
+  "name": "wa",
+  "reason": "理容室の落ち着いた雰囲気に合う和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100195",
+ "website": null,
+ "sourceCheckedAt": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-09-dark-wood-interior.webp",
+   "source": "Gemini Drive stock barber/barber-09-dark-wood-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-05-fade-cut-back.webp",
+   "source": "Gemini Drive stock barber/barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-10-razor-hands.webp",
+   "source": "Gemini Drive stock barber/barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-33-scissors-hands.webp",
+   "source": "Gemini Drive stock barber/barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-27-styling-back.webp",
+   "source": "Gemini Drive stock barber/barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-08-shaving-brush-cream.webp",
+   "source": "Gemini Drive stock barber/barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-35-reception-counter.webp",
+   "source": "Gemini Drive stock barber/barber-35-reception-counter.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-11-towel-warmer.webp",
+   "source": "Gemini Drive stock barber/barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-03-tools-flatlay.webp",
+   "source": "Gemini Drive stock barber/barber-03-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-15-chair-closeup.webp",
+   "source": "Gemini Drive stock barber/barber-15-chair-closeup.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-28-barber-pole.webp",
+   "source": "Gemini Drive stock barber/barber-28-barber-pole.jpg"
+  }
+ ]
+}

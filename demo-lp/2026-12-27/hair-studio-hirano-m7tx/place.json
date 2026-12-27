@@ -1,0 +1,73 @@
+{
+ "name": "Hair Studio HIRANO",
+ "industry": "理容室",
+ "address": "〒018-1605 秋田県南秋田郡八郎潟町川崎字嘉美100-1",
+ "phone": "018-875-4888",
+ "hours": "8:30〜12:00・13:00〜19:00",
+ "closed": "毎週月曜日・火曜日・第3日曜日",
+ "kata": {
+  "name": "wa",
+  "reason": "理容室の落ち着いた雰囲気に合う和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100172",
+ "website": null,
+ "sourceCheckedAt": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "img/barber-25-wa-modern-interior.webp",
+   "source": "Gemini Drive stock barber/barber-25-wa-modern-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "file": "img/barber-23-ear-cut-hands.webp",
+   "source": "Gemini Drive stock barber/barber-23-ear-cut-hands.jpg"
+  },
+  {
+   "slot": "image_03",
+   "file": "img/barber-01-interior-chair.webp",
+   "source": "Gemini Drive stock barber/barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_04",
+   "file": "img/barber-27-styling-back.webp",
+   "source": "Gemini Drive stock barber/barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "file": "img/barber-35-reception-counter.webp",
+   "source": "Gemini Drive stock barber/barber-35-reception-counter.jpg"
+  },
+  {
+   "slot": "image_06",
+   "file": "img/barber-03-tools-flatlay.webp",
+   "source": "Gemini Drive stock barber/barber-03-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_07",
+   "file": "img/barber-12-mirror-station.webp",
+   "source": "Gemini Drive stock barber/barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_08",
+   "file": "img/barber-33-scissors-hands.webp",
+   "source": "Gemini Drive stock barber/barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_09",
+   "file": "img/barber-11-towel-warmer.webp",
+   "source": "Gemini Drive stock barber/barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_10",
+   "file": "img/barber-20-bottles-shelf.webp",
+   "source": "Gemini Drive stock barber/barber-20-bottles-shelf.jpg"
+  },
+  {
+   "slot": "image_11",
+   "file": "img/barber-28-barber-pole.webp",
+   "source": "Gemini Drive stock barber/barber-28-barber-pole.jpg"
+  }
+ ]
+}
