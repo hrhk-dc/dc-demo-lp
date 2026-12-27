@@ -1,0 +1,101 @@
+{
+ "name": "健内科クリニック",
+ "address": "東京都世田谷区等々力4-9-1",
+ "phone": "03-6809-8171",
+ "hours": "月・火・水・金 9:00〜12:30／15:00〜18:30 ／ 土 9:00〜12:30／15:00〜17:00",
+ "closed": "木・日・祝",
+ "industry": "内科クリニック",
+ "features": [
+  "胃と大腸の内視鏡検査に対応します",
+  "健康診断と人間ドックも行います",
+  "漢方治療のご相談もお受けします"
+ ],
+ "services": [
+  "一般内科",
+  "肝臓内科",
+  "胃腸内科",
+  "内視鏡検査",
+  "健康診断",
+  "漢方内科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2132777994&kikanKbn=2&prefCd=13",
+ "official_url": "http://ken-cli.jp",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "pexels-7789603",
+   "source": "https://www.pexels.com/photo/7789603/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels-5407238",
+   "source": "https://www.pexels.com/photo/5407238/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels-7108344",
+   "source": "https://www.pexels.com/photo/7108344/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels-15195276",
+   "source": "https://www.pexels.com/photo/15195276/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels-48604",
+   "source": "https://www.pexels.com/photo/48604/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-15-corridor.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels-8460234",
+   "source": "https://www.pexels.com/photo/8460234/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels-5407251",
+   "source": "https://www.pexels.com/photo/5407251/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels-6203474",
+   "source": "https://www.pexels.com/photo/6203474/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

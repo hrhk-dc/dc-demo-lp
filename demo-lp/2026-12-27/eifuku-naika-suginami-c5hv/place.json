@@ -1,0 +1,101 @@
+{
+ "name": "えいふく内科クリニック",
+ "address": "東京都杉並区和泉3-33-21-1",
+ "phone": "03-3324-8333",
+ "hours": "月・火・木・金 9:00〜12:30／14:00〜18:00 ／ 土 9:00〜13:30",
+ "closed": "水・日・祝",
+ "industry": "内科クリニック",
+ "features": [
+  "腎臓専門医の院長が診療します",
+  "予約なしでも受診できます",
+  "土曜日も13:30まで診療します"
+ ],
+ "services": [
+  "一般内科",
+  "腎臓内科",
+  "呼吸器内科",
+  "循環器内科",
+  "健康診断",
+  "予防接種"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2135715170&kikanKbn=2&prefCd=13",
+ "official_url": "https://www.eifuku-clinic.com/",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "pexels-7789603",
+   "source": "https://www.pexels.com/photo/7789603/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels-5407238",
+   "source": "https://www.pexels.com/photo/5407238/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels-7108344",
+   "source": "https://www.pexels.com/photo/7108344/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels-5407251",
+   "source": "https://www.pexels.com/photo/5407251/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels-48604",
+   "source": "https://www.pexels.com/photo/48604/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels-7016405",
+   "source": "https://www.pexels.com/photo/7016405/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels-5407237",
+   "source": "https://www.pexels.com/photo/5407237/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels-8088866",
+   "source": "https://www.pexels.com/photo/8088866/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

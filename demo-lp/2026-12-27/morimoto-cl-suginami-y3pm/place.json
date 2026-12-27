@@ -1,0 +1,101 @@
+{
+ "name": "森本クリニック",
+ "address": "東京都杉並区和泉1-11-20 フラット四季1階",
+ "phone": "03-5329-4800",
+ "hours": "月・火・木・金 9:00〜12:30／15:00〜19:00 ／ 水 9:00〜12:30 ／ 土 9:00〜13:30",
+ "closed": "日・祝",
+ "industry": "クリニック",
+ "features": [
+  "痛みに配慮した検査を心がけています",
+  "痔の日帰り手術に対応しています",
+  "小児科と予防接種も受け付けます"
+ ],
+ "services": [
+  "胃腸内科",
+  "内視鏡検査",
+  "肛門外科",
+  "小児科",
+  "一般内科",
+  "健康診断"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2135713150&kikanKbn=2&prefCd=13",
+ "official_url": "http://www.morimoto-clinic.com",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "pexels-7016405",
+   "source": "https://www.pexels.com/photo/7016405/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels-48604",
+   "source": "https://www.pexels.com/photo/48604/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels-5407238",
+   "source": "https://www.pexels.com/photo/5407238/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels-7789603",
+   "source": "https://www.pexels.com/photo/7789603/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels-5149754",
+   "source": "https://www.pexels.com/photo/5149754/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-20-powder-corner.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels-15195276",
+   "source": "https://www.pexels.com/photo/15195276/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels-5407237",
+   "source": "https://www.pexels.com/photo/5407237/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels-6203474",
+   "source": "https://www.pexels.com/photo/6203474/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

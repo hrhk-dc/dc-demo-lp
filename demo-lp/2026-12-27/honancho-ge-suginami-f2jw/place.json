@@ -1,0 +1,101 @@
+{
+ "name": "方南町胃腸内科・内視鏡クリニック",
+ "address": "東京都杉並区方南2-19-2 鈴力第3ビル3F",
+ "phone": "03-3317-0311",
+ "hours": "月・火・木・金 9:00〜12:00／14:00〜18:30 ／ 土 9:00〜12:00",
+ "closed": "水曜・日曜・祝日",
+ "industry": "胃腸内科クリニック",
+ "features": [
+  "胃カメラは口からと鼻からに対応します",
+  "大腸内視鏡検査も行っています",
+  "方南町駅から徒歩1分です"
+ ],
+ "services": [
+  "胃腸内科",
+  "内視鏡検査",
+  "一般内科",
+  "健康診断",
+  "腹部エコー",
+  "ピロリ菌の除菌"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2135700122&kikanKbn=2&prefCd=13",
+ "official_url": "https://www.honancho-ge-clinic.com/",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "pexels-8460234",
+   "source": "https://www.pexels.com/photo/8460234/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels-5407238",
+   "source": "https://www.pexels.com/photo/5407238/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels-48604",
+   "source": "https://www.pexels.com/photo/48604/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels-7016405",
+   "source": "https://www.pexels.com/photo/7016405/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels-9062165",
+   "source": "https://www.pexels.com/photo/9062165/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-15-corridor.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-20-powder-corner.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels-7789603",
+   "source": "https://www.pexels.com/photo/7789603/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels-5407237",
+   "source": "https://www.pexels.com/photo/5407237/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels-7108344",
+   "source": "https://www.pexels.com/photo/7108344/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}

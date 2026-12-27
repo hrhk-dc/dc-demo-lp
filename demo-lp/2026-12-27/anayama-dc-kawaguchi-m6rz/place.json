@@ -1,0 +1,101 @@
+{
+ "name": "穴山歯科医院",
+ "address": "埼玉県川口市芝中田2-40-18 矢澤ハイツ1階",
+ "phone": "048-261-0306",
+ "hours": "月・火・水・金・土 9:00〜12:00／14:00〜18:30",
+ "closed": "木・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "一般歯科と小児歯科を診療しています",
+  "通院が難しい方への訪問診療に対応します",
+  "顎関節症のご相談もお受けします"
+ ],
+ "services": [
+  "一般歯科",
+  "小児歯科",
+  "歯科口腔外科",
+  "矯正歯科",
+  "訪問歯科",
+  "入れ歯"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1100552100&kikanKbn=3&prefCd=11",
+ "official_url": null,
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": false,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-05-treatment-chair.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-21-chair-window.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-06-hygienist-hands.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-12-teeth-model.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-18-microscope.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-15-corridor.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-02-treatment-room.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-32-sterilization-corner.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-25-denture-model.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  }
+ ],
+ "info_unavailable": {}
+}

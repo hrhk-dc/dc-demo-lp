@@ -1,0 +1,101 @@
+{
+ "name": "世田谷プルメリア内科クリニック",
+ "address": "東京都世田谷区経堂5-35-20 シャルム経堂103",
+ "phone": "03-5799-6972",
+ "hours": "月・火・木・金 9:00〜17:00",
+ "closed": "水・土・日・祝",
+ "industry": "内科クリニック",
+ "features": [
+  "腎臓専門外来を設けています",
+  "在宅医療にも取り組んでいます",
+  "外来は完全予約制です"
+ ],
+ "services": [
+  "一般内科",
+  "腎臓内科",
+  "在宅医療",
+  "循環器内科",
+  "心電図検査",
+  "めまいの診療"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=2132700000&kikanKbn=2&prefCd=13",
+ "official_url": "https://www.plumeria-clinic.jp/",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "pexels-15195276",
+   "source": "https://www.pexels.com/photo/15195276/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_03",
+   "file": "pexels-7108344",
+   "source": "https://www.pexels.com/photo/7108344/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_04",
+   "file": "pexels-6203474",
+   "source": "https://www.pexels.com/photo/6203474/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_05",
+   "file": "pexels-7789603",
+   "source": "https://www.pexels.com/photo/7789603/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_06",
+   "file": "pexels-9062165",
+   "source": "https://www.pexels.com/photo/9062165/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "pexels-7016405",
+   "source": "https://www.pexels.com/photo/7016405/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_10",
+   "file": "pexels-5407237",
+   "source": "https://www.pexels.com/photo/5407237/",
+   "license": "Pexels License"
+  },
+  {
+   "slot": "image_11",
+   "file": "pexels-8088866",
+   "source": "https://www.pexels.com/photo/8088866/",
+   "license": "Pexels License"
+  }
+ ],
+ "info_unavailable": {}
+}
