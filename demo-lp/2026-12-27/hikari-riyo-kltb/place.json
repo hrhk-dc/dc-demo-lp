@@ -1,0 +1,63 @@
+{
+ "name": "光理容室",
+ "industry": "理容室",
+ "address": "栃木県宇都宮市石井町２８０５-１１",
+ "phone": "028-661-5753",
+ "hours": "8:00〜19:00",
+ "closed": "火曜日・第1、第3月曜日",
+ "official_url": "http://www.hikari-hs.com/",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100256",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店へ一直線の理容室向けにLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "barber-15-chair-closeup.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-35-reception-counter.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-11-towel-warmer.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-23-ear-cut-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-36-tools-care-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-31-products-shelf.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-25-wa-modern-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-06-shampoo-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  }
+ ]
+}
