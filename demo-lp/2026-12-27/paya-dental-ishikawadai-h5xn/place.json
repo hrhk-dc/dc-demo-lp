@@ -1,0 +1,74 @@
+{
+ "name": "パヤデンタルオフィス",
+ "industry": "歯科・クリニック",
+ "address": "東京都大田区東雪谷1-12-8",
+ "phone": "03-6421-8249",
+ "hours": "月火金は夜10時まで（現在、平日午前は休診）",
+ "closed": "日・水・木・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と店の情報が要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3135600055&kikanKbn=3&prefCd=13",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-19-exterior-dusk.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-35-exterior-night.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-08-sterilizer-tray.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-33-ceramic-shade.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-15-corridor.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-05-treatment-chair.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-16-care-products-shelf.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-20-powder-corner.jpg"
+  }
+ ]
+}

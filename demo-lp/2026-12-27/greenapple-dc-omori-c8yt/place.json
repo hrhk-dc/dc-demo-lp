@@ -1,0 +1,74 @@
+{
+ "name": "グリーンアップル歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "東京都大田区大森西4-16-12 サンフラット1F",
+ "phone": "03-6459-6230",
+ "hours": "月 10:30〜13:00、火（第1・3・5）〜木 10:30〜19:00、金 15:00〜19:00、土 9:00〜12:00、日 9:00〜17:00（平日13:00〜14:30は休診）",
+ "closed": "第2・第4火曜、祝日は不定休",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と店の情報が要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3135623086&kikanKbn=3&prefCd=13",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-22-scaling-hands.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-16-care-products-shelf.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-30-fluoride-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-28-entrance.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-34-counseling-room.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-11-reception-chart-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-02-treatment-room.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-05-treatment-chair.jpg"
+  }
+ ]
+}

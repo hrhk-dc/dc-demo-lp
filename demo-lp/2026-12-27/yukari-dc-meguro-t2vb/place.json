@@ -1,0 +1,74 @@
+{
+ "name": "メグロードゆかり歯科",
+ "industry": "歯科・クリニック",
+ "address": "東京都品川区上大崎2-26-5 メグロード2F",
+ "phone": "03-3490-8822",
+ "hours": "月火木金 10:00〜13:00／14:30〜19:00、水 14:30〜19:00、土 10:00〜14:00",
+ "closed": "日・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と店の情報が要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3131917410&kikanKbn=3&prefCd=13",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-24-tablet-hands.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-35-exterior-night.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-11-reception-chart-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-06-hygienist-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-20-powder-corner.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-32-sterilization-corner.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-15-corridor.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-04-exterior.jpg"
+  }
+ ]
+}

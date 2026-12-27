@@ -1,0 +1,74 @@
+{
+ "name": "江里口歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "東京都港区新橋2-10-3 ブラザービル2F",
+ "phone": "03-3591-9691",
+ "hours": "月水金 9:30〜12:00／13:30〜18:00、火木 〜17:15（土曜は隔週午前のみ予約制）",
+ "closed": "第1月曜・日曜・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と店の情報が要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3130521100&kikanKbn=3&prefCd=13",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-02-treatment-room.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-31-waiting-plants.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-15-corridor.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-03-instruments-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-06-hygienist-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-29-intraoral-camera.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-20-powder-corner.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-11-reception-chart-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-28-entrance.jpg"
+  }
+ ]
+}
