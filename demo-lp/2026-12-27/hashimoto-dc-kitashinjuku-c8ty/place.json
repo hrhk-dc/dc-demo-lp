@@ -1,0 +1,101 @@
+{
+ "name": "橋本歯科医院",
+ "address": "東京都新宿区北新宿1-4-8 橋本ビル1F",
+ "phone": "03-3368-1809",
+ "hours": "月・火・水 11:00〜13:00／14:00〜20:00 ／ 木・金 11:00〜13:00／14:00〜19:00",
+ "closed": "土・日・祝",
+ "industry": "歯科医院",
+ "features": [
+  "精密治療に力を入れています",
+  "デジタルマイクロスコープを導入しています",
+  "顎関節症のご相談もお受けします"
+ ],
+ "services": [
+  "一般歯科",
+  "矯正歯科",
+  "歯周病治療",
+  "入れ歯",
+  "小児歯科",
+  "予防歯科"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3131005030&kikanKbn=3&prefCd=13",
+ "official_url": "http://shiny-smile.com/",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-02-treatment-room.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-05-treatment-chair.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-06-hygienist-hands.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-14-orthodontics-wire.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-34-counseling-room.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-32-sterilization-corner.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-07-waiting-sofa.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-08-sterilizer-tray.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-25-denture-model.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  }
+ ],
+ "info_unavailable": {}
+}

@@ -1,0 +1,101 @@
+{
+ "name": "オーキッド歯科・矯正歯科",
+ "address": "東京都港区芝5-31-5 MEFULL田町4F",
+ "phone": "0120-6363-56",
+ "hours": "火・水・木・金・土・日 10:00〜13:00／14:30〜19:00",
+ "closed": "月・祝",
+ "industry": "歯科医院",
+ "features": [
+  "プライバシーに配慮した個室診療です",
+  "歯科用CTとマイクロスコープを活用します",
+  "丁寧な説明とカウンセリングを行います"
+ ],
+ "services": [
+  "一般歯科",
+  "矯正歯科",
+  "歯科口腔外科",
+  "小児歯科",
+  "入れ歯",
+  "審美・ホワイトニング"
+ ],
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3136000287&kikanKbn=3&prefCd=13",
+ "official_url": "http://www.odc-5.com/",
+ "sourceCheckedAt": "2026-12-27",
+ "existingWebsite": true,
+ "photo_note": "写真はイメージ",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "医療機関は信頼感と診療情報の分かりやすさが重要なため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-27-wood-treatment-room.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-05-treatment-chair.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-03-instruments-hands.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-14-orthodontics-wire.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-02-treatment-room.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-32-sterilization-corner.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-07-waiting-sofa.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-29-intraoral-camera.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-26-perio-tools.jpg",
+   "source": "Gemini Drive stock",
+   "license": "自社生成素材"
+  }
+ ],
+ "info_unavailable": {}
+}
