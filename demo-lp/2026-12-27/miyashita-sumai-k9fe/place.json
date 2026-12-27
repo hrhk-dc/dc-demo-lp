@@ -1,0 +1,77 @@
+{
+ "name": "（株）宮下",
+ "industry": "工務店・リフォーム",
+ "address": "千葉県千葉市花見川区検見川町5-2327-1",
+ "phone": "043-271-0059",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "診療・作業内容と会社情報を分かりやすく伝えるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-31-sub-barrier-free-bathroom.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-61-barrierfree-bathroom.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "reform-53-washbasin-reformed.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-15-consultation.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-50-toilet-reformed.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-41-bathroom-reformed.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "reform-08-measuring.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-05-entrance.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-22-open-plan-ldk.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-44-entrance-approach.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "reform-54-wallpaper-hands.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし"
+ }
+}

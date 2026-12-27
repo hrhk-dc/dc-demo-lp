@@ -1,0 +1,74 @@
+{
+ "name": "斎藤歯科医院（日野）",
+ "industry": "歯科・クリニック",
+ "address": "東京都日野市日野389-1 滝瀬ビル2F201,202号室",
+ "phone": "042-586-2101",
+ "hours": "月火水金9:00〜18:30／土9:00〜17:00（昼休診あり）",
+ "closed": "木曜・日曜・祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "診療・作業内容と会社情報を分かりやすく伝えるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3137405010&kikanKbn=3&prefCd=13",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-04-exterior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-36-reception-items.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-25-denture-model.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-11-reception-chart-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-02-treatment-room.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-26-perio-tools.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-08-sterilizer-tray.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-30-fluoride-hands.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-13-implant-model.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-34-counseling-room.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-09-whitening-hands.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

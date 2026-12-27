@@ -1,0 +1,74 @@
+{
+ "name": "医療法人社団向鶴会 むこうはら歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "東京都町田市大蔵町2222-5 NSビルII 2F",
+ "phone": "042-708-8878",
+ "hours": "平日9:30〜18:30／土日9:30〜17:00（昼休診あり）",
+ "closed": "祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "診療・作業内容と会社情報を分かりやすく伝えるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3137500020&kikanKbn=3&prefCd=13",
+ "website": "http://mukouhara-shika.com",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-21-chair-window.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-18-microscope.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-12-teeth-model.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-28-entrance.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-10-kids-room.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-14-orthodontics-wire.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-05-treatment-chair.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-06-hygienist-hands.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-35-exterior-night.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-15-corridor.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

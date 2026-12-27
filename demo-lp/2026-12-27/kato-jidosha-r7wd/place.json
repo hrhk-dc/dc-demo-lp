@@ -1,0 +1,74 @@
+{
+ "name": "加藤自動車工場",
+ "industry": "自動車整備・車検・板金",
+ "address": "東京都葛飾区柴又4-36-11",
+ "phone": "03-3673-1121",
+ "hours": "9:00〜18:00",
+ "closed": "日曜・祝日・第2土曜",
+ "kata": {
+  "name": "corp",
+  "reason": "診療・作業内容と会社情報を分かりやすく伝えるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://katou-j.com/contact",
+ "website": "https://katou-j.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shaken-01-inspection-lane.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shaken-02-lift-check.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "bankin-02-spray-painting.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "bankin-04-putty-sanding.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shaken-03-brake-check.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "bankin-06-polishing.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shaken-05-engine-room.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "bankin-01-paint-booth.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shaken-24-handover.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "bankin-23-final-wipe.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shaken-14-factory-exterior.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

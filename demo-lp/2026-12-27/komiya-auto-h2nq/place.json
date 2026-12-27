@@ -1,0 +1,74 @@
+{
+ "name": "有限会社コミヤオート",
+ "industry": "自動車整備・車検・板金",
+ "address": "東京都八王子市小宮町237-1",
+ "phone": "042-642-4899",
+ "hours": "平日9:00〜19:00／土日9:00〜18:00",
+ "closed": "第2日曜・祝祭日・GW・お盆・年末年始",
+ "kata": {
+  "name": "corp",
+  "reason": "診療・作業内容と会社情報を分かりやすく伝えるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.komiya-auto.co.jp/torukon/inquiry/",
+ "website": "https://komiya-auto.co.jp/outline.htm",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shaken-07-oil-change.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shaken-15-checklist.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "shaken-22-workshop-wide.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "bankin-05-masking.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shaken-26-staff-hands-engine.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "bankin-09-headlight-polish.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shaken-06-battery.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "bankin-20-inspection-light.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shaken-21-delivery-explanation.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "bankin-11-workshop-wide.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shaken-23-tire-change.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}
