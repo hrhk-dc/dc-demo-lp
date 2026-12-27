@@ -1,0 +1,73 @@
+{
+ "name": "株式会社竹内建設",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県川口市戸塚6-11-19",
+ "phone": "048-295-6616",
+ "hours": "9:00〜19:00",
+ "closed": "水曜日、第2・第4木曜日",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社・医院情報を整理して見せるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "http://www.take6616.com/access.html",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "reform-55-exterior-dusk-house.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "reform-22-open-plan-ldk.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-18-blueprint-model.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "reform-15-consultation.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "reform-01-living.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "reform-57-atrium-staircase.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "reform-02-kitchen.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "reform-37-exterior-wood-house.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "reform-19-completed-handover.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "reform-44-entrance-approach.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "koumuten-01-exterior.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

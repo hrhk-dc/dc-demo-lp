@@ -1,0 +1,76 @@
+{
+ "name": "日本特種ボディー株式会社",
+ "industry": "自動車整備・車検・板金",
+ "address": "埼玉県越谷市小曽川568-1",
+ "phone": "048-970-1370",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社・医院情報を整理して見せるためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110010.do?screenId=GECA110010&action=dispDetailBtn&kJNo=1112008293761&kJKbn=1&jGSHNo=79C01kSn94a7mjAgRmzLlQ%3D%3D&fullPart=1&iNFTeikyoRiyoDtiID=&kSNo=&newArrived=1&tatZngy=1&shogaiKbn=0",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shaken-30-sub-minivan.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shaken-22-workshop-wide.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "shaken-33-sub-electronics-navi.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "shaken-02-lift-check.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shaken-06-battery.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "shaken-34-sub-aircon-service.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shaken-32-sub-commercial-van.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "shaken-15-checklist.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shaken-24-handover.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "shaken-11-tools.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shaken-14-factory-exterior.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元から確定できず",
+  "closed": "掲載元から確定できず"
+ }
+}
