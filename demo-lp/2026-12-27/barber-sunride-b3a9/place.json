@@ -1,0 +1,78 @@
+{
+ "name": "BARBER SUNRIDE",
+ "industry": "理容室",
+ "address": "神奈川県鎌倉市長谷2-15-16",
+ "phone": "0467-39-6767",
+ "hours": null,
+ "closed": null,
+ "website": "https://barber-sunride.com/",
+ "sourceUrl": "https://barber-sunride.com/",
+ "emailSource": "https://barber-sunride.com/",
+ "esrc": "公式サイトSHOP INFO欄のCONTACTに公開メール掲載（2026-12-26確認）",
+ "info_unavailable": {
+  "hours": "候補データに無く外部取得禁止のため未取得（表示は「お電話でご確認ください」）"
+ },
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気・身だしなみで選ばれる理容室のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "stock-barber/b09.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b05.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b24.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b27.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b03.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b33.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b34.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b23.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b19.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b06.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b10.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  }
+ ]
+}

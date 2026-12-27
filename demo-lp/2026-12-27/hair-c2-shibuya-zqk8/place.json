@@ -1,0 +1,76 @@
+{
+ "name": "hair C2",
+ "industry": "理容室",
+ "address": "〒150-0002 東京都渋谷区3-17-5鈴屋ビル 4F",
+ "phone": "03-6805-1966",
+ "hours": "10:00〜20:00",
+ "closed": "毎週月曜日",
+ "website": null,
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/101075",
+ "emailSource": "https://www.japanbarbersearch.jp/ja/shop/101075",
+ "esrc": "全理連 Japan barber search 店舗ページ（2026-12-26確認）",
+ "info_unavailable": {},
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気・身だしなみで選ばれる理容室のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "stock-barber/b12.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b03.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b33.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b34.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b23.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b19.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b06.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b10.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b26.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b16.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b21.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  }
+ ]
+}

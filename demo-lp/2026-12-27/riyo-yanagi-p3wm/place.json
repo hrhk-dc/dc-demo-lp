@@ -1,0 +1,76 @@
+{
+ "name": "Hair Lite Partner 理容ヤナギ",
+ "industry": "理容室",
+ "address": "〒380-0913 長野県長野市川合新田428-2",
+ "phone": "026-221-8468",
+ "hours": "平日 9:00〜19:00 ／ 土日祝 8:00〜18:00",
+ "closed": "毎週月曜日・第1火曜日・第3日曜日",
+ "website": null,
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100439",
+ "emailSource": "https://www.japanbarbersearch.jp/ja/shop/100439",
+ "esrc": "全理連 Japan barber search 店舗ページ（2026-12-26確認）",
+ "info_unavailable": {},
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気・身だしなみで選ばれる理容室のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "stock-barber/b12.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b34.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b23.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b19.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b06.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b10.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b26.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b16.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b21.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b35.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b36.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  }
+ ]
+}

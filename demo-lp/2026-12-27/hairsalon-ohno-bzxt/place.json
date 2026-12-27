@@ -1,0 +1,76 @@
+{
+ "name": "ヘアサロン大野 艶出専科",
+ "industry": "理容室",
+ "address": "〒103-0022 東京都中央区日本橋室町3-3-3CMビル1階",
+ "phone": "03-3211-7031",
+ "hours": "平日 10:00〜21:00（LO 20:00） ／ 土日祝 10:00〜20:00（LO 19:00）",
+ "closed": "年中無休",
+ "website": null,
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/101106",
+ "emailSource": "https://www.japanbarbersearch.jp/ja/shop/101106",
+ "esrc": "全理連 Japan barber search 店舗ページ（2026-12-26確認）",
+ "info_unavailable": {},
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気・身だしなみで選ばれる理容室のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "stock-barber/b29.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b23.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b19.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b06.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b10.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b26.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b16.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b21.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b35.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b36.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b28.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  }
+ ]
+}

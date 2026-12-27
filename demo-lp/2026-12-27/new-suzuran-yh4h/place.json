@@ -1,0 +1,76 @@
+{
+ "name": "New Suzuran",
+ "industry": "理容室",
+ "address": "東京都大田区仲六郷2-26-4",
+ "phone": "03-3735-7264",
+ "hours": "平日 10:00〜19:30 ／ 土日祝 9:00〜19:00",
+ "closed": "毎週月・火曜日",
+ "website": null,
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/101082",
+ "emailSource": "https://www.japanbarbersearch.jp/ja/shop/101082",
+ "esrc": "全国理容生活衛生同業組合連合会の公式検索「Japan barber search」店舗ページにメールアドレス掲載（2026-12-26確認）",
+ "info_unavailable": {},
+ "kata": {
+  "name": "sekai",
+  "label": "世界観",
+  "reason": "写真と雰囲気・身だしなみで選ばれる理容室のため",
+  "sample_path": "miseru-samples/sekai-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "stock-barber/b17.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b03.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b33.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b34.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b23.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b19.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b06.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b10.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b26.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b16.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "stock-barber/b21.webp",
+   "source": "Gemini参照画像ストック（photo-stock-gemini/理容室、単体画像）",
+   "tier": 1
+  }
+ ]
+}
