@@ -1,0 +1,72 @@
+{
+ "name": "新座クラフト",
+ "industry": "飲食・高単価",
+ "address": "埼玉県新座市大和田3-4-50",
+ "phone": "048-482-5088",
+ "hours": "平日9:00〜17:00（電話）",
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と店の情報が伝わるコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.niiza-craft.jp/tradelaw.php",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 5858056",
+   "file": "p5858056.webp"
+  },
+  {
+   "slot": "image_02",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 1552630",
+   "file": "p1552630.webp"
+  },
+  {
+   "slot": "image_03",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 606540",
+   "file": "p606540.webp"
+  },
+  {
+   "slot": "image_04",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 5530256",
+   "file": "p5530256.webp"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-14-fresh-vegetables.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 1672304",
+   "file": "p1672304.webp"
+  },
+  {
+   "slot": "image_07",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 5537950",
+   "file": "p5537950.webp"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-06-karaage-beer.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-12-bar-counter.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-02-counter-seats.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-11-terrace-garden.jpg"
+  }
+ ]
+}

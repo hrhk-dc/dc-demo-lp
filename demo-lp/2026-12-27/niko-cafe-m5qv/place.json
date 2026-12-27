@@ -1,0 +1,72 @@
+{
+ "name": "NIKONIKO CAFE",
+ "industry": "飲食・高単価",
+ "address": "埼玉県所沢市三ケ島3-1421",
+ "phone": "090-8401-4851",
+ "hours": "10:00〜18:00",
+ "closed": "土・日・祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と店の情報が伝わるコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.25niko.com/info.html",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 894695",
+   "file": "p894695.webp"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dining-cafe-03-barista-pouring.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 374885",
+   "file": "p374885.webp"
+  },
+  {
+   "slot": "image_04",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 1233528",
+   "file": "p1233528.webp"
+  },
+  {
+   "slot": "image_05",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 1695052",
+   "file": "p1695052.webp"
+  },
+  {
+   "slot": "image_06",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 230325",
+   "file": "p230325.webp"
+  },
+  {
+   "slot": "image_07",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 1309778",
+   "file": "p1309778.webp"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-cafe-01-latte-art.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 302899",
+   "file": "p302899.webp"
+  },
+  {
+   "slot": "image_10",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 4109743",
+   "file": "p4109743.webp"
+  },
+  {
+   "slot": "image_11",
+   "source": "Pexels (商用可・2026-12-27目視選別) id 312418",
+   "file": "p312418.webp"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "name": "こんぺいとう 大宮仲町店",
+ "industry": "飲食・高単価",
+ "address": "埼玉県さいたま市大宮区仲町2-24-8",
+ "phone": "048-662-9919",
+ "hours": "11:30〜14:00／17:00〜23:00（金土は〜24:00、土は夜のみ）",
+ "closed": "日曜日",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と店の情報が伝わるコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.opendi.jp/saitama/269059.html",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-02-skewer-hands.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-01-counter-lantern.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-03-wood-interior.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dining-yakiniku-01-wagyu-grill.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-06-karaage-beer.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-04-sashimi.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dining-izakaya-05-sake.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dining-yakiniku-05-private-room.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-05-kitchen-chef-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-13-chef-knife-sharpening.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dining-common-16-staff-greeting.jpg"
+  }
+ ]
+}
