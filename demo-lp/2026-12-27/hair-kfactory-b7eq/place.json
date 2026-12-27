@@ -1,0 +1,75 @@
+{
+ "name": "HAIR K FACTORY",
+ "industry": "理容室",
+ "address": "埼玉県児玉郡上里町三町814-5",
+ "phone": "0495-34-2796",
+ "hours": "8:30〜19:00",
+ "closed": "月曜日・第2第3火曜日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "営業情報とメニューの分かりやすさが要る理容室のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100074",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber-17-exterior-dusk.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber-09-dark-wood-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber-05-fade-cut-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber-02-shaving-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber-15-chair-closeup.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber-31-products-shelf.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber-04-exterior-entrance.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber-33-scissors-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber-11-towel-warmer.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber-19-blow-dry-back.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

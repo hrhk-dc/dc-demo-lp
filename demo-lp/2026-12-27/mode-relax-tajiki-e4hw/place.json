@@ -1,0 +1,75 @@
+{
+ "name": "Mode & Relax TAJIKI",
+ "industry": "理容室",
+ "address": "鳥取県米子市東町220",
+ "phone": "0859-32-6967",
+ "hours": "8:30〜19:00",
+ "closed": "月曜日・第3火曜日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "営業情報とメニューの分かりやすさが要る理容室のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100081",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber-16-plants-sofa.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber-27-styling-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber-13-color-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber-07-reception-waiting.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber-08-shaving-brush-cream.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber-30-massage-chair-shampoo.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber-05-fade-cut-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber-35-reception-counter.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

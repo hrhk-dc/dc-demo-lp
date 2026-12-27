@@ -1,0 +1,75 @@
+{
+ "name": "ヘアプロデュース アート",
+ "industry": "理容室",
+ "address": "高知市南御座8-7",
+ "phone": "088-882-4560",
+ "hours": "平日10:00〜20:00／土日祝9:00〜19:00",
+ "closed": "毎週月曜日・火曜日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "営業情報とメニューの分かりやすさが要る理容室のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100048",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber-07-reception-waiting.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber-19-blow-dry-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber-31-products-shelf.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber-17-exterior-dusk.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber-01-interior-chair.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber-33-scissors-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber-08-shaving-brush-cream.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber-16-plants-sofa.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

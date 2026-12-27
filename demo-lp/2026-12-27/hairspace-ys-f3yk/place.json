@@ -1,0 +1,75 @@
+{
+ "name": "Hair Space Y’s",
+ "industry": "理容室",
+ "address": "埼玉県北葛飾郡杉戸町下野954-7",
+ "phone": "0480-32-0899",
+ "hours": "水〜土 9:00〜19:00／日祝 9:00〜18:00",
+ "closed": "月・火曜日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "営業情報とメニューの分かりやすさが要る理容室のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100076",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "barber-16-plants-sofa.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "barber-27-styling-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "barber-19-blow-dry-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "barber-07-reception-waiting.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "barber-35-reception-counter.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "barber-34-brushing-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "barber-05-fade-cut-back.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "barber-20-bottles-shelf.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}
