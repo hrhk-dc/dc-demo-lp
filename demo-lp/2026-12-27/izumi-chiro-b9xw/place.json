@@ -1,0 +1,73 @@
+{
+ "name": "IZUMIカイロプラクティック",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都品川区上大崎3丁目3-5",
+ "phone": "03-5791-2829",
+ "hours": "火～金10:00～21:00／土日祝9:00～19:00",
+ "closed": "月曜",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と院の情報が要る業種のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.izumichiro.com/",
+ "website": "https://www.izumichiro.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-03-reception.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-24-lower-back-therapy.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-08-posture-check.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-13-counseling.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-02-treatment-beds.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-06-neck-shoulders.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-04-waiting.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-29-staff-back-treatment.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-31-staff-stretch-guidance-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-07-stretch-guidance.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-19-tatami-stretch-space.jpg"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "name": "西葛西中央整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都江戸川区西葛西6-22-3",
+ "phone": "03-5696-4578",
+ "hours": "お電話でご確認ください",
+ "closed": "お電話でご確認ください",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と院の情報が要る業種のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.nishikasai-cs.com/",
+ "website": "https://www.nishikasai-cs.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-28-exterior-dusk.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-27-bedside-device.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-13-counseling.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-10-ultrasound.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-04-waiting.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-08-posture-check.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-18-bed-closeup.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-24-lower-back-therapy.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-09-electric-therapy.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-14-plants-light.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-21-athlete-stretch.jpg"
+  }
+ ]
+}

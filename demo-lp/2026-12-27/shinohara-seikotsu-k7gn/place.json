@@ -1,0 +1,73 @@
+{
+ "name": "しのはら整骨院・鍼灸院 上板橋本院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都板橋区常盤台4丁目21-2 ハイツ小野沢1F",
+ "phone": "03-3559-0003",
+ "hours": "平日9:00～12:30／15:00～19:00（土・祝は異なります）",
+ "closed": "日曜・木曜",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と院の情報が要る業種のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://web.gogo.jp/seikotsu-shinohara/form/form-recruit-detail",
+ "website": "https://www.seikotsu-shinohara.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-16-entrance-noren.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-02-treatment-beds.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-05-manual-back.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-11-taping-ankle.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-01-interior-tatami.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-12-taping-knee.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-27-bedside-device.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-30-staff-hands-taping.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-09-electric-therapy.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-23-shoulder-blade-stretch.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "sekkotsu-17-towels-supplies.jpg"
+  }
+ ]
+}
