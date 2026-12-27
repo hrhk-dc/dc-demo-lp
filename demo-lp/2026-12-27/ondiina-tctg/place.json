@@ -1,0 +1,81 @@
+{
+ "name": "Ondiina",
+ "industry": "理容室",
+ "address": "鹿児島県鹿児島市照国町16-11-1F",
+ "phone": "099-227-7675",
+ "hours": null,
+ "closed": "毎週月曜日・火曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100122",
+ "website": "https://ondiina.com/",
+ "checked": "2026-12-27",
+ "features": "輪郭や髪の癖、頭の形まで見ながら、はじめのカウンセリングを大切にされていることが印象に残りました。予約制でお待たせしない配慮もあり、安心して任せられるサロンだと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-23-ear-cut-hands.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-33-scissors-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-29-private-booth.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-36-tools-care-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-20-bottles-shelf.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-28-barber-pole.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": [
+  "公式サイト内で営業時間(9〜19時/平日10時〜)が食い違うため時間は非掲載。公式の一部ページは定休日が月・第3日曜、旧住所(西千石町)の残存あり。掲載元と公式の新しいページは照国町16-11で一致"
+ ]
+}

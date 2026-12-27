@@ -1,0 +1,79 @@
+{
+ "name": "ヘアーサロンカネコ",
+ "industry": "理容室",
+ "address": "佐賀県伊万里市山代町久原2812-5",
+ "phone": "0955-28-2564",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日 第1火曜日 第3日曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100104",
+ "website": null,
+ "checked": "2026-12-27",
+ "features": "カットと組み合わせたカラーやパーマに加え、レディスシェービングも掲げていらっしゃることが印象に残りました。朝8時から営業され、地域の男女に頼られるお店だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-01-interior-chair.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-02-shaving-hands.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-24-tools-case-sterilizer.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-12-mirror-station.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-26-hot-towel-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-31-products-shelf.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-11-towel-warmer.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-03-tools-flatlay.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": []
+}

@@ -1,0 +1,79 @@
+{
+ "name": "ヘアースタジオ T.M",
+ "industry": "理容室",
+ "address": "鳥取県境港市竹内町1300",
+ "phone": "0859-45-7022",
+ "hours": "8:30〜18:30",
+ "closed": "月曜日、第3火曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100083",
+ "website": null,
+ "checked": "2026-12-27",
+ "features": "総合調髪に加えて、ヘッドスパやエステまで用意されていることが印象に残りました。クレジットカードにも対応されていて、初めての方も利用しやすい理容室だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-09-dark-wood-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-26-hot-towel-hands.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-23-ear-cut-hands.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-36-tools-care-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-16-plants-sofa.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-20-bottles-shelf.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-19-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-06-shampoo-hands.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": []
+}

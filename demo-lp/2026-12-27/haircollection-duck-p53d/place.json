@@ -1,0 +1,81 @@
+{
+ "name": "ヘアーコレクションダック",
+ "industry": "理容室",
+ "address": "佐賀県佐賀市城内1-10-6",
+ "phone": "0952-24-2059",
+ "hours": null,
+ "closed": "毎週月曜日 第1火曜日 第3日曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100093",
+ "website": null,
+ "checked": "2026-12-27",
+ "features": "メンズカットとレディスカットの両方に加え、ヘッドスパもメニューに用意されていることが印象に残りました。男女を問わず、髪と頭皮のことを相談できるお店だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-09-dark-wood-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-27-styling-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-19-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-02-shaving-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-07-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-03-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-15-chair-closeup.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-31-products-shelf.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": [
+  "掲載の営業時間が8:30～8:00(誤記らしい)のため時間は非掲載"
+ ]
+}

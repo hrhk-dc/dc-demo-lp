@@ -1,0 +1,79 @@
+{
+ "name": "カットハウスｋ＆西",
+ "industry": "理容室",
+ "address": "佐賀県鳥栖市今泉町2496-2",
+ "phone": "0942-85-2038",
+ "hours": "8:30〜19:30",
+ "closed": "毎週月曜日 第3日曜日",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100107",
+ "website": null,
+ "checked": "2026-12-27",
+ "features": "総合調髪だけでなく、レディスカットやカラー、パーマまで幅広く掲げていらっしゃることが印象に残りました。朝8時半から夜19時半まで営業され、通いやすいお店だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-25-wa-modern-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-08-shaving-brush-cream.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-20-bottles-shelf.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-29-private-booth.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-07-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-19-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-03-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-24-tools-case-sterilizer.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": []
+}

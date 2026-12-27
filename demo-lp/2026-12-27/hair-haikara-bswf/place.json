@@ -1,0 +1,79 @@
+{
+ "name": "へあ～さろん はいから",
+ "industry": "理容室",
+ "address": "鹿児島県霧島市隼人町真孝966-21",
+ "phone": "080-5203-2375",
+ "hours": "9:00〜19:00",
+ "closed": "毎週月曜日・第3日曜日（第3日月連休）",
+ "kata": {
+  "name": "wa",
+  "label": "和モダン",
+  "reason": "落ち着いた理容の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100127",
+ "website": null,
+ "checked": "2026-12-27",
+ "features": "総合調髪のほかに、ヘッドスパやエステまで用意されていることが印象に残りました。「へあ～さろん はいから」という親しみやすい屋号も、隼人で気軽に通えるお店らしいと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "barber-09-dark-wood-interior.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "barber-34-brushing-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "barber-10-razor-hands.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "barber-05-fade-cut-back.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "barber-06-shampoo-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "barber-21-bright-interior.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "barber-02-shaving-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "barber-25-wa-modern-interior.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "barber-24-tools-case-sterilizer.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "barber-31-products-shelf.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "barber-19-blow-dry-back.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "price": "料金は改定の可能性があるため非掲載"
+ },
+ "soft": []
+}
