@@ -1,0 +1,89 @@
+{
+ "name": "株式会社イワサ・アンド・エムズ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都文京区湯島2-21-17 M'sビル",
+ "phone": "03-3813-7666",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://paint.jp/shibu/b02-bunkyou/",
+ "website": "http://iwasa-m.com",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-68-carport-entrance.jpg",
+   "caption": "カーポートのある住まい"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-16-tools-materials.jpg",
+   "caption": "工事の道具と材料"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-17-wall-painting.jpg",
+   "caption": "壁の塗装"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-46-roof-work-back.jpg",
+   "caption": "屋根の工事"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-09-exterior-painted.jpg",
+   "caption": "外壁を塗り替えた住まい"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-23-exterior-roof-siding.jpg",
+   "caption": "屋根と外壁のある住まい"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-55-exterior-dusk-house.jpg",
+   "caption": "夕暮れの住まいの外観"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-35-sub-roof-painting.jpg",
+   "caption": "屋根の塗装"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-63-balcony-waterproof.jpg",
+   "caption": "ベランダの防水"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-37-exterior-wood-house.jpg",
+   "caption": "木の外壁の住まい"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-42-exterior-paint-back.jpg",
+   "caption": "足場を組んだ外壁工事"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "site": "店サイトは取得しない方針のため内容未確認"
+ }
+}

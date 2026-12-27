@@ -1,0 +1,89 @@
+{
+ "name": "有限会社田中工務店",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県三郷市半田539-3",
+ "phone": "0489-57-5006",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E5%9F%BC%E7%8E%89",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "koumuten-01-exterior.jpg",
+   "caption": "庭に面した住まいの外観"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-43-blueprint-model-hands.jpg",
+   "caption": "図面と模型の確認"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-51-insulation-hands.jpg",
+   "caption": "断熱材の施工"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-20-toilet.jpg",
+   "caption": "トイレ"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-48-dining-completed.jpg",
+   "caption": "ダイニング"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-21-kids-room.jpg",
+   "caption": "子ども部屋"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-57-atrium-staircase.jpg",
+   "caption": "吹き抜けと階段"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-06-bedroom-western.jpg",
+   "caption": "寝室"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-40-timber-tools.jpg",
+   "caption": "木材と道具"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-69-wood-stove-living.jpg",
+   "caption": "薪ストーブのあるリビング"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-45-washitsu-new.jpg",
+   "caption": "和室"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "site": "店サイトは取得しない方針のため内容未確認"
+ }
+}

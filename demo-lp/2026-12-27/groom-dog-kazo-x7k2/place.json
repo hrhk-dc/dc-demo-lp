@@ -1,0 +1,103 @@
+{
+ "name": "Groom Dog",
+ "industry": "ペットサロン・動物病院",
+ "address": "埼玉県加須市北辻32-5",
+ "phone": "0480-38-6552",
+ "hours": null,
+ "closed": null,
+ "website": "https://www.groomdog.jp/",
+ "source_url": "https://www.groomdog.jp/salon",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と店の情報が要るため、同業種の既存デモと同じコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "facts": [
+  {
+   "fact": "シャンプーは体を擦らず泡で洗う「つけおき洗い」が基本で、皮膚の状態に合わせて多数のシャンプー剤を使い分けている",
+   "url": "https://www.groomdog.jp/salon"
+  },
+  {
+   "fact": "オーナーはドッグショー出展の経験を活かし、しつけや食事のアドバイスも行う",
+   "url": "https://www.groomdog.jp/salon"
+  },
+  {
+   "fact": "トリミング利用者はドッグランを使え、猫のシャンプー・爪切りにも対応。駐車場10台",
+   "url": "https://www.groomdog.jp/salon"
+  }
+ ],
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-05-dog-finished-poodle.jpg",
+   "caption": "仕上がったトイプードルのイメージ"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-04-salon-interior.jpg",
+   "caption": "サロン内のイメージ"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-02-dog-shampoo-bath.jpg",
+   "caption": "シャンプーのイメージ"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-01-dog-trimming-poodle.jpg",
+   "caption": "トリミングのイメージ"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-03-dog-blow-dry.jpg",
+   "caption": "ブローのイメージ"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-16-cat-grooming-brush.jpg",
+   "caption": "猫のブラッシングのイメージ"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-18-dog-nail-trim.jpg",
+   "caption": "爪切りのイメージ"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-17-dog-large-bath.jpg",
+   "caption": "大型犬のシャンプーのイメージ"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-20-dog-cat-together.jpg",
+   "caption": "犬と猫のイメージ"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-13-hotel-dog-walking.jpg",
+   "caption": "お散歩のイメージ"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "pet-14-hotel-dog-beds.jpg",
+   "caption": "お休みのイメージ"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "menu_price": "未取得のため要確認表示"
+ }
+}
