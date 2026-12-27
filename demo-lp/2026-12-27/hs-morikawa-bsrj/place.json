@@ -1,0 +1,63 @@
+{
+ "name": "ヘアーサロンもりかわ",
+ "industry": "理容室",
+ "address": "群馬県前橋市朝日町2-4-1",
+ "phone": "027-224-2393",
+ "hours": "平日9:00〜19:00／土曜8:30〜19:00／日曜8:30〜18:30",
+ "closed": "毎週月曜日と連続する第1月・火曜日",
+ "official_url": "",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100229",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店へ一直線の理容室向けにLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-10-razor-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-17-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-20-bottles-shelf.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-09-dark-wood-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-11-towel-warmer.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-25-wa-modern-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-16-plants-sofa.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-36-tools-care-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-18-eyebrow-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  }
+ ]
+}
