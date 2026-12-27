@@ -1,0 +1,78 @@
+{
+ "name": "増田歯科クリニック",
+ "industry": "歯科",
+ "address": "埼玉県加須市川口120-4",
+ "phone": "0480-66-0418",
+ "hours": "9:00〜13:00／14:30〜18:30",
+ "closed": "木曜・日曜",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1103016000&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1103016000&kikanKbn=3&prefCd=11"
+ ],
+ "checked": "2026-12-27",
+ "features": "一般歯科から矯正・小児・口腔外科まで、幅広い診療科目を掲げていらっしゃることが印象に残りました。予約制で無料駐車場が15台ある点も、ご家族で通う方にとって大きな安心だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-19-exterior-dusk.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-08-sterilizer-tray.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-13-implant-model.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-05-treatment-chair.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-30-fluoride-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-15-corridor.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-02-treatment-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-29-intraoral-camera.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-25-denture-model.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

@@ -1,0 +1,79 @@
+{
+ "name": "たかだ歯科医院",
+ "industry": "歯科",
+ "address": "埼玉県桶川市泉1-1-7 佐野ビル2階",
+ "phone": "048-786-8218",
+ "hours": "9:30〜13:00／14:30〜19:00（土曜は9:00〜13:00／14:30〜17:00）",
+ "closed": "水曜（祝日のある週は診療）・日曜・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108621100&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108621100&kikanKbn=3&prefCd=11",
+  "https://www.takadadental.jp/"
+ ],
+ "checked": "2026-12-27",
+ "features": "皆様の健康と笑顔を生涯通じて守る歯科医院を目指されていることが印象に残りました。桶川で長く診療を続けていらっしゃる点も、地域の方にとって大きな安心だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-01-reception.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-07-waiting-sofa.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-03-instruments-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-12-teeth-model.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-05-treatment-chair.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-06-hygienist-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-34-counseling-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-33-ceramic-shade.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-10-kids-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-16-care-products-shelf.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

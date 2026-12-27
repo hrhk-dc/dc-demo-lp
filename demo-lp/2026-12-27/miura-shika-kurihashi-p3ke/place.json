@@ -1,0 +1,79 @@
+{
+ "name": "三浦歯科医院",
+ "industry": "歯科",
+ "address": "埼玉県久喜市南栗橋4-19-4",
+ "phone": "0480-48-5251",
+ "hours": "9:00〜12:30／14:00〜18:30（土日は17:00まで）",
+ "closed": "水曜・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123236600&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123236600&kikanKbn=3&prefCd=11",
+  "http://miura-dental.com/"
+ ],
+ "checked": "2026-12-27",
+ "features": "土曜日だけでなく日曜日も診療されていることが印象に残りました。平日はお忙しい方やお子様連れのご家族にとって、通いやすく心強い医院だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-28-entrance.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-22-scaling-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-30-fluoride-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-21-chair-window.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-08-sterilizer-tray.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-34-counseling-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-26-perio-tools.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-23-kids-space.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-15-corridor.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-20-powder-corner.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

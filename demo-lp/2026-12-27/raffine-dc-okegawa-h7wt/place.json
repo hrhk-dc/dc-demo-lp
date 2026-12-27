@@ -1,0 +1,79 @@
+{
+ "name": "ラフィネデンタルクリニック",
+ "industry": "歯科",
+ "address": "埼玉県桶川市寿1-11-17",
+ "phone": "048-782-4197",
+ "hours": "9:30〜13:00／15:00〜19:00（土曜は17:00まで）",
+ "closed": "日曜・祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123312500&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123312500&kikanKbn=3&prefCd=11",
+  "http://www.raffinedentalclinic.com/"
+ ],
+ "checked": "2026-12-27",
+ "features": "保育士による無料託児サービスを用意されていることが印象に残りました。マイクロスコープも導入されており、お子様連れの方も安心して通える医院だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-02-treatment-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-09-whitening-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-29-intraoral-camera.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-14-orthodontics-wire.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-27-wood-treatment-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-22-scaling-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-17-ct-xray-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-18-microscope.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-23-kids-space.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-28-entrance.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-04-exterior.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

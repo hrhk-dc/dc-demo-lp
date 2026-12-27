@@ -1,0 +1,79 @@
+{
+ "name": "ピアシティ大利根歯科",
+ "industry": "歯科",
+ "address": "埼玉県加須市北下新井104-2 ピアシティ大利根",
+ "phone": "0480-78-0888",
+ "hours": "9:30〜13:00／14:30〜18:30（日曜午後は17:30まで）",
+ "closed": "祝日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1124055500&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1124055500&kikanKbn=3&prefCd=11",
+  "http://www.ohtoneshika.com/"
+ ],
+ "checked": "2026-12-27",
+ "features": "日曜日も診療し、外来に通うのがむずかしい方への訪問歯科まで行っていらっしゃることが印象に残りました。お買い物のついでに立ち寄れる立地も、地域の方にとって大きな安心だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental-28-entrance.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental-07-waiting-sofa.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental-06-hygienist-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental-13-implant-model.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental-27-wood-treatment-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental-22-scaling-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental-34-counseling-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental-29-intraoral-camera.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental-10-kids-room.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental-31-waiting-plants.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental-36-reception-items.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {}
+}

@@ -1,0 +1,80 @@
+{
+ "name": "リンパアロマサロンLunaえんじゅ",
+ "industry": "エステ",
+ "address": "埼玉県行田市持田4-1-10",
+ "phone": "090-6536-9924",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "情報の分かりやすさと信頼が要るため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.howarp.or.jp/cms/wp-content/themes/howarp/pdf/business/sogyo_lymph_aromasalon_lunaenju.pdf",
+ "sources": [
+  "https://www.howarp.or.jp/cms/wp-content/themes/howarp/pdf/business/sogyo_lymph_aromasalon_lunaenju.pdf"
+ ],
+ "checked": "2026-12-27",
+ "features": "ご自身の大病の経験から、体の悩みを抱える方を支えたいとサロンを立ち上げられたことが印象に残りました。お客様に寄り添い、癒しの場を大切にされる姿勢は、安心して通える大きな魅力だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "esthe-02-facial-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_02",
+   "file": "esthe-06-body-aroma-stones.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_03",
+   "file": "esthe-05-body-massage.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_04",
+   "file": "esthe-04-facial-products.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_05",
+   "file": "esthe-13-reception.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_06",
+   "file": "esthe-16-skincare-shelf.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_07",
+   "file": "esthe-07-body-interior.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_08",
+   "file": "esthe-19-cream-hands.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_09",
+   "file": "esthe-18-tea-service.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_10",
+   "file": "esthe-08-body-foot-bath.jpg",
+   "source": "Gemini Drive stock"
+  },
+  {
+   "slot": "image_11",
+   "file": "esthe-20-robe-towels.jpg",
+   "source": "Gemini Drive stock"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に営業時間の記載なし"
+ }
+}
