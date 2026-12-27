@@ -1,0 +1,79 @@
+{
+ "name": "飯能矯正歯科クリニック",
+ "address": "埼玉県飯能市双柳1248-6",
+ "phone": "042-974-5939",
+ "hours": "10:00〜13:00／14:30〜18:00",
+ "closed": "木曜・日曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1103740700&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1103740700&kikanKbn=3&prefCd=11",
+  "http://www.hanno-ortho.com/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "すべての治療でマイクロスコープや拡大鏡を使い、削る量を最小限に抑えようとされている点が印象に残りました。痛みを抑え、神経を守って抜歯を避けるという方針は、歯を大切にしたい方にとって心強い魅力だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-27-wood-treatment-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-34-counseling-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-18-microscope.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-14-orthodontics-wire.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-21-chair-window.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-29-intraoral-camera.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-13-implant-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-02-treatment-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-24-tablet-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-15-corridor.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {}
+}

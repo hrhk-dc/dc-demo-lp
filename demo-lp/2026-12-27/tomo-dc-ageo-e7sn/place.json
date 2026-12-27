@@ -1,0 +1,78 @@
+{
+ "name": "とも歯科矯正歯科クリニック",
+ "address": "埼玉県上尾市今泉16-2",
+ "phone": "048-783-2323",
+ "hours": "9:30〜12:00／15:00〜19:00（日曜も診療）",
+ "closed": "木曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1120861900&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1120861900&kikanKbn=3&prefCd=11"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "日曜も午前と午後の両方で診療されている点が印象に残りました。歯科に加えて矯正や小児矯正まで相談でき、駐車場が12台あることは、ご家族で通ううえで大きな魅力だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-01-reception.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-07-waiting-sofa.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-14-orthodontics-wire.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-10-kids-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-11-reception-chart-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-03-instruments-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-24-tablet-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-36-reception-items.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-05-treatment-chair.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-16-care-products-shelf.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {}
+}

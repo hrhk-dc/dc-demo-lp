@@ -1,0 +1,79 @@
+{
+ "name": "28CliniC野上歯科医院",
+ "address": "埼玉県熊谷市銀座1-188",
+ "phone": "048-521-1333",
+ "hours": "9:00〜13:00／14:00〜17:00",
+ "closed": "木曜・日曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102712600&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1102712600&kikanKbn=3&prefCd=11",
+  "https://www.28clinic.jp/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "受診時に唾液や菌の状態まで精密に検査したうえで、治療やメンテナンスに取り組まれている点が印象に残りました。お口だけでなく栄養の面からも健康づくりを支える姿勢は、ほかにはない魅力だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-01-reception.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-34-counseling-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-18-microscope.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-29-intraoral-camera.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-05-treatment-chair.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-17-ct-xray-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-33-ceramic-shade.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-09-whitening-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-26-perio-tools.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-15-corridor.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {}
+}

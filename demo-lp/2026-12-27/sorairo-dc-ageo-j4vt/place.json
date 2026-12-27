@@ -1,0 +1,79 @@
+{
+ "name": "そらいろ歯科クリニック",
+ "address": "埼玉県上尾市柏座4-5-10",
+ "phone": "048-783-4939",
+ "hours": "9:00〜13:00／14:30〜19:00（曜日により異なります）",
+ "closed": "火曜・祝日",
+ "industry": "歯科",
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123082700&kikanKbn=3&prefCd=11",
+ "sources": [
+  "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1123082700&kikanKbn=3&prefCd=11",
+  "http://sorairodental.com/"
+ ],
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と実績・情報の分かりやすさが要る業種のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "features": "初めての方全員に口腔内の写真を撮り、画面で状態を説明してから治療される点が印象に残りました。日曜も診療され、診療室の横にキッズルームがあることは、お子さま連れの方にとって心強い魅力だと感じております。",
+ "images": [
+  {
+   "slot": "hero_image",
+   "file": "dental/dental-21-chair-window.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_02",
+   "file": "dental/dental-24-tablet-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_03",
+   "file": "dental/dental-29-intraoral-camera.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_04",
+   "file": "dental/dental-23-kids-space.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_05",
+   "file": "dental/dental-10-kids-room.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_06",
+   "file": "dental/dental-06-hygienist-hands.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_07",
+   "file": "dental/dental-33-ceramic-shade.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_08",
+   "file": "dental/dental-12-teeth-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_09",
+   "file": "dental/dental-25-denture-model.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_10",
+   "file": "dental/dental-31-waiting-plants.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  },
+  {
+   "slot": "image_11",
+   "file": "dental/dental-16-care-products-shelf.jpg",
+   "source": "Drive Gemini参照画像ストック（単体・段階①）"
+  }
+ ],
+ "note": "",
+ "info_unavailable": {}
+}
