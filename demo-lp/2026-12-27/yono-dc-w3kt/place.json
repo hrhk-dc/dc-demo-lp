@@ -1,0 +1,74 @@
+{
+ "name": "与野歯科・矯正歯科",
+ "industry": "歯科・クリニック",
+ "address": "埼玉県さいたま市浦和区上木崎2-15-3 1階",
+ "phone": "048-822-2356",
+ "hours": "月〜金 10:00〜13:00／14:30〜20:00、土日祝 10:00〜13:00／14:00〜18:00",
+ "closed": "年末年始・院内研修日",
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼と医院情報が要る歯科医院のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "sourceUrl": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1125156500&kikanKbn=3&prefCd=11",
+ "website": "https://www.yono-dental.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "dental-01-reception.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "dental-27-wood-treatment-room.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "dental-17-ct-xray-room.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "dental-14-orthodontics-wire.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "dental-18-microscope.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "dental-13-implant-model.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "dental-34-counseling-room.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "dental-07-waiting-sofa.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "dental-24-tablet-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "dental-09-whitening-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "dental-19-exterior-dusk.jpg"
+  }
+ ]
+}
