@@ -1,0 +1,63 @@
+{
+ "name": "サニー理容室",
+ "industry": "理容室",
+ "address": "岐阜県飛騨市古川町金森町12-24",
+ "phone": "0577-73-3255",
+ "hours": "8:00〜19:00",
+ "closed": "毎週月曜日・第1火曜日・第3日曜日",
+ "official_url": "",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100548",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店へ一直線の理容室向けにLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "barber-21-bright-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-04-exterior-entrance.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-03-tools-flatlay.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-02-shaving-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-33-scissors-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-12-mirror-station.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-06-shampoo-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-35-reception-counter.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-27-styling-back.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  }
+ ]
+}
