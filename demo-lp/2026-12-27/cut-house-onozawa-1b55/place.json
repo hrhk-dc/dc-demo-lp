@@ -1,0 +1,63 @@
+{
+ "name": "カットハウス オノザワ",
+ "industry": "理容室",
+ "address": "長野県上田市別所温泉1874-1",
+ "phone": "0268-38-2564",
+ "hours": "9:00〜18:00",
+ "closed": "毎週月曜日・第1火曜日・第3日曜日",
+ "official_url": "",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100427",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店へ一直線の理容室向けにLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "barber-25-wa-modern-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-23-ear-cut-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-26-hot-towel-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-02-shaving-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-16-plants-sofa.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-09-dark-wood-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-08-shaving-brush-cream.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-11-towel-warmer.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-01-interior-chair.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-34-brushing-back.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-17-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  }
+ ]
+}
