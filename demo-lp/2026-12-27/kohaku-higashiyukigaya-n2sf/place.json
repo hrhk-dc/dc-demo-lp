@@ -1,0 +1,74 @@
+{
+ "name": "鍼灸・マッサージ治療室 琥珀〜Kohaku〜",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都大田区東雪谷2-30-22",
+ "phone": "03-6755-9509",
+ "hours": "9:00-21:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "wa",
+  "reason": "落ち着いた雰囲気と丁寧さが来店動機の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://9383589587.amebaownd.com/pages/1875157/page_201804281247",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-01-interior-bed.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-02-acupuncture-hands-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-09-shiatsu-hands-shoulder.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-04-moxa-tools.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-21-neck-shoulder-hands.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-07-private-room-wood.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-25-beauty-acupuncture-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-19-tatami-room.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-26-head-massage-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-27-aroma-wa-items.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-28-changing-corner.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

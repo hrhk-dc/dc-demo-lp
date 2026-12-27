@@ -1,0 +1,74 @@
+{
+ "name": "まるしん鍼灸整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都大田区西糀谷2-26-4",
+ "phone": "03-6715-1414",
+ "hours": "月火木金9:00-12:30/15:00-19:30、水9:00-12:30、土9:00-13:30",
+ "closed": "日・祝",
+ "kata": {
+  "name": "wa",
+  "reason": "落ち着いた雰囲気と丁寧さが来店動機の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_46645615/",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-07-private-room-wood.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-02-acupuncture-hands-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-06-pelvis-hands-back.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-13-counseling-hands-model.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-17-posture-check-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-09-shiatsu-hands-shoulder.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-12-electric-therapy.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-03-reception-waiting.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-25-beauty-acupuncture-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-22-lower-back-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-15-waiting-plants.jpg"
+  }
+ ],
+ "info_unavailable": {}
+}

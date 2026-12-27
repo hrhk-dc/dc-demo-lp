@@ -1,0 +1,77 @@
+{
+ "name": "整体ルームOneForBody",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都渋谷区恵比寿西2-9-9 クリスタルスクエア代官山2F",
+ "phone": "090-5223-8674",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "wa",
+  "reason": "落ち着いた雰囲気と丁寧さが来店動機の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_11878467/",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-05-treatment-bed.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-10-stretch-space-back.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-30-sports-stretch-back.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-13-counseling-hands-model.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-17-posture-check-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-22-lower-back-hands.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-14-foot-care-hands.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-23-bed-closeup.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-21-neck-shoulder-hands.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-08-towels-shelf.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "shinkyu-24-corridor.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載(最終更新2021年)が古いため載せない",
+  "closed": "同上"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "name": "ヘアクリーン倶楽部",
+ "industry": "美容室・理容室",
+ "address": "東京都練馬区早宮3-12-5",
+ "phone": "03-3992-3317",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "wa",
+  "reason": "落ち着いた雰囲気と丁寧さが来店動機の店のため和モダン型",
+  "sample_path": "miseru-samples/wa-100000-photo.html"
+ },
+ "source_url": "https://mi-care.jimdofree.com/",
+ "website": "https://mi-care.jimdofree.com/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-08-mirror-lighting.jpg"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-03-cutting.jpg"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-15-blow-dry.jpg"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-20-bottles-tea-service.jpg"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-29-staff-blow-dry-back.jpg"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-17-counseling-color-chart.jpg"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-07-color-tools-flatlay.jpg"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-06-waiting.jpg"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-14-finished-bob.jpg"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-30-staff-shampoo-hands.jpg"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock",
+   "file": "hair-salon-13-perm-rods.jpg"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "訪問の受付時間は掲載なし",
+  "closed": "掲載なし",
+  "note": "移動美容室は2025年10月末で廃止、在宅美容は休止中のため掲載していない。住所は公式の3-12-5(候補データは3-12-9)"
+ }
+}
