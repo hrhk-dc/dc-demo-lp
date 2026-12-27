@@ -1,0 +1,84 @@
+{
+ "name": "株式会社シティリノベーション",
+ "industry": "工務店・リフォーム",
+ "address": "東京都立川市柏町3-19-14 フレンテ1階",
+ "phone": "042-519-4693",
+ "hours": null,
+ "closed": null,
+ "website": "http://city-renovation.com",
+ "website_status": "サイトあり（未取得・外部取得禁止のため未確認）",
+ "features": [
+  "立川市柏町で住まいのリフォームを手がけ、RECACO（住宅リフォーム事業者団体登録制度）の名簿に掲載されている点が印象に残りました。",
+  "立川市の住まいの困りごとを相談できる、地域の窓口のような存在だと感じております。"
+ ],
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=%E7%AB%8B%E5%B7%9D",
+ "emailSource": "https://www.recaco.net/search?act=area&area_sub_id[]=%E7%AB%8B%E5%B7%9D",
+ "info_unavailable": {
+  "hours": "候補データに無く、外部取得禁止のため未取得（表示は「お電話でご確認ください」）",
+  "closed": "同上",
+  "services": "施工内容は名簿掲載のみで未確認。サービス欄は「表示例」と注記"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼・会社らしさが要る塗装・リフォーム会社のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-38-living-reformed.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-37-exterior-wood-house.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-26-staff-plumbing-kitchen-pipes.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-27-staff-wallpaper-hands.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-28-staff-measuring-back.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-41-bathroom-reformed.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-18-flooring-carpenter.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-05-entrance.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-07-material-samples.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-20-toilet.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-53-washbasin-reformed.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "name": "有限会社内田工務店",
+ "industry": "工務店・リフォーム",
+ "address": "東京都あきる野市草花2533",
+ "phone": "042-558-3732",
+ "hours": null,
+ "closed": null,
+ "website": null,
+ "website_status": "サイトなし/未掲載",
+ "features": [
+  "あきる野市草花で工務店として住まいづくりやリフォームを手がけ、RECACO（住宅リフォーム事業者団体登録制度）の名簿に掲載されている点が印象に残りました。",
+  "あきる野市の住まいの困りごとを相談できる、地域の窓口のような存在だと感じております。"
+ ],
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=%E3%81%82%E3%81%8D%E3%82%8B%E9%87%8E",
+ "emailSource": "https://www.recaco.net/search?act=area&area_sub_id[]=%E3%81%82%E3%81%8D%E3%82%8B%E9%87%8E",
+ "info_unavailable": {
+  "hours": "候補データに無く、外部取得禁止のため未取得（表示は「お電話でご確認ください」）",
+  "closed": "同上",
+  "services": "施工内容は名簿掲載のみで未確認。サービス欄は「表示例」と注記"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼・会社らしさが要る塗装・リフォーム会社のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-01-exterior.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-12-staircase.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-16-bathroom.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-17-consultation.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-20-dining.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-09-framing.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-28-staff-blueprint-hands.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-26-staff-roof-exterior-siding.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-18-blueprint-model.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-02-living.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-04-kitchen.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  }
+ ]
+}
