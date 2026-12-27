@@ -1,0 +1,89 @@
+{
+ "name": "有限会社松本設備工業所",
+ "industry": "工務店・リフォーム",
+ "address": "東京都世田谷区三軒茶屋2-38-3",
+ "phone": "03-3410-3113",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E4%B8%96%E7%94%B0%E8%B0%B7",
+ "website": "http://matsumot-setubi.co.jp/",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-37-exterior-wood-house.jpg",
+   "caption": "木の外壁の住まい"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-26-staff-plumbing-kitchen-pipes.jpg",
+   "caption": "キッチン下の配管"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-32-sub-water-heater-install.jpg",
+   "caption": "給湯器の取り付け"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-66-kitchen-pipes-hands.jpg",
+   "caption": "シンク下の配管"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-03-bathroom.jpg",
+   "caption": "浴室"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-20-toilet.jpg",
+   "caption": "トイレ"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-12-storage.jpg",
+   "caption": "収納"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-33-sub-electrical-lighting.jpg",
+   "caption": "照明の取り付け"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "koumuten-27-staff-plumbing-faucet-hands.jpg",
+   "caption": "水栓まわりの作業"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-58-water-heater-pipes-hands.jpg",
+   "caption": "給湯器まわりの配管"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-41-bathroom-reformed.jpg",
+   "caption": "浴室の改装イメージ"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "site": "店サイトは取得しない方針のため内容未確認"
+ }
+}

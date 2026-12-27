@@ -1,0 +1,89 @@
+{
+ "name": "有限会社エース営繕",
+ "industry": "工務店・リフォーム",
+ "address": "東京都葛飾区高砂2-18-19ABビル",
+ "phone": "03-5622-6022",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E8%91%9B%E9%A3%BE",
+ "website": null,
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-37-exterior-wood-house.jpg",
+   "caption": "木の外壁の住まい"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-08-measuring.jpg",
+   "caption": "室内の採寸"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-18-flooring-carpenter.jpg",
+   "caption": "床の工事"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-12-storage.jpg",
+   "caption": "収納"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-01-living.jpg",
+   "caption": "リビング"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-06-bedroom-western.jpg",
+   "caption": "寝室"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-11-staircase.jpg",
+   "caption": "階段まわり"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-21-kids-room.jpg",
+   "caption": "子ども部屋"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-47-flooring-sample-hands.jpg",
+   "caption": "床材の見本"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-38-living-reformed.jpg",
+   "caption": "改装後のリビング"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-07-material-samples.jpg",
+   "caption": "内装材の見本"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "site": "店サイトは取得しない方針のため内容未確認"
+ }
+}

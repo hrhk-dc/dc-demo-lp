@@ -1,0 +1,89 @@
+{
+ "name": "株式会社ディンプル",
+ "industry": "工務店・リフォーム",
+ "address": "東京都世田谷区千歳台5-17-21",
+ "phone": "03-3789-5994",
+ "hours": null,
+ "closed": null,
+ "kata": {
+  "name": "corp",
+  "reason": "信頼と会社情報が要る住まいの工事業のためコーポレート型",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E4%B8%96%E7%94%B0%E8%B0%B7",
+ "website": "http://www.dimple.jp",
+ "checked": "2026-12-27",
+ "images": [
+  {
+   "slot": "hero_image",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "koumuten-01-exterior.jpg",
+   "caption": "庭に面した住まいの外観"
+  },
+  {
+   "slot": "image_02",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "koumuten-28-staff-blueprint-hands.jpg",
+   "caption": "図面を確認する手元"
+  },
+  {
+   "slot": "image_03",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-27-staff-wallpaper-hands.jpg",
+   "caption": "壁紙の施工"
+  },
+  {
+   "slot": "image_04",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-03-bathroom.jpg",
+   "caption": "浴室"
+  },
+  {
+   "slot": "image_05",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-48-dining-completed.jpg",
+   "caption": "ダイニング"
+  },
+  {
+   "slot": "image_06",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-21-kids-room.jpg",
+   "caption": "子ども部屋"
+  },
+  {
+   "slot": "image_07",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-57-atrium-staircase.jpg",
+   "caption": "吹き抜けと階段"
+  },
+  {
+   "slot": "image_08",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-06-bedroom-western.jpg",
+   "caption": "寝室"
+  },
+  {
+   "slot": "image_09",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-40-timber-tools.jpg",
+   "caption": "木材と道具"
+  },
+  {
+   "slot": "image_10",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-69-wood-stove-living.jpg",
+   "caption": "薪ストーブのあるリビング"
+  },
+  {
+   "slot": "image_11",
+   "source": "Gemini Drive stock（ローカル）",
+   "file": "reform-53-washbasin-reformed.jpg",
+   "caption": "洗面室の改装イメージ"
+  }
+ ],
+ "info_unavailable": {
+  "hours": "掲載元に記載なし",
+  "closed": "掲載元に記載なし",
+  "site": "店サイトは取得しない方針のため内容未確認"
+ }
+}
