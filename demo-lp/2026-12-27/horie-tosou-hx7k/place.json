@@ -1,0 +1,84 @@
+{
+ "name": "堀江塗装",
+ "industry": "工務店・リフォーム",
+ "address": "東京都杉並区西荻北2-11-3-405",
+ "phone": "03-3395-1726",
+ "hours": null,
+ "closed": null,
+ "website": null,
+ "website_status": "サイトなし/未掲載",
+ "features": [
+  "杉並区西荻北で塗装工事を手がけ、RECACO（住宅リフォーム事業者団体登録制度）の名簿に掲載されている点が印象に残りました。",
+  "杉並区の住まいの塗り替えを相談できる、地域の窓口のような存在だと感じております。"
+ ],
+ "sourceUrl": "https://www.recaco.net/search?act=area&area_sub_id[]=%E6%9D%89%E4%B8%A6",
+ "emailSource": "https://www.recaco.net/search?act=area&area_sub_id[]=%E6%9D%89%E4%B8%A6",
+ "info_unavailable": {
+  "hours": "候補データに無く、外部取得禁止のため未取得（表示は「お電話でご確認ください」）",
+  "closed": "同上",
+  "services": "施工内容は名簿掲載のみで未確認。サービス欄は「表示例」と注記"
+ },
+ "kata": {
+  "name": "corp",
+  "label": "コーポレート",
+  "reason": "信頼・会社らしさが要る塗装・リフォーム会社のため",
+  "sample_path": "miseru-samples/corp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "demo-lp/assets/koumuten-gemini/koumuten-22-exterior-dusk.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-65-roof-painting-back.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-09-exterior-painted.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-63-balcony-waterproof.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-46-roof-work-back.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-17-wall-painting.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-44-entrance-approach.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-25-staff-exterior-painting.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-35-sub-roof-painting.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-42-exterior-paint-back.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  },
+  {
+   "file": "demo-lp/assets/reform-gemini/reform-34-sub-waterproofing-balcony.jpg",
+   "source": "Gemini参照画像ストック（photo-stock-gemini、単体画像）",
+   "tier": 1
+  }
+ ]
+}
