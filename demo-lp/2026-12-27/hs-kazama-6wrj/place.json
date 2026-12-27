@@ -1,0 +1,63 @@
+{
+ "name": "ヘアーサロン カザマ",
+ "industry": "理容室",
+ "address": "長野県下高井郡野沢温泉村豊郷4379-36",
+ "phone": "0269-85-2089",
+ "hours": "8:00〜18:00",
+ "closed": "月曜日、第3日曜日",
+ "official_url": "",
+ "sourceUrl": "https://www.japanbarbersearch.jp/ja/shop/100442",
+ "checked": "2026-12-27",
+ "kata": {
+  "name": "lp",
+  "label": "LP",
+  "reason": "電話・来店へ一直線の理容室向けにLP型",
+  "sample_path": "miseru-samples/lp-100000-photo.html"
+ },
+ "images": [
+  {
+   "file": "barber-25-wa-modern-interior.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-03-tools-flatlay.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-06-shampoo-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-19-blow-dry-back.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-15-chair-closeup.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-35-reception-counter.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-18-eyebrow-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-07-reception-waiting.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-30-massage-chair-shampoo.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-13-color-hands.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  },
+  {
+   "file": "barber-28-barber-pole.jpg",
+   "source": "Gemini参照画像ストック 理容室（単体）"
+  }
+ ]
+}
