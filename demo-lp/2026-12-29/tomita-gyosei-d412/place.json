@@ -1,0 +1,25 @@
+{
+ "name": "行政書士冨田事務所",
+ "industry": "その他サービス",
+ "address": "茨城県水戸市笠原町1750-9",
+ "phone": "070-8466-2204",
+ "hours": "平日8:30〜17:30、土曜9:00〜12:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士事務所に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://tomita-gyousei.com/",
+ "website": "https://tomita-gyousei.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "CCUS登録行政書士名簿掲載"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "具体業務の詳細",
+  "料金"
+ ]
+}

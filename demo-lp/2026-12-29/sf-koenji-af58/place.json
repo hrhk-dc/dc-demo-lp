@@ -1,0 +1,26 @@
+{
+ "name": "株式会社エスエフ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都杉並区高円寺南4-51-1",
+ "phone": "03-3223-0058",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "内装・建築塗装・建物維持管理に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E6%9D%89%E4%B8%A6",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所ほぼ一致・電話一致、内装・塗装・ビルメンテナンス掲載"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金",
+  "公式HP有無",
+  "住所末尾番号"
+ ]
+}

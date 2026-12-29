@@ -1,0 +1,20 @@
+{
+ "name": "Studio Growing 石岡校",
+ "industry": "学習塾・習い事（ダンス）",
+ "address": "茨城県石岡市八軒台21-1880-1",
+ "phone": "029-845-7249",
+ "hours": "9:00〜23:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://studio-growing.jp/",
+ "website": "https://studio-growing.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "月謝"
+ ]
+}

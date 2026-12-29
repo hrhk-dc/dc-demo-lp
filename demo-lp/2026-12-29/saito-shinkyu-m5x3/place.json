@@ -1,0 +1,20 @@
+{
+ "name": "斉藤鍼灸マッサージ整骨院",
+ "industry": "整体・整骨院・鍼灸（鍼灸・整骨）",
+ "address": "東京都品川区小山台1-24-6",
+ "phone": "03-3716-4497",
+ "hours": "9:00〜12:00／15:00〜19:00（要予約）",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "鍼灸・整骨・訪問対応など幅広い対応を整理するコーポレート型が合う",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://healthy-treatment.life.coocan.jp/99_blank009.html",
+ "website": "https://healthy-treatment.life.coocan.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "葉柳書道教室",
+ "industry": "学習塾・習い事（書道）",
+ "address": "東京都江戸川区南小岩5丁目",
+ "phone": "090-7712-6754",
+ "hours": "月・金 13:30〜19:00／水 13:30〜20:00",
+ "closed": "月・水・金以外（要確認）",
+ "kata": {
+  "name": "wa",
+  "reason": "書道の和の世界観に和モダン型が合う",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_11124195/",
+ "website": "https://youryu-shodo.studio.site/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所の番地",
+  "定休日"
+ ]
+}

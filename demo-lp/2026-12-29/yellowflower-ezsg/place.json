@@ -1,0 +1,16 @@
+{
+ "name": "イエローフラワー",
+ "industry": "花屋",
+ "address": "埼玉県熊谷市肥塚696-2",
+ "phone": "048-525-8715",
+ "hours": "10:00〜18:00",
+ "closed": "月曜日・木曜日（月曜祝日は営業、翌火曜休業）",
+ "kata": "lp",
+ "kata_reason": "花束・アレンジ・庭の施工まで一枚で伝えるLP型",
+ "source_url": "https://www.yellow-flower.com/shop/",
+ "website": "https://www.yellow-flower.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "商品料金は未確認のため要確認"
+ ]
+}

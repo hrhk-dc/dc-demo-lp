@@ -1,0 +1,21 @@
+{
+ "name": "清栄学舎",
+ "industry": "学習塾・習い事（学習塾）",
+ "address": "神奈川県小田原市蓮正寺749-7",
+ "phone": "070-9310-3295",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://www.seieigakusha.com/",
+ "website": "https://www.seieigakusha.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "通常授業時間",
+  "定休日",
+  "通常料金"
+ ]
+}

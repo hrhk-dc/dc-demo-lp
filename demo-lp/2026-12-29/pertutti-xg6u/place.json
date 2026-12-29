@@ -1,0 +1,17 @@
+{
+ "name": "Pizzeria Per Tutti（ピッツェリア ペルトゥッティ）",
+ "industry": "ピッツェリア",
+ "address": "埼玉県東松山市箭弓町1-5-2 イズミビル1F",
+ "phone": "0493-53-4313",
+ "hours": "11:00〜15:00／17:00〜22:00",
+ "closed": "月曜日・祝日の翌日",
+ "kata": "sekai",
+ "kata_reason": "ピッツェリアの世界観を大きく見せる世界観型",
+ "source_url": "https://pizzeriapertutti.owst.jp/",
+ "website": "https://pizzeriapertutti.owst.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "メニュー料金は未確認のため要確認",
+  "公式サイトはポータル型のためHPなし型で作成"
+ ]
+}

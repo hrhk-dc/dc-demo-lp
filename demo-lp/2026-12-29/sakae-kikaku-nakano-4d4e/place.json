@@ -1,0 +1,27 @@
+{
+ "name": "有限会社サカエ企画",
+ "industry": "工務店・リフォーム",
+ "address": "東京都中野区白鷺２－４９－２８",
+ "phone": "03-5373-4761",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "住宅リフォームに合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.recaco.net/search?act=area&area_sub_id[]=%E4%B8%AD%E9%87%8E",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、RECACO名簿掲載"
+ ],
+ "info_unavailable": [
+  "電話の裏付け",
+  "営業時間",
+  "定休日",
+  "事業詳細",
+  "料金",
+  "公式HP有無"
+ ]
+}

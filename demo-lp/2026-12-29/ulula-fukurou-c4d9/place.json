@@ -1,0 +1,17 @@
+{
+ "name": "ulula～梟～",
+ "industry": "エステ（脱毛・フェイシャル）",
+ "address": "東京都渋谷区東3-19-7 スターボード3197 002号",
+ "phone": "03-6456-4346",
+ "hours": "平日11:00〜21:00／土日祝10:00〜20:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "lp",
+  "reason": "脱毛・フェイシャルのメニューと料金を1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://beauty.hotpepper.jp/kr/slnH000430700/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

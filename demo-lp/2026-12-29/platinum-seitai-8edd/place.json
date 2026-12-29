@@ -1,0 +1,23 @@
+{
+ "name": "プラチナ整体",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "神奈川県相模原市南区下溝757-1",
+ "phone": "080-5093-8228",
+ "hours": "11:00〜20:00（最終受付18:00、完全予約制）",
+ "closed": "日曜日・祝日",
+ "kata": {
+  "name": "wa",
+  "reason": "整体院に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://platinumseitai.jp/",
+ "website": "https://platinumseitai.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "股関節・骨盤中心の整体、完全予約制を確認"
+ ],
+ "info_unavailable": [
+  "料金詳細"
+ ]
+}

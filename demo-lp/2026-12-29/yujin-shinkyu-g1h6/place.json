@@ -1,0 +1,21 @@
+{
+ "name": "鍼灸整体院 癒尽",
+ "industry": "整体・整骨院・鍼灸（鍼灸・整体）",
+ "address": "東京都荒川区荒川4-23-13",
+ "phone": "050-5236-7374",
+ "hours": "完全予約制（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "出張対応型の専門施術を1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.exioal.com/yujin/",
+ "website": "https://www.exioal.com/yujin/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "株式会社プローブ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都杉並区浜田山2-24-1",
+ "phone": "03-6768-2444",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "リフォーム・リノベーション・不動産に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "http://www.prove-co-ltd.co.jp/",
+ "website": "http://www.prove-co-ltd.co.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、公式HPあり、リフォーム・建具・鍵防犯・不動産",
+  "電話は公式HP掲載を採用（リストと相違）"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

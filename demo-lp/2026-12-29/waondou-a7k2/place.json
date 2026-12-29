@@ -1,0 +1,19 @@
+{
+ "name": "和温堂整体鍼灸院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "埼玉県蓮田市緑町2-15-10",
+ "phone": "048-764-0200",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "院名の和の雰囲気に合わせ和モダン型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://home.tsuku2.jp/companyProfile.php?scd=0000213988",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間・定休日・料金・施術メニュー詳細: 住所一致ページ（マピオン電話帳等）で確認できず、掲載元ページは404のため要確認"
+ ]
+}

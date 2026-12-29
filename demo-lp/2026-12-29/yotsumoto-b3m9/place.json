@@ -1,0 +1,19 @@
+{
+ "name": "四元鍼灸整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都大田区田園調布1-5-7 田園調布愛和マンション101号",
+ "phone": "03-3722-5579",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "田園調布の落ち着いた立地と美容鍼に合わせ和モダン型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://home.tsuku2.jp/companyProfile.php?scd=0000024066",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間・定休日・料金・アクセス詳細: 住所一致ページで確認できず要確認（検索結果の営業時間は電話番号が一致しないため採用せず）"
+ ]
+}

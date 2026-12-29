@@ -1,0 +1,20 @@
+{
+ "name": "うさぎのお店 Petit lapin",
+ "industry": "ペット（うさぎ専門）",
+ "address": "茨城県水戸市内原町618-1",
+ "phone": "029-210-1792",
+ "hours": "水〜土13:00〜18:00",
+ "closed": "日・月・火（第1・3・5日曜営業）",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/usagi-petitlapin/entry-12988520558.html",
+ "website": "https://petitlapin.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "ホテル料金",
+  "ブラッシング料金"
+ ]
+}

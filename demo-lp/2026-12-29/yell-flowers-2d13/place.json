@@ -1,0 +1,24 @@
+{
+ "name": "フラワーショップ エールフラワーズ",
+ "industry": "花屋",
+ "address": "千葉県木更津市請西南5丁目-26-17",
+ "phone": "0438-55-7625",
+ "hours": "9:30〜19:00頃",
+ "closed": "水曜日（不定期休業あり）",
+ "kata": {
+  "name": "lp",
+  "reason": "フラワーショップに合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://yell-flowers.com/blog/news",
+ "website": "https://yell-flowers.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "公式サイトで住所・電話一致",
+  "ブーケ・アレンジメント・胡蝶蘭・スタンド花等を確認"
+ ],
+ "info_unavailable": [
+  "料金詳細",
+  "アクセス詳細"
+ ]
+}

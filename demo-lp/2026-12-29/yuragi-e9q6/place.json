@@ -1,0 +1,19 @@
+{
+ "name": "ゆらぎ接骨院・鍼灸院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都江東区千田6-17",
+ "phone": "03-5690-0178",
+ "hours": "月・火・水・金 9:00〜13:00／15:00〜20:00、土 9:00〜15:00",
+ "closed": "木・日曜日・祝日",
+ "kata": {
+  "name": "lp",
+  "reason": "接骨・鍼灸・整体の幅広い対応と受付時間を伝えるLP型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.ekiten.jp/shop_178020/",
+ "website": "http://www.yuragi-shinkyusekkotsu.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "施術別料金: エキテン掲載の価格帯のみ確認、詳細は要確認"
+ ]
+}

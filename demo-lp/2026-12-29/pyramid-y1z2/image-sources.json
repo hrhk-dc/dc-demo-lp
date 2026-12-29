@@ -1,0 +1,79 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "https://images.pexels.com/photos/12331540/pexels-photo-12331540.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "12331540",
+   "url": "https://www.pexels.com/photo/12331540/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/12634876/pexels-photo-12634876.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "12634876",
+   "url": "https://www.pexels.com/photo/12634876/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/13359137/pexels-photo-13359137.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "13359137",
+   "url": "https://www.pexels.com/photo/13359137/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/18727377/pexels-photo-18727377.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "18727377",
+   "url": "https://www.pexels.com/photo/18727377/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/20513620/pexels-photo-20513620.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "20513620",
+   "url": "https://www.pexels.com/photo/20513620/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/34909331/pexels-photo-34909331.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "34909331",
+   "url": "https://www.pexels.com/photo/34909331/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/37329599/pexels-photo-37329599.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "37329599",
+   "url": "https://www.pexels.com/photo/37329599/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/37513624/pexels-photo-37513624.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "37513624",
+   "url": "https://www.pexels.com/photo/37513624/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/37513625/pexels-photo-37513625.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "37513625",
+   "url": "https://www.pexels.com/photo/37513625/",
+   "note": "小業種（ケバブ・中東系レストラン＆カフェ）に合う画像"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-06.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-06.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-07.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-07.svg"
+  }
+ ]
+}

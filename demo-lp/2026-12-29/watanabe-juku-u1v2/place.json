@@ -1,0 +1,21 @@
+{
+ "name": "わたなべ塾",
+ "industry": "学習塾・習い事（学習塾）",
+ "address": "茨城県龍ケ崎市藤ケ丘3丁目1-13 中央ビル201/202号室",
+ "phone": "0297-79-6766",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.juku-watanabe.com/",
+ "website": "https://www.juku-watanabe.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "授業時間",
+  "定休日",
+  "料金"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "Body Balance SAKURA-SEITAI",
+ "industry": "整体・整骨院・鍼灸（整体）",
+ "address": "東京都日野市南平4-11-28",
+ "phone": "042-506-5520",
+ "hours": "受付 10:00〜12:00／15:00〜18:00",
+ "closed": "日・月・祝日",
+ "kata": {
+  "name": "lp",
+  "reason": "施術の特徴と受付時間を1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "http://sites.google.com/site/hinosakuraseitai/home",
+ "website": "http://sites.google.com/site/hinosakuraseitai/home",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金",
+  "アクセス詳細"
+ ]
+}

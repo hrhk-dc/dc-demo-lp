@@ -1,0 +1,24 @@
+{
+ "name": "ステップ行政書士法人",
+ "industry": "その他サービス",
+ "address": "茨城県鹿嶋市宮中2010番地3 カシマ95ビル1F",
+ "phone": "0299-82-8153",
+ "hours": "平日8:30〜17:30",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士法人に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://step-gyosei.com/",
+ "website": "https://step-gyosei.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "建設業許可・経営事項審査・遺言相続等を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

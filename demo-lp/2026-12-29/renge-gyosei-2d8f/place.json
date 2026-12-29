@@ -1,0 +1,24 @@
+{
+ "name": "行政書士れんげ事務所",
+ "industry": "その他サービス",
+ "address": "千葉県印西市西の原3-10-2-302",
+ "phone": "090-1107-7138",
+ "hours": "平日9:00〜19:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "社会保険労務士・行政書士事務所に合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.renge-office.com/",
+ "website": "https://www.renge-office.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "両資格・オンライン顧問を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

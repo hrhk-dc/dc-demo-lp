@@ -1,0 +1,25 @@
+{
+ "name": "大関啓之行政書士事務所",
+ "industry": "その他サービス",
+ "address": "茨城県筑西市新治1998-3",
+ "phone": "0296-45-7333",
+ "hours": "平日9:00〜17:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士事務所に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "http://www.ozekigyousei.jp/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "丁種会員名簿・CCUS名簿掲載"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "具体業務の詳細",
+  "料金"
+ ]
+}

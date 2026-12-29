@@ -1,0 +1,24 @@
+{
+ "name": "渡辺歯科医院（中央区京橋）",
+ "industry": "歯科・クリニック",
+ "address": "東京都中央区京橋1-5-1 京橋昌平ビル3F",
+ "phone": "03-3281-8635",
+ "hours": "月〜金 9:00〜13:00／14:00〜18:00（月・金午後は17:00まで）",
+ "closed": "土曜日・日曜日・祝日",
+ "kata": {
+  "name": "wa",
+  "reason": "歯科・歯科口腔外科・審美歯科に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=3136904590&kikanKbn=3&prefCd=13",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、歯科・口腔外科・小児・審美歯科",
+  "東京駅・京橋駅徒歩5分"
+ ],
+ "info_unavailable": [
+  "料金",
+  "公式HP稼働状況"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "ウエストデンタルクリニック",
+ "industry": "歯科・クリニック",
+ "address": "東京都渋谷区渋谷3-7-1 高山ランド第12ビル2F",
+ "phone": "03-5467-1515",
+ "hours": "平日 10:00〜13:00／15:00〜20:00、土曜 10:00〜13:00／14:00〜17:00",
+ "closed": "日曜日・祝日",
+ "kata": {
+  "name": "sekai",
+  "reason": "歯科・インプラント・矯正歯科に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "http://www.implant-clinic.net",
+ "website": "http://www.implant-clinic.net",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、公式HPあり",
+  "インプラント・ホワイトニング・矯正・歯周病・審美等確認"
+ ],
+ "info_unavailable": [
+  "料金",
+  "診療時間の最終確認（掲載差異あり）"
+ ]
+}

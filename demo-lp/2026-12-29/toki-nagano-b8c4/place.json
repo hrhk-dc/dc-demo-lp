@@ -1,0 +1,19 @@
+{
+ "name": "トキ・ナガノ プログラミング教室",
+ "industry": "学習塾・習い事（プログラミング）",
+ "address": "東京都練馬区旭丘1-76-7",
+ "phone": "03-3951-9275",
+ "hours": "12:00〜19:00",
+ "closed": "日曜・火曜",
+ "kata": {
+  "name": "corp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://www.toki-nagano.com/",
+ "website": "https://www.toki-nagano.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "コース別料金"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "name": "整体ルームOneForBody",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都渋谷区恵比寿西2-9-9 クリスタルスクエア代官山2F",
+ "phone": "090-5223-8674",
+ "hours": "火・木・日・祝 7:00〜22:00（完全予約制）",
+ "closed": "月・水・金・土曜日",
+ "kata": {
+  "name": "corp",
+  "reason": "完全予約制・パーソナルトレーニング併設の専門性を伝えるコーポレート型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.ekiten.jp/shop_11878467/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "コース別料金: エキテン掲載の価格帯のみ確認、詳細は要確認"
+ ]
+}

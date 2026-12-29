@@ -1,0 +1,22 @@
+{
+ "name": "トライベッカ 浦和店",
+ "industry": "美容室",
+ "address": "埼玉県さいたま市浦和区高砂1-12-1 コルソ1階",
+ "phone": "048-822-0528",
+ "hours": "10:00〜20:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "美容室に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://tribeca-salon-urawa.jp/",
+ "website": "https://tribeca-salon-urawa.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり、カット・カラー・パーマ・縮毛矯正等"
+ ],
+ "info_unavailable": [
+  "定休日"
+ ]
+}

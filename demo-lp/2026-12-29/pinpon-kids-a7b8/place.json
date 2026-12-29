@@ -1,0 +1,22 @@
+{
+ "name": "ピンポン・キッズ",
+ "industry": "学習塾・習い事（卓球教室）",
+ "address": "千葉県千葉市緑区古市場町474-157 2F",
+ "phone": "090-4202-2936",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://www.gurutto-mama-chiba.com/detail/3795/index.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金",
+  "対象年齢"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/robot-photo/robot-5665500.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-5665500.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7054750.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7054750.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7054754.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7054754.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7869045.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7869045.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7869084.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7869084.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7869091.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7869091.webp"
+  },
+  {
+   "placed_file": "../../assets/robot-photo/robot-7869236.webp",
+   "source": "drive-stock",
+   "industry": "robot-photo",
+   "file": "robot-7869236.webp"
+  },
+  {
+   "placed_file": "../../assets/juku-photo/juku-6913313.webp",
+   "source": "drive-stock",
+   "industry": "juku-photo",
+   "file": "juku-6913313.webp"
+  },
+  {
+   "placed_file": "../../assets/juku-photo/juku-6929190.webp",
+   "source": "drive-stock",
+   "industry": "juku-photo",
+   "file": "juku-6929190.webp"
+  },
+  {
+   "placed_file": "../../assets/juku-photo/juku-6929194.webp",
+   "source": "drive-stock",
+   "industry": "juku-photo",
+   "file": "juku-6929194.webp"
+  },
+  {
+   "placed_file": "../../assets/juku-photo/juku-7054755.webp",
+   "source": "drive-stock",
+   "industry": "juku-photo",
+   "file": "juku-7054755.webp"
+  }
+ ]
+}

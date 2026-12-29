@@ -1,0 +1,24 @@
+{
+ "name": "ピリカ pirika",
+ "industry": "美容室・理容室",
+ "address": "東京都北区王子5-10-5",
+ "phone": "03-3927-4472",
+ "hours": "10:00〜20:00（受付 カット19:00／パーマ・カラー18:00／縮毛矯正17:00）",
+ "closed": "火曜日・第2・第3水曜日",
+ "kata": {
+  "name": "sekai",
+  "reason": "美容室に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "http://pirika-scissors.com/",
+ "website": "http://www3.kitanet.ne.jp/~kcn27094",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、公式HPあり",
+  "フレンチカットグラン・ハナヘナ、営業時間・定休日確認"
+ ],
+ "info_unavailable": [
+  "料金",
+  "アクセス詳細"
+ ]
+}

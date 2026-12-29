@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-05.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-05.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-03.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-03.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-06.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-06.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-13.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-13.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-08.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-08.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-25.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-25.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-19.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-19.svg"
+  },
+  {
+   "placed_file": "../../assets/sekkotsu-stock/sekkotsu-32.svg",
+   "source": "drive-stock",
+   "industry": "sekkotsu-stock",
+   "file": "sekkotsu-32.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-09.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-09.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-10.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-10.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-11.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-11.svg"
+  }
+ ]
+}

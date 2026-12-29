@@ -1,0 +1,23 @@
+{
+ "name": "株式会社つくばオートサービス",
+ "industry": "自動車",
+ "address": "茨城県つくば市上横場2573-100",
+ "phone": "029-837-0101",
+ "hours": "8:40〜17:40",
+ "closed": "日曜・祝日・第2土曜・年末年始",
+ "kata": {
+  "name": "lp",
+  "reason": "自動車整備・鈑金塗装に合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "http://www.t-auto.jp",
+ "website": "http://www.t-auto.jp",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "自社工場一貫対応・年間6,000台以上を確認"
+ ],
+ "info_unavailable": [
+  "料金詳細"
+ ]
+}

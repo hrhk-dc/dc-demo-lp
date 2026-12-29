@@ -1,0 +1,22 @@
+{
+ "name": "SAKURA Serenity Spa",
+ "industry": "エステ（出張リラクゼーション）",
+ "address": "東京都世田谷区上馬2-25-3",
+ "phone": "090-9024-1960",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "桜とおもてなしの世界観型が合う",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://sakura-serenity-spa.com/transactions",
+ "website": "https://sakura-serenity-spa.com/transactions",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金",
+  "施術内訳"
+ ]
+}

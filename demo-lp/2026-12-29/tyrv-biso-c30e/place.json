@@ -1,0 +1,26 @@
+{
+ "name": "TYRV美装",
+ "industry": "工務店・リフォーム",
+ "address": "東京都杉並区阿佐谷北4-2-14",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "リフォーム・リノベーション・改修工事に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.zehitomo.com/profile/tyrv%E7%BE%8E%E8%A3%85-6YIGR9vCI/pro",
+ "website": "https://www.zehitomo.com/profile/tyrv%E7%BE%8E%E8%A3%85-6YIGR9vCI/pro",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、リフォーム・内装・塗装・外壁・屋根・雨漏り改修掲載"
+ ],
+ "info_unavailable": [
+  "電話",
+  "営業時間",
+  "定休日",
+  "料金",
+  "公式HP有無"
+ ]
+}

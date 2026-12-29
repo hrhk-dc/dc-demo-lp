@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/dining-stock/dining-italian-02.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-italian-02.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-italian-04.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-italian-04.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-07.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-07.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-12.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-12.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-13.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-13.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-14.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-14.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-15.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-15.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-17.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-17.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-18.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-18.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-23.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-23.svg"
+  },
+  {
+   "placed_file": "../../assets/dining-stock/dining-common-24.svg",
+   "source": "drive-stock",
+   "industry": "dining-stock",
+   "file": "dining-common-24.svg"
+  }
+ ]
+}

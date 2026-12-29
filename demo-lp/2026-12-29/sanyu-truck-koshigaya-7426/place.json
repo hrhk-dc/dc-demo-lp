@@ -1,0 +1,24 @@
+{
+ "name": "株式会社サンユーさいたま トラック市越谷店",
+ "industry": "自動車整備・車検・板金",
+ "address": "埼玉県越谷市大字小曽川1101-1",
+ "phone": "048-970-1051",
+ "hours": "9:30〜18:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "中古トラック販売に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://truck-ichi.ss-auto.jp/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、中古トラック販売、9:30〜18:00"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "整備・板金の有無"
+ ]
+}

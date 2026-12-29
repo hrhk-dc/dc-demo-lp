@@ -1,0 +1,25 @@
+{
+ "name": "プライベートエステサロンyua",
+ "industry": "エステ・ネイル",
+ "address": "神奈川県横浜市青葉区藤が丘1-31-12 truth",
+ "phone": "045-507-9293",
+ "hours": "10:00〜20:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "プライベートエステサロンに合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://ameblo.jp/fromyua/entry-12985943670.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、ブログ確認",
+  "ロングコース・トータルケアを確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金詳細",
+  "公式HP有無"
+ ]
+}

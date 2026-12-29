@@ -1,0 +1,22 @@
+{
+ "name": "Ride Dance Studio",
+ "industry": "学習塾・習い事（ダンス）",
+ "address": "千葉県千葉市緑区おゆみ野3-38-4 アーバンヒルズ104",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://ridedancestudio.wixsite.com/ride-dance-studio/map",
+ "website": "https://ridedancestudio.wixsite.com/ride-dance-studio",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間",
+  "定休日",
+  "月謝"
+ ]
+}
