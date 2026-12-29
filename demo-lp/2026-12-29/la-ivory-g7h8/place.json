@@ -1,0 +1,21 @@
+{
+ "name": "La ivory",
+ "industry": "エステ（WINBACK高周波温熱）",
+ "address": "千葉県千葉市花見川区幕張本郷2-5-1 タカソープラザ102号室",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://la-ivory.com/privacypolicy",
+ "website": "https://la-ivory.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間",
+  "定休日"
+ ]
+}

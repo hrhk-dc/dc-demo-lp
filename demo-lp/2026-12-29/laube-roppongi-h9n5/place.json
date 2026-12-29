@@ -1,0 +1,19 @@
+{
+ "name": "Restaurant L'aube",
+ "industry": "飲食・高単価（フレンチ）",
+ "address": "東京都港区六本木1-9-10 1F",
+ "phone": "03-6441-2682",
+ "hours": "ランチ11:30〜15:00／ディナー18:00〜22:00",
+ "closed": "月曜日・不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://www.restaurant-laube.com/en",
+ "website": "https://www.restaurant-laube.com/en",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金"
+ ]
+}

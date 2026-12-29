@@ -1,0 +1,79 @@
+[
+ {
+  "placed_file": "hero_image",
+  "source": "pexels",
+  "service_id": "35213746",
+  "url": "https://www.pexels.com/photo/35213746/",
+  "note": "senbei jars"
+ },
+ {
+  "placed_file": "image_02",
+  "source": "pexels",
+  "service_id": "31012229",
+  "url": "https://www.pexels.com/photo/31012229/",
+  "note": "senbei shop"
+ },
+ {
+  "placed_file": "image_03",
+  "source": "pexels",
+  "service_id": "35644185",
+  "url": "https://www.pexels.com/photo/35644185/",
+  "note": "rice cracker hand"
+ },
+ {
+  "placed_file": "image_04",
+  "source": "pexels",
+  "service_id": "39876966",
+  "url": "https://www.pexels.com/photo/39876966/",
+  "note": "grilled rice cracker"
+ },
+ {
+  "placed_file": "image_05",
+  "source": "pexels",
+  "service_id": "31264141",
+  "url": "https://www.pexels.com/photo/31264141/",
+  "note": "mochi senbei plate"
+ },
+ {
+  "placed_file": "image_06",
+  "source": "pexels",
+  "service_id": "39567265",
+  "url": "https://www.pexels.com/photo/39567265/",
+  "note": "japanese snack display"
+ },
+ {
+  "placed_file": "image_07",
+  "source": "pexels",
+  "service_id": "6327657",
+  "url": "https://www.pexels.com/photo/6327657/",
+  "note": "bowl rice crackers"
+ },
+ {
+  "placed_file": "image_08",
+  "source": "pexels",
+  "service_id": "31302303",
+  "url": "https://www.pexels.com/photo/31302303/",
+  "note": "mochi rice crackers"
+ },
+ {
+  "placed_file": "image_09",
+  "source": "pexels",
+  "service_id": "17453032",
+  "url": "https://www.pexels.com/photo/17453032/",
+  "note": "rice wafers stack"
+ },
+ {
+  "placed_file": "image_10",
+  "source": "pexels",
+  "service_id": "13594137",
+  "url": "https://www.pexels.com/photo/13594137/",
+  "note": "ripe rice field"
+ },
+ {
+  "placed_file": "image_11",
+  "source": "pexels",
+  "service_id": "25484685",
+  "url": "https://www.pexels.com/photo/25484685/",
+  "note": "rice field"
+ }
+]

@@ -1,0 +1,20 @@
+{
+ "name": "南荻窪ピアノ教室",
+ "industry": "学習塾・習い事（ピアノ）",
+ "address": "東京都杉並区南荻窪",
+ "phone": "090-8300-0917",
+ "hours": "火〜金 10:00〜21:00／土 10:00〜18:30",
+ "closed": "月曜・日曜・祝日",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_45802349/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所の番地",
+  "月謝"
+ ]
+}

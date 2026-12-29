@@ -1,0 +1,20 @@
+{
+ "name": "Healingsalon オリーブの木",
+ "industry": "整体・整骨院・鍼灸（整体）",
+ "address": "埼玉県児玉郡上里町七本木5546 103号室",
+ "phone": "要確認",
+ "hours": "10:00〜17:00最終受付（完全予約制）",
+ "closed": "不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "ヒーリングサロンの穏やかな世界観型が合う",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/ryousuke3u/entry-12988434752.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "基本メニュー料金"
+ ]
+}

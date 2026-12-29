@@ -1,0 +1,20 @@
+{
+ "name": "空手道 光源会",
+ "industry": "学習塾・習い事（フルコンタクト空手）",
+ "address": "神奈川県横浜市戸塚区原宿3丁目5-1 2F 原宿カルチャースクール内",
+ "phone": "090-5339-4416",
+ "hours": "日曜9:00〜12:00／月曜20:00〜21:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://isamishop.com/html/page82.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "月謝"
+ ]
+}

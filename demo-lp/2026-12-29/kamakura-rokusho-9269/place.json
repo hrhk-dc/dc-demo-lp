@@ -1,0 +1,24 @@
+{
+ "name": "鎌倉緑青",
+ "industry": "花屋",
+ "address": "神奈川県鎌倉市坂ノ下9-15",
+ "phone": "0467-80-2841",
+ "hours": "12:00〜18:00（日・月・火・金・土）",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "花屋・装花に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://www.greenblue-studio.com/flowers",
+ "website": "https://www.greenblue-studio.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "公式サイトで住所・電話一致",
+  "花束・装花・店舗定期お届け、料金目安を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "アクセス詳細"
+ ]
+}

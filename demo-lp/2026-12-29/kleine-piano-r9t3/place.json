@@ -1,0 +1,21 @@
+{
+ "name": "クライネピアノ教室",
+ "industry": "学習塾・習い事（ピアノ）",
+ "address": "東京都杉並区上荻2丁目",
+ "phone": "要確認",
+ "hours": "月〜金 〜20:00／土 10:00〜19:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://kleine-pianostudio.com/news/support-march",
+ "website": "https://kleine-pianostudio.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所の番地",
+  "電話番号",
+  "定休日"
+ ]
+}

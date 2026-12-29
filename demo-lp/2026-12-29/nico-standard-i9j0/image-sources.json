@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/pet-stock/pet-01.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-01.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-03.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-03.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-04.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-04.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-05.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-05.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-10.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-10.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-15.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-15.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-16.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-16.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-18.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-18.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-20.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-20.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-09.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-09.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-07.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-07.svg"
+  }
+ ]
+}

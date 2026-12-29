@@ -1,0 +1,25 @@
+{
+ "name": "Nail Happiness!",
+ "industry": "エステ・ネイル",
+ "address": "神奈川県横浜市磯子区森1-10-20 ライオンズステーションプラザ磯子5F",
+ "phone": "要確認",
+ "hours": "10:00〜18:00（完全予約制）",
+ "closed": "月曜日・木曜日",
+ "kata": {
+  "name": "pop",
+  "reason": "ネイルサロンに合わせたpop型",
+  "sample_path": "tools/sample-placeholders/pop/content.example.json"
+ },
+ "source_url": "https://ameblo.jp/nail-maki-happiness/entry-12988318204.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、ブログ・ホットペッパー掲載確認",
+  "磯子駅徒歩2分、メニュー確認"
+ ],
+ "info_unavailable": [
+  "電話番号",
+  "料金詳細",
+  "公式HP有無"
+ ]
+}

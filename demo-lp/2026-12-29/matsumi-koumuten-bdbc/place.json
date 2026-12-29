@@ -1,0 +1,25 @@
+{
+ "name": "有限会社松見工務店",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県川口市里1190-841",
+ "phone": "048-284-6583",
+ "hours": "月〜土 8:00〜18:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "建築工事・リフォーム・新築に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "https://www.ienakama.com/indoor-painting/saitama-ken-asaka-shi/dealer/?rank=platinum&sort=2&page=3",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、建築工事・リフォーム・新築・増改築",
+  "資格保有を掲載"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "公式HP有無"
+ ]
+}

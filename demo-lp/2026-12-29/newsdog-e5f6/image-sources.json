@@ -1,0 +1,75 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/pet-stock/pet-11.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-11.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-10.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-10.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-15.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-15.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-20.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-20.svg"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/22764156/pexels-photo-22764156.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "22764156",
+   "url": "https://www.pexels.com/photo/22764156/",
+   "note": "犬のペットホテルに合う画像（ドッグランで遊ぶ犬たち）。共有ストックにペットホテル／犬の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/28171152/pexels-photo-28171152.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "28171152",
+   "url": "https://www.pexels.com/photo/28171152/",
+   "note": "犬のペットホテルに合う画像（草原を走る犬たち）。共有ストックにペットホテル／犬の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/32381156/pexels-photo-32381156.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "32381156",
+   "url": "https://www.pexels.com/photo/32381156/",
+   "note": "犬のペットホテルに合う画像（芝生で遊ぶ犬たち）。共有ストックにペットホテル／犬の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/1375722/pexels-photo-1375722.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "1375722",
+   "url": "https://www.pexels.com/photo/1375722/",
+   "note": "犬のペットホテルに合う画像（ベッドで眠る犬）。共有ストックにペットホテル／犬の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/8434739/pexels-photo-8434739.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "8434739",
+   "url": "https://www.pexels.com/photo/8434739/",
+   "note": "犬のペットホテルに合う画像（お散歩する犬）。共有ストックにペットホテル／犬の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-09.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-09.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-07.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-07.svg"
+  }
+ ]
+}

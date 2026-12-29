@@ -1,0 +1,19 @@
+{
+ "name": "ラール・エ・ラ・マニエール",
+ "industry": "飲食・高単価（フレンチ）",
+ "address": "東京都中央区銀座3-4-17 オプティカビルB1",
+ "phone": "03-3562-7955",
+ "hours": "ランチ11:30〜13:00(L.O.)／ディナー18:00〜21:00(L.O.)等",
+ "closed": "不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://lart.jp/",
+ "website": "https://lart.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金"
+ ]
+}

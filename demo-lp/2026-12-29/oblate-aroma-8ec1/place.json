@@ -1,0 +1,27 @@
+{
+ "name": "癒しのアロマサロン オブラート",
+ "industry": "エステ・ネイル",
+ "address": "神奈川県横浜市青葉区市が尾",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "アロマサロンに合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://ameblo.jp/oblate0907/entry-12986023716.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "エリア一致（市が尾）、ブログ確認",
+  "アロマトリートメント等、女性専用完全予約制を確認"
+ ],
+ "info_unavailable": [
+  "詳細住所",
+  "電話番号",
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

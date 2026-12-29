@@ -1,0 +1,25 @@
+{
+ "name": "共栄建築有限会社",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県さいたま市緑区間宮684-6",
+ "phone": "048-878-1338",
+ "hours": "平日9:00〜17:00（受付）",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "工務店・リノベーションに合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "http://1338.co.jp/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "新築・リノベーション・修繕・メンテナンス・不動産・ガーデン・家具制作"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "アクセス詳細"
+ ]
+}

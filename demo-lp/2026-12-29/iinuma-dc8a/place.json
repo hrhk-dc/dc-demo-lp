@@ -1,0 +1,29 @@
+{
+ "name": "株式会社 飯沼",
+ "industry": "製造・食品",
+ "category": "あられ・煎餅製造",
+ "area": "栃木県栃木市西方町元851-1",
+ "email": "info@iinuma.co.jp",
+ "phone": "0282-92-2004",
+ "slug": "iinuma-dc8a",
+ "type": "wa",
+ "type_reason": "和の食品・酒蔵の世界観に合う和モダン型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト iinuma.co.jp。会社概要・沿革・直売店時間掲載）",
+ "source_url": "https://iinuma.co.jp/legal",
+ "official_url": "http://www.iinuma.co.jp",
+ "facts": [
+  "事業内容はあられ、煎餅の製造・卸・販売（公式）",
+  "設立1962年4月1日、資本金1,000万円",
+  "工場直売店 9:00〜17:00、日曜・祭日休業",
+  "住所・電話はbatchと一致"
+ ],
+ "info_unavailable": [
+  "直売店以外の営業時間",
+  "商品価格",
+  "アクセス（最寄り駅・駐車場）"
+ ],
+ "hours": "9:00〜17:00（工場直売店）",
+ "closed": "日曜・祭日（工場直売店）",
+ "address": "栃木県栃木市西方町元851-1"
+}

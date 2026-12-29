@@ -1,0 +1,24 @@
+{
+ "name": "みのり行政書士事務所",
+ "industry": "その他サービス",
+ "address": "千葉県柏市松葉町2-15-8 よしいビル2階F号室",
+ "phone": "04-7196-6775",
+ "hours": "電話受付 平日9:00〜17:00（メール24時間受付）",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士事務所に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://minorioffice.com/",
+ "website": "https://minorioffice.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "商工会議所18年・経営サポートを確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

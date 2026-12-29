@@ -1,0 +1,24 @@
+{
+ "name": "中沢歯科医院（川口）",
+ "industry": "歯科・クリニック",
+ "address": "埼玉県川口市飯塚3-14-6",
+ "phone": "048-255-1480",
+ "hours": "月・火・水・金 9:00〜13:00／15:00〜19:00、土 9:00〜13:00",
+ "closed": "木曜・日曜・祝日",
+ "kata": {
+  "name": "lp",
+  "reason": "歯科・矯正歯科・小児歯科に合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1100437100&kikanKbn=3&prefCd=11",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "医療情報ネットに住所・電話一致、歯科・矯正歯科・小児歯科、予約診療あり"
+ ],
+ "info_unavailable": [
+  "料金",
+  "アクセス詳細",
+  "公式HP有無"
+ ]
+}

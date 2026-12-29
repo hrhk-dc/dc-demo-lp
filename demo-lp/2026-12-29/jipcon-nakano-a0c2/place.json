@@ -1,0 +1,25 @@
+{
+ "name": "株式会社ジプコン",
+ "industry": "工務店・リフォーム",
+ "address": "東京都中野区中野２－１－２",
+ "phone": "03-5385-9595",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "リノベーション・建築工事に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "http://www.jipcon.co.jp",
+ "website": "http://www.jipcon.co.jp",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、リノベーション・建築工事、RECACO名簿掲載"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "工事範囲の詳細",
+  "料金"
+ ]
+}

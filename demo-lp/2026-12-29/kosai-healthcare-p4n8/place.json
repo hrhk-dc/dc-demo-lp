@@ -1,0 +1,19 @@
+{
+ "name": "KOSAI Oriental Healthcare Center",
+ "industry": "整体・整骨院・鍼灸（鍼灸）",
+ "address": "東京都港区元麻布2-1-21 YS Bld 3F",
+ "phone": "03-3445-0887",
+ "hours": "10:00〜13:00／15:00〜18:00（完全予約制）",
+ "closed": "木曜日",
+ "kata": {
+  "name": "corp",
+  "reason": "保険対応や予約制など情報を整理して伝えるコーポレート型が合う",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "http://www.kosaihealthcare.com/pg196.html",
+ "website": "http://www.kosaihealthcare.com/pg196.html",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "初診料（出典間で金額差あり）"
+ ]
+}

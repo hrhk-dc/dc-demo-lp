@@ -1,0 +1,21 @@
+{
+ "name": "nail salon K",
+ "industry": "ネイル",
+ "address": "埼玉県川越市小室500-9 Sマンション西川越101",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "ロング・華やか系デザインの明るい世界観にポップ型が合う",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://minimodel.jp/r/eda1vTA",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間",
+  "定休日"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "フィギュアスケーティングスタジオ ルッツ 千葉ニュータウン校",
+ "industry": "学習塾・習い事（フィギュアスケート・バレエ）",
+ "address": "千葉県印西市原1-2 BIGHOPガーデンモール印西 バリューモール2F",
+ "phone": "0474-29-8317",
+ "hours": "10:00〜19:00",
+ "closed": "火曜・水曜",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "http://peraichi.com/landing_pages/view/studio-lutz/",
+ "website": "http://peraichi.com/landing_pages/view/studio-lutz/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "対象年齢",
+  "料金",
+  "クラス詳細"
+ ]
+}

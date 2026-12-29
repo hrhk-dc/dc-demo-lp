@@ -1,0 +1,22 @@
+{
+ "name": "モバイルアニマルクリニック",
+ "industry": "ペット（往診専門動物病院）",
+ "address": "東京都（往診専門）",
+ "phone": "070-4545-7192",
+ "hours": "完全予約制（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://home.tsuku2.jp/f/macfp/new",
+ "website": "https://home.tsuku2.jp/f/macfp/new",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所",
+  "診療時間",
+  "定休日",
+  "料金"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "name": "行政書士まつがみ事務所",
+ "industry": "その他サービス",
+ "address": "千葉県千葉市中央区新千葉1-7-2 ペリエ+Plusビル1F-3F",
+ "phone": "043-400-3124",
+ "hours": "受付9:00〜20:00",
+ "closed": "日曜日・祝日",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士事務所（建設業専門）に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://matsugami-jimusyo.com/",
+ "website": "https://matsugami-jimusyo.com",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "建設業専門特化・年間相談300件以上を確認"
+ ],
+ "info_unavailable": [
+  "料金詳細",
+  "住所の階数表記"
+ ]
+}

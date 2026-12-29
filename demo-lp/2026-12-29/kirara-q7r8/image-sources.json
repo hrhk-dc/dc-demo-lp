@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/nail-stock/nail-06.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-06.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-07.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-07.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-08.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-08.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-09.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-09.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-10.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-10.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-11.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-11.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-07.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-07.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-08.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-08.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-13.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-13.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-14.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-14.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-15.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-15.svg"
+  }
+ ]
+}

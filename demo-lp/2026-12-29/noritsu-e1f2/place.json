@@ -1,0 +1,20 @@
+{
+ "name": "ノーリツ学園 本部校",
+ "industry": "学習塾・習い事（学習塾）",
+ "address": "茨城県鹿嶋市厨3丁目1-5",
+ "phone": "0299-84-4771",
+ "hours": "月〜土10:00〜22:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://www.ibatou.jp/library/53b0f0b3b8b71dfc4000156a/69b8e3917aed514b2c762138.pdf",
+ "website": "http://www.noritsugakuen.co.jp",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "コース・授業料"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "name": "三鷹整体治療院「からだはうす」",
+ "industry": "整体・整骨院・鍼灸（整体）",
+ "address": "東京都武蔵野市中町1-25-7 ラヴィエス加島101",
+ "phone": "090-8435-5779",
+ "hours": "要確認",
+ "closed": "不定休",
+ "kata": {
+  "name": "wa",
+  "reason": "からだと向き合う穏やかなコンセプトに和モダン型が合う",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://karadahause-mitaka.studio.site/",
+ "website": "https://karadahause-mitaka.studio.site/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "料金"
+ ]
+}

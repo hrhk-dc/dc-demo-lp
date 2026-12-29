@@ -1,0 +1,26 @@
+{
+ "name": "有限会社中川自動車整備工場",
+ "industry": "自動車整備・車検・板金",
+ "address": "埼玉県川口市領家3-8-15",
+ "phone": "048-223-2345",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "自動車整備に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.invoice-kohyo.nta.go.jp/regno-search/detail?selRegNo=5030002105525",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所一致、電話掲載、自動車整備工場"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金",
+  "車検・板金の有無",
+  "公式HP有無"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "おかもと行政書士事務所",
+ "industry": "その他サービス",
+ "address": "千葉県松戸市稔台1-15-19 シャルム川上101",
+ "phone": "047-718-4107",
+ "hours": "月曜〜土曜 夜21時まで（日曜・祝日も事前連絡で対応）",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "行政書士事務所に合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.okamoto-office.jp/",
+ "website": "https://kensetsu.okamoto-office.jp",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "返金保証制度・初回面談無料を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "開始時刻"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "L'Arbre",
+ "industry": "飲食・高単価（フレンチ）",
+ "address": "東京都あきる野市三内490",
+ "phone": "042-596-0068",
+ "hours": "金〜月・祝 ランチ12:00／12:30〜、ディナー18:00／18:30〜",
+ "closed": "火曜・水曜・木曜",
+ "kata": {
+  "name": "wa",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://www.larbretokyo.com/",
+ "website": "https://www.larbretokyo.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/juku-gemini/juku_14_3.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_14_3.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_14_4.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_14_4.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_16_1.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_16_1.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_16_2.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_16_2.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_16_3.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_16_3.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_16_4.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_16_4.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_17_1.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_17_1.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_17_2.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_17_2.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_17_3.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_17_3.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_17_4.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_17_4.jpg"
+  },
+  {
+   "placed_file": "../../assets/juku-gemini/juku_18_1.jpg",
+   "source": "drive-stock",
+   "industry": "juku-gemini",
+   "file": "juku_18_1.jpg"
+  }
+ ]
+}

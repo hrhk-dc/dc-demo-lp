@@ -1,0 +1,19 @@
+{
+ "name": "モリタキックボクシングジム",
+ "industry": "学習塾・習い事（キックボクシング）",
+ "address": "千葉県千葉市中央区川崎町51-1 フェスティバルウォーク蘇我1F",
+ "phone": "043-310-6205",
+ "hours": "月〜金15:00〜22:00／土11:00〜17:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "http://www.morita-kickcafe.com/",
+ "website": "http://www.morita-kickcafe.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日"
+ ]
+}

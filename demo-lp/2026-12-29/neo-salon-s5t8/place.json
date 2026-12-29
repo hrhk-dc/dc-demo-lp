@@ -1,0 +1,20 @@
+{
+ "name": "NEOサロン",
+ "industry": "ネイル（まつげ併設）",
+ "address": "東京都足立区西竹の塚2-6-4フィールド白井1F",
+ "phone": "03-3856-2009",
+ "hours": "10:00〜20:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "アットホームなネイル・まつげサロンの明るい世界観にポップ型が合う",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://www.mapion.co.jp/phonebook/M09026/13121/21331446397/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

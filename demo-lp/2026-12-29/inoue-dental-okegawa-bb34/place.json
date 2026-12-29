@@ -1,0 +1,22 @@
+{
+ "name": "いのうえ歯科クリニック",
+ "industry": "歯科",
+ "address": "埼玉県桶川市泉1-7-22",
+ "phone": "048-787-9000",
+ "hours": "月・火・木・金・土 9:00〜12:30／14:30〜17:30",
+ "closed": "水曜・日曜・祝日",
+ "kata": {
+  "name": "sekai",
+  "reason": "歯科・矯正歯科・小児歯科に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1108640800&kikanKbn=3&prefCd=11",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、歯科・矯正・口腔外科・小児歯科、駐車場24台"
+ ],
+ "info_unavailable": [
+  "料金"
+ ]
+}

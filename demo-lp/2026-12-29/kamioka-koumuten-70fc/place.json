@@ -1,0 +1,25 @@
+{
+ "name": "株式会社上岡工務店",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県草加市新里町179-5",
+ "phone": "048-925-4018",
+ "hours": "月〜土 9:30〜18:30",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "注文住宅・規格住宅に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://kamiok.com/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "注文・規格住宅、ZERO-CUBE取扱い"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "アクセス詳細"
+ ]
+}

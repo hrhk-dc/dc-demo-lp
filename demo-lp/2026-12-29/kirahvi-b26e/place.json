@@ -1,0 +1,24 @@
+{
+ "name": "Kirahvi（キラフ）",
+ "industry": "エステ・ネイル",
+ "address": "神奈川県横浜市神奈川区鶴屋町3-34-6 パイン21ビル5F",
+ "phone": "045-620-5884",
+ "hours": "11:00〜20:00（最終受付19:00）",
+ "closed": "不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "エステサロン（リンパ・フェイシャル）に合わせたsekai型",
+  "sample_path": "tools/sample-placeholders/sekai/content.example.json"
+ },
+ "source_url": "https://ameblo.jp/kirahv/entry-12988602255.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致",
+  "リンパ・フェイシャル、女性限定予約制を確認"
+ ],
+ "info_unavailable": [
+  "料金詳細",
+  "公式HP本文"
+ ]
+}

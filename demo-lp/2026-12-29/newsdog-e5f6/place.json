@@ -1,0 +1,19 @@
+{
+ "name": "NEWS DOG",
+ "industry": "ペット（犬のペットホテル）",
+ "address": "千葉県千葉市花見川区犢橋町178-1",
+ "phone": "070-2191-0011",
+ "hours": "8:00〜19:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://newsdog.jp/pet_hotel1/bd2c1b9e-00eb-47d4-8346-71f8ac0a07d7",
+ "website": "https://newsdog.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "一時預かり・送迎料金"
+ ]
+}

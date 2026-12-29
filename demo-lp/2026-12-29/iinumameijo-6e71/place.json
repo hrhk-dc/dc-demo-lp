@@ -1,0 +1,29 @@
+{
+ "name": "飯沼銘醸株式会社",
+ "industry": "製造・食品",
+ "category": "日本酒・酒蔵",
+ "area": "栃木県栃木市西方町元850",
+ "email": "info@iinumameijo.com",
+ "phone": "0282-92-2005",
+ "slug": "iinumameijo-6e71",
+ "type": "wa",
+ "type_reason": "和の食品・酒蔵の世界観に合う和モダン型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト iinumameijo.com。商品・酒造り・会社案内掲載）",
+ "source_url": "https://www.iinumameijo.com/",
+ "official_url": "https://www.iinumameijo.com/",
+ "facts": [
+  "地酒「杉並木」純米大吟醸を造る酒蔵",
+  "米は地元産酒米、水は自社深井戸（大谷川伏流水）",
+  "営業8:30〜17:30、定休は季節で異なる",
+  "住所・電話はbatchと一致"
+ ],
+ "info_unavailable": [
+  "商品価格",
+  "見学可否",
+  "アクセス詳細"
+ ],
+ "hours": "8:30〜17:30",
+ "closed": "4〜9月 土・日曜／10〜3月 日曜",
+ "address": "栃木県栃木市西方町元850"
+}

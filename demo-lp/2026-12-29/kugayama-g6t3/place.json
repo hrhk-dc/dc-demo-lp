@@ -1,0 +1,19 @@
+{
+ "name": "久我山ほがらか鍼灸整骨院",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "東京都杉並区久我山4-2-2",
+ "phone": "03-3334-7834",
+ "hours": "月〜金 9:00〜12:30／15:00〜20:00、土日祝 9:00〜12:00／14:00〜17:00",
+ "closed": "要確認（日曜は休診の場合あり）",
+ "kata": {
+  "name": "pop",
+  "reason": "「ほがらかに」の明るい合言葉に合わせポップ型",
+  "sample_path": "tools/sample-placeholders/pop/content.example.json"
+ },
+ "source_url": "http://hms-ishizuka.com/",
+ "website": "http://hms-ishizuka.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金詳細・定休日: 公式サイトで確認できず要確認（日曜は休診の場合ありと記載）"
+ ]
+}

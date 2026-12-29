@@ -1,0 +1,20 @@
+{
+ "name": "なかの歯科医院",
+ "industry": "歯科・クリニック",
+ "address": "東京都三鷹市井口1-25-15 メイプル武蔵野1F",
+ "phone": "0422-32-6800",
+ "hours": "月・火・水・金 9:30〜13:00／14:30〜19:00、土 9:30〜13:00／14:30〜18:00",
+ "closed": "木曜・日曜・祝日",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_6056268/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金",
+  "情報の鮮度"
+ ]
+}

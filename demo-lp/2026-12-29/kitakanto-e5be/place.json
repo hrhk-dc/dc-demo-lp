@@ -1,0 +1,29 @@
+{
+ "name": "有限会社 北関東交通",
+ "industry": "その他サービス",
+ "category": "貸切バス・旅行",
+ "area": "栃木県下都賀郡壬生町壬生乙1804番地",
+ "email": "kitakan@ar.wakwak.com",
+ "phone": "0282-82-1372",
+ "slug": "kitakanto-e5be",
+ "type": "corp",
+ "type_reason": "企業系のためコーポレート型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト kitakanto-bus.co.jp。会社概要・安全への取組み掲載）",
+ "source_url": "https://web.gogo.jp/kitakanto/form/contact",
+ "official_url": "https://www.kitakanto-bus.co.jp",
+ "facts": [
+  "貸切バス運行、セーフティバス認定取得",
+  "大型5・中型3・小型1の計9台、リフト付きあり",
+  "グループ会社で旅行代理店業務",
+  "住所・電話はbatchと一致、問合せ0120-13-1372"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ],
+ "hours": "要確認",
+ "closed": "要確認",
+ "address": "栃木県下都賀郡壬生町壬生乙1804番地"
+}

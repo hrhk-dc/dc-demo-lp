@@ -1,0 +1,24 @@
+{
+ "name": "(株) オ ガ ワ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都八王子市元横山町3-4-10",
+ "phone": "042-624-1166",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "塗装・防水・建築改修に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "http://www.ogawa-corp.co.jp/",
+ "website": "http://www.ogawa-corp.co.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、塗装・防水・大規模修繕、組合名簿掲載"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

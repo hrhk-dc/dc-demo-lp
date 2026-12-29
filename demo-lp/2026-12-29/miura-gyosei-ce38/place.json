@@ -1,0 +1,24 @@
+{
+ "name": "行政書士三浦友之事務所",
+ "industry": "その他サービス",
+ "address": "千葉県千葉市若葉区桜木6丁目15番21号 桜木ビル2階202号",
+ "phone": "043-307-3621",
+ "hours": "平日9:00〜19:00（メール24時間対応）",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士法人に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://miura-legal.com/",
+ "website": "https://miura-legal.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "許認可・相続・在留資格等の業務を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

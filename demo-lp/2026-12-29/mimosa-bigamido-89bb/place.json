@@ -1,0 +1,23 @@
+{
+ "name": "Mimosa Bigamido",
+ "industry": "美容室",
+ "address": "東京都目黒区自由が丘1-7-11 ルミエールビル202",
+ "phone": "03-5726-8680",
+ "hours": "10:00〜21:00",
+ "closed": "火曜日・不定休あり",
+ "kata": {
+  "name": "pop",
+  "reason": "美容室・美髪ケアに合わせたpop型",
+  "sample_path": "tools/sample-placeholders/pop/content.example.json"
+ },
+ "source_url": "https://beauty.hotpepper.jp/slnH000695278/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、美髪カット・ストレート・艶カラー・ヘッドスパ等"
+ ],
+ "info_unavailable": [
+  "料金",
+  "公式HP有無"
+ ]
+}

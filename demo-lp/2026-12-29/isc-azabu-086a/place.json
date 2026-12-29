@@ -1,0 +1,24 @@
+{
+ "name": "株式会社Ｉ・Ｓ・Ｃ",
+ "industry": "工務店・リフォーム",
+ "address": "東京都港区元麻布1-5-23オレンヂハウス2F",
+ "phone": "03-6447-7725",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "総合建築工事・改修に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://isc-wpf.com/",
+ "website": "https://isc-wpf.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、総合建築・改修、RECACO名簿掲載"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

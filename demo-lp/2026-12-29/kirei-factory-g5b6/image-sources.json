@@ -1,0 +1,73 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-23.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-23.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-13.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-13.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-14.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-14.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-15.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-15.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-17.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-17.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-18.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-18.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-20.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-20.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-04.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-04.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-14.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-14.svg",
+   "note": "共通画像（外観）: 台帳sub_industriesにまつげ含む・common。ネイル写真の差し替え"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-18.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-18.svg",
+   "note": "共通画像（お茶のサービス）: 台帳sub_industriesにまつげ含む・common。ネイル写真の差し替え"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-20.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-20.svg",
+   "note": "共通画像（ガウン・タオル）: 台帳sub_industriesにまつげ含む・common。ネイル写真の差し替え"
+  }
+ ]
+}

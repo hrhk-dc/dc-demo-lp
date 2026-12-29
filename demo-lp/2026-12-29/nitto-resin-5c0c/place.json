@@ -1,0 +1,24 @@
+{
+ "name": "日東レジン(株)",
+ "industry": "工務店・リフォーム",
+ "address": "東京都豊島区東池袋4-25-12",
+ "phone": "03-5950-3311",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "塗装工事・プラント塗装に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "http://www.nitto-r.com",
+ "website": "http://www.nitto-r.com",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、プラント塗装中心、組合名簿掲載"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}
