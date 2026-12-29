@@ -1,0 +1,24 @@
+{
+ "name": "有限会社星名建設 Home ヒカリノアトリエ",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県さいたま市大宮区宮町3-51",
+ "phone": "048-640-4830",
+ "hours": "9:00〜18:00（日曜10:00〜17:00）",
+ "closed": "水曜日",
+ "kata": {
+  "name": "corp",
+  "reason": "新築・リフォーム・設計施工に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://hoshiken.net/company/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "公式会社概要に住所・電話一致",
+  "1997年創業・2005年法人化、新築・リフォーム・設計施工・店舗改装"
+ ],
+ "info_unavailable": [
+  "料金",
+  "アクセス詳細"
+ ]
+}

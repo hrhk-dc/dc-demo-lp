@@ -1,0 +1,20 @@
+{
+ "name": "Alohana（アロハナ）",
+ "industry": "ネイル",
+ "address": "東京都北区赤羽2-19-9プチヴェール赤羽101",
+ "phone": "03-5939-9796",
+ "hours": "月〜金11:00〜21:00／土日祝10:00〜20:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "明るいネイルサロンの世界観にポップ型が合う",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/alohana-salon/entry-12988318037.html",
+ "website": "http://www.alohana.info",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

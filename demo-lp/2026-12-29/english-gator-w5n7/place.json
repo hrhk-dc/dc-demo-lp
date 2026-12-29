@@ -1,0 +1,20 @@
+{
+ "name": "English Gator Academy",
+ "industry": "学習塾・習い事（英語・英会話）",
+ "address": "埼玉県深谷市上柴町東6-4-3",
+ "phone": "048-538-7506",
+ "hours": "月・木 10:00〜21:00／火・水・金・土 14:00〜21:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://english-gator.com/testimonials/",
+ "website": "https://www.english-gator.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

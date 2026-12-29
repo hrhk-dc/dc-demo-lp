@@ -1,0 +1,23 @@
+{
+ "name": "Endo Hair Salon 遠藤美容室",
+ "industry": "美容室",
+ "address": "埼玉県さいたま市中央区下落合5-10-9 佐久間ビル1F",
+ "phone": "048-853-5651",
+ "hours": "水〜日 9:00〜17:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "美容室・髪質改善に合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://www.endou-biyoushitsu.com/",
+ "website": "https://www.endou-biyoushitsu.com",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "公式HPあり、住所詳細・電話掲載、髪質改善カラー・頭皮ケア等"
+ ],
+ "info_unavailable": [
+  "定休日の明記",
+  "料金"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "name": "カット＆ビューティーサロン大宮",
+ "industry": "理容・美容室",
+ "address": "埼玉県さいたま市西区三橋5-1010 湯けむり横丁おおみや店内",
+ "phone": "048-626-0122",
+ "hours": "10:00〜19:00（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "理容・美容室に合わせたpop型",
+  "sample_path": "tools/sample-placeholders/pop/content.example.json"
+ },
+ "source_url": "https://meta.ai?place_id=967855747667563",
+ "website": "https://unisex-hairdresser-4978.business.site/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、温泉施設内の理美容サロン"
+ ],
+ "info_unavailable": [
+  "営業時間の公式確認",
+  "定休日",
+  "メニュー・料金",
+  "公式HP有無"
+ ]
+}

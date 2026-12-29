@@ -1,0 +1,20 @@
+{
+ "name": "ひまわりヨガ道場",
+ "industry": "学習塾・習い事（ヨガ）",
+ "address": "神奈川県秦野市堀西858-1",
+ "phone": "090-7196-2751",
+ "hours": "クラス制（月〜金10:00〜等）",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://himawari-yoga.com/blog/?cat=7",
+ "website": "https://himawari-yoga.com/blog/?cat=3",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "現行スケジュール"
+ ]
+}

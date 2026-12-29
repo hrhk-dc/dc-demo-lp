@@ -1,0 +1,19 @@
+{
+ "name": "アクアバランス治療院",
+ "industry": "整体・整骨院・鍼灸（鍼灸・整体）",
+ "address": "東京都北区赤羽1-28-11",
+ "phone": "03-3598-1636",
+ "hours": "平日9:00〜12:00／15:00〜20:00（要確認）",
+ "closed": "木曜日（要確認）",
+ "kata": {
+  "name": "sekai",
+  "reason": "東洋医学と美容鍼の世界観型が合う",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://www.shinq-compass.jp/genre/tokyo/l11333/1131903/biyoushin/list",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間・定休日（本文未確認）"
+ ]
+}

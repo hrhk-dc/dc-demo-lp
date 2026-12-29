@@ -1,0 +1,17 @@
+{
+ "name": "大衆イタリアン酒場 Gakisan",
+ "industry": "イタリアン酒場",
+ "address": "埼玉県熊谷市筑波2-62 KSビル1階",
+ "phone": "048-577-3177",
+ "hours": "11:30〜15:00／17:00〜24:00",
+ "closed": "火曜日",
+ "kata": "pop",
+ "kata_reason": "大衆酒場の明るさにポップ型が合う",
+ "source_url": "https://www.pref.saitama.lg.jp/saitama-wassyoi/buy/support/3760.html",
+ "website": "https://gakisan-kumagaya.owst.jp/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "メニュー料金は未確認のため要確認",
+  "公式サイトはポータル型のためHPなし型で作成"
+ ]
+}

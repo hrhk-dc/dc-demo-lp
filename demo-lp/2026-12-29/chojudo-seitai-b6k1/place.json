@@ -1,0 +1,17 @@
+{
+ "name": "長寿堂 東洋整体院",
+ "industry": "整体・整骨院・鍼灸（整体）",
+ "address": "東京都新宿区西新宿7-1-7 ダイカンプラザA館7階",
+ "phone": "03-6908-7582",
+ "hours": "9:00〜（最終受付22:30）",
+ "closed": "不定休",
+ "kata": {
+  "name": "lp",
+  "reason": "小顔・骨盤・全身整体のメニューと料金を1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://beauty.hotpepper.jp/kr/slnH000325796/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

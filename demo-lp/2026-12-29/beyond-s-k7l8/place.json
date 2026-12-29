@@ -1,0 +1,19 @@
+{
+ "name": "育体専科Beyond S",
+ "industry": "学習塾・習い事（パーソナルストレッチ）",
+ "address": "神奈川県鎌倉市山ノ内961 北鎌倉アパートメント花海棠2A",
+ "phone": "070-7645-4192",
+ "hours": "9:00〜21:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://ikutai-beyond-s.com/",
+ "website": "https://ikutai-beyond-s.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "料金"
+ ]
+}

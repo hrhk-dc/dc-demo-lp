@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "https://images.pexels.com/photos/5255587/pexels-photo-5255587.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5255587",
+   "url": "https://www.pexels.com/photo/5255587/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5255592/pexels-photo-5255592.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5255592",
+   "url": "https://www.pexels.com/photo/5255592/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5255521/pexels-photo-5255521.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5255521",
+   "url": "https://www.pexels.com/photo/5255521/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5748670/pexels-photo-5748670.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5748670",
+   "url": "https://www.pexels.com/photo/5748670/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6001170/pexels-photo-6001170.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6001170",
+   "url": "https://www.pexels.com/photo/6001170/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5481542/pexels-photo-5481542.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5481542",
+   "url": "https://www.pexels.com/photo/5481542/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5256729/pexels-photo-5256729.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5256729",
+   "url": "https://www.pexels.com/photo/5256729/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/18188786/pexels-photo-18188786.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "18188786",
+   "url": "https://www.pexels.com/photo/18188786/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/8434670/pexels-photo-8434670.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "8434670",
+   "url": "https://www.pexels.com/photo/8434670/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5732530/pexels-photo-5732530.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5732530",
+   "url": "https://www.pexels.com/photo/5732530/"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-20.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-20.svg"
+  }
+ ]
+}

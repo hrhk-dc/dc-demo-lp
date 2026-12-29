@@ -1,0 +1,19 @@
+{
+ "name": "Adosi dal 2017",
+ "industry": "飲食・高単価（イタリアン）",
+ "address": "東京都文京区目白台2-13-3",
+ "phone": "03-6677-8580",
+ "hours": "ディナー18:00〜23:00／土日祝ランチ12:00〜14:00",
+ "closed": "月曜日",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://www.adosi2017.com",
+ "website": "https://www.adosi2017.com",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "コース料金"
+ ]
+}

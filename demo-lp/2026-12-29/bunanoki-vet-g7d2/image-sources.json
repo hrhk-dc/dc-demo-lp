@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "https://images.pexels.com/photos/7469216/pexels-photo-7469216.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "7469216",
+   "url": "https://www.pexels.com/photo/7469216/"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-06.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-06.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-09.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-09.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-08.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-08.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-19.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-19.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-20.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-20.svg"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6816851/pexels-photo-6816851.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6816851",
+   "url": "https://www.pexels.com/photo/6816851/"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-07.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-07.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-10.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-10.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-15.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-15.svg"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6816847/pexels-photo-6816847.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6816847",
+   "url": "https://www.pexels.com/photo/6816847/"
+  }
+ ]
+}

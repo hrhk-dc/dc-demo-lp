@@ -1,0 +1,22 @@
+{
+ "name": "東京どうぶつ心臓外科",
+ "industry": "ペット（動物心臓外科）",
+ "address": "東京都台東区谷中1-5-11 ディアプラザ根津地下1階",
+ "phone": "03-5832-9991",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://animal-hearts.com/open-heart-surgery-in-japan-for-international-patients/",
+ "website": "https://animal-hearts.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "国内料金",
+  "正式名称の表記"
+ ]
+}

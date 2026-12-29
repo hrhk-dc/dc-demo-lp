@@ -1,0 +1,21 @@
+{
+ "name": "ドレミファミュージック",
+ "industry": "学習塾・習い事（リトミック・ピアノ）",
+ "address": "東京都世田谷区北沢4-3-1 内田ビル2F、4B",
+ "phone": "070-8341-7360",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "子ども向け音楽教室の明るい世界観にポップ型が合う",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://shimokitazawa-rythmique.com/",
+ "website": "https://shimokitazawa-rythmique.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

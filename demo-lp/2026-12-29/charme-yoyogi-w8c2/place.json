@@ -1,0 +1,17 @@
+{
+ "name": "Restaurant Charme",
+ "industry": "飲食・高単価（フランス料理）",
+ "address": "東京都渋谷区代々木1-45-6",
+ "phone": "03-6276-3389",
+ "hours": "ランチ12:00〜15:00／ディナー18:00〜22:00",
+ "closed": "水曜日",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.restaurant-charme.com",
+ "website": "https://www.restaurant-charme.com",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

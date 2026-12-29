@@ -1,0 +1,29 @@
+{
+ "name": "株式会社キャム",
+ "industry": "製造・食品",
+ "category": "精密樹脂部品・金型製造",
+ "area": "栃木県下都賀郡壬生町おもちゃのまち4-10-15",
+ "email": "info@kkcam.co.jp",
+ "phone": "0282-86-2468",
+ "slug": "cam-d6da",
+ "type": "corp",
+ "type_reason": "企業系のためコーポレート型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト kkcam.co.jp。製品・技術・採用・海外拠点を掲載する企業サイト）",
+ "source_url": "https://kkcam.co.jp/pages/90/",
+ "official_url": "http://www.kkcam.co.jp/",
+ "facts": [
+  "精密樹脂部品用金型の設計製作・樹脂成形品製造販売",
+  "1980年設立、アジア8拠点",
+  "製品は光学・自動車・家電・情報・事務機器部品等",
+  "batch住所・電話は壬生拠点と一致。公式サイトの問合せ先は東京（千代田区鍛冶町）表記"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ],
+ "hours": "要確認",
+ "closed": "要確認",
+ "address": "栃木県下都賀郡壬生町おもちゃのまち4-10-15"
+}

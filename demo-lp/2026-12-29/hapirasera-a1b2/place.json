@@ -1,0 +1,20 @@
+{
+ "name": "ハピラセラ",
+ "industry": "エステ（よもぎ蒸し・ボディトリートメント）",
+ "address": "千葉県袖ケ浦市（詳細は予約時案内）",
+ "phone": "080-5498-4965",
+ "hours": "9:00〜22:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/happyhappynontan/entry-12988496224.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所の詳細",
+  "一部料金"
+ ]
+}

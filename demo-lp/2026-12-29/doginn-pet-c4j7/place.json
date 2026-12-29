@@ -1,0 +1,17 @@
+{
+ "name": "ペットホテルドッグイン",
+ "industry": "ペット（犬専門ペットホテル）",
+ "address": "東京都大田区東糀谷4-4-1",
+ "phone": "03-3741-2375",
+ "hours": "受付 10:00〜19:00",
+ "closed": "水曜日",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.pet-doginn.com/pethotel_petboarding_doginn_near_hanedaairport.html",
+ "website": "https://www.pet-doginn.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

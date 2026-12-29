@@ -1,0 +1,24 @@
+{
+ "name": "行政書士法人畠山事務所",
+ "industry": "その他サービス",
+ "address": "千葉県千葉市若葉区千城台西1-34-10",
+ "phone": "043-237-7078",
+ "hours": "平日9:00〜17:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "行政書士法人に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "http://www.hatakeyama-office.co.jp/",
+ "website": "http://www.hatakeyama-office.co.jp",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "創業50年・認定経営革新等支援機関を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

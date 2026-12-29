@@ -1,0 +1,17 @@
+{
+ "name": "Nail salon 葩（ハナヒラ）",
+ "industry": "ネイル",
+ "address": "東京都世田谷区松原3丁目41番6 カブラキビル2階",
+ "phone": "03-6379-1343",
+ "hours": "10:00〜22:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "pop",
+  "reason": "500色のカラーと豊富なデザインの明るい世界観にポップ型が合う",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://beauty.hotpepper.jp/kr/slnH000418937/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

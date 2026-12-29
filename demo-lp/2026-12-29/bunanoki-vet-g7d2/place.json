@@ -1,0 +1,19 @@
+{
+ "name": "VHVぶなの木動物病院",
+ "industry": "ペット（往診専門動物病院）",
+ "address": "埼玉県桶川市南1-5-1",
+ "phone": "090-7646-1081",
+ "hours": "月〜金 9:30〜18:00（完全予約制）",
+ "closed": "土曜・日曜・祝日",
+ "kata": {
+  "name": "wa",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://bunanokivet.com/",
+ "website": "https://bunanokivet.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "住所番地の公式記載"
+ ]
+}

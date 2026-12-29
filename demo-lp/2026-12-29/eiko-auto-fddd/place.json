@@ -1,0 +1,24 @@
+{
+ "name": "株式会社永光自動車工業",
+ "industry": "自動車",
+ "address": "千葉県千葉市若葉区小倉町1301番地",
+ "phone": "043-231-8211",
+ "hours": "9:00〜18:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "自動車整備・特種車両制作に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.ea-net.co.jp/",
+ "website": "https://www.ea-net.co.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "整備・鈑金・架装・特種車両制作を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

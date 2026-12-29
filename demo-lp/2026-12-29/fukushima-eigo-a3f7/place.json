@@ -1,0 +1,21 @@
+{
+ "name": "Fukushima英語塾",
+ "industry": "学習塾・習い事（英語）",
+ "address": "東京都文京区弥生1-4-16",
+ "phone": "03-5684-6630",
+ "hours": "生徒さんのスケジュールに対応（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "資格試験対策のプライベートレッスンを1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://www.ekiten.jp/shop_71241930/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

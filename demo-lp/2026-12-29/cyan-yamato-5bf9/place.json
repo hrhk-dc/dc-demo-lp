@@ -1,0 +1,24 @@
+{
+ "name": "整体×セルフエステ×ボディケア CYAN～シアン～",
+ "industry": "整体・整骨院・鍼灸",
+ "address": "神奈川県大和市大和東1-3-8 第7しいのきビル4F",
+ "phone": "046-212-2117",
+ "hours": "9:00〜20:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "整体・セルフエステ・ボディケアに合わせたlp型",
+  "sample_path": "tools/sample-placeholders/lp/content.example.json"
+ },
+ "source_url": "https://cyan-yamato.com/",
+ "website": "https://cyan-yamato.com/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "整体・セルフエステ・オイルコース等を確認"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金詳細"
+ ]
+}

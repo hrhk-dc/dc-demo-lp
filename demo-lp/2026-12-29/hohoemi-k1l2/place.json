@@ -1,0 +1,21 @@
+{
+ "name": "ほほえみ治療院",
+ "industry": "整体・整骨院・鍼灸（訪問医療マッサージ）",
+ "address": "千葉県木更津市清見台東2-23-13",
+ "phone": "070-3867-8792",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://f-emi.com/",
+ "website": "https://f-emi.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "代表電話の確認"
+ ]
+}

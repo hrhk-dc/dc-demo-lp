@@ -1,0 +1,22 @@
+{
+ "name": "ALL DANCE SCHOOL",
+ "industry": "学習塾・習い事（ダンス）",
+ "address": "埼玉県さいたま市大宮区東町2-256-8 林ビル1F",
+ "phone": "要確認",
+ "hours": "要確認（火〜土にクラス設定）",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "pop-100000-photo.html"
+ },
+ "source_url": "https://alldanceschool3.wixsite.com/alldanceschool",
+ "website": "https://alldanceschool3.wixsite.com/alldanceschool",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

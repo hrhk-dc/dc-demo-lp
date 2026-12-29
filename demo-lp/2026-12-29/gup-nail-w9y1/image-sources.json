@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/nail-stock/nail-05.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-05.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-16.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-16.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-07.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-07.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-02.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-02.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-10.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-10.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-18.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-18.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-01.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-01.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-14.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-14.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-08.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-08.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-19.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-19.svg"
+  },
+  {
+   "placed_file": "../../assets/nail-stock/nail-12.svg",
+   "source": "drive-stock",
+   "industry": "nail-stock",
+   "file": "nail-12.svg"
+  }
+ ]
+}

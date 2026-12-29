@@ -1,0 +1,26 @@
+{
+ "name": "猫のペットホテル横浜",
+ "industry": "ペットサロン・動物病院",
+ "address": "神奈川県横浜市南区南太田",
+ "phone": "要確認",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "pop",
+  "reason": "猫専用ペットホテルに合わせたpop型",
+  "sample_path": "tools/sample-placeholders/pop/content.example.json"
+ },
+ "source_url": "https://www.cathotel-yokohama.jp/",
+ "website": "https://www.cathotel-yokohama.jp/",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "エリア一致、公式HPあり",
+  "猫専用・一家族1部屋・料金目安を確認"
+ ],
+ "info_unavailable": [
+  "詳細住所",
+  "電話番号",
+  "営業時間",
+  "定休日"
+ ]
+}

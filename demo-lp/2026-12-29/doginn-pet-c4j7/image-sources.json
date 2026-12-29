@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "https://images.pexels.com/photos/22764156/pexels-photo-22764156.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "22764156",
+   "url": "https://www.pexels.com/photo/22764156/"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-11.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-11.svg"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/19615084/pexels-photo-19615084.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "19615084",
+   "url": "https://www.pexels.com/photo/19615084/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/18362940/pexels-photo-18362940.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "18362940",
+   "url": "https://www.pexels.com/photo/18362940/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/2102839/pexels-photo-2102839.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "2102839",
+   "url": "https://www.pexels.com/photo/2102839/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/11060023/pexels-photo-11060023.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "11060023",
+   "url": "https://www.pexels.com/photo/11060023/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5942622/pexels-photo-5942622.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5942622",
+   "url": "https://www.pexels.com/photo/5942622/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/625576/pexels-photo-625576.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "625576",
+   "url": "https://www.pexels.com/photo/625576/"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/8434670/pexels-photo-8434670.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "8434670",
+   "url": "https://www.pexels.com/photo/8434670/"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-10.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-10.svg"
+  },
+  {
+   "placed_file": "../../assets/pet-stock/pet-15.svg",
+   "source": "drive-stock",
+   "industry": "pet-stock",
+   "file": "pet-15.svg"
+  }
+ ]
+}

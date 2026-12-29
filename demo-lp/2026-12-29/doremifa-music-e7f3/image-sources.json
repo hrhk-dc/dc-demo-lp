@@ -1,0 +1,70 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/piano-photo/piano-10222307.webp",
+   "source": "drive-stock",
+   "industry": "piano-photo",
+   "file": "piano-10222307.webp"
+  },
+  {
+   "placed_file": "../../assets/piano-photo/piano-10222311.webp",
+   "source": "drive-stock",
+   "industry": "piano-photo",
+   "file": "piano-10222311.webp"
+  },
+  {
+   "placed_file": "../../assets/piano-photo/piano-10222312.webp",
+   "source": "drive-stock",
+   "industry": "piano-photo",
+   "file": "piano-10222312.webp"
+  },
+  {
+   "placed_file": "../../assets/piano-photo/piano-10222321.webp",
+   "source": "drive-stock",
+   "industry": "piano-photo",
+   "file": "piano-10222321.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6274910.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6274910.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6274911.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6274911.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6274913.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6274913.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6274915.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6274915.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6743152.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6743152.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6743154.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6743154.webp"
+  },
+  {
+   "placed_file": "../../assets/rhythm-photo/rhythm-6743155.webp",
+   "source": "drive-stock",
+   "industry": "rhythm-photo",
+   "file": "rhythm-6743155.webp"
+  }
+ ]
+}

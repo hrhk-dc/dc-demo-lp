@@ -1,0 +1,27 @@
+{
+ "name": "（株）ケアリフォーム",
+ "industry": "工務店・リフォーム",
+ "address": "千葉県千葉市緑区土気町1706-17",
+ "phone": "043-312-1195",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "リフォーム工事に合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.cjkk.or.jp/wp-content/uploads/2026/08/toroku_gyosya_R8.8.28.pdf",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "登録業者名簿に住所・メール掲載、従業員2名"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "事業詳細",
+  "料金",
+  "公式HP有無",
+  "住所一致の掲載確認"
+ ]
+}

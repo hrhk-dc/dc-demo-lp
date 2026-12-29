@@ -1,0 +1,19 @@
+{
+ "name": "フロリール 麻布十番",
+ "industry": "エステ（フェイシャル）",
+ "address": "東京都港区麻布十番2-8-12 リレント麻布十番301",
+ "phone": "要確認",
+ "hours": "平日10:00〜22:00／土日祝10:00〜20:00",
+ "closed": "不定休",
+ "kata": {
+  "name": "lp",
+  "reason": "小顔フェイシャル専門のメニューと料金を1枚で伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://beauty.hotpepper.jp/kr/slnH000690267/blog/bidA131767540.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号"
+ ]
+}

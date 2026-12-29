@@ -1,0 +1,16 @@
+{
+ "name": "フラワーショップタッチ",
+ "industry": "花屋",
+ "address": "埼玉県さいたま市緑区東浦和5-15-8",
+ "phone": "048-874-9874",
+ "hours": "平日8:30〜18:00／日曜・祝日8:30〜17:00",
+ "closed": "木曜日・第3水曜日",
+ "kata": "corp",
+ "kata_reason": "配達エリアや取扱を整理して見せるコーポレート型",
+ "source_url": "https://www.eflora.co.jp/shop/fstatti/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "独自公式サイト未確認のためHPなし型"
+ ]
+}

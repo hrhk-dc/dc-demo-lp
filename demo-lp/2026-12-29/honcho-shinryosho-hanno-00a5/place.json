@@ -1,0 +1,24 @@
+{
+ "name": "本町診療所",
+ "industry": "歯科",
+ "address": "埼玉県飯能市本町16-9",
+ "phone": "042-972-2440",
+ "hours": "月・木・金 10:00〜12:00／14:00〜18:00、火・水 14:00〜18:00",
+ "closed": "要確認",
+ "kata": {
+  "name": "wa",
+  "reason": "歯科に合わせたwa型",
+  "sample_path": "tools/sample-placeholders/wa/content.example.json"
+ },
+ "source_url": "http://www.honcho-dp-clinic.com/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、平日診療時間掲載"
+ ],
+ "info_unavailable": [
+  "定休日",
+  "料金",
+  "専門メニュー"
+ ]
+}

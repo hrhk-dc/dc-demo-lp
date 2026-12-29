@@ -1,0 +1,19 @@
+{
+ "name": "ボディケア前田",
+ "industry": "整体・整骨院・鍼灸（整体マッサージ）",
+ "address": "東京都多摩市落合1-5-1 グリムコートビル703号室",
+ "phone": "090-7278-8566",
+ "hours": "9時頃〜22時頃（最終受付21:00）",
+ "closed": "水曜日（要確認）",
+ "kata": {
+  "name": "lp",
+  "reason": "時間制料金を分かりやすく伝えるLP型が合う",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/mamenayatsu/entry-12988786189.html",
+ "website": "http://www.mamenayatsu.com",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日（出典間で差あり）"
+ ]
+}

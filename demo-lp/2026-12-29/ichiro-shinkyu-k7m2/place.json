@@ -1,0 +1,19 @@
+{
+ "name": "いちろう鍼灸治療院",
+ "industry": "整体・整骨院・鍼灸（鍼灸）",
+ "address": "東京都世田谷区桜上水4-16-9 桜マンション103",
+ "phone": "03-6379-9989",
+ "hours": "月・木 9:30〜17:00／火・金 13:00〜19:30／土 9:00〜16:00（要確認）",
+ "closed": "水・日曜（不定休あり）",
+ "kata": {
+  "name": "wa",
+  "reason": "古典鍼灸専門の落ち着いた世界観に和モダン型が合う",
+  "sample_path": "wa-100000-photo.html"
+ },
+ "source_url": "https://ichiro-acu.com/",
+ "website": "https://ichiro-acu.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "営業時間（公式本文で未確認）"
+ ]
+}

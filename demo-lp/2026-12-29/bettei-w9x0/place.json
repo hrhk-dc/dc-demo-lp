@@ -1,0 +1,17 @@
+{
+ "name": "湘南港町BETTEI",
+ "industry": "飲食・高単価（イタリアン）",
+ "address": "神奈川県逗子市小坪5-9-5",
+ "phone": "0467-50-0234",
+ "hours": "ランチ11:30〜15:00／ディナー17:30〜21:30",
+ "closed": "水曜日",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://tourist-map.mapion.co.jp/b/tm_zushi/info/zushi028/",
+ "website": "http://www.linca-garden.com",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

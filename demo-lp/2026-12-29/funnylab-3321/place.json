@@ -1,0 +1,29 @@
+{
+ "name": "FunnyLAB（合同会社Alledge）",
+ "industry": "その他サービス",
+ "category": "印刷・WEB・映像／集客支援",
+ "area": "群馬県高崎市中尾町664-7 B101",
+ "email": "info@funnylab-0.com",
+ "phone": "027-384-2290",
+ "slug": "funnylab-3321",
+ "type": "corp",
+ "type_reason": "企業系のためコーポレート型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト funnylab-0.com。印刷・WEB・映像・店舗支援を掲載。WEB制作も事業内容）",
+ "source_url": "https://funnylab-0.com/",
+ "official_url": "https://funnylab-0.com",
+ "facts": [
+  "合同会社Alledge（FunnyLAB）、代表竹内大樹",
+  "2016年6月1日誕生、設立2018年1月31日",
+  "印刷・WEB・映像・店舗支援、見積もり無料",
+  "住所・電話・メールはbatchと一致（B101表記あり）"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ],
+ "hours": "要確認",
+ "closed": "要確認",
+ "address": "群馬県高崎市中尾町664-7 B101"
+}

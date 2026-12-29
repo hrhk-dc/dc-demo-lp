@@ -1,0 +1,25 @@
+{
+ "name": "大栄興産株式会社",
+ "industry": "工務店・リフォーム",
+ "address": "埼玉県春日部市増富754",
+ "phone": "0120-778-777",
+ "hours": "要確認",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "注文住宅・分譲・リフォームに合わせたcorp型",
+  "sample_path": "tools/sample-placeholders/corp/content.example.json"
+ },
+ "source_url": "https://www.daieikousan.co.jp/",
+ "website": "",
+ "checked": "2026-12-29",
+ "confirmed_facts": [
+  "住所・電話一致、公式HPあり",
+  "注文・分譲・リフォーム・賃貸仲介管理"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

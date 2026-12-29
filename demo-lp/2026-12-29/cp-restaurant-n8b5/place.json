@@ -1,0 +1,17 @@
+{
+ "name": "CPレストラン",
+ "industry": "飲食・高単価（フレンチ）",
+ "address": "埼玉県所沢市北中2丁目153-2",
+ "phone": "04-2923-0001",
+ "hours": "ランチ11:30〜15:00／ディナー17:30〜22:00",
+ "closed": "火曜・水曜",
+ "kata": {
+  "name": "sekai",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://r-cp.com/",
+ "website": "https://r-cp.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": []
+}

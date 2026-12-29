@@ -1,0 +1,73 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-05.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-05.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-06.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-06.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-08.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-08.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-18.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-18.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-03.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-03.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-19.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-19.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-21.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-21.svg"
+  },
+  {
+   "placed_file": "../../assets/shinkyu-seitai-stock/seitai-25.svg",
+   "source": "drive-stock",
+   "industry": "shinkyu-seitai-stock",
+   "file": "seitai-25.svg"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/7235054/pexels-photo-7235054.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "7235054",
+   "url": "https://www.pexels.com/photo/7235054/",
+   "note": "訪問医療マッサージに合う画像（首・肩への施術）。共有ストックにマッサージ／共通の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/5793989/pexels-photo-5793989.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "5793989",
+   "url": "https://www.pexels.com/photo/5793989/",
+   "note": "訪問医療マッサージに合う画像（腰への施術）。共有ストックにマッサージ／共通の未使用画像が無いためPexelsを使用"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6560270/pexels-photo-6560270.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6560270",
+   "url": "https://www.pexels.com/photo/6560270/",
+   "note": "訪問医療マッサージに合う画像（背中への施術）。共有ストックにマッサージ／共通の未使用画像が無いためPexelsを使用"
+  }
+ ]
+}

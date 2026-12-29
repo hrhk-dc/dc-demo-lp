@@ -1,0 +1,16 @@
+{
+ "name": "Hanatama",
+ "industry": "花屋",
+ "address": "埼玉県さいたま市中央区下落合2-23-14",
+ "phone": "048-832-0878",
+ "hours": "10:00〜19:00",
+ "closed": "不定期休",
+ "kata": "pop",
+ "kata_reason": "2フロアの明るい店内にポップ型",
+ "source_url": "https://www.eflora.co.jp/shop/hanatama/",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "独自公式サイト未確認のためHPなし型"
+ ]
+}

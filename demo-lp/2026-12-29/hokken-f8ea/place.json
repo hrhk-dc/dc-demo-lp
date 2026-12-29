@@ -1,0 +1,29 @@
+{
+ "name": "株式会社北研",
+ "industry": "製造・食品",
+ "category": "きのこ菌床・種菌研究開発",
+ "area": "栃木県下都賀郡壬生町中央町13番1号（本社）",
+ "email": "overseas@hokken.co.jp",
+ "phone": "0282－82－1100",
+ "slug": "hokken-f8ea",
+ "type": "corp",
+ "type_reason": "企業系のためコーポレート型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト hokken.co.jp。北研について・特長・生産者インタビュー掲載）",
+ "source_url": "https://www.hokken.co.jp/corporate/office.php",
+ "official_url": "http://www.hokken.co.jp/",
+ "facts": [
+  "菌床しいたけ「サンマッシュ」、きのこ研究60年以上",
+  "国産菌床しいたけシェア50%、サポート農家1,500人",
+  "本社は壬生町中央町13-1、batch住所は食用菌類研究所（駅東町7-3）",
+  "電話0282-82-1100は本社と一致、メールは海外拠点用表記"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ],
+ "hours": "要確認",
+ "closed": "要確認",
+ "address": "栃木県下都賀郡壬生町中央町13番1号（本社）"
+}

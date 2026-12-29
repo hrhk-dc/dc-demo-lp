@@ -1,0 +1,22 @@
+{
+ "name": "エステサロン美寿-Bijou.",
+ "industry": "エステ（ボディ）",
+ "address": "東京都中央区湊1-10-2 salud bld八丁堀1F",
+ "phone": "要確認",
+ "hours": "毎月第1・第3週目（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "sekai",
+  "reason": "プライベートエステの落ち着いた世界観型が合う",
+  "sample_path": "sekai-100000-photo.html"
+ },
+ "source_url": "https://privatesalon-bijou.com/",
+ "website": "https://privatesalon-bijou.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間",
+  "定休日",
+  "料金"
+ ]
+}

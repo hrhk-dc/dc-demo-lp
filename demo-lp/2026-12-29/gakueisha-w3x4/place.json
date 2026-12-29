@@ -1,0 +1,20 @@
+{
+ "name": "学英舎 太田教室",
+ "industry": "学習塾・習い事（学習塾）",
+ "address": "茨城県神栖市太田705-63",
+ "phone": "0479-46-1184",
+ "hours": "月〜土15:00〜22:00受付",
+ "closed": "要確認",
+ "kata": {
+  "name": "corp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "corp-100000-photo.html"
+ },
+ "source_url": "https://gakueisha-juku.com/",
+ "website": "https://gakueisha-juku.com/",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "定休日",
+  "料金"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Gibeon（ギベオン）",
+ "industry": "ペット（ペットホテル・犬の幼稚園）",
+ "address": "茨城県日立市南高野町3丁目15-10",
+ "phone": "要確認",
+ "hours": "9:00〜18:00（要確認）",
+ "closed": "要確認",
+ "kata": {
+  "name": "lp",
+  "reason": "店の世界観と内容の伝え方に合う型を選んだ",
+  "sample_path": "lp-100000-photo.html"
+ },
+ "source_url": "https://ameblo.jp/gibeon1222/entry-12988370295.html",
+ "website": "",
+ "checked": "2026-12-29",
+ "info_unavailable": [
+  "電話番号",
+  "営業時間の詳細",
+  "定休日"
+ ]
+}

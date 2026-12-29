@@ -1,0 +1,77 @@
+{
+ "image_sources": [
+  {
+   "placed_file": "https://images.pexels.com/photos/3760283/pexels-photo-3760283.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "3760283",
+   "url": "https://www.pexels.com/photo/3760283/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6111610/pexels-photo-6111610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6111610",
+   "url": "https://www.pexels.com/photo/6111610/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6339448/pexels-photo-6339448.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6339448",
+   "url": "https://www.pexels.com/photo/6339448/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6922119/pexels-photo-6922119.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6922119",
+   "url": "https://www.pexels.com/photo/6922119/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6922187/pexels-photo-6922187.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6922187",
+   "url": "https://www.pexels.com/photo/6922187/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/6975785/pexels-photo-6975785.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "6975785",
+   "url": "https://www.pexels.com/photo/6975785/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "https://images.pexels.com/photos/8436635/pexels-photo-8436635.jpeg?auto=compress&cs=tinysrgb&w=1200",
+   "source": "pexels",
+   "service_id": "8436635",
+   "url": "https://www.pexels.com/photo/8436635/",
+   "note": "小業種（ストレッチジム）に合う画像"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-08.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-08.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-13.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-13.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-14.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-14.svg"
+  },
+  {
+   "placed_file": "../../assets/esthe-stock/esthe-15.svg",
+   "source": "drive-stock",
+   "industry": "esthe-stock",
+   "file": "esthe-15.svg"
+  }
+ ]
+}

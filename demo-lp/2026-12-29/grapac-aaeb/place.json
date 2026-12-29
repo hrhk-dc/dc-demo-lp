@@ -1,0 +1,29 @@
+{
+ "name": "グラパックジャパン株式会社",
+ "industry": "製造・食品",
+ "category": "紙器・パッケージ・印刷製造",
+ "area": "東京都墨田区堤通1-19-9 リバーサイド隅田 セントラルタワー10F",
+ "email": "request-tutumi@grapac.co.jp",
+ "phone": "03-3616-1181",
+ "slug": "grapac-aaeb",
+ "type": "corp",
+ "type_reason": "企業系のためコーポレート型",
+ "pattern": "HPあり型",
+ "existing_site": "あり（公式サイト grapac.co.jp。製品一覧・技術・会社概要、2026年更新あり）",
+ "source_url": "http://www.grapac.co.jp/formmails/",
+ "official_url": "http://www.grapac.co.jp/",
+ "facts": [
+  "1925年創業、資本金1億円、従業員約130名",
+  "業務はオフセット印刷・紙器・カード・パズル・POP・ボードゲーム・3D印刷等",
+  "本社は墨田区堤通1-19-9、柏・壬生事業所あり",
+  "batch住所（墨田1-1-4）は旧表記とみられ公式現住所と異なる。電話03-3616-1181は本社と一致"
+ ],
+ "info_unavailable": [
+  "営業時間",
+  "定休日",
+  "料金"
+ ],
+ "hours": "要確認",
+ "closed": "要確認",
+ "address": "東京都墨田区堤通1-19-9 リバーサイド隅田 セントラルタワー10F"
+}
